@@ -1,0 +1,86 @@
+{
+  "canonical_payload_sha256": "6dab76e16b779dc7c27faa8c45d3799014229045964ba73e44be3cc9be56a2de",
+  "payload": {
+    "all_suites_passed": true,
+    "date": "2026-12-26",
+    "module": "C8_V1_Cosmogenesis_Phase8_Standalone_Verifier",
+    "suite1_exact_algebra_mirror": {
+      "passed": true,
+      "theorems_mirrored": 19
+    },
+    "suite2_crypto_purity_causality": {
+      "global_max_acausal_leakage": 0.0,
+      "global_max_kg_residual": 1.610578845374922e-15,
+      "global_max_sj4_purity": 1.8981930602255813e-08,
+      "global_max_sj_purity": 1.6614871521216567e-07,
+      "passed": true,
+      "pinned_tracks_verified": 4
+    },
+    "suite3_c8a_tenth_obstruction_cure": {
+      "c8_du_lfrac_m24_R_1024": -0.21052,
+      "c8_du_lfrac_m32_R_1024": 0.05055,
+      "cured_lfrac_passed_both_g9_1024_and_g10": 3,
+      "cured_models_passed_g9_1024": 4,
+      "negative_ablations_verified": 2,
+      "passed": true,
+      "uncured_baselines_failed_g9_1024": 3
+    },
+    "suite4_c8b_gr_mirror10_calibration": {
+      "flat_self_match_m10": "4/4",
+      "mink_comm_lc_frac_2d_to_5d": [
+        0.00886,
+        0.44699,
+        0.80278,
+        0.88287
+      ],
+      "passed": true,
+      "ppw_plus_vs_cross_dlcf": 0.00156,
+      "schw_shapiro_drop_pct": [
+        28.25,
+        44.56
+      ],
+      "spacetimes_calibrated": 15
+    },
+    "suite5_c8c_10of10_deca_grand_slam": {
+      "c8_ricci_cured_10of10_champion": "C8_DU_LFRAC_H028_M24",
+      "cov44_thaw_gate9_pass": true,
+      "cov44_thaw_uv_d_mm": 2.153,
+      "doubly_unscaffolded_10of10_count": 3,
+      "passed": true,
+      "ten_of_ten_models": [
+        "REF_MINK4D",
+        "P8_DU_SCALESEP_H028",
+        "P8_DU_MESORG_H033",
+        "C8_DU_LFRAC_H028_M24"
+      ]
+    },
+    "suite6_c8d_n2048_ricci_cure_and_fresh": {
+      "cured_m24_R_2048": -0.10879,
+      "cured_m32_R_2048": 0.33095,
+      "cured_m35_R_2048": 0.34718,
+      "cured_models_passed_gate9_at_n2048": 3,
+      "fresh_6rep_3of3_replicated": [
+        "MINK_4D_ctrl",
+        "P8_DU_SCALESEP_H028",
+        "C8_DU_LFRAC_M24"
+      ],
+      "n2048_ricci_drift_reduction_factor": 23.14,
+      "passed": true,
+      "uncured_R_2048": -2.51765
+    },
+    "suite7_standard_b_and_killgates": {
+      "killgates_triggered": "6/6",
+      "passed": true,
+      "standard_b_boundaries": {
+        "continuum_4d_qft_derived": false,
+        "einstein_equations_derived": false,
+        "honest_negative_ablations_retained": true,
+        "never_auto_upload_to_zenodo": true,
+        "nonlinear_spin2_graviton_derived": false,
+        "three_plus_one_derived": false,
+        "zero_relaxation_paper8_gates_1_to_9": true
+      }
+    },
+    "suites_passed": 7
+  }
+}

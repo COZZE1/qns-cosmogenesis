@@ -1,0 +1,102 @@
+{
+  "canonical_payload_sha256": "1e6905dcc3618caf79923409080c3bdc525546889db526f6c6d1444a148ea840",
+  "payload": {
+    "all_suites_passed": true,
+    "date": "2026-12-26",
+    "module": "C9_V1_Cosmogenesis_Phase9_Standalone_Verifier",
+    "suite1_exact_algebra_mirror": {
+      "passed": true,
+      "theorems_mirrored": 23
+    },
+    "suite2_crypto_purity_causality": {
+      "global_max_acausal_leakage": 0.0,
+      "global_max_kg_residual": 1.5424283621551345e-15,
+      "global_max_sj4_purity": 1.011339292193935e-08,
+      "global_max_sj_purity": 2.2279852421823117e-06,
+      "passed": true,
+      "pinned_tracks_verified": 4
+    },
+    "suite3_c9a_eleventh_obstruction_csrg": {
+      "c9_cured_n1024_3mirror_pass_count": 3,
+      "csrg_all_unclamped": true,
+      "csrg_contraction_factor": 14.355,
+      "flat_dilution_256_to_1024": {
+        "MINK_2D": 9.058,
+        "MINK_3D": 3.651,
+        "MINK_4D": 2.35,
+        "MINK_5D": 1.629
+      },
+      "overstiff_ablation_R_1024": 1.03398,
+      "p9_abs_failed_g9_1024_R": -0.468,
+      "passed": true
+    },
+    "suite4_c9b_16gr_rindler_mirror11": {
+      "flat_m11_self_match": "4/4",
+      "gibbons_hawking_Tmod_ladder": [
+        0.832,
+        1.0016,
+        1.0642,
+        1.1177,
+        1.2626
+      ],
+      "gibbons_hawking_nBE_ladder": [
+        1.0055,
+        2.2651,
+        2.5423,
+        3.4785,
+        4.7198
+      ],
+      "gr4_exclusive_gate11_pass": "11/11",
+      "passed": true,
+      "rindler_MI_LR": 2.71482,
+      "rindler_horizon_supp_ratio": 0.5442,
+      "total_gr_benchmarks": 16
+    },
+    "suite5_c9c_11of11_and_uvthaw": {
+      "cov44_n1024_mid_ir_erasure_count": 3,
+      "cov44_n512_8rep_ir_erasure_g10_g11": true,
+      "doubly_unscaffolded_11of11_count": 2,
+      "eleven_of_eleven_models": [
+        "REF_MINK4D",
+        "P7_DU_DYAD_H033",
+        "C9_DU_DYAD_RELLF"
+      ],
+      "passed": true,
+      "thaw1024_p7_dyad_d_progression": [
+        2.0791,
+        3.3794,
+        3.5784,
+        3.6549
+      ]
+    },
+    "suite6_c9d_n4096_and_fresh": {
+      "d1_n2048_models": 5,
+      "d2_n4096_models": 4,
+      "d3_fresh_4of4_replicated": [
+        "MINK_4D_ctrl",
+        "C9_DU_RELLF_CSRG"
+      ],
+      "n4096_R_c8_lfrac": -0.28846,
+      "n4096_R_c9_csrg": -0.1835,
+      "n4096_R_ref": 0.0184,
+      "n4096_R_uncured_p8": -3.4172,
+      "n4096_csrg_ricci_reduction_vs_p8": 18.62,
+      "passed": true
+    },
+    "suite7_standard_b_and_killgates": {
+      "killgates_triggered": "6/6",
+      "passed": true,
+      "standard_b_boundaries": {
+        "continuum_4d_qft_derived": false,
+        "einstein_equations_derived": false,
+        "hawking_unruh_derived": false,
+        "honest_negative_ablations_retained": true,
+        "never_auto_upload_to_zenodo": true,
+        "nonlinear_spin2_graviton_derived": false,
+        "three_plus_one_derived": false,
+        "zero_relaxation_paper9_gates_1_to_10": true
+      }
+    },
+    "suites_passed": 7
+  }
+}
