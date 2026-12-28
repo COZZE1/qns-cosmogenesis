@@ -1,0 +1,1023 @@
+{
+  "C3": {
+    "doi": "10.5281/zenodo.25654871",
+    "supplement_zip": "C3_PureOrder_4D_Emergence_N512_Supplement_v1_20261226.zip",
+    "files": [
+      {
+        "file": "verify_c3_dimblind_n512_v1_20261226.py",
+        "bytes": 15415,
+        "sha256": "b93419f5d00eedb12effb3a783c8bf5a8cc9e64af02c0992152e01a846b96bde"
+      },
+      {
+        "file": "verify_c3_dimblind_n512_v1_ssot_20261226.json",
+        "bytes": 3056,
+        "sha256": "e18a125d31de464d0e4f2cc9c54023af8825a63a05678ab5a5cb5a1ee57b3181"
+      },
+      {
+        "file": "c3_phase3_core.c",
+        "bytes": 51082,
+        "sha256": "ce953079a07abd108114c4cad472503a30015b48297e4c1e7003826d909f4c84"
+      },
+      {
+        "file": "run_c3a_dimension_blind_audit_20261226.py",
+        "bytes": 15313,
+        "sha256": "9a8dcc81659c1a05e1a2118a596b7895f2498db2f1700bc0b4760a554d61fd63"
+      },
+      {
+        "file": "run_c3a_ext_breakthrough_probe_20261226.py",
+        "bytes": 4544,
+        "sha256": "cf0a80fcef4c84aa6048b63726ab6ec68611ac96799f11656d4000726c7707d3"
+      },
+      {
+        "file": "run_c3b_n512_scaling_and_attractor_20261226.py",
+        "bytes": 18798,
+        "sha256": "8a16a1e02b2b59c40f65c0ae661500c87c0cb119cd653606c32757edc4b027e2"
+      },
+      {
+        "file": "c3a_dimension_blind_audit_n256_20261226.json",
+        "bytes": 161210,
+        "sha256": "80e52b6b1200f267b318daebabb112f72b74407a15af62f6ba34409114cc767c"
+      },
+      {
+        "file": "c3a_ext_breakthrough_probe_n256_20261226.json",
+        "bytes": 69601,
+        "sha256": "0a136a560f4ad23e53a3af37b6c95f7e1ae486f90b6fdfc1ff0d4f50b7f88daf"
+      },
+      {
+        "file": "c3b_n512_scaling_and_attractor_20261226.json",
+        "bytes": 145916,
+        "sha256": "d30061e8eb801774a1f5b352ce91357d3f0a6d57f22687bf9daa286112cc5e51"
+      },
+      {
+        "file": "c3b_unclamped_floor_forensic_20261226.json",
+        "bytes": 2246,
+        "sha256": "b29425ca8727ee9a42c2f89dca2946cf6b29fa18d1ea039c1ade4fc93621578f"
+      }
+    ]
+  },
+  "C4": {
+    "doi": "10.5281/zenodo.25664819",
+    "supplement_zip": "C4_Supplement_v1_20261226.zip",
+    "files": [
+      {
+        "file": "c4_phase4_core.c",
+        "bytes": 65046,
+        "sha256": "25bcf7b15d92691788daabff380c540acac5786f5fa1d3854d2004a0afd6639f"
+      },
+      {
+        "file": "run_c4a_kernelfree_6of6_n512_20261226.py",
+        "bytes": 17645,
+        "sha256": "4dc4070eea0a330f8b4476895f6183792aa2d9d49d4490b0dcac5adae9415311"
+      },
+      {
+        "file": "run_c4b_callan_symanzik_fixedpoint_20261226.py",
+        "bytes": 6850,
+        "sha256": "793271d000a7ee22b6b1fc774d736e4ba997862fc36c1ae07ae476df579411f6"
+      },
+      {
+        "file": "run_c4c_hubble_and_cov44_uv_ir_thaw_20261226.py",
+        "bytes": 11028,
+        "sha256": "fa562ffe6ff80f468d5042ff25421da2dd37700c61b2e04eccd574732cc65242"
+      },
+      {
+        "file": "run_c4d_n1024_scaling_and_area_law_20261226.py",
+        "bytes": 25610,
+        "sha256": "79508b46572fa9247b0fa0cda6aac1de37819b07669b7e23912d24a177cf4f3b"
+      },
+      {
+        "file": "c4a_kernelfree_6of6_n512_20261226.json",
+        "bytes": 48596,
+        "sha256": "d2dd135acff4450d9fa1401c0b8cd30f35fef7d0d4680dfb3a00ed55cd0d173b"
+      },
+      {
+        "file": "c4b_callan_symanzik_fixedpoint_20261226.json",
+        "bytes": 84021,
+        "sha256": "49ce535801a7d09016591efd411b914ef2c0dc3ebed343c878ac777768721699"
+      },
+      {
+        "file": "c4c_hubble_and_cov44_uv_ir_thaw_20261226.json",
+        "bytes": 69792,
+        "sha256": "7ff8e1cf0a1057b96c338e6a963f94c2e754be01b7f4eea3dc9266aff695fb1f"
+      },
+      {
+        "file": "c4d_n1024_scaling_and_area_law_20261226.json",
+        "bytes": 39465,
+        "sha256": "02277eaf2cbad565f60247cc9c252ab17e009e087eca9c803bccb4c267efd9f8"
+      },
+      {
+        "file": "verify_c4_phase4_v1_20261226.py",
+        "bytes": 21178,
+        "sha256": "c90e342b377fd7e9f3f404a4441e9d19ccaf50c2a79afd71d3c9d010c82d97f9"
+      },
+      {
+        "file": "verify_c4_phase4_v1_ssot_20261226.json",
+        "bytes": 8942,
+        "sha256": "d6376aea864898a489dfa90b5d25678667ca2f6e8486080d0c29fb656f25337b"
+      },
+      {
+        "file": "C4_Cosmogenesis_Phase4_Kernel_V1.lean",
+        "bytes": 21982,
+        "sha256": "c7dcee039bc02231e29c226d1aeaf50f481777bedc36a42d483926517cc5d6a8"
+      },
+      {
+        "file": "run_python_lean_c4_v1_20261226.py",
+        "bytes": 10829,
+        "sha256": "ed37dc5565a0097ae80297ae92cfcefb1b0fdf453b0585258d9a34814c56177c"
+      },
+      {
+        "file": "dual_engine_audit_c4_v1_20261226.json",
+        "bytes": 3694,
+        "sha256": "7684a3cfadae464457552c3d6043eed68f3eb4cf0f88f5c80755ccb9e492dcf8"
+      },
+      {
+        "file": "C4_Dual_Engine_Replay_Report_v1_20261226.md",
+        "bytes": 4267,
+        "sha256": "2995878592ae9aa2178f091ce164284018ade67cde125f657215cfdd846601d9"
+      },
+      {
+        "file": "C4_KernelFree_CallanSymanzik_N1024_AreaLaw_v1_20261226.tex",
+        "bytes": 71374,
+        "sha256": "43bbb483d5fc349b02673af68981546156d8e3c9402e03009003589eab5f9365"
+      },
+      {
+        "file": "README.txt",
+        "bytes": 3092,
+        "sha256": "e7e0be921120ff395ed50ab7c03e5d9092822072a7c8a2ab006614a6f1456fdf"
+      }
+    ]
+  },
+  "C5": {
+    "doi": "10.5281/zenodo.25666317",
+    "supplement_zip": "C5_Supplement_v1_20261226.zip",
+    "files": [
+      {
+        "file": "c5_phase5_core.c",
+        "bytes": 78616,
+        "sha256": "22b5df748e29337c685d104c17d74f5c55512a8f1d3c978a7fdc8b93cf4b25ce"
+      },
+      {
+        "file": "run_c5a_kernelfree_7of7_n512_20261226.py",
+        "bytes": 18024,
+        "sha256": "703f58743c8adff3f2764d1366c07514e770bf40cde98d3fa1c3de82f4cdedce"
+      },
+      {
+        "file": "c5a_kernelfree_7of7_n512_20261226.json",
+        "bytes": 54181,
+        "sha256": "dc571816dc96d0e97dc9097c417fa6ab81d2ceacc3d833a1012cb0af9052b883"
+      },
+      {
+        "file": "run_c5b_doubly_unscaffolded_hubble_7of7_20261226.py",
+        "bytes": 3917,
+        "sha256": "5200e5c5c605e318296f96e9c190b0e2906cbd5b675c24955bfcb331c00df21a"
+      },
+      {
+        "file": "c5b_doubly_unscaffolded_hubble_7of7_20261226.json",
+        "bytes": 61692,
+        "sha256": "05977733f212dea74844bed5e6665b6dad983f03ac2b2ae26ebd147206da02c0"
+      },
+      {
+        "file": "run_c5c_zerobleed_cs_and_cov44_du_thaw_20261226.py",
+        "bytes": 14208,
+        "sha256": "ece096d6e964bc902960969539a4ae4bf69b4845c57747308eb69d22813cd3c8"
+      },
+      {
+        "file": "c5c_zerobleed_cs_and_cov44_du_thaw_20261226.json",
+        "bytes": 78928,
+        "sha256": "b55f9b876ecb1a5f0e73ac4adf34aa744e82b64f47cd450de970ea9f10d50170"
+      },
+      {
+        "file": "run_c5d_n2048_scaling_and_mirror8_geodesic_20261226.py",
+        "bytes": 21291,
+        "sha256": "3fe9456619d4fb1fd6ca5bddb1e7d8fca17b8127a5fe9818ef7b20aa2edb2a7e"
+      },
+      {
+        "file": "c5d_n2048_scaling_and_mirror8_geodesic_20261226.json",
+        "bytes": 26620,
+        "sha256": "b18bf7bdeada2e41f65171fd7f73e1044530a005d7d1dab9584457a051011511"
+      },
+      {
+        "file": "verify_c5_phase5_v1_20261226.py",
+        "bytes": 27299,
+        "sha256": "d54d7d35168c428d64370e5ec0cc87f277bdccb0419f4232bf24e0ecc695561e"
+      },
+      {
+        "file": "verify_c5_phase5_v1_ssot_20261226.json",
+        "bytes": 13238,
+        "sha256": "127966a3b44985c75789d6cea6edab702b7441e945ad039499481a43c6b3d3b6"
+      },
+      {
+        "file": "C5_Cosmogenesis_Phase5_Kernel_V1.lean",
+        "bytes": 14656,
+        "sha256": "2a70a3d9b86d4f960952d9ba18843ba5f7ebaacf4dddff3a1860d3e2aa67df72"
+      },
+      {
+        "file": "run_python_lean_c5_v1_20261226.py",
+        "bytes": 12260,
+        "sha256": "44dde894b6b6ad8c75d00bf44eb3f214d2948983f13f3bbd5088674f78f57d80"
+      },
+      {
+        "file": "dual_engine_audit_c5_v1_20261226.json",
+        "bytes": 4386,
+        "sha256": "a1b795cb9215dbfb6b98e7b4e5916733629406fca6cbda0bcde62b5e3ff0feb5"
+      },
+      {
+        "file": "C5_Dual_Engine_Replay_Report_v1_20261226.md",
+        "bytes": 5942,
+        "sha256": "50dc7f525c1d91c5a400e53308f87744c723d534ef63704bf6d189e5cd846aa8"
+      },
+      {
+        "file": "C5_Phase5_7of7_PureOrder_Hubble_N2048_GeodesicMirror_v1_20261226.tex",
+        "bytes": 74355,
+        "sha256": "681d22605dcfdcace9b96b76d304cc15119ca309dffcd1bfd1bd844e2de4af8c"
+      },
+      {
+        "file": "README.txt",
+        "bytes": 3229,
+        "sha256": "8b4395fee8f52c5763643de4a0ff207fa73fc2573509bc15bfeeeef101edc1d7"
+      }
+    ]
+  },
+  "C6": {
+    "doi": "10.5281/zenodo.25668071",
+    "supplement_zip": "C6_Supplement_v1_20261226.zip",
+    "files": [
+      {
+        "file": "c6_phase6_core.c",
+        "bytes": 93771,
+        "sha256": "e870165136b326df748c556e93c4354909f5eca974f12aace8da8bde309f14e5"
+      },
+      {
+        "file": "c6_common_20261226.py",
+        "bytes": 23222,
+        "sha256": "3ef3571ddd59c60b93ca6176387864bf5d09759f9fd7f7eab74c59b107d4945a"
+      },
+      {
+        "file": "run_c6a_kernelfree_8of8_n512_20261226.py",
+        "bytes": 4242,
+        "sha256": "ef61f4502457a1cd26d66ee90e65252c2da723c5297592cbca64127aea0b85db"
+      },
+      {
+        "file": "c6a_kernelfree_8of8_n512_20261226.json",
+        "bytes": 70480,
+        "sha256": "03e0dd6897bb314af5cefdbe9189a89bffeac04e85b7ca6bca8ec56150f8a9e2"
+      },
+      {
+        "file": "run_c6b_doubly_unscaffolded_8of8_n512_20261226.py",
+        "bytes": 4196,
+        "sha256": "1e25149f794ac7dcab0174e74e4dd72b1efcf864c8ec6ead429de30ec8461d70"
+      },
+      {
+        "file": "c6b_doubly_unscaffolded_8of8_n512_20261226.json",
+        "bytes": 68639,
+        "sha256": "c56386ba0ea52523104f9e5f6b168a898ccf43d5aa34baa6084658767c4708f1"
+      },
+      {
+        "file": "run_c6c_dyadic_n1024_cov44_thaw_8of8_20261226.py",
+        "bytes": 13540,
+        "sha256": "1d5bfe6dcb571e5cec32432e7347857041c073d32d983ea1cf59ddf126566470"
+      },
+      {
+        "file": "c6c_dyadic_n1024_cov44_thaw_8of8_20261226.json",
+        "bytes": 39943,
+        "sha256": "0c567fe7fa272487e84b6e42d362bb0d3ccea5e36ef625c904d55950311f248c"
+      },
+      {
+        "file": "run_c6d_du_n2048_and_full_mirror8_20261226.py",
+        "bytes": 16592,
+        "sha256": "18f7120677659f9f43cfe9026ef456e5ce72a60417ec37df47ab43e988d5f9f6"
+      },
+      {
+        "file": "c6d_du_n2048_and_full_mirror8_20261226.json",
+        "bytes": 29062,
+        "sha256": "a223b9eeefa4b80c10968a6864aa16b9a3db1a496a9500297c0d06d2cfa4b3d4"
+      },
+      {
+        "file": "verify_c6_phase6_v1_20261226.py",
+        "bytes": 26064,
+        "sha256": "5fa41d69f519f8a61f0cc2199d0e94f4fe7aa51924e3a2b56e5a0b640db3f500"
+      },
+      {
+        "file": "verify_c6_phase6_v1_ssot_20261226.json",
+        "bytes": 5592,
+        "sha256": "8f263b39aa28f2f1fd98a762ac0d008b66ee1388a62fa2f87c0bea0ca127420c"
+      },
+      {
+        "file": "C6_Cosmogenesis_Phase6_Kernel_V1.lean",
+        "bytes": 13975,
+        "sha256": "3421ad0b7583c3bfe2d963808f390a0e7cc21daeb7a4df5fd33b12ac3a736399"
+      },
+      {
+        "file": "run_python_lean_c6_v1_20261226.py",
+        "bytes": 11026,
+        "sha256": "e0eff944f0629d8734b171b30e684843a259d2d0317973c86d64d06231f74cbd"
+      },
+      {
+        "file": "dual_engine_audit_c6_v1_20261226.json",
+        "bytes": 4421,
+        "sha256": "c8c410a1513f8a694b18fe366908b8321b73d081dd2db615aef781e2d9c6c255"
+      },
+      {
+        "file": "C6_Dual_Engine_Replay_Report_v1_20261226.md",
+        "bytes": 4054,
+        "sha256": "04047e132d007b6ccce08b43cba5e02175beb50e4306843b4a994157a26b9b21"
+      },
+      {
+        "file": "C6_Phase6_8of8_Dyadic_Rank1PJ_DU_N2048_v1_20261226.tex",
+        "bytes": 70850,
+        "sha256": "6eabda3324dc568b875771e56c488e9fc3c2f3c46842939b3c0208d9f86e1717"
+      },
+      {
+        "file": "README.txt",
+        "bytes": 3129,
+        "sha256": "fb5ac885f91fa6e362de068bafc650f4210b1741211ecb15c1074d6565244a46"
+      }
+    ]
+  },
+  "C7": {
+    "doi": "10.5281/zenodo.25671704",
+    "supplement_zip": "C7_Supplement_v1_20261226.zip",
+    "files": [
+      {
+        "file": "c7_phase7_core.c",
+        "bytes": 136873,
+        "sha256": "f186bdfac4aff44eec458762c847989d49ee5bcf78f4d823e4387acbf6fe083c"
+      },
+      {
+        "file": "c7_common_20261226.py",
+        "bytes": 24577,
+        "sha256": "0e317b512fb6829c1e3d0dd149fdeb6961bd028db129516d7f5c30e2af8537a5"
+      },
+      {
+        "file": "run_c7a_ninth_obstruction_and_rg_basin_20261226.py",
+        "bytes": 11986,
+        "sha256": "09255b0fbcc0496f7835c8ed8795326f30e746887c11500b33eb2b88e8554e7b"
+      },
+      {
+        "file": "c7a_ninth_obstruction_rg_basin_20261226.json",
+        "bytes": 20385,
+        "sha256": "ac0f3aa1bb037be8eb6c16af8f42b53e1bd16f78c69b6f4c044034b504dc999d"
+      },
+      {
+        "file": "run_c7b_gr_mirror9_calibration_20261226.py",
+        "bytes": 5354,
+        "sha256": "cfdadbffa61fae6a43a9ccd23d943c0582929c64b75f882ea74a0a4207573380"
+      },
+      {
+        "file": "c7b_gr_mirror9_calibration_20261226.json",
+        "bytes": 21415,
+        "sha256": "a26afd2f60668383c08234e0ab893a9df4fc6c46c1b5ecfd0707859c35f5c892"
+      },
+      {
+        "file": "run_c7c_9of9_nona_grand_slam_n512_20261226.py",
+        "bytes": 5099,
+        "sha256": "90ace132e3b2a90d363109009073182d5d99bc7cc1ca69e7d4b3f4012ed44930"
+      },
+      {
+        "file": "c7c_9of9_nona_grand_slam_n512_20261226.json",
+        "bytes": 58505,
+        "sha256": "5b73899b3e3257eee8925bb3232dee1f012ae5413e2bbc7edeb6e08cda9ebd2a"
+      },
+      {
+        "file": "run_c7d_du_rg_n2048_and_fresh_mirror9_20261226.py",
+        "bytes": 12624,
+        "sha256": "88c77fade153049b3cf371c8d7bcb2a18e87e81e8b8196018435b0b888e854a0"
+      },
+      {
+        "file": "c7d_du_rg_n2048_and_fresh_mirror9_20261226.json",
+        "bytes": 33839,
+        "sha256": "0d4108568cb8c84e8fa1b8452205e01616cd62b38fe306559e20050f9d10108b"
+      },
+      {
+        "file": "verify_c7_phase7_v1_20261226.py",
+        "bytes": 25451,
+        "sha256": "beac9453225ab3973e860f25b76eb19b5a430e77ad11c3faa551e3a3ec121154"
+      },
+      {
+        "file": "verify_c7_phase7_v1_ssot_20261226.json",
+        "bytes": 5497,
+        "sha256": "8178cb589d3550f27cf602623e99421378efe348150e2af85ab16c8cfebae0d1"
+      },
+      {
+        "file": "C7_Cosmogenesis_Phase7_Kernel_V1.lean",
+        "bytes": 15548,
+        "sha256": "7dc2f6cf3f0b5045dd54dc8dcb3cb407c851aecfcfd7753da962bec5249e3ce6"
+      },
+      {
+        "file": "run_python_lean_c7_v1_20261226.py",
+        "bytes": 12553,
+        "sha256": "71345f5408fa673c1c3dea909ebbf480ca8bb752672b7c523ffb5b8d5b65fc53"
+      },
+      {
+        "file": "dual_engine_audit_c7_v1_20261226.json",
+        "bytes": 4686,
+        "sha256": "5abc31297c0347268ceb3aaebee60daf2e3f94566c9c54839a9a600c91cfacf0"
+      },
+      {
+        "file": "C7_Dual_Engine_Replay_Report_v1_20261226.md",
+        "bytes": 5114,
+        "sha256": "e072b44dcba98db6414aa627153dbdce4f98ab77e087ade4e097e3d459881ea8"
+      },
+      {
+        "file": "C7_Phase7_9of9_MesoRG_Einstein_GW_N2048_v1_20261226.tex",
+        "bytes": 59998,
+        "sha256": "03ddb83716ee2841e9c66f195c6fb7b882c1727ea7a39e2e720401d4e562e175"
+      },
+      {
+        "file": "README.txt",
+        "bytes": 2732,
+        "sha256": "a79dcb0725203fc1e9b82cc10c75d4d4c5f7e2c20140c4e5624f78e417d7e276"
+      }
+    ]
+  },
+  "C8": {
+    "doi": "10.5281/zenodo.25675407",
+    "supplement_zip": "C8_Supplement_v1_20261226.zip",
+    "files": [
+      {
+        "file": "c8_phase8_core.c",
+        "bytes": 179115,
+        "sha256": "431a26a5ee4db2dc0d3de7884090b32057baf59f69f731385eefa2482eac49be"
+      },
+      {
+        "file": "c8_common_20261226.py",
+        "bytes": 27720,
+        "sha256": "1cb4e540de83452dffa007534cbd4e84bd7cba4879d85245986f5ae3a09e011d"
+      },
+      {
+        "file": "run_c8a_tenth_obstruction_and_ricci_cure_20261226.py",
+        "bytes": 11890,
+        "sha256": "514291a51446854fadfe10797c63757e8d9227973a2116557bc05c24d35d085c"
+      },
+      {
+        "file": "c8a_tenth_obstruction_and_ricci_cure_n1024_20261226.json",
+        "bytes": 50771,
+        "sha256": "10dc4c21e4c38c43a24503fc40b02c77253aa9fc3467d0316d1ad661a353b2a8"
+      },
+      {
+        "file": "run_c8b_gr_mirror10_calibration_20261226.py",
+        "bytes": 7277,
+        "sha256": "7d188db17cfa55b5cdb0568ea87ffeaa5b2bbb7f08547a5a436ecc30959aa108"
+      },
+      {
+        "file": "c8b_gr_mirror10_calibration_20261226.json",
+        "bytes": 46233,
+        "sha256": "104e5c134e3ce8513aed1d0bb4045e28b48a35dd382e856b0f2f0efc0a467eca"
+      },
+      {
+        "file": "run_c8c_10of10_deca_grand_slam_n512_20261226.py",
+        "bytes": 6433,
+        "sha256": "07f6ad215ba06c9480bc3f6b4c762186f6197474d8e0cb7c98e9549efeef85d8"
+      },
+      {
+        "file": "c8c_10of10_deca_grand_slam_n512_20261226.json",
+        "bytes": 64322,
+        "sha256": "01fd6da51cc7aef2f01adbad6b7658cb0a584840dbca28a30f829927b1bf740b"
+      },
+      {
+        "file": "run_c8d_ricci_cured_du_n2048_and_fresh_10mirror_20261226.py",
+        "bytes": 12475,
+        "sha256": "9763ba1becc5f341d7b24b61e5349bb67049a3349f80ce84ace0136c8daa873e"
+      },
+      {
+        "file": "c8d_ricci_cured_du_n2048_and_fresh_10mirror_20261226.json",
+        "bytes": 64298,
+        "sha256": "4f88b021cef486683290da67d044ec8ed2d7ddf558847f5bdd305a8c4833375f"
+      },
+      {
+        "file": "verify_c8_phase8_v1_20261226.py",
+        "bytes": 21558,
+        "sha256": "da4f57334cafe57d56a554d69edf1b5d87e01084529f17bf636e5e808d4b67fb"
+      },
+      {
+        "file": "verify_c8_phase8_v1_ssot_20261226.json",
+        "bytes": 2688,
+        "sha256": "6c26e10e4c1ca302e6956309884bd322bf3ba5dfa26fdf4019e4c10a5e7f6a21"
+      },
+      {
+        "file": "C8_Cosmogenesis_Phase8_Kernel_V1.lean",
+        "bytes": 26346,
+        "sha256": "7b70c34da7bf6b5ecbdcefaa2ab0cf111a90407e9ea1b2139195b8a34da70154"
+      },
+      {
+        "file": "run_python_lean_c8_v1_20261226.py",
+        "bytes": 9901,
+        "sha256": "a3a0578e939a9f7975f35a91fe7bb6dc5a882883db82636983aefafb4b4fbe5e"
+      },
+      {
+        "file": "dual_engine_audit_c8_v1_20261226.json",
+        "bytes": 5525,
+        "sha256": "d033343c6c0fdd89d8003f61ba2bfc4ed3a6b38590243f4d41d659b819e3c0f6"
+      },
+      {
+        "file": "C8_Dual_Engine_Replay_Report_v1_20261226.md",
+        "bytes": 4099,
+        "sha256": "90abe0f84dc4790258b758776dbbbb56c71b0a1fda9ca36494e00cf7d03fdd9e"
+      },
+      {
+        "file": "C8_Phase8_10of10_RicciCure_Physical4DQFT_GR_N2048_v1_20261226.tex",
+        "bytes": 58897,
+        "sha256": "e5586651100e37fa54577593531757f4b222595fb92a4db35b35008644bf9dec"
+      },
+      {
+        "file": "README.txt",
+        "bytes": 2888,
+        "sha256": "330e78af1798204cbddba70880e4f3a22c27654d99fb83b1571a7735b3725d87"
+      }
+    ]
+  },
+  "C9": {
+    "doi": "10.5281/zenodo.25680472",
+    "supplement_zip": "C9_Supplement_v1_20261226.zip",
+    "files": [
+      {
+        "file": "c9_phase9_core.c",
+        "bytes": 235299,
+        "sha256": "42c816dd0bf4087889dc82fb4001fa3761482b8c1f8e91c558cb42b94d1a80fc"
+      },
+      {
+        "file": "c9_common_20261226.py",
+        "bytes": 33098,
+        "sha256": "b05771f9a254d56978ea3047193f5a5f0a9af64e041cfe56e8f10bb759d58d61"
+      },
+      {
+        "file": "run_c9a_eleventh_obstruction_and_csrg_20261226.py",
+        "bytes": 13995,
+        "sha256": "b56380262930a1a0075b47b287cd51476d4d6a22b6579a9fb2b68bc4a8a3309a"
+      },
+      {
+        "file": "c9a_eleventh_obstruction_and_csrg_n1024_20261226.json",
+        "bytes": 58351,
+        "sha256": "b56335f36ea1ab081e72e071f2cb5bdb09762eea34b8c4818a6c14822e90f41f"
+      },
+      {
+        "file": "run_c9b_gr_mirror11_calibration_20261226.py",
+        "bytes": 8557,
+        "sha256": "1ec54dafe0e8ff5a05de28d596e36d14da5e998d63785945c0e979ab38249ea6"
+      },
+      {
+        "file": "c9b_gr_rindler_mirror11_calibration_20261226.json",
+        "bytes": 64137,
+        "sha256": "eaf435ef8a600978aaee042a1200981485d517149ba12a61896bddd298c7c07c"
+      },
+      {
+        "file": "run_c9c_11of11_undeca_grand_slam_and_uvthaw_20261226.py",
+        "bytes": 11757,
+        "sha256": "25355bffd1237081a923ff603c7efbffd802d8ab4b1f9bbad12b162a57fa2c13"
+      },
+      {
+        "file": "c9c_11of11_undeca_grand_slam_and_uvthaw_20261226.json",
+        "bytes": 118173,
+        "sha256": "8a0ddacd2b74f380dcc8bafafe9aedff5b8e403ed98d8d6cd034e966e76b9ee6"
+      },
+      {
+        "file": "run_c9d_n4096_scaling_and_fresh_11mirror_20261226.py",
+        "bytes": 23853,
+        "sha256": "6b91e34ddbcd2d3bc788a88d70e37310a96d1c9ef0b8effdac1ecac46d78fd6d"
+      },
+      {
+        "file": "c9d_n4096_scaling_and_fresh_11mirror_20261226.json",
+        "bytes": 130252,
+        "sha256": "319a916996554e5f8d4235fd93ee1b83196fafb93cde9800015ebed3644f666e"
+      },
+      {
+        "file": "verify_c9_phase9_v1_20261226.py",
+        "bytes": 24470,
+        "sha256": "a72f9d9757bfca2c3a3e5ee6a9e3cac88a2ae82a4c2992845f121d10740191c5"
+      },
+      {
+        "file": "verify_c9_phase9_v1_ssot_20261226.json",
+        "bytes": 2965,
+        "sha256": "0ccb1dc256748ee9692d382d75bc38f34ea0e5a0b31befa1726f0d1340540a14"
+      },
+      {
+        "file": "C9_Cosmogenesis_Phase9_Kernel_V1.lean",
+        "bytes": 24853,
+        "sha256": "922cdc5450515f0347033259f915fc8ddc6f50fa7ba0146fbcf296ce7645b9dd"
+      },
+      {
+        "file": "run_python_lean_c9_v1_20261226.py",
+        "bytes": 10206,
+        "sha256": "933c0a282880f480b2ef3637cd285f2ac32a1fd3fcb75fb0a105d6a428ef084d"
+      },
+      {
+        "file": "dual_engine_audit_c9_v1_20261226.json",
+        "bytes": 6305,
+        "sha256": "4dc4a8681b4f50a5fff97bb7d1cd930d2f12c15ee99a33f08935b55f50b6bf2b"
+      },
+      {
+        "file": "C9_Dual_Engine_Replay_Report_v1_20261226.md",
+        "bytes": 4567,
+        "sha256": "79713b2cfe96f12df82c1ee48a8921249527b517d3dc727d64f54d89a7f097c1"
+      },
+      {
+        "file": "C9_Phase9_11of11_AreaLaw4D_Horizons_N4096_UVThaw_v1_20261226.tex",
+        "bytes": 64274,
+        "sha256": "57cfdb958a8a671bb8a3a1a95144a835df571f690fe862fca12aa52e2e250d29"
+      },
+      {
+        "file": "README.txt",
+        "bytes": 3139,
+        "sha256": "482198a4de741cebbe61cb373e3a3733b07f1fbaaffd55c6a84a8463efe99100"
+      }
+    ]
+  },
+  "C10": {
+    "doi": "10.5281/zenodo.25687910",
+    "supplement_zip": "C10_Supplement_v1_20261227.zip",
+    "files": [
+      {
+        "file": "c10_phase10_core.c",
+        "bytes": 268563,
+        "sha256": "515abd57fbe6b1d07c2b8db2c9679eb21e09f5dc54dc795f3784e78d853972fb"
+      },
+      {
+        "file": "c10_common_20261227.py",
+        "bytes": 18119,
+        "sha256": "1e81b347920f0ce20fc8ed3212d12d601420ba1a880d3905dfb5d5f18c4afe6e"
+      },
+      {
+        "file": "c10_mirror12_frozen_refs_20261227.json",
+        "bytes": 588,
+        "sha256": "006832e801b552c2dde9b0ea1f46c307102753fae8046255c6d1ea4131a90179"
+      },
+      {
+        "file": "screen_c10_eps_20261227.py",
+        "bytes": 1869,
+        "sha256": "07a57e7c50f1ca3b4f61362543616d1d87c2136e8b817b7a2207757caf54df7a"
+      },
+      {
+        "file": "screen_c10_gate_20261227.py",
+        "bytes": 3438,
+        "sha256": "c58c3c56d00d75d826f1b0e5b9e1f67ad84763fa19e7ea076e9ad4d7b8b99687"
+      },
+      {
+        "file": "run_c10a_adaptive_eps_n4096_rescue_20261227.py",
+        "bytes": 11369,
+        "sha256": "85adcd64377b74fccbe154ef36cb5802e4f35f982128c4c6804df4fa23f2c1eb"
+      },
+      {
+        "file": "c10a_adaptive_eps_n4096_rescue_20261227.json",
+        "bytes": 58601,
+        "sha256": "fe5576b1a00caf5daa9a3e6285d27ae949c8d532442f8edfe60d85ca3f36fac5"
+      },
+      {
+        "file": "run_c10b_gated_thaw_20261227.py",
+        "bytes": 9813,
+        "sha256": "0ee722e6ae24605c0969f34d047c1db07eeed5648d85021cb88050711f6c298d"
+      },
+      {
+        "file": "c10b_gated_thaw_n1024_20261227.json",
+        "bytes": 136902,
+        "sha256": "cf2ca58b41955a1598a2909d7d136872bb47def0eef942b569e3915afb2366ce"
+      },
+      {
+        "file": "run_c10c_mirror12_calibration_20261227.py",
+        "bytes": 10821,
+        "sha256": "271983fae8fa9cac328dea5dd86b072ecff0f711c262b6d97c5df5f77cf7e787"
+      },
+      {
+        "file": "c10c_mirror12_calibration_20261227.json",
+        "bytes": 146969,
+        "sha256": "04b0113dc00ff5e751fb795310e8ec9f523a2fbb28329045148d86e674d878f0"
+      },
+      {
+        "file": "run_c10d_n8192_scaling_20261227.py",
+        "bytes": 8348,
+        "sha256": "9103518370f1c2d0ff26ea548ee9dd62d6e18f94ce2588e942f209444ae8b722"
+      },
+      {
+        "file": "c10d_n8192_scaling_20261227.json",
+        "bytes": 92466,
+        "sha256": "db5ab9ad26ba5c012bed30e1d449d02a0bf014ccc9a906e396d26c6162f86f28"
+      },
+      {
+        "file": "verify_c10_phase10_v1_20261227.py",
+        "bytes": 27835,
+        "sha256": "345f2a0bf8731a4e2499618cfb573a1615fb99d9c5d5ec3860e5fb1cad75d6b5"
+      },
+      {
+        "file": "verify_c10_phase10_v1_ssot_20261227.json",
+        "bytes": 4136,
+        "sha256": "0e673ce46f5adaf668881ff77cc056a8bd24deaf702bf471d080eb87c7b8b567"
+      },
+      {
+        "file": "C10_Cosmogenesis_Phase10_Kernel_V1.lean",
+        "bytes": 13755,
+        "sha256": "60c95030204ab5918e0cef5fd22600ef971f2233934ad6faa41abe61fd6416aa"
+      },
+      {
+        "file": "run_python_lean_c10_v1_20261227.py",
+        "bytes": 10174,
+        "sha256": "00b1b79061c36fbfef037031750a79800afaa48ebf6957269266ea91a5b53fa8"
+      },
+      {
+        "file": "dual_engine_audit_c10_v1_20261227.json",
+        "bytes": 6219,
+        "sha256": "71c344f6ff1ebde9c37fb185ba76e13f8b77a388afc128444342133cba85237d"
+      },
+      {
+        "file": "C10_Dual_Engine_Replay_Report_v1_20261227.md",
+        "bytes": 4515,
+        "sha256": "3177f76f588a8ae33717f3ae1ee84ae6261b79f74ba090eaa4d5d2fb736892a9"
+      },
+      {
+        "file": "C10_Phase10_AdaptiveEps_GatedCSRG_Mirror12_N8192_v1_20261227.tex",
+        "bytes": 69606,
+        "sha256": "25497aefe79749f4c2fc1f3158be23e9f2705f7db09624b187af1f85661394b4"
+      },
+      {
+        "file": "README.txt",
+        "bytes": 3773,
+        "sha256": "8f905a0c518158c8fdb4162736cfb58ce3dbe06517f9db13225efa12615f4784"
+      }
+    ]
+  },
+  "C11": {
+    "doi": "10.5281/zenodo.25690686",
+    "supplement_zip": "C11_Phase11_LocalDiamondGate_SubdiamondQFT_CarreDuChamp_MatterBackreaction_N4096UV_Supplement_v1_20261227.zip",
+    "files": [
+      {
+        "file": "c11_phase11_core.c",
+        "bytes": 293151,
+        "sha256": "9bbdc309eaf7f89bd6be821d596461f0dc9b88ee2ab0f5e5862430b073a259f0"
+      },
+      {
+        "file": "c11_common_20261227.py",
+        "bytes": 26839,
+        "sha256": "3c33db07eb402ea6bbaf4afe8db8f49a8e1f9543076a05dfce18e1e10bd52519"
+      },
+      {
+        "file": "screen_c11_phase0_20261227.py",
+        "bytes": 14604,
+        "sha256": "f3c47aaf30a85b2530e7c7bf22c523429548f0b1eb2027eb38bf4bfcff5d690d"
+      },
+      {
+        "file": "run_c11a_locgate_study_20261227.py",
+        "bytes": 15105,
+        "sha256": "df961e842179e3230355e3f6cb192596a822be44c3ca955c3d9efec52b1e95f5"
+      },
+      {
+        "file": "c11a_locgate_study_20261227.json",
+        "bytes": 236884,
+        "sha256": "5b68b072365b2411aafa42eb955e2c426f0381b3bce087c626d521a4d98d3224"
+      },
+      {
+        "file": "run_c11b_subdiamond_and_gr1024_20261227.py",
+        "bytes": 14410,
+        "sha256": "54dbfaab8457b44fff1a1f200c76c5aeadcc832d4a20ee4c335f1e7cddcc3bb6"
+      },
+      {
+        "file": "c11b_subdiamond_and_gr1024_20261227.json",
+        "bytes": 90334,
+        "sha256": "58b5ab843d691cf9717da7b432aa0e3fbb121b5cdf371fac3b46f4283d571046"
+      },
+      {
+        "file": "run_c11c_matter_backreaction_20261227.py",
+        "bytes": 19170,
+        "sha256": "92d7570e4985ee931dd63ecf57b99998cbb251c74a1c4786c56a069907537d48"
+      },
+      {
+        "file": "c11c_matter_backreaction_20261227.json",
+        "bytes": 31069,
+        "sha256": "65192c6c055e5c31f14094da9752f60892a8b48fce98c1616c7f826c4463368f"
+      },
+      {
+        "file": "run_c11d_n4096_locgate_uv_and_n8192_ir_20261227.py",
+        "bytes": 11391,
+        "sha256": "df822867806b482a1649896badf6744b0eaa40418ccd366f57b9d81856b47457"
+      },
+      {
+        "file": "c11d_n4096_locgate_uv_and_n8192_ir_20261227.json",
+        "bytes": 147911,
+        "sha256": "7969695be75b4d1258a70320f8dd1ad04f52fb09e0e2f58c9a0b230ada89bc20"
+      },
+      {
+        "file": "verify_c11_phase11_v1_20261227.py",
+        "bytes": 18334,
+        "sha256": "11754b3531c2bccfb56daf40891975c630fcf80162f52bd2a2fad447f177cdc9"
+      },
+      {
+        "file": "C11_Phase11_V1_SSOT_20261227.json",
+        "bytes": 4059,
+        "sha256": "d0fdac00c8fea808dfb987e9f48d1494e1625728bb1d71b86ac81154c40a0715"
+      },
+      {
+        "file": "C11_Cosmogenesis_Phase11_Kernel_V1.lean",
+        "bytes": 23287,
+        "sha256": "a2f5c00f31645cc2cab6b4e812b63d38b2763a247dd8ac636f53f48eabe9faad"
+      },
+      {
+        "file": "run_python_lean_c11_v1_20261227.py",
+        "bytes": 4766,
+        "sha256": "751f55283182c9dcb75176b7ad161e793fc22ad6e6048f58a8cbedca0be8f086"
+      },
+      {
+        "file": "C11_DualEngine_Verification_Report_20261227.json",
+        "bytes": 2033,
+        "sha256": "8021301532769f96efe469b0ddb3683ea93955f7486204920c0f9d2f3a5b1ceb"
+      },
+      {
+        "file": "C11_Phase11_LocalDiamondGate_SubdiamondQFT_CarreDuChamp_MatterBackreaction_N4096UV_v1_20261227.tex",
+        "bytes": 63841,
+        "sha256": "e09b8ef47759df3cf7eed349e1f81e10703a2d1f914912382f8edd23ea6fe979"
+      },
+      {
+        "file": "README.txt",
+        "bytes": 4096,
+        "sha256": "0311891a32041c872575dbe9cc1466f0ae5c384004347bf8729b49a9eabf947b"
+      }
+    ]
+  },
+  "C12": {
+    "doi": "10.5281/zenodo.25704177",
+    "supplement_zip": "C12_Phase12_ScaleCovariantGate_Mirror14_TwoSourceInterference_N4096UV_N8192_Supplement_v1_20261227.zip",
+    "files": [
+      {
+        "file": "c12_phase12_core.c",
+        "bytes": 315594,
+        "sha256": "c9a73f826501a7aa8b64ed04026ecfcb22dd72256c87f498127616b510e846a3"
+      },
+      {
+        "file": "c12_common_20261227.py",
+        "bytes": 16539,
+        "sha256": "92b3ada369a80aa903eef3ba33fa247bca904e1e73ad56c9b7ce26cdcebf1a91"
+      },
+      {
+        "file": "screen_c12_phase0_20261227.py",
+        "bytes": 3781,
+        "sha256": "ff3d7d87f01d7b93ea550367e27475df2817aa7a9b7f3257e07d4953584c281b"
+      },
+      {
+        "file": "run_c12a_scov_gate_study_20261227.py",
+        "bytes": 19826,
+        "sha256": "05fc38f740799d3dccd2b39b00d2aeeb0ab6466af8c5be459eb7ce6ef32cf00e"
+      },
+      {
+        "file": "c12a_scov_gate_study_20261227.json",
+        "bytes": 79065,
+        "sha256": "ea9f104ad450ac47f49a5cbbb15c610d7968b403fc95a6c936c21eb3ddb2debd"
+      },
+      {
+        "file": "run_c12b_mirror14_conservation_20261227.py",
+        "bytes": 8446,
+        "sha256": "bcc936dfd42f68fc33122aa292a85da66eb81719fbabeb041dde5b40c0325ed5"
+      },
+      {
+        "file": "c12b_mirror14_conservation_20261227.json",
+        "bytes": 31499,
+        "sha256": "a7e4370803e35e504ab5662bb6816af738f84f82a8b39cc77b0b83ec8d6e41bc"
+      },
+      {
+        "file": "run_c12c_twosource_and_tidal_20261227.py",
+        "bytes": 16857,
+        "sha256": "e857c07e25371e0cb33588fc5cf0c8826fbe813c10e3c9c950b97b8b5cc55844"
+      },
+      {
+        "file": "c12c_twosource_and_tidal_20261227.json",
+        "bytes": 23646,
+        "sha256": "ea28f2ae0f2ca2166632ad199f77bb54fb0f438f2c9b1dae343c5edc06e270a8"
+      },
+      {
+        "file": "run_c12d_n4096_uv_and_n8192_scov_20261227.py",
+        "bytes": 12409,
+        "sha256": "a02d12bd2319c50f26dfbe91bb44d366688ac0d9242e4dbdb1edb8da9a444ee7"
+      },
+      {
+        "file": "c12d_n4096_uv_and_n8192_scov_20261227.json",
+        "bytes": 154711,
+        "sha256": "c79516684e2614f940b656a8898201c5f752b239ab53e6b848a6b6dc39596f95"
+      },
+      {
+        "file": "verify_c12_phase12_v1_20261227.py",
+        "bytes": 27730,
+        "sha256": "0d7b90d035ccf6555c4466c1853aafb229cb65c7ed37c39ccf98e7815c19adf2"
+      },
+      {
+        "file": "C12_Phase12_V1_SSOT_20261227.json",
+        "bytes": 6512,
+        "sha256": "9ca38c5cf4567863e40914e7368781891f31e73b34fe4b3d74f1cb41b69bf323"
+      },
+      {
+        "file": "C12_Cosmogenesis_Phase12_Kernel_V1.lean",
+        "bytes": 30531,
+        "sha256": "0bcfd8d9dc7dcf252aba8255af94b36861ba23472ed6ea60e1b2ed1f17f73840"
+      },
+      {
+        "file": "run_python_lean_c12_v1_20261227.py",
+        "bytes": 4760,
+        "sha256": "d7c5f8159625dd48443c106f489b614afa08ed2dbdd15a2c31687c0c7edd838d"
+      },
+      {
+        "file": "C12_DualEngine_Verification_Report_20261227.json",
+        "bytes": 2220,
+        "sha256": "5491330491d394805710dcddbc89ba1dd46393364eb7828f0e8f6fb3a9405dd0"
+      },
+      {
+        "file": "C12_Phase12_ScaleCovariantGate_Mirror14_TwoSourceInterference_N4096UV_N8192_v1_20261227.tex",
+        "bytes": 67292,
+        "sha256": "e82b8b97d2ace96f15128b7e5a0583ab5d13558e8c037f351dbfa2037896e843"
+      },
+      {
+        "file": "README.txt",
+        "bytes": 4412,
+        "sha256": "15f6d21a5d777c3216323196cacf8cc1a98aee54d6d7517fd6da93e972520818"
+      }
+    ]
+  },
+  "C13": {
+    "doi": "10.5281/zenodo.25704255",
+    "supplement_zip": "C13_Phase13_UncappedHybridGate_Mirror15_QuadrupoleShear_N8192UV_Supplement_v1_20261227.zip",
+    "files": [
+      {
+        "file": "c13_phase13_core.c",
+        "bytes": 358038,
+        "sha256": "176925df196439e0d266718a2f5924cfdcca9e5f58a52aae7ebd3786e9b3a093"
+      },
+      {
+        "file": "c13_common_20261227.py",
+        "bytes": 16236,
+        "sha256": "7592734d276f84b95270feffd9a538b2d6ab2cf96bd6e5f12f438566225e10f8"
+      },
+      {
+        "file": "screen_c13_phase0_20261227.py",
+        "bytes": 7508,
+        "sha256": "45fa563a18b0a9b09ebe262cee5a4969df39bc4e903897b70b629029e15ad145"
+      },
+      {
+        "file": "run_c13a_mshyb_gate_study_20261227.py",
+        "bytes": 18394,
+        "sha256": "6dced13f390beca03d75fb8f5d59065dbc59129905ebb1eed3c264ecc2fd839b"
+      },
+      {
+        "file": "c13a_mshyb_gate_study_20261227.json",
+        "bytes": 79325,
+        "sha256": "26574c197e390c880c20a6b70b0bb4103127de6dbbe355ea8b627f21c6a806e3"
+      },
+      {
+        "file": "run_c13b_mirror15_peierls_sky_20261227.py",
+        "bytes": 7384,
+        "sha256": "325d51b95f0a3a5165594d0f280d983a6ce97b1ab82ac983b5932b79ed7d4219"
+      },
+      {
+        "file": "c13b_mirror15_peierls_sky_20261227.json",
+        "bytes": 26204,
+        "sha256": "3db547dfaab626449c627ec4e488d4e7cdfc53cbe53f597f0ec15ab80e531bbd"
+      },
+      {
+        "file": "run_c13c_quadrupole_and_twofield_20261227.py",
+        "bytes": 16620,
+        "sha256": "01a7116bbbf78f28481a4ce41bdd489d9c14250c08c9b9dade17cc1ae358cf21"
+      },
+      {
+        "file": "c13c_quadrupole_and_twofield_20261227.json",
+        "bytes": 25478,
+        "sha256": "8acc7226597d0857b90d10a12af7e7dce37f4870ae9bffd56aaa6537dec06e49"
+      },
+      {
+        "file": "run_c13d_n8192_uncapped_and_uv_thaw_20261227.py",
+        "bytes": 14203,
+        "sha256": "c364353567cb21579d2cacb1638c17704d0f28f4b2f89267dc72a9fac8346a99"
+      },
+      {
+        "file": "c13d_n8192_uncapped_and_uv_thaw_20261227.json",
+        "bytes": 202288,
+        "sha256": "08c6aca4596da1e459d7396d6a0b7b65db9b2a364d32f8894e2d0b7a7ccc3473"
+      },
+      {
+        "file": "verify_c13_phase13_v1_20261227.py",
+        "bytes": 33829,
+        "sha256": "3c598a1366277fb4ad3e7eaaee6b65ff08217b761d5dcab98c9e3f05abdb9b4e"
+      },
+      {
+        "file": "C13_Phase13_V1_SSOT_20261227.json",
+        "bytes": 5904,
+        "sha256": "2d91533972e8fd4296179cf474c909257ab6299871e6dfcdafe42a9bd50e2720"
+      },
+      {
+        "file": "C13_Cosmogenesis_Phase13_Kernel_V1.lean",
+        "bytes": 38919,
+        "sha256": "648ed9a7c5c68002a273093b6a40969b55b5e6b25213a23bc0a6090a127f2169"
+      },
+      {
+        "file": "run_python_lean_c13_v1_20261227.py",
+        "bytes": 4760,
+        "sha256": "187e347d953f7d970fc8093eed08d46b5cce351a7ba03218dfb742f4357f0467"
+      },
+      {
+        "file": "C13_DualEngine_Verification_Report_20261227.json",
+        "bytes": 2419,
+        "sha256": "085536b98fa525620d35223ca3eb161b33a84adea5ef3052268e2b59988a7627"
+      },
+      {
+        "file": "C13_Phase13_UncappedHybridGate_Mirror15_QuadrupoleShear_N8192UV_v1_20261227.tex",
+        "bytes": 73174,
+        "sha256": "2d9c83f996c2111f7d9f687609a3c3df79cb683c0aeb12ffa9a3529204e44b0d"
+      },
+      {
+        "file": "README.txt",
+        "bytes": 4517,
+        "sha256": "1b5c89c339b408e861f589dbaacbec73518ba8c1314f4b1d0178ceba1e8a531d"
+      }
+    ]
+  }
+}

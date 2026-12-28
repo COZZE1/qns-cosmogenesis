@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-26",
+  "lean_engine": {
+    "axioms_audit": {
+      "C5CosmogenesisPhase5.brightwell_gregory_ratio_doubling_hierarchy": "'C5CosmogenesisPhase5.brightwell_gregory_ratio_doubling_hierarchy' does not depend on any axioms",
+      "C5CosmogenesisPhase5.brightwell_gregory_volume_power_monotonicity": "'C5CosmogenesisPhase5.brightwell_gregory_volume_power_monotonicity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C5CosmogenesisPhase5.callan_symanzik_attractor_stability_sign": "'C5CosmogenesisPhase5.callan_symanzik_attractor_stability_sign' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C5CosmogenesisPhase5.glaser_bd4_exact_cancellation_and_gamma": "'C5CosmogenesisPhase5.glaser_bd4_exact_cancellation_and_gamma' does not depend on any axioms",
+      "C5CosmogenesisPhase5.hubble_rms_inequality_cauchy_schwarz": "'C5CosmogenesisPhase5.hubble_rms_inequality_cauchy_schwarz' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C5CosmogenesisPhase5.hubble_rms_le_hmax": "'C5CosmogenesisPhase5.hubble_rms_le_hmax' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C5CosmogenesisPhase5.hubble_two_param_monotone_and_bounded": "'C5CosmogenesisPhase5.hubble_two_param_monotone_and_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C5CosmogenesisPhase5.kr_three_layer_geodesic_ceiling": "'C5CosmogenesisPhase5.kr_three_layer_geodesic_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C5CosmogenesisPhase5.pauli_jordan_kurtosis_cauchy_schwarz_floor": "'C5CosmogenesisPhase5.pauli_jordan_kurtosis_cauchy_schwarz_floor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C5CosmogenesisPhase5.pauli_jordan_sublinear_compression_bound": "'C5CosmogenesisPhase5.pauli_jordan_sublinear_compression_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C5CosmogenesisPhase5.pure_link_halo_penalty_nonneg_and_zero_iff": "'C5CosmogenesisPhase5.pure_link_halo_penalty_nonneg_and_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C5CosmogenesisPhase5.sorkin_yazdi_area_law_exponent_hierarchy": "'C5CosmogenesisPhase5.sorkin_yazdi_area_law_exponent_hierarchy' does not depend on any axioms",
+      "C5CosmogenesisPhase5.weyl_spectral_power_law_monotone_decay": "'C5CosmogenesisPhase5.weyl_spectral_power_law_monotone_decay' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C5CosmogenesisPhase5.zero_bleed_density_stationarity_identity": "'C5CosmogenesisPhase5.zero_bleed_density_stationarity_identity' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "imports_count": 0,
+    "kernel_file": "C5_Cosmogenesis_Phase5_Kernel_V1.lean",
+    "kernel_sha256": "2a70a3d9b86d4f960952d9ba18843ba5f7ebaacf4dddff3a1860d3e2aa67df72",
+    "lean_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+    "theorems_verified": "14/14",
+    "zero_ofReduceBool": true,
+    "zero_sorryAx": true,
+    "zero_warnings": true
+  },
+  "module": "C5_V1_Cosmogenesis_Phase5_7of7_PureOrder_Hubble_N2048_GeodesicMirror",
+  "overall_status": "PASS",
+  "python_engine": {
+    "canonical_payload_sha256": "5b4a4504885a9ebc2eb9e6a4c1b6c17636475c5767e9e914fe4f73c910850cfd",
+    "global_max_sj_purity": 5.369579010343343e-07,
+    "python_version": "3.12.16",
+    "ssot_file": "verify_c5_phase5_v1_ssot_20261226.json",
+    "ssot_sha256": "127966a3b44985c75789d6cea6edab702b7441e945ad039499481a43c6b3d3b6",
+    "standard_b_flags": {
+      "doubly_unscaffolded_7of7_n512_achieved": true,
+      "fixed_eps025_boundary_r2_gap_open": true,
+      "hmean_dust_obstruction_mapped": true,
+      "hubble_1param_desitter_7of7_achieved": true,
+      "kernelfree_7of7_n512_achieved": true,
+      "mirror8_combined_n512_4d_nearest": false,
+      "mirror8b_weyl_4d_pureorder_achieved": true,
+      "n1024_pureorder_subdiamond_drift_open": true,
+      "three_plus_one_derived": false,
+      "zero_bleed_cs_unclamped_n2048_achieved": true
+    },
+    "suites_passed": "7/7",
+    "verifier_file": "verify_c5_phase5_v1_20261226.py",
+    "verifier_sha256": "d54d7d35168c428d64370e5ec0cc87f277bdccb0419f4232bf24e0ecc695561e",
+    "zero_diff_determinism": true,
+    "zero_warnings": true
+  },
+  "standard": "QNS Standard B Dual-Engine Audit"
+}

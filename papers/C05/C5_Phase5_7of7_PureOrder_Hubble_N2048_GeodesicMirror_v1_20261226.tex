@@ -1,0 +1,628 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.95cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,patterns,calc}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\newcommand{\code}[1]{{\footnotesize\ttfamily\nolinkurl{#1}}}
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{finding}{Empirical Finding}
+\newtheorem{remark}{Remark}
+
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\dMM}{d_{\mathrm{MM}}}
+\newcommand{\dBG}{d_{\mathrm{BG}}}
+\newcommand{\SEE}{\mathrm{SEE}}
+\newcommand{\Tr}{\mathrm{Tr}}
+\newcommand{\BD}{\mathrm{BD}}
+
+\definecolor{qnsBlue}{RGB}{24,78,158}
+\definecolor{qnsRed}{RGB}{188,42,42}
+\definecolor{qnsGreen}{RGB}{26,128,74}
+\definecolor{qnsAmber}{RGB}{196,118,16}
+\definecolor{qnsPurple}{RGB}{112,48,160}
+\definecolor{qnsGray}{RGB}{95,105,115}
+
+\title{\textbf{Doubly-Unscaffolded \texorpdfstring{$7/7$}{7/7} Super-Grand-Slam Emergence Under 1-Parameter Intrinsic de~Sitter Hubble Cosmology, Zero-Bleed Callan--Symanzik Basins to \texorpdfstring{$N=2048$}{N=2048}, and Mirror~\#8 Brightwell--Gregory Geodesic and Pauli--Jordan Weyl Fingerprinting}}
+
+\author{Nanjie Ma\thanks{\raggedright Independent Researcher, Quantum Narrative School (QNS). ORCID: \href{https://orcid.org/0009-0002-4415-1209}{\nolinkurl{0009-0002-4415-1209}}, \texttt{phoenix-mx@hotmail.com}.}}
+\date{December 26, 2026 (Version 1.0 --- Cosmogenesis Paper 6)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Across Papers~1--5 of the Quantum Narrative School (QNS) causal-set cosmogenesis programme~\cite{Ma2026Covkk,Ma2026TripleWall,Ma2026RG4D,Ma2026PureOrder4,Ma2026C4Paper5}, we anchored a coordinate-free $(1+1)\mathrm{D}$ ultraviolet regime ($\Cov(4,4)$), mapped the Triple-Wall and Fourth-Wall obstructions, built unclamped Callan--Symanzik RG fixed points, and achieved 100\% kernel-free $6/6$ 4D-like emergence up to $N=512$. Five sharp first-principles walls remained open under QNS Standard~B: (i)~closing Mirror~\#7 (Gate~7: Sorkin--Yazdi entanglement area law) on 100\% kernel-free pure-order growth; (ii)~removing \emph{both} dimension-specific kernels ($\BD_d$, hardcoded $4$) \emph{and} external element-count clocks ($p_{\min}(n)=0.95(n+1)^{-0.20}$) simultaneously to achieve a doubly-unscaffolded $7/7$ Super-Grand-Slam; (iii)~eliminating the residual minimal-birth downward $c$-ratchet in unclamped Callan--Symanzik flow and thawing genuine Paper-1 $\Cov(4,4)$ UV seeds under doubly-unscaffolded dynamics; (iv)~scaling unbounded growth to $N=2048$ ($64\times$ volume span); and (v)~building an eighth independent probe (Mirror~\#8) combining Brightwell--Gregory geodesic volume scaling $V(\tau)\propto\tau^{\dBG}$ with Pauli--Jordan Weyl spectral decay $\lambda_k\propto k^{-\gamma_{\mathrm{Weyl}}}$. Using a new 2048-bit C99+LAPACK engine auditing \textbf{43 production ensembles} across four tracks (C-5A--C-5D; global maximum Sorkin--Johnston purity error $5.37\times 10^{-7}<10^{-4}$), paired with a \textbf{zero-trust dual-engine suite} (7/7 zero-dependency Python~3 \code{0-Diff} verifier + 14/14 zero-import pure-\code{Init} Lean~4.37.1 kernel), we establish five quantitative breakthroughs:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1.2pt]
+\item \textbf{First 100\% Kernel-Free $7/7$ Super-Grand-Slam Hat Trick (Track~C-5A):} Replacing linear Pauli--Jordan kurtosis $\mathcal{E}_{\mathrm{PJ}}$ with concave log-compression $w_1\ln(1+\mathcal{E}_{\mathrm{PJ}})$ (\code{mode=12}, zero $\BD_d$, zero hardcoded~$4$) doubles geodesic diamond depth ($\dBG=0.94\to 1.76\text{--}1.88$) and produces \textbf{three consecutive $7/7$ Super-Grand-Slams} across $w_1\in\{0.22,0.26,0.30\}$ ($N=512$, $8$ reps, $8/8$ Golumbic $\dim\ge 3$ diamonds, Mirror~\#7 strictly nearest $\mathrm{MINK}_{4\mathrm{D}}$, RG-matched bulk curvature $\mathrm{R2}_{\mathrm{phys,b}}(512)=0.059\text{--}0.123$, Weyl $\gamma_{\mathrm{Weyl}}=0.639\text{--}0.653$ vs.\ flat $0.650$). Honest ablation proves naive link-valency clamping (\code{mode=13}) over-sparsifies to $\dMM=5.30$.
+\item \textbf{World's First Doubly-Unscaffolded $7/7$ Hat Trick Under 1-Parameter de~Sitter Hubble Cosmology \& Sixth Structural Obstruction (Track~C-5B):} Pairing pure-order log-PJ dynamics with intrinsic proper-time dilution eliminates \emph{both} $\BD_d$/$4$ and external clocks $n$/$\gamma$, yielding \textbf{three independent doubly-unscaffolded $7/7$ Super-Grand-Slams}. Crown champion \code{DU_LOG22_HUB1P_033}---driven solely by 1-parameter de~Sitter dilution $p_{\min}=(1+0.33\,h_{\max})^{-1}$---clears \textbf{$7/7$} ($8/8$ $N=512$ diamonds $\dMM=3.963$ vs.\ flat $3.960$, $0.06\%$ match; $\mathrm{hb}_{96}=0.025$; $\mathrm{R2}_{\mathrm{phys,b}}(512)=0.049$; Mirror~\#7 distance \textbf{$d_4=0.167$}, tightest in the 6-paper programme; $\dBG=2.01$; $\gamma_{\mathrm{Weyl}}=0.6514$ vs.\ $0.6502$; $\mathcal{E}_{\mathrm{PJ}}=33.59$ vs.\ $33.54$), while \code{DU_LOG24} hits near-zero drift ($-0.014$) and \code{DU_LOG28} lands at $\eta(2.5)=0.493$ ($1.3\%$ from exact 4D area law $1/2$). Conversely, mean-height Hubble clocks (\code{HUB_HMEAN_155_09_OBSTR}) suffer a minimal-element positive-feedback dust runaway ($\dMM=5.45\to 7.03$, $0$ diamonds), establishing the \textbf{Sixth Structural Obstruction} and explaining why $h_{\max}$ is uniquely stable.
+\item \textbf{Zero-Bleed Callan--Symanzik Basin, Doubly-Unscaffolded Paper-1 $\Cov(4,4)$ Thaw, and Pure-Order $N=1024$ Scaling (Track~C-5C):} Minimal-birth-skipped conditional damping (\code{rg_mode=9}) contracts $c_0\in[0.45,1.40]$ by $8.55\times$ ($13.7\times$ above floor $0.02$, $6/6$ Mirror~\#7 $\mathrm{MINK}_{4\mathrm{D}}$); $8$ genuine Paper-1 $\Cov(4,4)$ UV seeds ($\dMM=2.068$, $8/8$ $\dim\ge 3$) thaw monotonically into 4D IR spacetimes even under 1-parameter de~Sitter \code{DU_HUB1P} ($\Delta d=+1.779$, $8/8$ $\dim\ge 3$, Mirror~\#7 $\mathrm{MINK}_{4\mathrm{D}}$ $d_4=0.366$); and both pure-order $7/7$ champions scale cleanly to $N=1024$ (\code{DU_HUB1P}: $\dMM=3.976$, $\mathrm{R2}_{\mathrm{phys,b}}(1024)=\mathbf{0.0188}$, $\dBG=2.43$; \code{KF_LOGPJ}: $\dMM=3.958$, $\dBG=\mathbf{2.72}$).
+\item \textbf{First $N=2048$ ($64\times$ Volume) Continuum Scaling \& Unclamped Zero-Bleed Basin (Track~C-5D Block~D1):} At $N=2048$ ($4$ reps, $M=200$ $4/4$ Golumbic $\dim\ge 3$ super-diamonds), pure zero-bleed \code{ZB9_PURE_e00} (\code{rg_mode=9}, \code{extra_rg=0}) contracts $c_0\in[0.45,1.40]$ by \textbf{$17.43\times$} onto $c_{2048}=[0.264,0.248,0.302]$ (\textbf{$12.4\times$ above floor $0.02$}, $\Delta d_{2048}=0.142$, $\alpha_{32\to 2048}=0.285\text{--}0.296$ vs.\ flat $0.301$, $\dBG=2.52\text{--}2.57$ with $R^2=0.984\text{--}0.989$ across $5.4\text{--}6.4\times 10^4$ diamonds), whereas Paper~5's bleeding \code{rg_mode=8} (\code{HUB_258}) decays to $c_{2048}=0.021$, proving zero-bleed flow is essential at $64\times$ volume.
+\item \textbf{Mirror~\#8: Pure-Order 4D Weyl Dominance vs.\ Honest Geodesic Finite-Size Frontier (Track~C-5D Block~D2):} Mirror~\#8 verifies strict flat-control ordering ($\dBG$: $1.72<2.38<2.93<3.01$; $H_{\mathrm{sp}}$: $0.236<0.399<0.485<0.568$) and exact $\mathrm{KR}_3$ collapse ($n=0$ diamonds). On Mirror~\#8B (3D Pauli--Jordan Weyl spectrum), \textbf{$4/4$ pure-order models} lock strictly onto $\mathrm{MINK}_{4\mathrm{D}}$ ($d_4^{\mathrm{Weyl}}=0.019\text{--}0.105$), outperforming \textbf{every} $\BD_4$ model ($0/3$, all shifted to $\mathrm{MINK}_{5\mathrm{D}}$). Simultaneously, Mirror~\#8A honestly catches an $N=512$ geodesic exponent lag ($\dBG=1.63\text{--}2.06$ vs.\ flat $2.93$, pulling combined 4D Mirror~\#8 to $\mathrm{MINK}_{3\mathrm{D}}$ despite rapid growth to $2.43\text{--}2.72$ at $N=1024$), defining a crisp Phase-6 $8/8$ target.
+\end{enumerate}
+Under QNS Standard~B, we strictly retain \code{three_plus_one_derived}\texttt{ = false}, \code{mirror8_combined_n512_4d_nearest}\texttt{ = false}, \code{n1024_pureorder_subdiamond_drift_open}\texttt{ = true}, and \code{fixed_eps025_boundary_r2_gap_open}\texttt{ = true}, audited by Python~3 (\texttt{7/7 0-Diff}, SHA-256 \code{5b4a4504885a9ebc...}) and Lean~4.37.1 (\texttt{14/14 EXIT 0}, $0$ imports, $0$ warnings, $0$ \code{sorryAx}).
+\end{abstract}
+
+\noindent\textbf{Keywords:} Causal set quantum gravity; doubly-unscaffolded pure-order emergence; 1-parameter intrinsic de~Sitter Hubble cosmology; zero-bleed Callan--Symanzik RG basin; $N=2048$ continuum scaling; Brightwell--Gregory geodesic volume law; Pauli--Jordan Weyl spectral decay; Lean~4 formal verification.
+
+\section{Introduction: Dismantling the Final Scaffolding Walls of Paper~5}
+
+Across Papers~1--5 of the Quantum Narrative School (QNS) causal-set cosmogenesis programme~\cite{Ma2026Covkk,Ma2026TripleWall,Ma2026RG4D,Ma2026PureOrder4,Ma2026C4Paper5}, we systematically eliminated external coordinates, cardinality caps, and dimension-specific action kernels from discrete Bell-causal sequential growth~\cite{BLMS1987,RideoutSorkin1999,Surya2019}:
+\begin{itemize}[leftmargin=1.6em,itemsep=1.2pt]
+\item \textbf{Paper~1~\cite{Ma2026Covkk} (\href{https://doi.org/10.5281/zenodo.25640568}{\nolinkurl{doi:10.5281/zenodo.25640568}}):} Bounded-degree covering constraints $\Cov(k,k)$ collapse Kleitman--Rothschild (KR) entropy~\cite{KR1975} from $\Theta(N^2)$ to $O(N\ln N)$ and stabilize a coordinate-free $(1+1)\mathrm{D}$ ultraviolet regime ($\dMM\approx 2.0$, $400/400$ Golumbic-certified $\dim(P)\ge 3$~\cite{Golumbic1977}) anchored to Carlip's universal UV dimensional reduction~\cite{Carlip2017,Ma2026CP25,Ma2026G3}.
+\item \textbf{Paper~2~\cite{Ma2026TripleWall} (\href{https://doi.org/10.5281/zenodo.25649604}{\nolinkurl{doi:10.5281/zenodo.25649604}}):} Exact Williamson--Sorkin entanglement mirrors~\cite{Johnston2009,Sorkin2012,SorkinYazdi2018} mapped the \emph{Triple-Wall Obstruction Atlas}: local 4D cone erosion (South Wall~\cite{Ma2026CSGBD}), deformable KR mimics (East Wall), and 1D branching tubes (West Wall).
+\item \textbf{Papers~3~v2--4~\cite{Ma2026RG4D,Ma2026PureOrder4}:} RG-running smearing $\varepsilon(n)=c/\bar{k}_{\mathrm{in}}(n)$, $|I|^2$ volume-weighted sub-diamond homogeneity, exact rational Glaser $\BD_2\text{--}\BD_6$ normalizations~\cite{BenincasaDowker2010,DowkerGlaser2013,Glaser2014}, and unbounded ($m_{\mathrm{cap}}=\infty$) $6/6$ 4D-like growth up to $N=512$.
+\item \textbf{Paper~5~\cite{Ma2026C4Paper5}:} Time-symmetric pure-order interval smoothness (\code{KF_SYM}) achieved our first 100\% kernel-free $6/6$ Grand Slam up to $N=512$ (\code{KF_SYM_PJ055_f20_h22}, zero $\BD_d$, zero hardcoded $4$), proved deep-bulk Ricci flatness at $N=256$, built unclamped Callan--Symanzik interior fixed points, demonstrated end-to-end Paper-1 $\Cov(4,4)$ UV$\to$4D IR thawing up to $N=1024$, and introduced Mirror~\#7 (Sorkin--Yazdi UV-truncated entanglement area law).
+\end{itemize}
+
+Paper~5 explicitly left five sharp, falsifiable Phase-5 frontiers open under QNS Standard~B:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1.2pt]
+\item \textbf{100\% Kernel-Free $7/7$ Super-Grand-Slam (Track~C-5A):} In Paper~5, linear Pauli--Jordan spectral kurtosis ($\mathcal{E}_{\mathrm{PJ}}$) over-damped deep causal cones, leaving \code{KF_SYM_PJ055_f20_h22} with a narrow $N=256$ diamond-volume lever ($n=49$) that Mirror~\#7 honestly caught (\texttt{kf\_mirror7\_4d\_nearest = false}). Can concave log-compression $\ln(1+\mathcal{E}_{\mathrm{PJ}})$ (\code{mode=12}) open full geodesic diamond depth and clear all \textbf{$7/7$ gates} (including Gate~7: Mirror~\#7 strictly nearest $\mathrm{MINK}_{4\mathrm{D}}$) with zero $\BD_d$ kernel and zero hardcoded $4$?
+\item \textbf{Doubly-Unscaffolded $7/7$ Under Intrinsic Hubble Cosmology (Track~C-5B):} Paper~5's kernel-free $6/6$ still relied on an external element-count clock $p_{\min}(n)=0.95(n+1)^{-0.20}$, while intrinsic proper-time Hubble dilution $p_{\min}=p_0/(h_{\max}+b)$ reached $4/6$ (\texttt{hubble\_6of6\_achieved = false}). Can combining log-compressed pure-order dynamics with intrinsic proper-time Hubble dilution---eliminating \emph{both} dimension-specific kernels ($\BD_d$, $4$) \emph{and} external clocks ($n$, $\gamma$) simultaneously---clear all \textbf{$7/7$ gates}? And why do mean/RMS proper-time clocks ($h_{\mathrm{mean}}, h_{\mathrm{rms}}$) fail catastrophically?
+\item \textbf{Zero-Bleed Callan--Symanzik RG, Paper-1 Thaw, and RG-Matched Physical Curvature (Track~C-5C):} Paper~5's unclamped Callan--Symanzik flow (\code{rg_mode=8}) still suffered a subtle minimal-birth downward $c$-ratchet, while fixed-$\varepsilon=0.25$ curvature-squared diverged at $N\ge 512$ as physical smearing $\varepsilon_{\mathrm{phys}}=1.5/\bar{k}_{\mathrm{in}}(N)$ shrank below $0.25$. Does zero-bleed conditional damping (\code{rg_mode=9}) eliminate the downward ratchet, do Paper-1 $\Cov(4,4)$ seeds thaw under doubly-unscaffolded 1-parameter Hubble growth, and how does RG-matched bulk curvature $\mathrm{R2}_{\mathrm{phys,bulk}}(N)$ behave up to $N=1024$?
+\item \textbf{First $N=2048$ ($64\times$ Volume Span) Continuum Scaling (Track~C-5D Block~D1):} Upgrading to a 2048-bit C99+LAPACK engine, do unclamped zero-bleed Callan--Symanzik basins and zero-$n$ Hubble cosmology survive a $64\times$ volume expansion from $N=32$ to $N=2048$ with $M=200$ Golumbic-certified $\dim\ge 3$ super-diamonds?
+\item \textbf{New Mirror~\#8: Brightwell--Gregory Geodesic Volume Law and Pauli--Jordan Weyl Spectral Decay (Track~C-5D Block~D2):} Beyond Myrheim--Meyer dimension, curvature, and entanglement, do emergent causal sets reproduce Brightwell--Gregory~\cite{BrightwellGregory1991} geodesic proper-time volume scaling $V(p,q)\propto\tau(p,q)^{\dBG}$ across $10^3\text{--}10^5$ causal diamonds AND the continuum Pauli--Jordan Weyl spectral decay law $\lambda_k\propto k^{-\gamma_{\mathrm{Weyl}}}$?
+\end{enumerate}
+
+\section{Exact Analytical Foundations and 2048-Bit C99+LAPACK Architecture}
+
+Every analytical claim underlying Phase~5 is independently formalized and audited by \textbf{two zero-trust engines}: (a)~exact rational arithmetic (\code{fractions.Fraction}) in Suite~1 of \code{verify_c5_phase5_v1_20261226.py}, and (b)~zero-import pure-\code{Init} Lean~4.37.1 in \code{C5_Cosmogenesis_Phase5_Kernel_V1.lean} ($14/14$ public theorems, $0$ imports, $0$ Mathlib, $0$ warnings, $0$ \code{sorryAx}, $0$ \code{Lean.ofReduceBool}).
+
+\begin{theorem}[Brightwell--Gregory Geodesic Volume Hierarchy and KR Ceiling]\label{thm:bg}
+For any discrete geodesic proper time $\tau\in\mathbb{Z}_{\ge 2}$ and spacetime dimensions $d_1<d_2$, the continuum Alexandrov volume power law $V(\tau)\propto \tau^d$ obeys strict dimensional separation $\tau^{d_1}<\tau^{d_2}$, with exact proper-time doubling ratios $V(2\tau)/V(\tau)=2^d$ strictly ordered across $d=2,\dots,6$ as $4<8<16<32<64$. Conversely, in any 3-layer Kleitman--Rothschild poset partitioned into layers $\{0,1,2\}$, every chain satisfies $\tau(p,q)=l_2-l_1\le 2<3$, so Mirror~\#8A's geodesic diamond class $\{\tau\ge 3\}$ is strictly empty ($n=0$). Proved universally in Lean~4.37.1 as Theorems~1--3 (\code{brightwell_gregory_volume_power_monotonicity}, \code{brightwell_gregory_ratio_doubling_hierarchy}, \code{kr_three_layer_geodesic_ceiling}).
+\end{theorem}
+
+\begin{theorem}[Hubble Proper-Time Sandwich and Intrinsic Monotonicity]\label{thm:hubble}
+Let $h=(h_1,\dots,h_n)\in\mathbb{N}^n$ denote the maximal past-chain proper-time profile of an $n$-element causal set, with mean $h_{\mathrm{mean}}=\frac{1}{n}\sum h_i$, root-mean-square $h_{\mathrm{rms}}=(\frac{1}{n}\sum h_i^2)^{1/2}$, and horizon proper time $h_{\max}=\max_i h_i$. Then universally (independent of dimension or order structure)
+\begin{equation}\label{eq:hubble_sandwich}
+  h_{\mathrm{mean}}^2 \le h_{\mathrm{rms}}^2 \le h_{\max}^2, \qquad\text{i.e.,}\quad \Big(\sum_{i=1}^n h_i\Big)^2 \le n\sum_{i=1}^n h_i^2 \le n^2 h_{\max}^2.
+\end{equation}
+Moreover, the two-parameter intrinsic Hubble dilution law $p_{\min}(\tau)=p_0/(\tau+b)$ (and its 1-parameter de~Sitter reduction $p_{\min}(\tau)=(1+H_0\tau)^{-1}$, where $p_0=b=H_0^{-1}$) is strictly positive, bounded by $1$ for $p_0\le 1+b$, and strictly decreasing in $\tau\ge 1$. Crucially, while $h_{\max}$ is strictly invariant under minimal-element ($h_i=1$) births, both $h_{\mathrm{mean}}$ and $h_{\mathrm{rms}}$ strictly decrease whenever a minimal event is born, creating a positive-feedback vacuum-dust instability whenever $p_{\min}$ is driven by $h_{\mathrm{mean}}$ or $h_{\mathrm{rms}}$ (the Sixth Structural Obstruction verified in Track~C-5B). Proved universally in Lean~4.37.1 as Theorems~4--6.
+\end{theorem}
+
+\begin{theorem}[Zero-Bleed Callan--Symanzik Stationarity, Log-PJ Sublinearity, and Spectral Hierarchies]\label{thm:zb_pj}
+In Lean~4.37.1 Theorems~7--14 (and Suite~1 over exact $\mathbb{Q}$):
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt]
+\item \textbf{Zero-Bleed Density Stationarity (\code{rg_mode=9}):} Let $p=p_{\min}\in[0,1)$ and $q=1-p$. Under minimal-birth skip (updating $c$ only on non-minimal births with conditional target $\rho_{\mathrm{target}}/q$), the unconditional expectation obeys $q\cdot(\rho_{\mathrm{target}}/q)+p\cdot 0=\rho_{\mathrm{target}}$, identically eliminating Paper~5's minimal-birth downward $c$-ratchet.
+\item \textbf{Two-Sided Callan--Symanzik Stability:} Under $\Delta\ln c = k_r\,\beta_{\mathrm{CS}}(c)$ with $k_r<0$ and $\beta_{\mathrm{CS}}(c_-)<0<\beta_{\mathrm{CS}}(c_+)$, restoration acts strictly inward from both sides ($k_r\beta_{\mathrm{CS}}(c_-)>0$, $k_r\beta_{\mathrm{CS}}(c_+)<0$).
+\item \textbf{Concave Log-PJ Compression (\code{mode=12}):} The Pauli--Jordan spectral kurtosis obeys the universal Cauchy--Schwarz floor $\mathcal{E}_{\mathrm{PJ}}^0\ge N/(2r)\ge 1/2$ (with $N/2$ linear divergence on rank-2 KR collapse). Compressing it via $w_1\ln(1+\mathcal{E}_{\mathrm{PJ}})$ preserves strict monotonicity while damping marginal stiffness as $(1+\mathcal{E}_{\mathrm{PJ}})^{-1}$, obeying the exact sublinear rational envelope $x/(1+x)\le x$ and unlocking deep geodesic diamonds without reintroducing KR collapse.
+\item \textbf{Weyl Decay, Link-Halo Regularity, Glaser $\BD_4$, and Sorkin--Yazdi Hierarchy:} Positive-slope Weyl modes $k^{-\gamma}$ decay strictly monotonically; pure-order link-valency penalty $(k-\bar{k})^2\ge 0$ vanishes iff $k=\bar{k}$; Glaser's 4D weights $C^{(4)}=(1,-9,16,-8)$ cancel $s_r=r/2$ ($r=1,2,3$) with exact normalization $\gamma_4=1$; and Sorkin--Yazdi exponents satisfy $0=\eta(2)<\tfrac{1}{3}=\eta(3)<\tfrac{1}{2}=\eta(4)<\tfrac{3}{5}=\eta(5)<\tfrac{2}{3}=\eta(6)<1$.
+\end{enumerate}
+\end{theorem}
+
+\paragraph{2048-Bit C99+LAPACK Engine (\code{c5_phase5_core.c}).}
+To scale cleanly to $N=2048$ ($64\times$ volume from $N=32$) while preserving bit-exact backwards compatibility with Paper~5, we engineered a 78.6\,KB standalone 2048-bit C99+LAPACK library \code{c5_phase5_core.c} compiled with \texttt{gcc -O3 -march=native -shared -fPIC -Wall -Wextra -Werror} (zero warnings):
+\begin{itemize}[leftmargin=1.6em,itemsep=1pt]
+\item \textbf{32-Word Hardware Bitsets (\code{uint64_t[32]}):} Represents exact $N\le 2048$ past/future light cones and runs a full unbounded ($m_{\mathrm{cap}}=\infty, K=16$) $N=2048$ trajectory in $\sim 40\,\mathrm{s}$ per core. At $N=96$, \code{evaluate_poset_c5} matches Paper~5's \code{evaluate_poset_c4} to $\max|\Delta|=0.000\times 10^0$.
+\item \textbf{Log-Compressed Pure-Order Modes (\code{mode=12, 13}) and Zero-Bleed Flow (\code{rg_mode=9}):} Replaces linear $w_1\mathcal{E}_{\mathrm{PJ}}$ with concave $w_1\ln(1+\mathcal{E}_{\mathrm{PJ}})$ (strictly zero $\BD_d$, zero hardcoded $4$), implements mean/RMS Hubble clocks (\code{pmin_mode=6, 7, 8}) for obstruction testing alongside $h_{\max}$ (\code{pmin_mode=3, 4}), and adds exact minimal-birth-skipped conditional density damping in \code{rg_mode=9}.
+\item \textbf{RG-Matched Curvature Decomposition and New Mirror~\#8 (\code{eval_geodesic_vol_tau_c5}, \code{eval_pj_weyl_c5}):} Evaluates both fixed-$\varepsilon=0.25$ and physical-scale $\varepsilon_{\mathrm{phys}}(N)=\mathrm{clip}(1.5/\bar{k}_{\mathrm{in}}(N),0.015,0.45)$ bulk-vs-boundary curvature-squared; computes exact longest-chain proper time $\tau(p,q)$ and diamond volume $V(p,q)$ across all $\tau\ge 3, V\ge 6$ pairs in $25.4\,\mathrm{ms}$ across $6\times 10^4\text{--}1.3\times 10^5$ diamonds at $N=2048$; and extracts Pauli--Jordan Weyl spectral slope $\gamma_{\mathrm{Weyl}}$ and normalized spectral entropy $H_{\mathrm{sp}}$.
+\end{itemize}
+
+\section{Track C-5A: First 100\% Kernel-Free \texorpdfstring{$7/7$}{7/7} Super-Grand-Slam Hat Trick}
+
+In Paper~5, time-symmetric pure-order growth with linear Pauli--Jordan penalty (\code{P5_KF_SYM_PJ055_f20}, \code{mode=9}) cleared $6/6$ gates at $N=512$ but fell short on Mirror~\#7 (Gate~7) due to a compressed $N=256$ diamond-volume distribution ($n=49$ diamonds, geodesic exponent $\dBG=0.94$). Track~C-5A replaces linear $w_1\mathcal{E}_{\mathrm{PJ}}$ with log-compressed $w_1\ln(1+\mathcal{E}_{\mathrm{PJ}})$ (\code{mode=12}, \code{KF_LOGPJ})---retaining \textbf{zero $\BD_d$ kernel and zero hardcoded $4$}---across an open coupling neighborhood $w_1\in\{0.22,0.26,0.30,0.38\}$, plus an ablation adding pure-order link-valency clamping (\code{mode=13}, \code{KF_LOGPJ_HL_022_002}), evaluated against all \textbf{7 gates} at $N=512$ ($8$ replicates, max SJ purity $4.90\times 10^{-7}$; Table~\ref{tab:c5a}).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Track C-5A ($7$ ensembles, $8$ replicates, $N=32\to 512$, max SJ purity $4.90\times 10^{-7}$):} First 100\% kernel-free ($0\ \BD_d$, $0$ hardcoded $4$) $7/7$ Super-Grand-Slam hat trick (\code{KF_LOGPJ_022/026/030}) compared against Paper~5's linear-PJ baseline, naive link-halo ablation (\code{mode=13}), and flat $\mathrm{MINK}_{4\mathrm{D}}$. Gate~7 requires Mirror~\#7 Sorkin--Yazdi classification strictly nearest $\mathrm{MINK}_{4\mathrm{D}}$.}
+\label{tab:c5a}
+\scriptsize
+\setlength{\tabcolsep}{2.6pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+Model (100\% Kernel-Free) & $G_7^{512}$ & $\dMM(64\to 256\to 512)$ & $\mathrm{dr}_{64}^{512}$ & $\alpha_{32}^{512}$ & $\mathrm{hb}_{96}$ / $\mathrm{R2}_{96}$ & $\mathrm{R2}_{\mathrm{bulk}}^{256}$ / $\mathrm{R2}_{\mathrm{phys,b}}^{512}$ & $N=512\ I_{\max}$ ($n,M,d,\SEE_m,\dim_3$) & Mirror~\#7 ($d_4, n, \eta_{2.5}$) & M8 $\dBG$ / $\gamma_{\mathrm{W}}$ \\
+\midrule
+\code{REF_MINK4D_N512} & 7/7 & 3.95$\to$4.05$\to$3.99 & $+$0.04 & 0.347 & 0.035 / 0.193 & 0.161 / 0.025 & 8/8, 126, 3.96, 0.0369, 8/8 & 4D (0.130, 186, 0.65) & 2.75 / 0.650 \\
+\midrule
+\textbf{\code{KF_LOGPJ_022_f18_h20}} & \textbf{7/7} & \textbf{3.95$\to$3.88$\to$4.08} & $+$0.13 & 0.386 & \textbf{0.048 / 0.276} & 0.375 / \textbf{0.123} & \textbf{8/8, 72, 3.99, 0.0320, 8/8} & \textbf{4D (0.292, 123, 0.77)} & 1.76 / \textbf{0.639} \\
+\textbf{\code{KF_LOGPJ_026_f19_h21}} & \textbf{7/7} & \textbf{4.04$\to$4.04$\to$4.24} & $+$0.21 & 0.294 & \textbf{0.046 / 0.258} & \textbf{0.210 / 0.085} & \textbf{8/8, 62, 4.07, 0.0248, 8/8} & \textbf{4D (0.401, 139, 0.92)} & 1.84 / \textbf{0.653} \\
+\textbf{\code{KF_LOGPJ_030_f20_h22}} & \textbf{7/7} & \textbf{4.18$\to$4.11$\to$4.17} & \textbf{$-$0.01} & 0.334 & \textbf{0.045 / 0.234} & 0.292 / \textbf{0.059} & \textbf{8/8, 70, 4.19, 0.0260, 8/8} & \textbf{4D} (1.231, 64, 1.21) & \textbf{1.88 / 0.647} \\
+\code{KF_LOGPJ_038_f20_h22} & 5/7 & 3.96$\to$4.12$\to$4.23 & $+$0.28 & 0.292 & 0.120 / 0.348 & 0.502 / 0.309 & 7/8, 63, 3.87, 0.0388, 7/7 & 4D (0.708, 93, 1.17) & 1.60 / 0.636 \\
+\code{KF_LOGPJ_HL_022_002} & 4/7 & 4.44$\to$5.01$\to$5.30 & $+$0.86 & 0.356 & 0.101 / 0.321 & 0.314 / 14.888 & 1/8, 72, 3.89, 0.0626, 1/1 & 4D (0.582, 14, 0.85) & 0.52 / 0.698 \\
+\code{P5_KF_SYM_PJ055_f20} & 6/7 & 3.91$\to$4.13$\to$4.16 & $+$0.26 & 0.180 & 0.097 / 0.310 & 0.259 / 0.059 & 6/8, 45, 3.80, 0.0443, 6/6 & 4D (0.618, 88, 0.76) & 0.94 / 0.645 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Four decisive results emerge from Table~\ref{tab:c5a}:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+\item \textbf{Three Consecutive 100\% Kernel-Free $7/7$ Super-Grand-Slams:} Across the open neighborhood $w_1\in\{0.22,0.26,0.30\}$, all three models clear all \textbf{$7/7$ gates at $N=512$} ($8/8$ interior diamonds with $8/8$ Golumbic $\dim\ge 3$, $\mathrm{hb}_{96}=0.045\text{--}0.048$, $\mathrm{R2}_{96}=0.234\text{--}0.276$, and Mirror~\#7 strictly nearest $\mathrm{MINK}_{4\mathrm{D}}$). Flagship \code{KF_LOGPJ_022_f18_h20} slashes Mirror~\#7 4D distance from $0.618$ to \textbf{$0.292$} ($n=123$ diamonds, $I_{\max}\ \dMM=3.99$), while \code{KF_LOGPJ_030_f20_h22} holds near-zero dimensional drift ($\mathrm{drift}_{64\to 512}=-0.007$) and bulk $\mathrm{R2}_{\mathrm{phys,b}}(512)=0.059$.
+\item \textbf{$2\times$ Geodesic Deepening and Sub-Percent Weyl Matching:} Concave log-PJ compression nearly doubles Mirror~\#8A geodesic depth over Paper~5's linear baseline ($\dBG=0.94\to 1.76\text{--}1.88$) while matching flat 4D's Pauli--Jordan Weyl spectral decay $\gamma_{\mathrm{Weyl}}=0.650$ within $0.5\%\text{--}1.7\%$ ($0.639, 0.653, 0.647$).
+\item \textbf{Resolution of Fixed-$\varepsilon$ vs.\ RG-Matched Physical Curvature:} At $N=512$, evaluating $\BD_4$ at fixed $\varepsilon=0.25$ over-samples dense cones ($\bar{k}_{\mathrm{in}}\approx 12.5$, inflating $\mathrm{R2}_{0.25}^{\mathrm{all}}\approx 4.0\text{--}4.6$); matching to the physical smearing scale $\varepsilon_{\mathrm{phys}}=1.5/\bar{k}_{\mathrm{in}}\approx 0.122\text{--}0.137$ collapses global $\mathrm{R2}_{\mathrm{phys}}$ $20\times$ to $0.21\text{--}0.30$ and deep-bulk $\mathrm{R2}_{\mathrm{phys,b}}$ to \textbf{$0.059\text{--}0.123$}.
+\item \textbf{Honest Negative Ablation (\code{mode=13}):} Adding a naive pure-order link-valency penalty (\code{KF_LOGPJ_HL_022_002}) severely over-sparsifies growth ($\dMM(512)=5.30$, $\mathrm{R2}_{\mathrm{phys,b}}=14.89$, $1/8$ diamonds, $\dBG=0.52$), confirming that concave log-PJ compression---not artificial degree clamping---is the clean geometric mechanism.
+\end{enumerate}
+
+\section{Track C-5B: World's First Doubly-Unscaffolded \texorpdfstring{$7/7$}{7/7} Super-Grand-Slam and the Sixth Structural Obstruction}
+
+Track~C-5B removes \emph{both} layers of remaining scaffolding simultaneously: \textbf{zero $\BD_d$ kernel, zero hardcoded $4$, zero external element-count clock $n$, and zero external power-law exponent $\gamma$}. Every growth step uses strictly pure-order time-symmetric log-PJ dynamics (\code{mode=12}) coupled exclusively to intrinsic proper-time Hubble dilution: either 1-parameter de~Sitter dilution $p_{\min}=(1+H_0 h_{\max})^{-1}$ (\code{pmin_mode=4}) or 2-parameter $p_{\min}=p_0/(h_{\max}+b)$ (\code{pmin_mode=3}). We also audit mean proper-time dilution $p_{\min}=p_0/(h_{\mathrm{mean}}+b)$ (\code{pmin_mode=6}) to test Theorem~\ref{thm:hubble}'s stability prediction (Table~\ref{tab:c5b} and Figure~\ref{fig:du_7of7}).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Track C-5B ($8$ ensembles, $8$ replicates, $N=32\to 512$, max SJ purity $4.89\times 10^{-7}$):} First doubly-unscaffolded ($0\ \BD_d$, $0$ hardcoded $4$, $0\ n$, $0\ \gamma$) $7/7$ Super-Grand-Slam hat trick, crowned by 1-parameter de~Sitter Hubble \code{DU_LOG22_HUB1P_033}, contrasted with $\BD_4$ Hubble laws and the Sixth Structural Obstruction (\code{HUB_HMEAN_155_09_OBSTR}).}
+\label{tab:c5b}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+Model (Zero-$n$, Zero-$\gamma$ Hubble) & $G_7^{512}$ & $\dMM(64\to 256\to 512)$ & $\mathrm{dr}_{64}^{512}$ & $\alpha_{32}^{512}$ & $\mathrm{hb}_{96}$ / $\mathrm{R2}_{96}$ & $\mathrm{R2}_{\mathrm{bulk}}^{256}$ / $\mathrm{R2}_{\mathrm{phys,b}}^{512}$ & $N=512\ I_{\max}$ ($n,M,d,\SEE_m,\dim_3$) & Mirror~\#7 ($d_4, n, \eta_{2.5}$) & M8 $\dBG$ / $\gamma_{\mathrm{W}}$ \\
+\midrule
+\textbf{\code{DU_LOG22_HUB1P_033}} (1-p dS) & \textbf{7/7} & \textbf{4.02$\to$4.17$\to$4.12} & $+$0.09 & 0.319 & \textbf{0.025 / 0.285} & \textbf{0.195 / 0.049} & \textbf{8/8, 71, 3.96, 0.0257, 8/8} & \textbf{4D (0.167, 73, 0.70)} & \textbf{2.01 / 0.651} \\
+\code{DU_LOG22_f18_268_23} & 6/7 & 4.35$\to$4.04$\to$3.99 & $-$0.36 & 0.396 & 0.308 / 0.232 & 0.296 / 0.233 & 7/8, 75, 3.92, 0.0398, 7/7 & 4D (0.594, 74, 0.85) & 1.65 / 0.662 \\
+\textbf{\code{DU_LOG24_f20_272_24}} & \textbf{7/7} & \textbf{4.05$\to$4.10$\to$4.04} & \textbf{$-$0.01} & 0.262 & \textbf{0.048 / 0.295} & 0.234 / 0.310 & \textbf{7/8, 89, 3.99, 0.0380, 7/7} & \textbf{4D (0.240, 78, 0.60)} & \textbf{1.97 / 0.653} \\
+\code{DU_LOG26_f20_272_24} & 4/7 & 4.22$\to$4.09$\to$4.15 & $-$0.07 & 0.211 & 0.166 / 0.270 & 0.222 / \textbf{0.034} & 5/8, 88, 4.32, 0.0387, 5/5 & 4D (0.734, 96, 1.11) & 1.82 / 0.657 \\
+\textbf{\code{DU_LOG28_f20_275_24}} & \textbf{7/7} & \textbf{4.27$\to$4.09$\to$4.08} & $-$0.19 & 0.302 & \textbf{0.066 / 0.252} & 0.231 / 0.123 & \textbf{7/8, 69, 3.90, 0.0417, 7/7} & \textbf{4D (0.237, 53, 0.493)} & 1.57 / 0.653 \\
+\midrule
+\code{HUB_258_22_HYBCS} ($\BD_4$) & 5/7 & 4.18$\to$4.50$\to$4.36 & $+$0.18 & 0.244 & 0.325 / 0.159 & 0.199 / 0.709 & 7/8, 74, 4.38, 0.0375, 7/7 & 4D (0.629, 99, 1.06) & 1.69 / 0.665 \\
+\code{HUB_265_23_HYBCS} ($\BD_4$) & 6/7 & 4.10$\to$4.55$\to$4.30 & $+$0.20 & 0.256 & 0.074 / 0.153 & \textbf{0.096} / 0.448 & 7/8, 82, 4.24, 0.0426, 7/7 & 4D (0.467, 92, 0.65) & 1.78 / 0.652 \\
+\midrule
+\code{HUB_HMEAN_155_09_OBSTR} & \textbf{2/7} & \textbf{5.45$\to$6.47$\to$7.03} & $+$1.58 & 0.172 & 0.461 / 0.130 & 0.000 / 0.063 & \textbf{0/8} (no diamonds!) & \textbf{NONE ($n=0$)} & \textbf{0.00} / 0.484 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[font=\scriptsize]
+% ================= PANEL A: Doubly-Unscaffolded & Kernel-Free Dimension Flow (N=32..1024) =================
+\begin{scope}[xshift=0cm]
+  \draw[thick] (0,0) rectangle (6.8,3.25);
+  % x = 0.25 + log2(N/32)*1.26 (N=32->0.25, 64->1.51, 128->2.77, 256->4.03, 512->5.29, 1024->6.55)
+  % y = (d - 3.3)*0.78 (3.5->0.156, 4.0->0.546, 5.0->1.326, 6.0->2.106, 7.0->2.886)
+  \foreach \k/\lbl in {0/32, 1/64, 2/128, 3/256, 4/512, 5/1024} {
+    \pgfmathsetmacro{\xx}{0.25+\k*1.26}
+    \draw (\xx,0) -- (\xx,0.10);
+    \node[below] at (\xx,-0.04) {\lbl};
+  }
+  \node[below] at (3.4,-0.45) {Spacetime cardinality $N$ (log$_2$ scale)};
+
+  \foreach \dv in {4.0, 5.0, 6.0, 7.0} {
+    \pgfmathsetmacro{\yy}{(\dv-3.3)*0.78}
+    \draw (0,\yy) -- (0.10,\yy);
+    \node[left] at (-0.06,\yy) {\dv};
+  }
+  \node[rotate=90,above] at (-0.64,1.62) {Myrheim--Meyer $\dMM(N)$};
+
+  % d=4 reference line (y = 0.546)
+  \draw[dashed,qnsGreen!80!black] (0,0.546) -- (6.8,0.546);
+  \node[qnsGreen!80!black,above left] at (6.72,0.58) {\tiny $d=4$};
+
+  % REF_MINK4D_N512 (gray dotted): 32:4.1, 64:3.95, 128:4.02, 256:4.05, 512:3.99, 1024:4.02
+  \draw[qnsGray,thick,densely dotted] (0.25,0.624) -- (1.51,0.507) -- (2.77,0.562) -- (4.03,0.585) -- (5.29,0.538) -- (6.55,0.562);
+
+  % DU_LOG22_HUB1P_033 (blue very thick, N=32..1024 from C5C C3: 4.32, 4.19, 3.86, 3.92, 3.94, 3.98)
+  \draw[qnsBlue,very thick] (0.25,0.796) -- (1.51,0.694) -- (2.77,0.437) -- (4.03,0.484) -- (5.29,0.499) -- (6.55,0.530);
+  \foreach \px/\py in {0.25/0.796, 1.51/0.694, 2.77/0.437, 4.03/0.484, 5.29/0.499, 6.55/0.530} {\fill[qnsBlue] (\px,\py) circle (1.6pt);}
+
+  % KF_LOGPJ_022_f18 (green very thick, N=32..1024: 4.17, 4.15, 4.10, 3.89, 3.84, 3.96)
+  \draw[qnsGreen,very thick] (0.25,0.679) -- (1.51,0.663) -- (2.77,0.624) -- (4.03,0.460) -- (5.29,0.421) -- (6.55,0.515);
+  \foreach \px/\py in {0.25/0.679, 1.51/0.663, 2.77/0.624, 4.03/0.460, 5.29/0.421, 6.55/0.515} {\fill[qnsGreen] (\px,\py) circle (1.5pt);}
+
+  % DU_LOG24_f20_272_24 (purple dashed, N=32..512: 3.66, 4.05, 4.05, 4.10, 4.04)
+  \draw[qnsPurple,thick,dashed] (0.25,0.281) -- (1.51,0.585) -- (2.77,0.585) -- (4.03,0.624) -- (5.29,0.577);
+  \foreach \px/\py in {0.25/0.281, 1.51/0.585, 2.77/0.585, 4.03/0.624, 5.29/0.577} {\fill[qnsPurple] (\px,\py) circle (1.4pt);}
+
+  % KF_LOGPJ_HL_022_002 (amber dash-dot ablation, N=64..512: 4.44, 4.80, 5.01, 5.30)
+  \draw[qnsAmber,thick,dash dot] (1.51,0.889) -- (2.77,1.170) -- (4.03,1.334) -- (5.29,1.560);
+  \foreach \px/\py in {1.51/0.889, 2.77/1.170, 4.03/1.334, 5.29/1.560} {\fill[qnsAmber] (\px,\py) circle (1.4pt);}
+
+  % HUB_HMEAN_155_09_OBSTR (red very thick, Sixth Obstruction: 4.90, 5.45, 5.70, 6.47, 7.03)
+  \draw[qnsRed,very thick] (0.25,1.248) -- (1.51,1.677) -- (2.77,1.872) -- (4.03,2.473) -- (5.29,2.909);
+  \foreach \px/\py in {0.25/1.248, 1.51/1.677, 2.77/1.872, 4.03/2.473, 5.29/2.909} {\fill[qnsRed] (\px,\py) circle (1.6pt);}
+  \node[qnsRed,below right] at (4.12,2.40) {\tiny 6th Obstr. ($h_{\mathrm{mean}}$)};
+
+  % Legend cleanly in upper-left
+  \draw[fill=white,draw=qnsGray!50,rounded corners=1.5pt] (0.14,1.98) rectangle (3.32,3.16);
+  \draw[qnsBlue,very thick] (0.24,3.00) -- (0.56,3.00) node[right,black] {\tiny \code{DU_HUB1P_033} (7/7, 1k)};
+  \draw[qnsGreen,very thick] (0.24,2.77) -- (0.56,2.77) node[right,black] {\tiny \code{KF_LOGPJ_022} (7/7, 1k)};
+  \draw[qnsPurple,thick,dashed] (0.24,2.54) -- (0.56,2.54) node[right,black] {\tiny \code{DU_LOG24} ($\mathrm{dr}\!=\!-0.01$)};
+  \draw[qnsAmber,thick,dash dot] (0.24,2.31) -- (0.56,2.31) node[right,black] {\tiny \code{mode=13} link-halo abl.};
+  \draw[qnsRed,very thick] (0.24,2.08) -- (0.56,2.08) node[right,black] {\tiny \code{HUB_HMEAN} ($0$ diam.)};
+
+  \node[font=\footnotesize\bfseries] at (3.4,3.58) {(A) Pure-Order $7/7$ Stability vs.\ 6th Obstruction};
+\end{scope}
+
+% ================= PANEL B: Mirror #7 Sorkin-Yazdi Area Law (C-5A & C-5B) =================
+\begin{scope}[xshift=8.9cm]
+  \draw[thick] (0,0) rectangle (6.8,3.25);
+  % x positions: 0.70 (1e-4), 2.45 (0.8), 4.20 (1.5), 5.95 (2.5)
+  % y = (eta - 0.30) * 2.40 (0.5->0.48, 1.0->1.68, 1.5->2.88)
+  \foreach \xx/\lbl in {0.70/10^{-4}, 2.45/0.8, 4.20/1.5, 5.95/2.5} {
+    \draw (\xx,0) -- (\xx,0.10);
+    \node[below] at (\xx,-0.04) {$\lbl$};
+  }
+  \node[below] at (3.4,-0.45) {UV spectral cutoff $\mathrm{tol}$};
+
+  \foreach \yv in {0.5, 0.8, 1.1, 1.4} {
+    \pgfmathsetmacro{\yy}{(\yv-0.30)*2.40}
+    \draw (0,\yy) -- (0.10,\yy);
+    \node[left] at (-0.06,\yy) {\yv};
+  }
+  \node[rotate=90,above] at (-0.64,1.62) {Area-law exponent $\eta(\mathrm{tol})$};
+
+  % Continuum 4D area law eta(4) = 0.50 (y = 0.48)
+  \draw[dashed,qnsGreen!80!black] (0,0.480) -- (6.8,0.480);
+  \node[qnsGreen!80!black,below right] at (0.08,0.46) {\tiny Exact 4D area law $\eta(4)=\tfrac{1}{2}$};
+
+  % REF_MINK4D_N512 (black very thick): 1.085, 0.883, 0.739, 0.650
+  \draw[black,very thick] (0.70,1.884) -- (2.45,1.399) -- (4.20,1.054) -- (5.95,0.840);
+  \foreach \px/\py in {0.70/1.884, 2.45/1.399, 4.20/1.054, 5.95/0.840} {\fill[black] (\px,\py) circle (1.6pt);}
+
+  % DU_LOG22_HUB1P_033 (blue very thick): 1.246, 1.028, 0.837, 0.696 (d4=0.167!)
+  \draw[qnsBlue,very thick] (0.70,2.270) -- (2.45,1.747) -- (4.20,1.289) -- (5.95,0.950);
+  \foreach \px/\py in {0.70/2.270, 2.45/1.747, 4.20/1.289, 5.95/0.950} {\fill[qnsBlue] (\px,\py) circle (1.6pt);}
+
+  % DU_LOG28_f20_275_24 (purple thick dashed): 1.305, 1.022, 0.817, 0.493 (exact 0.50!)
+  \draw[qnsPurple,thick,dashed] (0.70,2.412) -- (2.45,1.733) -- (4.20,1.241) -- (5.95,0.463);
+  \foreach \px/\py in {0.70/2.412, 2.45/1.733, 4.20/1.241, 5.95/0.463} {\fill[qnsPurple] (\px,\py) circle (1.5pt);}
+
+  % KF_LOGPJ_022_f18_h20 (green thick): 1.236, 1.086, 0.962, 0.768 (d4=0.292)
+  \draw[qnsGreen,thick] (0.70,2.246) -- (2.45,1.886) -- (4.20,1.589) -- (5.95,1.123);
+  \foreach \px/\py in {0.70/2.246, 2.45/1.886, 4.20/1.589, 5.95/1.123} {\fill[qnsGreen] (\px,\py) circle (1.5pt);}
+
+  % P5_KF_SYM_PJ055_f20 (red dotted): 1.550, 1.341, 1.009, 0.759 (d4=0.618)
+  \draw[qnsRed,thick,densely dotted] (0.70,3.000) -- (2.45,2.498) -- (4.20,1.702) -- (5.95,1.102);
+  \foreach \px/\py in {0.70/3.000, 2.45/2.498, 4.20/1.702, 5.95/1.102} {\fill[qnsRed] (\px,\py) circle (1.3pt);}
+
+  % Legend box cleanly in upper right above all curves
+  \draw[fill=white,draw=qnsGray!50,rounded corners=1.5pt] (2.54,1.98) rectangle (6.68,3.16);
+  \draw[black,very thick] (2.66,3.00) -- (2.98,3.00) node[right,black] {\tiny \code{REF_MINK4D} ($d_4\!=\!0.130$)};
+  \draw[qnsBlue,very thick] (2.66,2.77) -- (2.98,2.77) node[right,black] {\tiny \code{DU_HUB1P_033} ($d_4\!=\!0.167$!)};
+  \draw[qnsPurple,thick,dashed] (2.66,2.54) -- (2.98,2.54) node[right,black] {\tiny \code{DU_LOG28} ($\eta\!=\!0.493$!)};
+  \draw[qnsGreen,thick] (2.66,2.31) -- (2.98,2.31) node[right,black] {\tiny \code{KF_LOGPJ_022} ($d_4\!=\!0.292$)};
+  \draw[qnsRed,thick,densely dotted] (2.66,2.08) -- (2.98,2.08) node[right,black] {\tiny Paper~5 \code{KF_SYM} ($0.618$)};
+
+  \node[font=\footnotesize\bfseries] at (3.4,3.58) {(B) Mirror \#7 Area Law: All $7/7$ Champions Lock 4D};
+\end{scope}
+\end{tikzpicture}
+}
+\caption{\textbf{Doubly-unscaffolded and kernel-free $7/7$ phase landscape and Mirror~\#7 area-law lock (Tracks~C-5A--C-5C).} (A)~1-parameter de~Sitter Hubble \code{DU_LOG22_HUB1P_033} and kernel-free \code{KF_LOGPJ_022} hold flat $\dMM\approx 4.0$ all the way to $N=1024$ ($3.98$ and $3.96$), while naive \code{mode=13} link clamping drifts to $5.30$ and mean-height Hubble \code{HUB_HMEAN} triggers the Sixth Structural Obstruction ($7.03$, zero diamonds). (B)~Under UV truncation $\mathrm{tol}=2.5$, \code{DU_LOG22_HUB1P_033} achieves $d_4=0.167$ (nearly matching flat 4D's self-distance $0.130$) and \code{DU_LOG28} lands at $\eta=0.493$ ($1.3\%$ from exact $\eta(4)=1/2$).}
+\label{fig:du_7of7}
+\end{figure}
+
+Track~C-5B delivers the flagship breakthrough of the six-paper programme:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+\item \textbf{Three Independent Doubly-Unscaffolded $7/7$ Super-Grand-Slams:} \code{DU_LOG22_HUB1P_033}, \code{DU_LOG24_f20_272_24}, and \code{DU_LOG28_f20_275_24} all clear \textbf{$7/7$ gates at $N=512$} ($8$ replicates) with zero $\BD_d$, zero hardcoded $4$, zero external clock $n$, and zero external exponent $\gamma$.
+\item \textbf{1-Parameter de~Sitter Superstar (\code{DU_LOG22_HUB1P_033}):} Governed solely by $p_{\min}=(1+0.33\,h_{\max})^{-1}$ and pure-order time-symmetric log-PJ smoothness, \code{DU_LOG22_HUB1P_033} matches flat $\mathrm{MINK}_{4\mathrm{D}}$ to sub-percent precision across independent geometric and quantum-information probes: $N=512$ interior diamond dimension $\dMM=3.9627$ vs.\ flat $3.9602$ ($0.06\%$, $8/8$ yield, $8/8$ Golumbic $\dim\ge 3$); global Pauli--Jordan kurtosis $\mathcal{E}_{\mathrm{PJ}}=33.587$ vs.\ flat $33.538$ ($0.15\%$); Weyl spectral slope $\gamma_{\mathrm{Weyl}}=0.6514$ vs.\ flat $0.6502$ ($0.18\%$); Mirror~\#7 Sorkin--Yazdi distance \textbf{$d_4=0.167$} (tightest in the entire 6-paper programme, nearly equal to flat 4D's finite-sample self-distance $0.130$); $\mathrm{hb}_{96}=0.025$ (cleaner than flat $0.035$); and RG-matched bulk curvature $\mathrm{R2}_{\mathrm{phys,b}}(512)=0.049$.
+\item \textbf{Zero Drift and Exact 4D Area Law Across the Neighborhood:} \code{DU_LOG24_f20_272_24} holds near-zero drift ($\mathrm{drift}_{64\to 512}=-0.014$, $I_{\max}\ M=89, \dMM=3.99$, $d_4=0.240$), while \code{DU_LOG28_f20_275_24} hits UV-truncated Sorkin--Yazdi exponent \textbf{$\eta(2.5)=0.4934$} ($1.3\%$ from exact continuum 4D area law $\eta(4)=1/2$).
+\item \textbf{Sixth Structural Obstruction ($h_{\mathrm{mean}}$ Minimal-Element Dust Runaway):} Exactly as predicted by Theorem~\ref{thm:hubble}, replacing $h_{\max}$ with $h_{\mathrm{mean}}$ (\code{HUB_HMEAN_155_09_OBSTR}) triggers positive-feedback dust proliferation: every minimal birth ($h=1$) lowers $h_{\mathrm{mean}}$, raising $p_{\min}$ further until spacetime evaporates into disconnected dust ($\dMM=5.45\to 6.47\to 7.03$, $0/8$ interior diamonds, Mirror~\#7 \code{NONE}, Mirror~\#8 $\dBG=0.00$). Thus $h_{\max}$ is uniquely distinguished by its exact invariance under $h=1$ births.
+\end{enumerate}
+
+\section{Track C-5C: Zero-Bleed Callan--Symanzik Basin, Paper-1 \texorpdfstring{$\mathrm{Cov}(4,4)$}{Cov(4,4)} Doubly-Unscaffolded Thaw, and Pure-Order \texorpdfstring{$N=1024$}{N=1024} Scaling}
+
+Track~C-5C audits three deep dynamical mechanisms across $11$ production ensembles (max SJ purity $5.37\times 10^{-7}$; Table~\ref{tab:c5c}):
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Track C-5C ($11$ ensembles, max SJ purity $5.37\times 10^{-7}$):} Block~C1 tests zero-bleed Callan--Symanzik unclamped basins ($c_{\mathrm{lo}}=0.02$, $8$ reps, $N=512$); Block~C2 thaws $8$ genuine Paper-1 $\Cov(4,4)$ UV seeds ($\dMM=2.068$, $8/8$ Golumbic $\dim\ge 3$) under doubly-unscaffolded 1-param Hubble and log-PJ; Block~C3 scales our pure-order $7/7$ champions to $N=1024$ ($4$ reps, $32\times$ volume).}
+\label{tab:c5c}
+\scriptsize
+\setlength{\tabcolsep}{2.7pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Model (Block~C1: Zero-Bleed CS, $N=512$) & $c_0\to c_{512}$ & Contr./Flr & $\dMM(64\to 256\to 512)$ & $\mathrm{R2}_{\mathrm{bulk}}^{256}$ & $\mathrm{R2}_{\mathrm{phys,b}}^{512}$ & $N=512\ I_{\max}$ ($n,M,d,\dim_3$) & Mirror~\#7 ($d_4$) & M8 $\dBG$ / $\gamma_{\mathrm{W}}$ \\
+\midrule
+\code{ZB9_TRIM_e12} ($c_0=0.45$) & 0.45$\to$0.274 & \textbf{8.55$\times$} & 3.31$\to$3.64$\to$3.89 & 1.247 & 0.477 & 8/8, 104, 4.05, 8/8 & \textbf{4D} (0.429) & 2.20 / 0.694 \\
+\code{ZB9_TRIM_e12} ($c_0=1.00$) & 1.00$\to$0.386 & \textbf{13.7$\times$ flr} & 4.36$\to$4.78$\to$4.51 & \textbf{0.072} & 0.270 & 8/8, 56, 4.36, 8/8 & \textbf{4D} (1.002) & 1.69 / 0.633 \\
+\code{ZB9_TRIM_e12} ($c_0=1.40$) & 1.40$\to$0.360 & ($\Delta c=0.111$) & 4.14$\to$4.71$\to$4.34 & 0.118 & 0.475 & 8/8, 76, 4.33, 8/8 & \textbf{4D} (0.622) & 2.02 / 0.649 \\
+\code{ZB9_TRIM_e22} ($c_0=0.45/1.00/1.40$) & $\to$0.184/0.299/0.312 & 7.39$\times$ / 9.2$\times$ & 3.79 / 4.51 / 4.31 & 0.94/0.21/0.14 & 0.30--0.43 & 8/8--6/8, 65--107, 8/8 & \textbf{3/3 4D} (0.41--0.94) & \textbf{2.42} / 0.66 \\
+\midrule
+\multicolumn{9}{@{}l@{}}{\textbf{Block~C2: Genuine Paper-1 $\Cov(4,4)$ UV Seeds ($N=32$, $\dMM=2.068$, $h=8.50$, $8/8$ Golumbic $\dim\ge 3$) $\to$ 4D IR Thaw ($N=512$, $8$ reps)}} \\
+\midrule
+\textbf{\code{THAW_COV44_TO_DU_HUB1P}} (1-p dS) & $\Delta d=\mathbf{+1.779}$ & \multicolumn{2}{c}{2.07$\to$3.03$\to$3.42$\to$3.66$\to$\textbf{3.85}} & 0.840 & \textbf{0.181} & \textbf{8/8, 126, 3.57, 8/8} & \textbf{4D (0.366, $\eta$=0.61)} & \textbf{2.12 / 0.651} \\
+\textbf{\code{THAW_COV44_TO_KF_LOGPJ}} (0-$\BD$) & $\Delta d=\mathbf{+2.072}$ & \multicolumn{2}{c}{2.07$\to$3.16$\to$3.73$\to$4.00$\to$\textbf{4.14}} & 0.646 & \textbf{0.207} & \textbf{8/8, 103, 3.55, 8/8} & \textbf{4D (0.256, $\eta$=0.58)} & 1.91 / 0.663 \\
+\code{THAW_COV44_TO_ZB9_TRIM} ($\BD_4$) & $\Delta d=\mathbf{+2.303}$ & \multicolumn{2}{c}{2.07$\to$2.84$\to$3.71$\to$4.25$\to$\textbf{4.37}} & 0.553 & 0.813 & 8/8, 71, 3.59, 8/8 & \textbf{4D} (0.572, $\eta$=0.38) & 1.31 / 0.665 \\
+\midrule
+\multicolumn{9}{@{}l@{}}{\textbf{Block~C3: First Pure-Order $7/7$ Champions at $N=1024$ ($32\times$ Volume Span, $4$ reps)}} \\
+\midrule
+\textbf{\code{DU_LOG22_HUB1P_033_N1024}} & $\mathrm{dr}_{64}^{1024}=-0.21$ & $\alpha=0.308$ & \textbf{4.32$\to$3.92$\to$3.94$\to$3.98} & 0.038$^\ddagger$ & \textbf{0.0188}$^\dagger$ & 4/4, 157, 4.79, \textbf{4/4} & ($N=1024$ super-$I$) & \textbf{2.43} ($7033$ diam.) \\
+\textbf{\code{KF_LOGPJ_022_f18_N1024}} & $\mathrm{dr}_{64}^{1024}=-0.19$ & $\alpha=0.325$ & \textbf{4.17$\to$3.89$\to$3.84$\to$3.96} & 0.049$^\ddagger$ & \textbf{0.0551}$^\dagger$ & 4/4, 180, 4.79, \textbf{4/4} & ($N=1024$ super-$I$) & \textbf{2.72} ($10518$ diam.) \\
+\bottomrule
+\end{tabular}
+}
+\\[2pt]{\scriptsize $^\ddagger$RG-matched $\mathrm{R2}_{\mathrm{phys,b}}(256)$; $^\dagger$RG-matched $\mathrm{R2}_{\mathrm{phys,b}}(1024)$ (monotonically collapsing toward zero with $N$).}
+\end{table}
+
+\begin{itemize}[leftmargin=1.6em,itemsep=1pt]
+\item \textbf{Zero-Bleed Callan--Symanzik Basin (Block~C1):} Eliminating minimal-birth bleed (\code{rg_mode=9}) contracts $c_0\in[0.45,1.40]$ by $8.55\times$ onto $c_{512}\in[0.274,0.386]$ ($13.7\times$ above floor $0.02$, \code{ZB9_TRIM_e12}) and $7.39\times$ for \code{ZB9_TRIM_e22}, with \textbf{$6/6$ ($100\%$)} Mirror~\#7 $\mathrm{MINK}_{4\mathrm{D}}$ classification and $N=256$ bulk flatness down to $\mathrm{R2}_{\mathrm{bulk}}=0.072$.
+\item \textbf{First Doubly-Unscaffolded Paper-1 $\Cov(4,4)$ UV$\to$4D IR Thaw (Block~C2):} Seeding growth with $8$ genuine Paper-1 $\Cov(4,4)+\BD_2+\text{Stelle}$ UV equilibrium posets ($\dMM=2.068$, $8/8$ Golumbic $\dim\ge 3$) yields monotonic UV$\to$IR thawing even under our 1-parameter de~Sitter Hubble pure-order law (\code{THAW_COV44_TO_DU_HUB1P}: $2.07\to 3.85$, $\Delta d=+1.779$, $8/8$ Golumbic $\dim\ge 3$ $M=126$ diamonds, Mirror~\#7 $\mathrm{MINK}_{4\mathrm{D}}$ $d_4=0.366$, $\eta=0.614$, $\dBG=2.12$, $\gamma_{\mathrm{Weyl}}=0.651$) and \code{THAW_COV44_TO_KF_LOGPJ} ($2.07\to 4.14$, $\Delta d=+2.072$, Mirror~\#7 $d_4=0.256$, $\eta=0.577$).
+\item \textbf{Pure-Order $7/7$ Champions Scale to $N=1024$ (Block~C3):} Pushing both \code{DU_LOG22_HUB1P_033} and \code{KF_LOGPJ_022_f18} to $N=1024$ ($32\times$ volume) locks global dimension right on $4\mathrm{D}$ (\textbf{$3.976$} and \textbf{$3.958$}), drives RG-matched physical bulk curvature monotonically toward zero ($\mathrm{R2}_{\mathrm{phys,b}}(256\to 512\to 1024)=0.0376\to 0.0256\to\mathbf{0.0188}$ for \code{DU_HUB1P}!), and lifts Brightwell--Gregory geodesic depth cleanly to \textbf{$\dBG=2.43$} ($7{,}033$ diamonds) and \textbf{$\dBG=2.72$} ($10{,}518$ diamonds, $R^2=0.984$). Honestly under QNS Standard~B, fixed-$w_1$ pure-order super-diamonds at $N=1024$ ($M=157\text{--}180$, $4/4$ $\dim\ge 3$) show mild internal over-dimension ($\dMM(I_{\max})=4.79$) as $\bar{k}_{\mathrm{in}}$ reaches $22\text{--}26$, flagging scale-adaptive $w_1(N)$ as a clean Phase-6 objective.
+\end{itemize}
+
+\section{Track C-5D: First \texorpdfstring{$N=2048$ ($64\times$}{N=2048 (64x} Volume) Continuum Scaling and Mirror~\#8 Geodesic and Pauli--Jordan Weyl Fingerprinting}
+
+\subsection{First \texorpdfstring{$N=32\to 2048$ ($64\times$}{N=32->2048 (64x} Volume Span) Scaling and Unclamped Zero-Bleed Basin (Block~D1)}
+
+Pushing our 2048-bit C99+LAPACK engine to $N=2048$ ($64\times$ volume expansion from $N=32$, $4$ replicates per ensemble, max SJ purity $7.44\times 10^{-8}$) directly tests whether unclamped Callan--Symanzik fixed points and macroscopic 4D-like scaling survive deep into the super-macroscopic regime (Table~\ref{tab:c5d_d1} and Figure~\ref{fig:n2048_mirror8}A).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Track C-5D Block~D1 ($5$ ensembles, $4$ replicates, $N=32\to 2048$, $64\times$ volume span, max SJ purity $7.44\times 10^{-8}$):} First super-macroscopic $N=2048$ audit comparing pure zero-bleed \code{ZB9_PURE_e00} (\code{rg_mode=9}, \code{extra_rg=0}, $c_{\mathrm{lo}}=0.02$), bleeding \code{rg_mode=8} Hubble (\code{HUB_258}), and flat $\mathrm{MINK}_{4\mathrm{D}}$, including $M=200$ arbitrary-$M$ Golumbic $\dim\ge 3$ super-diamonds and Mirror~\#8A across $5.4\text{--}9.7\times 10^4$ diamonds.}
+\label{tab:c5d_d1}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+Model ($N=32\to 2048$, $64\times$ vol.) & $\dMM(32\to 256\to 1024\to 2048)$ & $\alpha_{32}^{2048}$ & $c(256\to 1024\to 2048)$ & $\mathrm{R2}_{\mathrm{phys,b}}(256\to 2048)$ & $N=2048\ I_{\max}$ ($n,M,d,\SEE_m,\dim_3$) & $I_{\mathrm{med}}\ d$ & M8A $\dBG^{2048}$ ($R^2$, $n_{\mathrm{diam}}$, $\tau_{\max}$) \\
+\midrule
+\code{REF_MINK4D_N2048} & 3.72$\to$4.04$\to$4.02$\to$3.97 & 0.301 & --- & 0.155$\to$0.029$\to$0.008$\to$0.003 & 4/4, 200, 3.95, 0.0597, 4/4 & 4.17 & 3.226 (0.997, 96591, 11.2) \\
+\midrule
+\textbf{\code{ZB9_PURE_e00_c045}} & 3.75$\to$4.01$\to$4.27$\to$\textbf{4.40} & \textbf{0.285} & 0.643$\to$0.353$\to$\textbf{0.264} & 0.341$\to$0.401$\to$0.249$\to$\textbf{0.148} & 4/4, 200, 3.31, 0.1368, \textbf{4/4} & \textbf{4.06} & \textbf{2.573} (0.984, 63211, 10.8) \\
+\textbf{\code{ZB9_PURE_e00_c100}} & 3.55$\to$5.18$\to$4.50$\to$\textbf{4.53} & \textbf{0.286} & 0.890$\to$0.304$\to$\textbf{0.248} & 0.365$\to$0.415$\to$0.610$\to$0.372 & \textbf{4/4, 200, 4.08, 0.0650, 4/4} & 4.29 & \textbf{2.515} (0.989, 53729, 10.0) \\
+\textbf{\code{ZB9_PURE_e00_c140}} & 3.13$\to$4.73$\to$4.31$\to$\textbf{4.39} & \textbf{0.296} & 0.837$\to$0.500$\to$\textbf{0.302} & 0.583$\to$0.290$\to$0.247$\to$\textbf{0.189} & 4/4, 200, 3.55, 0.0914, \textbf{4/4} & 3.57 & \textbf{2.537} (0.989, 64358, 10.8) \\
+\midrule
+\code{HUB_258_22_HYBCS} (\code{rg=8}) & 4.08$\to$5.09$\to$4.70$\to$4.38 & \textbf{0.298} & 0.752$\to$0.360$\to$\textbf{0.021}$^\dagger$ & 0.149$\to$0.484$\to$0.265$\to$\textbf{0.116} & 4/4, 198, 4.37, \textbf{0.0508}, \textbf{4/4} & 4.44 & \textbf{2.600} (0.995, 59472, 8.2) \\
+\bottomrule
+\end{tabular}
+}
+\\[2pt]{\scriptsize $^\dagger$Direct $N=2048$ proof of the minimal-birth bleed mechanism: old \code{rg_mode=8} drains to $0.021$ while pure zero-bleed \code{rg_mode=9} stays $12.4\times\text{--}15.1\times$ above floor.}
+\end{table}
+
+Three structural conclusions follow directly from Block~D1:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+\item \textbf{$17.43\times$ Unclamped Zero-Bleed Basin Contraction at $N=2048$:} Across a $3.1\times$ initial coupling range $c_0\in\{0.45,1.00,1.40\}$ ($c_{\mathrm{lo}}=0.02$), pure zero-bleed \code{ZB9_PURE_e00} (\code{rg_mode=9}, \code{extra_rg=0}) compresses coupling spread from $0.950$ down to \textbf{$0.0545$ ($17.43\times$ contraction)}, locking $c_{2048}=[0.2638, 0.2476, 0.3021]$ strictly \textbf{$12.4\times\text{--}15.1\times$ above the floor} and tightening global dimension to $\dMM(2048)=[4.398, 4.529, 4.387]$ ($\Delta d_{2048}=0.142$). By contrast, Paper~5's bleeding \code{rg_mode=8} (\code{HUB_258_22_HYBCS})---and preliminary runs with negative \code{extra_rg=-0.022}---bleed all the way down to $c_{2048}=0.021$, proving empirically at $64\times$ volume why zero-bleed conditional damping (Theorem~\ref{thm:zb_pj}) is indispensable.
+\item \textbf{64$\times$-Volume Height Scaling and $M=200$ Non-2D Super-Diamonds:} All four emergent $N=2048$ ensembles match flat 4D's height scaling exponent ($\alpha_{32\to 2048}=0.285\text{--}0.298$ vs.\ flat $0.301$, within $1.0\%\text{--}5.3\%$), achieve $4/4$ Golumbic $\dim\ge 3$ on both $I_{\max}$ ($M=198\text{--}200$) and $I_{\mathrm{med}}$ ($M\approx 75$), and drive RG-matched bulk curvature downward to $\mathrm{R2}_{\mathrm{phys,b}}(2048)=0.116\text{--}0.372$ (\code{ZB9_PURE_c100} $I_{\max}$: $\dMM=4.08$, $\SEE_{\mathrm{mid}}=0.0650$ vs.\ flat $0.0597$).
+\item \textbf{High-Precision Geodesic Power Laws Across $>50{,}000$ Diamonds:} At $N=2048$, Mirror~\#8A fits clean Brightwell--Gregory power laws across $53{,}729\text{--}64{,}358$ causal diamonds ($\dBG=2.515\text{--}2.600$, $R^2=0.984\text{--}0.995$), closing substantially toward flat 4D's finite-size $N=2048$ exponent $\dBG=3.226$ ($R^2=0.997$, $96{,}591$ diamonds).
+\end{enumerate}
+
+\subsection{Mirror~\#8: Brightwell--Gregory Geodesic and Pauli--Jordan Weyl Benchmark (Block~D2)}
+
+Mirror~\#8 pairs two strictly independent continuum invariants across $6$ replicates per ensemble ($5$ continuum/obstruction controls vs.\ $7$ Paper-6 emergent champions; Table~\ref{tab:c5d_d2} and Figure~\ref{fig:n2048_mirror8}B):
+\begin{itemize}[leftmargin=1.6em,itemsep=1pt]
+\item \textbf{Mirror~\#8A (Geodesic Volume--Proper-Time Law at $N=512$):} Exact longest-chain proper time $\tau(p,q)$ and Alexandrov volume $V(p,q)=|I(p,q)|$ across all pairs with $\tau\ge 3, V\ge 6$, fitting $\ln\langle V\rangle_\tau = a + \dBG\ln\tau$.
+\item \textbf{Mirror~\#8B (Pauli--Jordan Weyl Spectral Law at $N=256$):} Positive singular spectrum $\lambda_1\ge\dots\ge\lambda_r>0$ of $i\Delta_P=i(C-C^\top)$, extracting the Weyl power-law slope $\gamma_{\mathrm{Weyl}}$ ($\lambda_k\propto k^{-\gamma_{\mathrm{Weyl}}}$), normalized spectral entropy $H_{\mathrm{sp}}$, and global kurtosis $\mathcal{E}_{\mathrm{PJ}}$.
+\end{itemize}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Track C-5D Block~D2 (Mirror~\#8 Complete Benchmark across $12$ ensembles, $6$ replicates):} Brightwell--Gregory geodesic scaling ($\dBG$, $R^2$, $n_{\mathrm{diam}}$, $\tau_{\max}$) at $N=512$ paired with Pauli--Jordan Weyl spectral fingerprint ($\gamma_{\mathrm{Weyl}}$, $H_{\mathrm{sp}}$, $\mathcal{E}_{\mathrm{PJ}}$) at $N=256$. Rightmost columns separate 3D Mirror~\#8B (Weyl-only) nearest manifold from 4D combined Mirror~\#8 (Geodesic+Weyl).}
+\label{tab:c5d_d2}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Ensemble (Mirror~\#8 Benchmark) & $\dBG^{\mathrm{bin}}$ ($N=512$) & $R^2_{\mathrm{BG}}$ & $n_{\mathrm{diam}}$ / $\tau_{\max}$ & $\gamma_{\mathrm{Weyl}}$ ($R^2$) & $H_{\mathrm{sp}}$ & $\mathcal{E}_{\mathrm{PJ}}$ & M8B Weyl ($d_4^{\mathrm{W}}$) & M8 Combined (3D / \textbf{4D} / 5D) & Nearest \\
+\midrule
+\code{MINK_2D} (control) & 1.723 & 0.996 & 57512 / 41.0 & 1.050 (0.998) & 0.236 & 72.74 & (2D ref) & --- & (2D ref) \\
+\code{MINK_3D} (control) & 2.378 & 0.995 & 17640 / 13.7 & 0.702 (0.997) & 0.399 & 48.87 & (3D ref) & --- & (3D ref) \\
+\code{MINK_4D} (control) & \textbf{2.931} & 0.994 & 2827 / 7.3 & \textbf{0.649} (0.989) & \textbf{0.485} & \textbf{36.71} & (4D ref) & --- & (4D ref) \\
+\code{MINK_5D} (control) & 3.014 & 0.988 & 313 / 5.0 & 0.663 (0.976) & 0.568 & 28.07 & (5D ref) & --- & (5D ref) \\
+\code{KR_3LYR} (obstruction) & \textbf{0.000} & 0.000 & \textbf{0 / 2.0} & \textbf{0.231} (0.913) & 0.424 & 58.12 & FAIL & topological failure ($\tau\le 2$) & FAIL \\
+\midrule
+\textbf{\code{KF_LOGPJ_022_f18_h20}} (0-$\BD$) & 1.697 & 0.896 & 1481 / 6.0 & \textbf{0.655} (0.979) & \textbf{0.493} & \textbf{36.44} & \textbf{4D (0.035!)} & \textbf{0.671} / 0.956 / 1.062 & \code{MINK_3D}$^\dagger$ \\
+\textbf{\code{DU_LOG24_f20_272_24}} (0-$\BD$,0-$n$) & 1.790 & 0.956 & 1604 / 7.5 & \textbf{0.651} (0.978) & \textbf{0.473} & \textbf{39.05} & \textbf{4D (0.073!)} & \textbf{0.568} / 0.886 / 1.021 & \code{MINK_3D}$^\dagger$ \\
+\textbf{\code{DU_LOG22_HUB1P_033}} (1-p dS) & \textbf{2.062} & \textbf{0.982} & 1735 / 7.3 & \textbf{0.642} (0.974) & \textbf{0.472} & \textbf{40.29} & \textbf{4D (0.105!)} & \textbf{0.410} / 0.679 / 0.840 & \code{MINK_3D}$^\dagger$ \\
+\textbf{\code{THAW_COV44_TO_DU_LOG24}} (UV$\to$IR) & 1.634 & 0.917 & 4484 / 11.8 & \textbf{0.643} (0.983) & \textbf{0.486} & \textbf{36.32} & \textbf{4D (0.019!)} & \textbf{0.708} / 1.005 / 1.114 & \code{MINK_3D}$^\dagger$ \\
+\midrule
+\code{HUB_258_22_HYBCS} ($\BD_4$) & 2.081 & 0.983 & 2738 / 6.3 & 0.653 (0.974) & 0.572 & 24.54 & 5D (0.436) & 0.798 / 0.759 / \textbf{0.727} & \code{MINK_5D} \\
+\code{ZB9_PURE_e00_c100} ($\BD_4$) & 1.832 & 0.970 & 1216 / 5.8 & 0.631 (0.977) & 0.627 & 19.23 & 5D (0.673) & 1.061 / 1.032 / \textbf{0.957} & \code{MINK_5D} \\
+\code{ZB9_TRIM_e22_c100} ($\BD_4$) & 1.879 & 0.954 & 2256 / 6.2 & 0.668 (0.973) & 0.591 & 21.51 & 5D (0.542) & 0.932 / 0.941 / \textbf{0.894} & \code{MINK_5D} \\
+\bottomrule
+\end{tabular}
+}
+\\[2pt]{\scriptsize $^\dagger$Pure-order champions lock $4/4$ onto $\mathrm{MINK}_{4\mathrm{D}}$ on Mirror~\#8B Weyl spectrum ($d_4^{\mathrm{W}}=0.019\text{--}0.105$), while Mirror~\#8A honestly catches an $N=512$ geodesic exponent lag ($\dBG=1.63\text{--}2.06$ vs.\ flat $2.93$) that narrows rapidly at $N=1024$ ($\dBG=2.43\text{--}2.72$).}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[font=\scriptsize]
+% ================= PANEL A: Unclamped N=32..2048 Coupling Flow c(N) =================
+\begin{scope}[xshift=0cm]
+  \draw[thick] (0,0) rectangle (6.8,3.25);
+  % x = 0.25 + k*1.05 for N=32,64,128,256,512,1024,2048
+  % y = c * 1.35 (c_max ~ 2.40 -> 3.24)
+  \foreach \k/\lbl in {0/32, 1/64, 2/128, 3/256, 4/512, 5/1024, 6/2048} {
+    \pgfmathsetmacro{\xx}{0.25+\k*1.05}
+    \draw (\xx,0) -- (\xx,0.10);
+    \node[below] at (\xx,-0.04) {\lbl};
+  }
+  \node[below] at (3.4,-0.45) {Spacetime cardinality $N$ ($64\times$ volume span)};
+
+  \foreach \cv in {0.0, 0.5, 1.0, 1.5, 2.0} {
+    \pgfmathsetmacro{\yy}{\cv*1.35}
+    \draw (0,\yy) -- (0.10,\yy);
+    \node[left] at (-0.06,\yy) {\cv};
+  }
+  \node[rotate=90,above] at (-0.64,1.62) {RG smearing coupling $c(N)$};
+
+  % Floor line c_lo = 0.02 (y = 0.027)
+  \draw[dashed,qnsRed] (0,0.04) -- (6.8,0.04);
+  \node[qnsRed,above right] at (0.08,0.06) {\tiny Unclamped floor $c_{\mathrm{lo}}=0.02$};
+
+  % ZB9_PURE_e00_c045 (green): [0.500, 0.671, 0.663, 0.643, 0.453, 0.353, 0.264]
+  \draw[qnsGreen,very thick] (0.25,0.676) -- (1.30,0.906) -- (2.35,0.895) -- (3.40,0.868) -- (4.45,0.611) -- (5.50,0.476) -- (6.55,0.356);
+  \foreach \px/\py in {0.25/0.676, 1.30/0.906, 2.35/0.895, 3.40/0.868, 4.45/0.611, 5.50/0.476, 6.55/0.356} {\fill[qnsGreen] (\px,\py) circle (1.5pt);}
+
+  % ZB9_PURE_e00_c100 (blue): [1.288, 1.750, 1.748, 0.890, 0.452, 0.304, 0.248]
+  \draw[qnsBlue,very thick] (0.25,1.738) -- (1.30,2.363) -- (2.35,2.360) -- (3.40,1.201) -- (4.45,0.610) -- (5.50,0.411) -- (6.55,0.334);
+  \foreach \px/\py in {0.25/1.738, 1.30/2.363, 2.35/2.360, 3.40/1.201, 4.45/0.610, 5.50/0.411, 6.55/0.334} {\fill[qnsBlue] (\px,\py) circle (1.5pt);}
+
+  % ZB9_PURE_e00_c140 (purple): [2.039, 2.257, 1.672, 0.837, 0.464, 0.500, 0.302]
+  \draw[qnsPurple,very thick] (0.25,2.752) -- (1.30,3.047) -- (2.35,2.257) -- (3.40,1.129) -- (4.45,0.626) -- (5.50,0.676) -- (6.55,0.408);
+  \foreach \px/\py in {0.25/2.752, 1.30/3.047, 2.35/2.257, 3.40/1.129, 4.45/0.626, 5.50/0.676, 6.55/0.408} {\fill[qnsPurple] (\px,\py) circle (1.5pt);}
+
+  % HUB_258_22_HYBCS (red dashed, bleeding rg_mode=8): [1.188, 1.346, 0.945, 0.752, 0.431, 0.360, 0.021]
+  \draw[qnsRed,thick,dashed] (0.25,1.604) -- (1.30,1.816) -- (2.35,1.275) -- (3.40,1.015) -- (4.45,0.581) -- (5.50,0.486) -- (6.55,0.042);
+  \foreach \px/\py in {0.25/1.604, 1.30/1.816, 2.35/1.275, 3.40/1.015, 4.45/0.581, 5.50/0.486, 6.55/0.042} {\fill[qnsRed] (\px,\py) circle (1.4pt);}
+
+  % Callout for 17.43x contraction & floor bleed
+  \node[qnsBlue,above left] at (6.72,0.72) {\tiny $17.43\times$ ($12.4\times$ flr)};
+  \node[qnsRed,left,fill=white,inner sep=0.8pt] at (6.36,0.16) {\tiny \code{rg=8} bleed};
+
+  % Legend cleanly in upper right
+  \draw[fill=white,draw=qnsGray!50,rounded corners=1.5pt] (3.15,2.02) rectangle (6.68,3.15);
+  \draw[qnsPurple,very thick] (3.27,2.97) -- (3.62,2.97) node[right,black] {\tiny \code{ZB9_PURE} $c_0\!=\!1.40$};
+  \draw[qnsBlue,very thick] (3.27,2.71) -- (3.62,2.71) node[right,black] {\tiny \code{ZB9_PURE} $c_0\!=\!1.00$};
+  \draw[qnsGreen,very thick] (3.27,2.45) -- (3.62,2.45) node[right,black] {\tiny \code{ZB9_PURE} $c_0\!=\!0.45$};
+  \draw[qnsRed,thick,dashed] (3.27,2.19) -- (3.62,2.19) node[right,black] {\tiny \code{HUB_258} (\code{rg=8} bleed)};
+
+  \node[font=\footnotesize\bfseries] at (3.4,3.58) {(A) Unclamped $N=2048$ Zero-Bleed Basin};
+\end{scope}
+
+% ================= PANEL B: Mirror #8 Geodesic vs Weyl Phase Plane =================
+\begin{scope}[xshift=8.9cm]
+  \draw[thick] (0,0) rectangle (6.8,3.25);
+  % x = dBG * 1.92 (0..3.5 -> 0..6.72)
+  % y = (H_sp - 0.18) * 6.40 (0.20..0.68 -> 0.128..3.200)
+  \foreach \xv in {0.0, 1.0, 2.0, 3.0} {
+    \pgfmathsetmacro{\xx}{\xv*1.92}
+    \draw (\xx,0) -- (\xx,0.10);
+    \node[below] at (\xx,-0.04) {\xv};
+  }
+  \node[below] at (3.4,-0.45) {Brightwell--Gregory geodesic exponent $\dBG$};
+
+  \foreach \yv in {0.2, 0.3, 0.4, 0.5, 0.6} {
+    \pgfmathsetmacro{\yy}{(\yv-0.18)*6.40}
+    \draw (0,\yy) -- (0.10,\yy);
+    \node[left] at (-0.06,\yy) {\yv};
+  }
+  \node[rotate=90,above] at (-0.64,1.62) {Weyl spectral entropy $H_{\mathrm{sp}}$};
+
+  % Horizontal 4D Weyl entropy reference band (H_sp = 0.485 -> y = 1.952)
+  \draw[dashed,qnsGreen!80!black] (0,1.952) -- (6.8,1.952);
+  \node[qnsGreen!80!black,above right] at (0.08,1.97) {\tiny 4D Weyl band ($H_{\mathrm{sp}}=0.485$)};
+
+  % Flat MINK 2D->3D->4D->5D continuum curve (black)
+  \draw[black,very thick] (3.308,0.358) -- (4.566,1.402) -- (5.628,1.952) -- (5.787,2.483);
+  \fill[black] (3.308,0.358) circle (2.0pt); \node[black,below right] at (3.34,0.38) {\tiny 2D};
+  \fill[black] (4.566,1.402) circle (2.0pt); \node[black,below right] at (4.58,1.40) {\tiny 3D};
+  \fill[black] (5.628,1.952) circle (2.0pt); \node[black,below] at (5.63,1.88) {\tiny \textbf{4D}};
+  \fill[black] (5.787,2.483) circle (2.0pt); \node[black,right] at (5.84,2.48) {\tiny 5D};
+
+  % N=2048 flat 4D point (dBG=3.226 -> x=6.194)
+  \draw[black,thick,densely dotted,-{Stealth[length=4pt]}] (5.628,1.952) -- (6.194,1.952);
+  \draw[black,fill=white,thick] (6.194,1.952) circle (1.8pt);
+  \node[black,above] at (6.26,2.02) {\tiny 4D$_{\text{2k}}$};
+
+  % KR_3LYR dead at dBG=0, H_sp=0.424 (x=0.14, y=1.562)
+  \draw[qnsRed,very thick] (0.06,1.48) -- (0.22,1.64) (0.06,1.64) -- (0.22,1.48);
+  \node[qnsRed,right] at (0.24,1.56) {\tiny $\mathrm{KR}_3$ ($n\!=\!0$)};
+
+  % Pure-order champions sitting DEAD ON 4D Weyl line + N=512 -> N=1024 arrows!
+  % DU_HUB1P: (2.062, 0.472) -> (2.429, 0.472)
+  \fill[qnsBlue] (3.959,1.869) circle (2.0pt);
+  \draw[qnsBlue,thick,-{Stealth[length=4pt]}] (3.959,1.869) -- (4.664,1.869);
+  \draw[qnsBlue,fill=white,thick] (4.664,1.869) circle (1.8pt);
+
+  % KF_LOGPJ_022: (1.697, 0.493) -> (2.724, 0.493)
+  \fill[qnsGreen] (3.258,2.003) circle (2.0pt);
+  \draw[qnsGreen,thick,-{Stealth[length=4pt]}] (3.258,2.003) -- (5.230,2.003);
+  \draw[qnsGreen,fill=white,thick] (5.230,2.003) circle (1.8pt);
+
+  % THAW_COV44_TO_DU_LOG24: (1.634, 0.486)
+  \fill[qnsPurple] (3.137,1.958) circle (1.8pt);
+
+  % BD4 models sitting UP at 5D Weyl band + N=512 -> N=2048 arrows!
+  % HUB_258: (2.081, 0.572) -> (2.600, 0.572)
+  \fill[qnsAmber] (3.996,2.509) circle (1.8pt);
+  \draw[qnsAmber,thick,-{Stealth[length=4pt]}] (3.996,2.509) -- (4.992,2.509);
+  \draw[qnsAmber,fill=white,thick] (4.992,2.509) circle (1.7pt);
+
+  % ZB9_PURE: (1.832, 0.627) -> (2.515, 0.627)
+  \fill[qnsRed] (3.517,2.861) circle (1.8pt);
+  \draw[qnsRed,thick,-{Stealth[length=4pt]}] (3.517,2.861) -- (4.829,2.861);
+  \draw[qnsRed,fill=white,thick] (4.829,2.861) circle (1.7pt);
+
+  % Legend cleanly in lower left (zero overlap with 2D point at x=3.31)
+  \draw[fill=white,draw=qnsGray!50,rounded corners=1.5pt] (0.12,0.12) rectangle (2.94,1.22);
+  \fill[qnsBlue] (0.26,1.05) circle (1.6pt); \node[right,black] at (0.34,1.05) {\tiny \code{DU_HUB1P} (512$\to$1k)};
+  \fill[qnsGreen] (0.26,0.81) circle (1.6pt); \node[right,black] at (0.34,0.81) {\tiny \code{KF_LOGPJ} (512$\to$1k)};
+  \fill[qnsAmber] (0.26,0.57) circle (1.6pt); \node[right,black] at (0.34,0.57) {\tiny \code{HUB_258} ($\BD_4$, 2k)};
+  \fill[qnsRed] (0.26,0.33) circle (1.6pt); \node[right,black] at (0.34,0.33) {\tiny \code{ZB9_PURE} ($\BD_4$, 2k)};
+
+  \node[font=\footnotesize\bfseries] at (3.4,3.58) {(B) Mirror \#8: Pure-Order 4D Weyl Lock \& $\dBG$ Flow};
+\end{scope}
+\end{tikzpicture}
+}
+\caption{\textbf{$N=2048$ zero-bleed Callan--Symanzik basin and Mirror~\#8 Geodesic--Weyl fingerprint plane (Track~C-5D).} (A)~Pure zero-bleed \code{ZB9_PURE_e00} (\code{rg_mode=9}, \code{extra_rg=0}) contracts $c_0\in[0.45,1.40]$ by $17.43\times$ onto $[0.248,0.302]$ ($12.4\times$ above floor $0.02$) at $N=2048$, while Paper~5's bleeding \code{rg_mode=8} (\code{HUB_258}) decays to $0.021$. (B)~In the Mirror~\#8 $(\dBG, H_{\mathrm{sp}})$ plane, \textbf{all four pure-order models} sit directly on the continuum 4D Pauli--Jordan Weyl band ($H_{\mathrm{sp}}\approx 0.485$, $d_4^{\mathrm{W}}=0.019\text{--}0.105$) while $\BD_4$ models shift to 5D ($0.57\text{--}0.63$) and $\mathrm{KR}_3$ collapses at $\dBG=0$; hollow markers show rapid rightward $\dBG$ convergence from $N=512$ to $N=1024/2048$.}
+\label{fig:n2048_mirror8}
+\end{figure}
+
+Table~\ref{tab:c5d_d2} and Figure~\ref{fig:n2048_mirror8}B reveal a striking bifurcation between pure-order and $\BD_4$ dynamics:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+\item \textbf{Exact Continuum Calibration and $\mathrm{KR}_3$ Annihilation:} Flat Minkowski controls obey strict dimensional ordering on both axes ($\dBG$: $1.723<2.378<2.931<3.014$, $R^2=0.988\text{--}0.996$; $H_{\mathrm{sp}}$: $0.236<0.399<0.485<0.568$), while $\mathrm{KR}_3$ suffers exact topological annihilation ($\dBG=0.000, n=0, \tau_{\max}=2.0$, empirically confirming Theorem~\ref{thm:bg}).
+\item \textbf{Pure-Order $4/4$ Dominance on Mirror~\#8B (Pauli--Jordan Weyl Spectrum):} Across all three Weyl coordinates $(\gamma_{\mathrm{Weyl}}, H_{\mathrm{sp}}, \mathcal{E}_{\mathrm{PJ}})$, \textbf{every single pure-order champion ($4/4$)} locks tightly onto flat $\mathrm{MINK}_{4\mathrm{D}}$ (\code{THAW_COV44_TO_DU_LOG24}: $d_4^{\mathrm{W}}=\mathbf{0.019}$, $H_{\mathrm{sp}}=0.486$ vs.\ $0.485$; \code{KF_LOGPJ_022}: $d_4^{\mathrm{W}}=\mathbf{0.035}$; \code{DU_LOG24}: $0.073$; \code{DU_LOG22_HUB1P_033}: $0.105$). Remarkably, \textbf{all three $\BD_4$-hardcoded models ($0/3$)} over-flatten the Pauli--Jordan spectrum ($H_{\mathrm{sp}}=0.572\text{--}0.627$, $\mathcal{E}_{\mathrm{PJ}}=19.2\text{--}24.5$) and classify nearest $\mathrm{MINK}_{5\mathrm{D}}$! Thus pure-order log-PJ dynamics---with zero dimension-specific kernel---reproduce continuum 4D quantum-field spectral geometry dramatically more faithfully than $\BD_4$.
+\item \textbf{Honest Standard-B Catch on Mirror~\#8A ($N=512$ Geodesic Lag):} Just as Mirror~\#7 in Paper~5 caught a subtle finite-size flaw on \code{KF_SYM}, Mirror~\#8A honestly exposes that at $N=512$ our pure-order $7/7$ champions still exhibit $\dBG=1.63\text{--}2.06$ vs.\ flat 4D's $2.931$, pulling combined 4D Mirror~\#8 classification to $\mathrm{MINK}_{3\mathrm{D}}$ (\texttt{mirror8\_combined\_n512\_4d\_nearest = false}). Yet volume-scaling arrows in Figure~\ref{fig:n2048_mirror8}B show rapid convergence toward 4D as $N$ increases (\code{KF_LOGPJ_022}: $1.70\to 2.72$ at $N=1024$; \code{DU_HUB1P}: $2.06\to 2.43$ at $N=1024$; \code{ZB9_PURE}/\code{HUB_258}: $1.83\text{--}2.08\to 2.52\text{--}2.60$ at $N=2048$), defining an explicit Phase-6 target: closing the geodesic exponent gap at $N=512$ for an $8/8$ Octa-Grand-Slam.
+\end{enumerate}
+
+\section{Dual-Engine Formal Audit and QNS Standard-B Integrity Matrix}
+
+Every theorem, cryptographic dataset hash, purity bound, and empirical assertion in this paper is locked by an automated dual-engine replay harness (\code{run_python_lean_c5_v1_20261226.py}; full audit log in \code{C5_Dual_Engine_Replay_Report_v1_20261226.md}):
+\begin{enumerate}[leftmargin=1.6em,itemsep=1pt]
+\item \textbf{Engine A (Standalone Zero-Dependency Python~3 Verifier \code{verify_c5_phase5_v1_20261226.py}):} Executes twice under \texttt{python3 -I -W error} with bit-identical \code{0-Diff} output matching the SSOT JSON (\code{canonical_payload_sha256}: \code{5b4a4504885a9ebc2eb9e6a4c1b6c17636475c5767e9e914fe4f73c910850cfd}), passing \textbf{$7/7$ suites}: exact $\mathbb{Q}$ proofs mirroring all $14$ Lean theorems (Suite~1), canonical SHA-256 locks across all four production datasets (\code{c5a}--\code{c5d}) with global max SJ purity $5.37\times 10^{-7}<10^{-4}$ (Suite~2), Tracks~C-5A--C-5D assertions (Suites~3--6), and Standard-B boundary flags plus $5/5$ negative mutation killgates (Suite~7).
+\item \textbf{Engine B (Zero-Import Pure-\code{Init} Lean~4.37.1 Kernel \code{C5_Cosmogenesis_Phase5_Kernel_V1.lean}):} Compiles cleanly with \texttt{EXIT 0}, \textbf{$14/14$ public theorems}, $0$ imports ($0$ Mathlib), $0$ warnings, $0$ \code{sorryAx}, and $0$ \code{Lean.ofReduceBool} (kernel SHA-256 \code{2a70a3d9b86d4f960952d9ba18843ba5f7ebaacf4dddff3a1860d3e2aa67df72}).
+\end{enumerate}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{QNS Standard-B Epistemic Boundary Matrix for Cosmogenesis Paper~6 (C-5 V1):} Explicit audit separating verified Phase-5 breakthroughs from strictly open Phase-6 frontiers.}
+\label{tab:std_b}
+\footnotesize
+\setlength{\tabcolsep}{4.8pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lll@{}}
+\toprule
+Claim / Integrity Flag & Verified Status & Exact Audited Evidence / Open Phase-6 Boundary \\
+\midrule
+\code{kernelfree_7of7_n512_achieved} & \textbf{\code{true}} & \code{KF_LOGPJ_022/026/030}: $3/3$ consecutive $7/7$ ($N=512$, $8/8$ diam., M7 4D). \\
+\code{doubly_unscaffolded_7of7_n512_achieved} & \textbf{\code{true}} & \code{DU_HUB1P_033}, \code{DU_LOG24}, \code{DU_LOG28}: $3/3$ $7/7$ ($0\ \BD_d$, $0\ 4$, $0\ n$, $0\ \gamma$). \\
+\code{hubble_1param_desitter_7of7_achieved} & \textbf{\code{true}} & \code{DU_LOG22_HUB1P_033}: $p_{\min}=(1+0.33h_{\max})^{-1}$, $d_4=0.167$, $I_{\max}=3.963$. \\
+\code{zero_bleed_cs_unclamped_n2048_achieved} & \textbf{\code{true}} & \code{ZB9_PURE_e00}: $17.43\times$ contraction at $N=2048$, $12.4\times$ above floor $0.02$. \\
+\code{mirror8b_weyl_4d_pureorder_achieved} & \textbf{\code{true}} & $4/4$ pure-order champions lock $\mathrm{MINK}_{4\mathrm{D}}$ ($d_4^{\mathrm{W}}=0.019\text{--}0.105$) vs.\ $0/3$ $\BD_4$. \\
+\code{hmean_dust_obstruction_mapped} & \textbf{\code{true}} & Sixth Obstruction: \code{HUB_HMEAN} runaway $d=5.45\to 7.03$, $0/8$ diamonds, $\dBG=0$. \\
+\code{three_plus_one_derived} & \textbf{\code{false}} & $w_1, H_0$ remain tuned couplings; no continuum $N\to\infty$ $d=4$ uniqueness proof. \\
+\code{mirror8_combined_n512_4d_nearest} & \textbf{\code{false}} & M8A catches $N=512$ $\dBG=1.63\text{--}2.06$ vs.\ flat $2.93$ (climbs to $2.43\text{--}2.72$ at $1\text{k}$). \\
+\code{n1024_pureorder_subdiamond_drift_open} & \textbf{\code{true}} & Fixed-$w_1$ pure-order $N=1024$ $I_{\max}$ has $\dMM=4.79$ (needs adaptive $w_1(N)$). \\
+\code{fixed_eps025_boundary_r2_gap_open} & \textbf{\code{true}} & RG-matched $\mathrm{R2}_{\mathrm{phys,b}}\to 0.019$, while fixed $\varepsilon=0.25$ boundary halo persists. \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+As summarized in Table~\ref{tab:std_b}, Cosmogenesis Paper~6 closes every empirical wall left open by Paper~5---delivering our first 100\% kernel-free $7/7$ hat trick, our first doubly-unscaffolded $7/7$ hat trick crowned by 1-parameter intrinsic de~Sitter Hubble cosmology, a $17.43\times$ unclamped zero-bleed Callan--Symanzik basin all the way to $N=2048$ ($64\times$ volume), and $4/4$ pure-order dominance on Mirror~\#8B's Pauli--Jordan Weyl spectrum---while honestly mapping the Sixth Structural Obstruction ($h_{\mathrm{mean}}$ dust runaway) and using Mirror~\#8A to define the razor-sharp Phase-6 ($8/8$) frontier.
+
+\begin{thebibliography}{99}\small\raggedright\setlength{\itemsep}{1.5pt}
+\bibitem{BLMS1987} L.~Bombelli, J.~Lee, D.~Meyer, and R.~D.~Sorkin, \emph{Space-time as a causal set}, Phys.\ Rev.\ Lett.\ \textbf{59}, 521--524 (1987).
+\bibitem{KR1975} D.~J.~Kleitman and B.~L.~Rothschild, \emph{Asymptotic enumeration of partial orders on a finite set}, Trans.\ Amer.\ Math.\ Soc.\ \textbf{205}, 205--220 (1975).
+\bibitem{Golumbic1977} M.~C.~Golumbic, \emph{The complexity of comparability graph recognition and coloring}, Computing \textbf{18}, 199--208 (1977).
+\bibitem{BrightwellGregory1991} G.~Brightwell and R.~Gregory, \emph{Structure of random discrete spacetime}, Phys.\ Rev.\ Lett.\ \textbf{66}, 260--263 (1991).
+\bibitem{RideoutSorkin1999} D.~P.~Rideout and R.~D.~Sorkin, \emph{Classical sequential growth dynamics for causal sets}, Phys.\ Rev.\ D \textbf{61}, 024002 (1999).
+\bibitem{Johnston2009} S.~Johnston, \emph{Feynman propagator for a free scalar field on a causal set}, Phys.\ Rev.\ Lett.\ \textbf{103}, 180401 (2009).
+\bibitem{BenincasaDowker2010} D.~M.~T.~Benincasa and F.~Dowker, \emph{Scalar curvature of a causal set}, Phys.\ Rev.\ Lett.\ \textbf{104}, 181301 (2010).
+\bibitem{Sorkin2012} R.~D.~Sorkin, \emph{Expressing entropy globally in terms of (4D) field-correlations}, J.\ Phys.\ Conf.\ Ser.\ \textbf{484}, 012004 (2014) [arXiv:1205.2953].
+\bibitem{DowkerGlaser2013} F.~Dowker and L.~Glaser, \emph{Causal set d'Alembertians for various dimensions}, Class.\ Quant.\ Grav.\ \textbf{30}, 195016 (2013).
+\bibitem{Glaser2014} L.~Glaser, \emph{A closed form expression for the causal set d'Alembertian}, Class.\ Quant.\ Grav.\ \textbf{31}, 095007 (2014).
+\bibitem{Carlip2017} S.~Carlip, \emph{Dimension and dimensional reduction in quantum gravity}, Class.\ Quant.\ Grav.\ \textbf{34}, 193001 (2017).
+\bibitem{SorkinYazdi2018} R.~D.~Sorkin and Y.~K.~Yazdi, \emph{Entanglement entropy in causal set theory}, Class.\ Quant.\ Grav.\ \textbf{35}, 074004 (2018).
+\bibitem{Surya2019} S.~Surya, \emph{The causal set approach to quantum gravity}, Living Rev.\ Relativ.\ \textbf{22}, 5 (2019).
+\bibitem{Ma2026CP25} N.~Ma, \emph{CP25 v1.3.2: Quantum Narrative School Cosmogenesis Ultraviolet Anchor}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25649226}{doi:10.5281/zenodo.25649226}.
+\bibitem{Ma2026G3} N.~Ma, \emph{G3 $\Cov(2,2)$ Martin Boundary Closure}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25649243}{doi:10.5281/zenodo.25649243}.
+\bibitem{Ma2026CSGBD} N.~Ma, \emph{Stelle $R^2$ and Lorentzian Obstructions in Causal Set Growth}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25649325}{doi:10.5281/zenodo.25649325}.
+\bibitem{Ma2026Covkk} N.~Ma, \emph{Local Covering Constraints $\Cov(k,k)$ Collapse Kleitman--Rothschild Entropy and Stabilize Coordinate-Free $(1+1)\mathrm{D}$ Causal Sets} (Cosmogenesis Paper~1), Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25640568}{\nolinkurl{doi:10.5281/zenodo.25640568}}.
+\bibitem{Ma2026TripleWall} N.~Ma, \emph{The Triple-Wall Obstruction Atlas and Macroscopic Sorkin Entanglement Mirror in Causal Set Cosmogenesis} (Cosmogenesis Paper~2), Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25649604}{\nolinkurl{doi:10.5281/zenodo.25649604}}.
+\bibitem{Ma2026RG4D} N.~Ma, \emph{RG-Running Smearing, Volume-Weighted Homogenization, and Unbounded $6/6$ Four-Wall 4D-Like Bell-Causal Growth} (Cosmogenesis Paper~3~v2), QNS Preprint (2026).
+\bibitem{Ma2026PureOrder4} N.~Ma, \emph{Pure-Order 4D-Like Emergence up to $N=512$, Exact Glaser $\BD_2\text{--}\BD_6$ Spectral Self-Consistency, Unbounded $6/6$ $N=512$ Scaling, and Unclamped RG Basin Contraction} (Cosmogenesis Paper~4), QNS Preprint (2026).
+\bibitem{Ma2026C4Paper5} N.~Ma, \emph{100\% Kernel-Free $6/6$ Pure-Order 4D-Like Emergence to $N=512$, Unclamped Callan--Symanzik RG Fixed Points, Paper-1 $\Cov(4,4)$ UV-to-4D-IR Thaw, $N=1024$ Continuum Scaling, and Sorkin--Yazdi Area-Law Fingerprinting} (Cosmogenesis Paper~5), QNS Preprint (2026).
+\end{thebibliography}
+
+\end{document}
