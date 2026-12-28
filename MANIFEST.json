@@ -1081,5 +1081,101 @@
         "sha256": "1b5c89c339b408e861f589dbaacbec73518ba8c1314f4b1d0178ceba1e8a531d"
       }
     ]
+  },
+  "C14": {
+    "doi": "10.5281/zenodo.25711496",
+    "supplement_zip": "C14_Phase14_VCSRG44_Mirror16_ShapiroLensing_N8192_Supplement_v1_20261228.zip",
+    "files": [
+      {
+        "file": "c14_phase14_core.c",
+        "bytes": 384990,
+        "sha256": "f2742510b511c540274fabd3c503f37d39854124cb2408c1d8619f0d5bdc8848"
+      },
+      {
+        "file": "c14_common_20261228.py",
+        "bytes": 16284,
+        "sha256": "11f2a0047e913f79a1256b5465a39d601987cc586b0a17e8541c9fce3d31490f"
+      },
+      {
+        "file": "screen_c14_phase0_20261228.py",
+        "bytes": 5884,
+        "sha256": "b63fc125fde939d6dfe7d3373b6dccd8dc35e626718f7019b69774ddc8ff5fc5"
+      },
+      {
+        "file": "run_c14a_vcsrg44_study_20261228.py",
+        "bytes": 21352,
+        "sha256": "c7ed36421631d2205d0ae1bf29bd4ba35cd8f97469f54b3b529de59b6b7706d7"
+      },
+      {
+        "file": "c14a_vcsrg44_study_20261228.json",
+        "bytes": 73387,
+        "sha256": "8d0f7472d8ff58e272620c01aedf6b96e791b06ad15d053cce311745674ebeaf"
+      },
+      {
+        "file": "run_c14b_mirror16_spectral_raych_20261228.py",
+        "bytes": 7448,
+        "sha256": "d9e2bc568a67346ef8bce2b7aef833caedccf0e222083a3c4480ec1ea058f27c"
+      },
+      {
+        "file": "c14b_mirror16_spectral_raych_20261228.json",
+        "bytes": 33920,
+        "sha256": "71a933a5e888fa06cc9a2d280f5e6ba40f0b231ea0092e4219db97996814c06b"
+      },
+      {
+        "file": "run_c14c_shapiro_lensing_twospecies_20261228.py",
+        "bytes": 20695,
+        "sha256": "38ebf102c014233444d4b55923e55cd3322858b658b867f0b18b28f5189ebb25"
+      },
+      {
+        "file": "c14c_shapiro_lensing_twospecies_20261228.json",
+        "bytes": 33680,
+        "sha256": "f5a639bfaba3050c0467b1102c5b2659cfc72576eae8b82ff06fb445e51f7523"
+      },
+      {
+        "file": "run_c14d_n8192_curvstab_uv_thaw_20261228.py",
+        "bytes": 14698,
+        "sha256": "264e02c836a0c6b5d9be3ef4606a7bfbea0a34cf20dcdcd20685b8f652a4be4d"
+      },
+      {
+        "file": "c14d_n8192_curvstab_uv_thaw_20261228.json",
+        "bytes": 245053,
+        "sha256": "1ec548552aa5b12a8b5078303025c70449e09efc847e253d9cc5749f29516bf4"
+      },
+      {
+        "file": "verify_c14_phase14_v1_20261228.py",
+        "bytes": 31735,
+        "sha256": "958bf890c8cd5a0d8b5a49f395f9b9e04bacf6e8a20b36d92576bda379a00cb7"
+      },
+      {
+        "file": "C14_Phase14_V1_SSOT_20261228.json",
+        "bytes": 8780,
+        "sha256": "8f8065c2eaf7667c35486105eb97068e4a463e8d92310129cf1aaaabd1ef7239"
+      },
+      {
+        "file": "C14_Cosmogenesis_Phase14_Kernel_V1.lean",
+        "bytes": 43339,
+        "sha256": "f3473084f917f6ad77ae44a8c0be3d4f0125074a5925fa2905e7d76baba11ea1"
+      },
+      {
+        "file": "run_python_lean_c14_v1_20261228.py",
+        "bytes": 4760,
+        "sha256": "8838b35d2911ad1377ada290775faba2d540b893b060162228e573882ae68e06"
+      },
+      {
+        "file": "C14_DualEngine_Verification_Report_20261228.json",
+        "bytes": 2784,
+        "sha256": "22bfd012013cd4d8c81c37c5a354060f505972e2eaddcab2819c6ccfed4df25a"
+      },
+      {
+        "file": "C14_Phase14_VCSRG44_Mirror16_ShapiroLensing_N8192_v1_20261228.tex",
+        "bytes": 74955,
+        "sha256": "ac568d69a1daba5c3f1d375d360610928d213c869357d686970fdfef23146519"
+      },
+      {
+        "file": "README.txt",
+        "bytes": 4872,
+        "sha256": "5e2d76da77d31693c40e25573a91e4e6591f6c3e877fbc72dcd6ae6dcb8ab0f7"
+      }
+    ]
   }
 }
