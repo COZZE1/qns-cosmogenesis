@@ -1,0 +1,126 @@
+{
+  "affiliation": "Quantum Narrative School (QNS)",
+  "author": "Nanjie Ma",
+  "auto_upload_to_zenodo": "NEVER_AUTO_UPLOAD_TO_ZENODO",
+  "checks_passed": "7/7 0-Diff",
+  "global_invariants": {
+    "max_acausal": 0.0,
+    "max_const_err": 0.0,
+    "max_id_err": 1.6200374375330284e-12,
+    "max_kg_res": 1.3170554825904728e-16,
+    "max_purity": 5.792832920275558e-08
+  },
+  "headline_metrics": {
+    "c11a_arm4d_csrg41_gmean_glob_vs_loc": [
+      0.7462,
+      0.9394
+    ],
+    "c11a_arm4d_dyad42_gend_glob_vs_loc": [
+      0.9185,
+      1.0
+    ],
+    "c11a_armuv_loc_g9_pass": "3/3",
+    "c11a_c10_zero_bit_compat": "3/3",
+    "c11a_n512_uv_ir_g10_g11": "True/True (tail & sub-diamond)",
+    "c11b_flat_subdiamond_sweep_1024_8192": "4/4 T/T (vs 0/4 tail-slab)",
+    "c11b_gr1024_curved_mirror12": "10/10 pass (4/4 flat self-match, KR3 rejected, dS<M4<AdS)",
+    "c11c_mirror13_n2048_eps012": {
+      "B_t2_mean": -1.97919,
+      "B_x2_mean": 0.79202,
+      "N": 2048,
+      "R_BD_mean": 0.0262,
+      "eps": 0.12,
+      "gamma_null_mean": 0.01459,
+      "gamma_null_se": 0.19351,
+      "gamma_spacelike_mean": 0.50467,
+      "gamma_spacelike_se": 0.03683,
+      "gamma_timelike_mean": -0.77218,
+      "gamma_timelike_se": 0.10547,
+      "reps": 4
+    },
+    "c11c_strong_cone_lensing_ratio_range": [
+      2.2169,
+      0.0878
+    ],
+    "c11d_4d_3rep_n4096": {
+      "G10_subdiam_pass": 2,
+      "G11_subdiam_pass": 2,
+      "G12_pass": 3,
+      "G9_adaptive_pass": 2,
+      "mean_R_bulk_adaptive": -0.3946,
+      "mean_d_4096": 3.8682,
+      "mean_d_BG_4096": 2.6469,
+      "mean_gate_32_4096": 0.6531,
+      "mean_gate_end_4096": 0.3019,
+      "n_reps": 3
+    },
+    "c11d_uv_cov44_n4096_dloc_64_to_4096": [
+      2.3294,
+      3.7305
+    ],
+    "c11d_uv_cov44_n4096_gate_64_to_4096": [
+      0.0,
+      0.8638
+    ],
+    "c11d_uv_cov44_n4096_kappa2": 0.92395
+  },
+  "killgate_details": [
+    {
+      "caught": true,
+      "killgate": "K1_c10_bit_compat_breach",
+      "reason": "C-10 0-bit compat failed for CSRG41"
+    },
+    {
+      "caught": true,
+      "killgate": "K2_arm4d_locgate_inertness_breach",
+      "reason": "Arm 4D LOC_G35 did not improve inertness over GLOB_G35 for CSRG41"
+    },
+    {
+      "caught": true,
+      "killgate": "K3_flat_subdiamond_fail",
+      "reason": "Flat M^4 interior sub-diamond failed T/T at N=8192"
+    },
+    {
+      "caught": true,
+      "killgate": "K4_gr1024_mirror12_drop",
+      "reason": "Curved GR1024 Mirror #12 not 10/10: {'curved_gate12_pass': 9, 'curved_nb_ge_100': 10, 'ds_mink_ads_kappa2_ladder': True, 'flat_self_match': '4/4', 'kr3_rejected': True, 'max_acausal_leakage': 0.0, 'n_curved_spacetimes': 10}"
+    },
+    {
+      "caught": true,
+      "killgate": "K5_carre_du_champ_const_nonzero",
+      "reason": "Constant-field Carre du Champ non-zero: 1e-06"
+    },
+    {
+      "caught": true,
+      "killgate": "K6_matter_acausal_leakage",
+      "reason": "Acausal leakage non-zero: 1e-09"
+    },
+    {
+      "caught": true,
+      "killgate": "K7_uv4096_dloc_nonmonotone",
+      "reason": "N=4096 UV thaw d_loc not strictly monotonic: [2.3294, 2.5419, 3.1417, 3.3978, 3.6316, 3.6709, 3.1]"
+    },
+    {
+      "caught": true,
+      "killgate": "K8_standard_b_einstein_claim",
+      "reason": "Standard-B violation: einstein_equations_derived = True"
+    }
+  ],
+  "killgates_passed": "8/8",
+  "orcid": "0009-0002-4415-1209",
+  "paper": "Cosmogenesis Paper 12 (C-11 V1 \u2014 Phase 11)",
+  "standard_b_flags": {
+    "continuum_4d_qft_derived": false,
+    "einstein_equations_derived": false,
+    "hawking_unruh_derived": false,
+    "nonlinear_spin2_graviton_derived": false,
+    "three_plus_one_derived": false
+  },
+  "status": "READY_FOR_HOLDER_REVIEW",
+  "track_sha256": {
+    "c11a": "5b68b072365b2411aafa42eb955e2c426f0381b3bce087c626d521a4d98d3224",
+    "c11b": "58b5ab843d691cf9717da7b432aa0e3fbb121b5cdf371fac3b46f4283d571046",
+    "c11c": "65192c6c055e5c31f14094da9752f60892a8b48fce98c1616c7f826c4463368f",
+    "c11d": "7969695be75b4d1258a70320f8dd1ad04f52fb09e0e2f58c9a0b230ada89bc20"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "dual_engine_status": "PASS",
+  "engine_1_python": {
+    "checks": "7/7 0-Diff",
+    "command": "python3 -I -W error verify_c11_phase11_v1_20261227.py",
+    "exit_code": 0,
+    "killgates": "8/8 caught",
+    "ssot_sha256": "d0fdac00c8fea808dfb987e9f48d1494e1625728bb1d71b86ac81154c40a0715",
+    "verifier_sha256": "11754b3531c2bccfb56daf40891975c630fcf80162f52bd2a2fad447f177cdc9"
+  },
+  "engine_2_lean4": {
+    "exit_code": 0,
+    "imports": 0,
+    "kernel_file": "C11_Cosmogenesis_Phase11_Kernel_V1.lean",
+    "kernel_sha256": "a2f5c00f31645cc2cab6b4e812b63d38b2763a247dd8ac636f53f48eabe9faad",
+    "lean_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+    "ofReduceBool": 0,
+    "public_theorems_verified": 28,
+    "sorryAx": 0,
+    "theorem_names": [
+      "ema_convex_combination_bounds",
+      "ema_fixed_point",
+      "ema_strict_monotone_pull",
+      "smoothstep_endpoints_and_bounds",
+      "loc_gate_exact_off_on",
+      "loc_gate_inert_when_4d_ema_above_threshold",
+      "loc_gate_max_mode_dominates_global",
+      "open_alexandrov_convex",
+      "open_alexandrov_irreflexive_endpoints",
+      "open_alexandrov_links_preserved",
+      "open_alexandrov_disjoint_from_uv32",
+      "open_alexandrov_interval_nesting",
+      "quartic_4d_volume_ratio_bound",
+      "sumRange_add",
+      "sumRange_mul_left",
+      "carre_du_champ_exact_cancellation_identity",
+      "carre_du_champ_symmetric",
+      "carre_du_champ_bilinear_left",
+      "carre_du_champ_constant_vanishes",
+      "carre_du_champ_shift_invariant",
+      "carre_du_champ_causal_support",
+      "retarded_johnston_prefix_invariance",
+      "retarded_johnston_zero_outside_cone",
+      "retarded_johnston_zero_source_vanishes",
+      "matter_energy_nonneg_mode1",
+      "matter_coupling_zero_kappa_or_zero_field_inert",
+      "dodeca_strict_12gate_refinement",
+      "volume_scaling_bookkeeping"
+    ],
+    "warnings": 0
+  },
+  "paper": "Cosmogenesis Paper 12 (C-11 V1 \u2014 Phase 11)"
+}

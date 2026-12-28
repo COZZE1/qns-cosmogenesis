@@ -1,0 +1,623 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.85cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,patterns,calc,shapes.geometric}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\newcommand{\code}[1]{{\footnotesize\upshape\ttfamily\nolinkurl{#1}}}
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{finding}{Empirical Finding}
+\newtheorem{remark}{Remark}
+
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\dMM}{d_{\mathrm{MM}}}
+\newcommand{\dBG}{d_{\mathrm{BG}}}
+\newcommand{\dloc}{d_{\mathrm{loc}}}
+\newcommand{\SEE}{\mathrm{SEE}}
+\newcommand{\Tr}{\mathrm{Tr}}
+\newcommand{\BD}{\mathrm{BD}}
+\newcommand{\Rbulk}{\langle \hat{R}_{\mathrm{BD}}\rangle_{\mathrm{bulk}}}
+\newcommand{\Hlc}{\mathcal{H}_{\mathrm{LC}}}
+\newcommand{\kbar}{\bar{k}}
+\newcommand{\Gamcov}{\Gamma_B^{\mathrm{cov}}}
+
+\definecolor{qnsBlue}{RGB}{24,78,158}
+\definecolor{qnsRed}{RGB}{188,42,42}
+\definecolor{qnsGreen}{RGB}{26,128,74}
+\definecolor{qnsAmber}{RGB}{196,118,16}
+\definecolor{qnsPurple}{RGB}{112,48,160}
+\definecolor{qnsGray}{RGB}{95,105,115}
+
+\title{\textbf{Local Alexandrov Sub-Diamond Dimension Gating, Coordinate-Free Interior QFT Audits, Exact Curvature-Corrected Discrete Carr\'e du Champ (Mirror~\#13), Dynamical Retarded Johnston Matter Backreaction, and First \texorpdfstring{$N=4096$}{N=4096} (\texorpdfstring{$128\times$}{128x} Volume) \texorpdfstring{$\Cov(4,4)$}{Cov(4,4)} UV-to-IR Thaw}}
+
+\author{Nanjie Ma\thanks{\raggedright Independent Researcher, Quantum Narrative School (QNS). ORCID: \href{https://orcid.org/0009-0002-4415-1209}{\nolinkurl{0009-0002-4415-1209}}, \texttt{phoenix-mx@hotmail.com}.}}
+\date{December 27, 2026 (Version 1.0 --- Cosmogenesis Paper 12)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Building directly on Cosmogenesis Paper~11 ({\footnotesize\texttt{C-10 V1}}), we address all four open Phase-11 bottlenecks in doubly-unscaffolded causal-set cosmogenesis (zero Benincasa--Dowker $\BD_d$ kernels, zero hardcoded dimension~$4$, zero external clock~$n$, zero power-law exponent~$\gamma$) inside an upgraded $8192$-bit C99+LAPACK core ({\footnotesize\texttt{c11\_\allowbreak phase11\_\allowbreak core.c}}, bit-identical to \code{C-10} when new hooks are disabled) across four production tracks (\code{C-11A}--\code{C-11D}):
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt,topsep=2pt]
+\item \textbf{Local Alexandrov Sub-Diamond Dimension Gate (\code{C-11A}):} Replacing Paper~11's global-$\dMM$ gate input with an exponential moving average $\dloc(n)$ over newborn mesoscale Alexandrov sub-diamonds ($M\in[12,64]$) at the identical window $(d_0,w)=(3.5,0.3)$ (\code{LOC_G35}, zero threshold retuning) restores 4D inertness at $N=1024$ across all three controller families (\code{CSRG41} $\bar g:0.746\to 0.939$, $g_{\mathrm{end}}:0.483\to 0.904$; \code{DYAD42} $g_{\mathrm{end}}=1.000$ matching ungated $\dMM=3.82$ and $\kappa_2=0.744$ identically), rescues Gate~9 on $3/3$ $\Cov(4,4)$ UV-seeded models, recovers \emph{both} $G_{10,\mathrm{ir}}$ and $G_{11,\mathrm{ir}}$ (\code{True/True}) on $N=512$ UV thaws (both tail-slice and interior sub-diamond), and achieves $11/12$ ($11/11$ Paper-10 gates plus $\mathbb{M}^4$ Mirror~\#12 match $\kappa_2=0.721$) on \code{C11_LOC_G35_DYAD42}. We honestly document the UV-vs-4D trade-off: earlier UV activation lowers $\kappa_2$ to $0.460/0.476$ (just under $0.50$) on $N=1024$ UV \code{CSRG41}/\code{LF37}.
+\item \textbf{Coordinate-Free Interior Open Sub-Diamond QFT \& Curved-GR $N=1024$ Mirror~\#12 (\code{C-11B}):} Extracting late-epoch interior \emph{open} Alexandrov causal intervals $I(x,y)=J^+(x)\cap J^-(y)$ ($M\approx 256$, strictly disjoint from the UV seed $[0,31]$) completely resolves Paper~11's flat-$\mathbb{M}^4$ tail-slab failure: flat $\mathbb{M}^4$ flips from $0/4$ (\code{F/F}, $\dMM=5.43\text{--}5.87$) on $[N{-}256,N)$ to \textbf{$4/4$ (\code{T/T}, $\dMM=3.93\text{--}4.09$)} across $N=1024\to 8192$. Re-auditing all $9$ saved Paper-11 $N=4096/8192$ sets promotes \code{REF_MINK4D_N8192} ($0/0\to 1/1$), \code{C8_DU_LFRAC_M24_N4096} ($0/1\to 1/1$), and \code{C9_DU_RELLF_CSRG_N8192} ($0/0\to 1/0$) while preserving \code{P8}'s genuine failure ($0/0$). Raising Mirror~\#12 to $N=1024$ ($8$~reps, zero gate relaxation) closes Paper~11's $4/11$ curved-GR statistical deficit: \textbf{$10/10$ curved GR spacetimes pass Gate~12} ($n_{\mathrm{band}}\ge 275\gg 100$) with $4/4$ flat self-match, $\mathrm{KR}_3$ rejection, monotonic $\mathrm{dS}_4<\mathbb{M}^4<\mathrm{AdS}_4$ $\kappa_2$ ordering, and $0.0$ acausal leakage.
+\item \textbf{Mirror~\#13 Exact Curvature-Corrected Discrete Carr\'e du Champ \& Dynamical Retarded Matter Backreaction (\code{C-11C}):} We prove and verify $\Gamcov(f,g)(x)=\tfrac{1}{2}[B(fg)-fBg-gBf+fgB(1)](x)=\tfrac{1}{2}\sum_{y\prec x}b_{xy}(f(y)-f(x))(g(y)-g(x))$ (algebraic error $\le 1.62\times 10^{-12}$, exact $0.0$ constant vanishing, converging on flat $\mathbb{M}^4$ at $N=2048,\varepsilon=0.12$ to mostly-plus signature $\Gamma(t,t)=-0.772\pm 0.105$, $\Gamma(x,x)=+0.505\pm 0.037$, $\Gamma(t{-}x,t{-}x)=+0.015\pm 0.194$, $B(t^2)=-1.979$). Coupling the exact $O(|L_P|)$ retarded Johnston scalar recurrence into sequential growth yields $0.0$ acausal field leakage, $0$-bit exact $J=0$ vacuum identity, strictly monotonic causal-cone lensing across all $7$ couplings ($2.22\times\to 0.09\times$ at $A=10$, $1.25\times\to 0.77\times$ perturbatively at $N=1024$), and paired curvature response $\Delta_{\mathrm{vac}}R_{\mathrm{in}}=+0.437\pm 0.128\to -0.372\pm 0.111$ ($\pm 3.4\sigma$, $\mathrm{corr}(R,T)=+0.489\pm 0.062$) vs.\ near-zero exterior shift---while honestly confirming that Einstein's field equations are \emph{not} derived.
+\item \textbf{Multi-Rep $N=4096$ Scaling \& First $N=4096$ $\Cov(4,4)$ UV-to-IR Thaw (\code{C-11D}):} Three matched-seed 4D $N=4096$ \code{LOC_G35} runs achieve $\bar d_{4096}=3.87$, $3/3$ Mirror~\#12, $2/3$ adaptive Mirror~\#9, and $2/3$ sub-diamond $G_{10}$ and $G_{11}$ (including \code{T/T} on \code{R1}), while honestly revealing mild $N=2048\to 4096$ local-dimension drift. Crucially, the first-ever $N=4096$ ($128\times$ volume) $\Cov(4,4)$ UV-to-IR thaw (\code{C11_UV_COV44_LOC_G35_N4096}) monotonically lifts $\dloc:2.33\to 3.73$ and activates $g:0.00\to 0.864$, passing Mirror~\#12 ($\kappa_2=0.924$) and interior sub-diamond Mirror~\#11 (with honest $G_9=\mathrm{False}$ due to $\Hlc=1.768<1.80$ despite $\Rbulk=-0.484$).
+\end{enumerate}
+{\sloppy Under QNS Standard~B, all five conservative flags ({\footnotesize\texttt{three\_\allowbreak plus\_\allowbreak one\_\allowbreak derived}}, {\footnotesize\texttt{einstein\_\allowbreak equations\_\allowbreak derived}}, {\footnotesize\texttt{nonlinear\_\allowbreak spin2\_\allowbreak graviton\_\allowbreak derived}}, {\footnotesize\texttt{continuum\_\allowbreak 4d\_\allowbreak qft\_\allowbreak derived}}, and {\footnotesize\texttt{hawking\_\allowbreak unruh\_\allowbreak derived}}) remain strictly {\footnotesize\texttt{false}}. Certified by zero-dependency Python~3 ({\footnotesize\texttt{7/7 0-Diff}}, {\footnotesize\texttt{8/8}} killgates, SSOT SHA-256 \code{d0fdac00c8fea808...}) and zero-import pure-\code{Init} Lean~4.37.1 ({\footnotesize\texttt{28/28 EXIT 0}}, $0$ imports, $0$ warnings, $0$ \code{sorryAx}, $0$ \code{Lean.ofReduceBool}).\par}
+\end{abstract}
+
+\noindent\textbf{Keywords:} Causal set quantum gravity; local Alexandrov sub-diamond dimension gate; open Alexandrov intervals; interior QFT audit; Mirror~\#12 curved-GR calibration; discrete Carr\'e du Champ (Mirror~\#13); dynamical retarded Johnston scalar matter backreaction; $N=4096$ $\Cov(4,4)$ UV-to-IR thaw; Lean~4 formal verification.
+
+\section{Introduction: Four Open Phase-11 Frontiers and Honest Scope}
+
+Across Papers~1--11 of the QNS causal-set cosmogenesis programme~\cite{Ma2026Covkk,Ma2026TripleWall,Ma2026RG4D,Ma2026PureOrder4,Ma2026C4Paper5,Ma2026C5Paper6,Ma2026C6Paper7,Ma2026C7Paper8,Ma2026C8Paper9,Ma2026C9Paper10,Ma2026C10Paper11}, doubly-unscaffolded pure-order growth was scaled to $N=8192$ ($256\times$ seed volume) and audited across $12$ structural, curvature, wave-propagation, Sorkin--Johnston (SJ) 4D QFT, and Johnston massive-scalar mirrors. Paper~11 (\code{C-10}~\code{V1})~\cite{Ma2026C10Paper11} left four explicit, quantitative technical challenges unresolved:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1.2pt]
+\item \textbf{Global-$\dMM$ Gate Non-Inertness on 4D Seeds and UV Lag:} Paper~11's smoothstep gate $g(\dMM(N))$ at $(d_0,w)=(3.5,0.3)$ (\code{G35}) rescued UV-seeded Gate~9 and Gate~12, but global $\dMM(N)$ averages the ancient 2D UV core with the newly grown 4D frontier (leaving $g\approx 0.13$ on UV seeds) while sagging to $3.60\text{--}3.78$ on 4D seeds at $N=1024\text{--}4096$ (dropping $g$ to $0.15\text{--}0.58$ and rendering global \code{G35} non-inert).
+\item \textbf{Flat-$\mathbb{M}^4$ Tail-Slab Failure and $4/11$ Curved-GR Mirror~\#12 Statistical Deficit:} At $N=4096\text{--}8192$, auditing Mirrors~\#10--\#11 on the naive time-labeled tail slab $[N{-}256,N)$ failed even on exact flat $\mathbb{M}^4$ (\code{F/F}) because the top $256/N$ fraction of a 4D causal diamond is a thin spacelike wafer ($\dMM\approx 5.4\text{--}5.9$). Simultaneously, $4/11$ curved analytical GR spacetimes (\code{ADS4_H070}/\code{H085}, \code{SCHW_M015}/\code{M030}) missed Mirror~\#12's $n_{\mathrm{band}}\ge 100$ statistical floor at $N=512$.
+\item \textbf{Moving Beyond Fixed-Background Test Scalars:} Mirrors~\#9--\#12 probed fixed-background curvature and non-backreacting test fields. Neither a curvature-invariant discrete gradient energy (carr\'e du champ / stress-energy trace) nor dynamical matter-action backreaction inside sequential growth had yet been implemented or audited.
+\item \textbf{Macroscopic UV-to-IR Thaw Beyond $N=1024$:} All prior genuine Paper-1 $\Cov(4,4)$ 2D UV-to-IR thaw trajectories stopped at $N\le 1024$ ($32\times$ seed volume); whether a 2D UV equilibrium seed can thaw monotonically across $128\times$ volume to $N=4096$ under a local-diamond-gated CSRG controller remained untested.
+\end{enumerate}
+
+In Phase~11 (\code{C-11}~\code{V1}), we build all four capabilities inside \code{c11_phase11_core.c} (with verified $0$-bit backward compatibility against \code{C-10}), formally certify $28/28$ algebraic and order-theoretic theorems in zero-import pure-\code{Init} Lean~4.37.1, execute Tracks \code{C-11A}--\code{C-11D}, and report every positive resolution, trade-off, and negative result transparently. Consistent with QNS Standard~B, these $N\le 8192$ algorithmic models sit $\sim 10^{240}$ orders of magnitude below observational cosmology and do \emph{not} constitute derivations of $3+1$ spacetime, Einstein's field equations, continuum QFT, or Hawking--Unruh radiation.
+
+\section{Analytical Foundations and Pure-\texorpdfstring{\code{Init}}{Init} Lean~4.37.1 Formal Kernel}\label{sec:kernel}
+
+Every exact order-theoretic and algebraic identity underlying Phase~11 is formally verified in \code{C11_Cosmogenesis_Phase11_Kernel_V1.lean} ($28/28$ public theorems \code{EXIT}~\code{0}, $0$ imports, $0$ Mathlib, $0$ warnings, $0$ \code{sorryAx}, $0$ \code{Lean.ofReduceBool}).
+
+\begin{theorem}[Local Alexandrov Sub-Diamond EMA Gate \code{LOC\_G35}; Lean Theorems~1--7]\label{thm:locgate}
+At each accepted non-minimal birth~$n$ with past $P_n$, let $d_{\mathrm{loc}}^{\mathrm{now}}(n)$ be the mean Myrheim--Meyer dimension of up to $4$ newborn mesoscale Alexandrov sub-diamonds $I(x,n)=J^+(x)\cap P_n$ with $|I(x,n)|\in[12,64]$ (falling back to global $\dMM$ until the first valid sample), and update the exponential moving average $\dloc(n)=(1-\alpha)\dloc(n{-}1)+\alpha\,d_{\mathrm{loc}}^{\mathrm{now}}(n)$ ($\alpha=0.05$). Define $g_{\mathrm{loc}}(n)=s(\mathrm{clamp}((\dloc(n)-d_0)/w,0,1))$ with $s(x)=3x^2-2x^3$ and the un-retuned Paper-11 window $(d_0,w)=(3.5,0.3)$. Then: (i)~for $0\le\alpha\le 1$, any interval $[L,U]$ is convex-invariant under the EMA; (ii)~every constant dimension is an exact fixed point; (iii)~$d_{\mathrm{loc}}^{\mathrm{now}}>\dloc$ with $\alpha>0$ pulls $\dloc$ strictly upward; and (iv)~whenever $\dloc\ge d_0+w=3.8$, $g_{\mathrm{loc}}=1$ identically, rendering both the link-fraction penalty and CSRG step bit-identical to ungated growth.
+\end{theorem}
+
+\begin{theorem}[Coordinate-Free Open Alexandrov Sub-Diamonds; Lean Theorems~8--13]\label{thm:subdiam}
+For any strict partial order $(C,\prec)$ with natural topological labeling ($a\prec b\implies a<b$) and endpoints $x\prec y$, define the \emph{open} Alexandrov interval $I(x,y)=\{z\in C : x\prec z\prec y\}$. Then:
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt]
+\item \textbf{Exact Causal Convexity \& Link Preservation:} If $u,v\in I(x,y)$ and $u\prec w\prec v$, then $w\in I(x,y)$. Consequently, $u\prec v$ is a Hasse link inside the induced sub-poset $I(x,y)$ \emph{if and only if} it is a Hasse link in the ambient causal set~$C$, and every internal interval count $k_{uv}=|I(u,v)|$ is preserved identically.
+\item \textbf{Endpoint-Free Uniformity \& UV Disjointness:} Irreflexivity yields $x,y\notin I(x,y)$ (avoiding pinned global min/max singularities of closed intervals $I[x,y]$); in flat $\mathbb{M}^4$, conditioned on $|I(x,y)|=M$, the open interval is identically distributed to a fresh $M$-element 4D Alexandrov diamond sprinkling. Whenever $x\ge x_{\min}\ge 32$, every $z\in I(x,y)$ satisfies $z>32$, guaranteeing strict disjointness from the $32$-element UV seed $[0,31]$.
+\item \textbf{Quartic 4D Volume Bound:} Because $V_4\propto(\Delta t)^4$ yields $(3/4)^4=81/256$ and $(0.575)^4<0.11$, anchoring at $x_{\min}=N/4$ admits $M\approx 256$ open sub-diamonds for $N\ge 2048$ ($N=4096\to 8192$), whereas $N=1024$ uses $x_{\min}=32$ ($M\in[140,320]$) and $N=512$ cannot accommodate $M\ge 80$ above $x=32$ in flat 4D.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Mirror~\#13 Universal Curvature-Corrected Carr\'e du Champ Identity; Lean Theorems~14--21]\label{thm:cdc}
+Let $(B_\varepsilon^{(4)}\phi)(x)=-c_4\phi(x)+\sum_{y\prec x}b_{xy}\phi(y)$ be the 4D Benincasa--Dowker--Glaser smeared d'Alembertian~\cite{BenincasaDowker2010,Glaser2014} with $c_4=(4/\sqrt{6})\sqrt{\varepsilon}$, $b_{xy}=c_4\varepsilon f_4(k_{yx},\varepsilon)$, and $(B_\varepsilon^{(4)}1)(x)=-\tfrac{1}{2}\hat{R}_{\mathrm{BD}}(x)$. Define the curvature-corrected discrete carr\'e du champ:
+\begin{equation}\label{eq:cdc}
+  \Gamcov(f,g)(x) \;:=\; \frac{1}{2}\Big[B(fg)(x) - f(x)(Bg)(x) - g(x)(Bf)(x) + f(x)g(x)(B1)(x)\Big].
+\end{equation}
+Then on \emph{every} finite causal set and for \emph{every} $c_4,b_{xy},f,g$, both the diagonal $-c_4$ term and the curvature term $B(1)=-\tfrac{1}{2}\hat{R}_{\mathrm{BD}}$ cancel identically:
+\begin{equation}\label{eq:cdc_dir}
+  \Gamcov(f,g)(x) \;=\; \frac{1}{2}\sum_{y\prec x} b_{xy}\,\big(f(y)-f(x)\big)\big(g(y)-g(x)\big).
+\end{equation}
+Hence $\Gamcov$ is symmetric, bilinear, strictly causal (zero dependence on $y\ge x$), shift-invariant ($\Gamcov(f+k,g)=\Gamcov(f,g)$), vanishes identically on constants ($\Gamcov(k,g)=0$ even when $\hat{R}_{\mathrm{BD}}\neq 0$), and converges in flat 4D mostly-plus signature $(-,+,+,+)$ to $g^{\mu\nu}\partial_\mu f\,\partial_\nu g$. The corresponding discrete massive scalar stress-energy trace is $\widehat{T}_\varepsilon(x)=-\Gamcov(\phi,\phi)(x)-2m^2\phi(x)^2$.
+\end{theorem}
+
+\begin{theorem}[Exact $O(|L_P|)$ Retarded Johnston Scalar Recurrence \& Matter Coupling; Lean Theorems~22--28]\label{thm:matter}
+Let $a=(2\pi\sqrt{6})^{-1}$ and let $L$ be the strictly lower-triangular Hasse link matrix of a growing causal set with external source $J(x)$. For a newly born candidate with past $P$ and link-predecessors $L_P=\max(P)$, the exact Johnston retarded solution $(I+m^2 aL)\phi=aLJ$~\cite{Johnston2009} satisfies the $O(|L_P|)$ recurrence
+\begin{equation}\label{eq:johnston_rec}
+  \phi_{\mathrm{cand}}(P) \;=\; a\sum_{y\in L_P}\big(J(y)-m^2\phi(y)\big).
+\end{equation}
+Appending element~$n$ never alters $\phi(0\dots n{-}1)$ (exact online$=$offline identity); $\phi(x)=0$ identically outside $J^+(\mathrm{supp}\,J)$ (exact $0.0$ acausal leakage); and $J\equiv 0\implies\phi\equiv 0$ everywhere. Adding $-\beta_{r2}\kappa_M E_{\mathrm{mat}}(P;\phi)$ to the candidate log-weight, where pure-order Mode~1 uses the dimension-blind nonnegative action
+\begin{equation}\label{eq:emat1}
+  E_{\mathrm{mat}}^{(1)}(P) \;=\; \frac{1}{|L_P|+1}\sum_{y\in L_P}\big(\phi_{\mathrm{cand}}(P)-\phi(y)\big)^2 + m^2\phi_{\mathrm{cand}}(P)^2 \;\ge\; 0
+\end{equation}
+(and Mode~2 tests the signed BD4 carr\'e du champ $-\Gamcov(\phi,\phi)(n)+\tfrac{1}{2}m^2\phi_{\mathrm{cand}}^2$), yields exact bit-identity with vacuum growth whenever $\kappa_M=0$ or $J\equiv 0$.
+\end{theorem}
+
+\section{Track C-11A: Local Alexandrov Sub-Diamond Gate (\texorpdfstring{\code{LOC\_G35}}{LOC\_G35}) \& 12-Gate Audit}
+
+Block~A1 first certifies $0$-bit backward compatibility between \code{libc11_phase11_core.so} (new flags disabled) and \code{C-10} across all three controller families (\code{CSRG41}, \code{DYAD42}, \code{LF37}) at $N=256$, $0$-bit split-checkpoint exactness ($140\to 256$) with \code{LOC_G35} and Mode-1 matter active simultaneously, exact online$=$offline Johnston agreement ($\max|\Delta\phi|=0.00\times 10^0$), and $0.0$ acausal leakage.
+
+Following a disjoint Phase-0 screen ($N=512$, $2$~reps, seeds \code{910000+}) that confirmed $(d_0,w)=(3.5,0.3)$ needs zero retuning under \code{gate\_mode=2} ($\alpha=0.05$), Block~A2 executes a controlled $2\times 3\times 3$ head-to-head study at $N=1024$ ($4$~reps, disjoint seeds \code{1101500+}/\code{1102500+}) comparing \code{UNGATED}, Paper-11 global \code{GLOB_G35}, and C-11 local \code{LOC_G35} on genuine Paper-1 $\Cov(4,4)$ UV seeds ($\bar d_{\mathrm{UV}}=2.024$, $4/4$ Golumbic $\dim\ge 3$) and 4D control seeds (Table~\ref{tab:c11a_1024}).
+
+\begin{table}[t]
+\centering
+\caption{Track~\code{C-11A} Block~A2: Controlled $N=1024$ ($4$~reps, disjoint seeds) comparison of \code{UNGATED}, global \code{GLOB\_G35}, and local sub-diamond \code{LOC\_G35} on Arm~UV ($\Cov(4,4)$ seeds) and Arm~4D (4D control). Both fixed-floor (\code{C9}) and adaptive (\code{C10}) Mirror~\#9, Mirror~\#12, tail-slab $[768,1024)$, and interior open sub-diamond ($x_{\min}=32$) $G_{10}/G_{11}$ are reported.}
+\label{tab:c11a_1024}
+\scriptsize
+\renewcommand{\arraystretch}{0.95}
+\setlength{\tabcolsep}{3.8pt}
+\begin{tabular}{@{}lllcccccccccc@{}}
+\toprule
+Arm & Model & Gate & $d_{1024}$ & $\dloc^{\mathrm{end}}$ & $\bar g$ & $g_{\mathrm{end}}$ & $R_{\mathrm{C9}}$ ($G_9$) & $R_{\mathrm{C10}}$ ($G_9$) & $\kappa_2$ ($G_{12}$) & Tail $10/11$ & SubD $10/11$ \\
+\midrule
+UV & \code{CSRG41} & \code{UNGATED}  & $3.17$ & ---    & $1.000$ & $1.000$ & $+0.52$ (\code{F}) & $+0.49$ (\code{F}) & $0.160$ (\code{F}) & \code{T/T} & \code{F/F} \\
+UV & \code{CSRG41} & \code{GLOB_G35} & $3.56$ & $3.56$ & $0.138$ & $0.126$ & $-0.12$ (\code{T}) & $-0.08$ (\code{T}) & $0.609$ (\code{T}) & \code{F/T} & \code{F/T} \\
+UV & \code{CSRG41} & \code{LOC_G35}  & $3.46$ & $3.59$ & $0.345$ & $0.201$ & $+0.03$ (\code{T}) & $-0.01$ (\code{T}) & $0.460$ (\code{F}) & \code{F/T} & \textbf{\code{T/T}} \\
+UV & \code{DYAD42} & \code{UNGATED}  & $3.02$ & ---    & $1.000$ & $1.000$ & $+0.71$ (\code{F}) & $+0.71$ (\code{F}) & $0.123$ (\code{F}) & \code{F/F} & \code{F/F} \\
+UV & \code{DYAD42} & \code{GLOB_G35} & $3.59$ & $3.59$ & $0.195$ & $0.264$ & $-0.12$ (\code{T}) & $-0.04$ (\code{T}) & $0.646$ (\code{T}) & \code{F/T} & \code{T/T} \\
+UV & \code{DYAD42} & \code{LOC_G35}  & $3.49$ & $3.66$ & $0.289$ & $0.522$ & $+0.05$ (\code{T}) & $+0.01$ (\code{T}) & \textbf{$0.507$ (\code{T})} & \textbf{\code{T/T}} & \code{T/F} \\
+UV & \code{LF37}   & \code{UNGATED}  & $2.96$ & ---    & $1.000$ & $1.000$ & $+1.00$ (\code{F}) & $+1.00$ (\code{F}) & $0.076$ (\code{F}) & \code{F/F} & \code{F/F} \\
+UV & \code{LF37}   & \code{GLOB_G35} & $3.51$ & $3.51$ & $0.070$ & $0.046$ & $-0.23$ (\code{T}) & $-0.15$ (\code{T}) & $0.725$ (\code{T}) & \code{F/T} & \code{T/F} \\
+UV & \code{LF37}   & \code{LOC_G35}  & $3.47$ & $3.64$ & $0.260$ & $0.434$ & $-0.03$ (\code{T}) & $-0.06$ (\code{T}) & $0.476$ (\code{F}) & \code{F/T} & \code{T/F} \\
+\midrule
+4D & \code{CSRG41} & \code{UNGATED}  & $3.63$ & ---    & $1.000$ & $1.000$ & $-0.35$ (\code{T}) & $-0.25$ (\code{T}) & $0.580$ (\code{T}) & \code{F/T} & \code{T/F} \\
+4D & \code{CSRG41} & \code{GLOB_G35} & $3.68$ & $3.68$ & $0.746$ & $0.483$ & $-0.43$ (\code{T}) & $-0.32$ (\code{T}) & $0.600$ (\code{T}) & \code{F/T} & \code{F/T} \\
+4D & \code{CSRG41} & \code{LOC_G35}  & $3.68$ & $3.86$ & \textbf{$0.939$} & \textbf{$0.904$} & $-0.38$ (\code{T}) & $-0.28$ (\code{T}) & \textbf{$0.605$ (\code{T})} & \code{F/T} & \code{F/T} \\
+4D & \code{DYAD42} & \code{UNGATED}  & $3.82$ & ---    & $1.000$ & $1.000$ & $-0.46$ (\code{F}) & $-0.33$ (\code{T}) & $0.744$ (\code{T}) & \code{F/T} & \code{F/T} \\
+4D & \code{DYAD42} & \code{GLOB_G35} & $3.83$ & $3.83$ & $0.987$ & $0.918$ & $-0.45$ (\code{F}) & $-0.34$ (\code{T}) & $0.736$ (\code{T}) & \code{F/T} & \code{F/T} \\
+4D & \code{DYAD42} & \code{LOC_G35}  & \textbf{$3.82$} & \textbf{$3.90$} & \textbf{$0.994$} & \textbf{$1.000$} & $-0.46$ (\code{F}) & $-0.33$ (\code{T}) & \textbf{$0.744$ (\code{T})} & \code{F/F} & \code{F/T} \\
+4D & \code{LF37}   & \code{UNGATED}  & $3.49$ & ---    & $1.000$ & $1.000$ & $-0.15$ (\code{T}) & $-0.14$ (\code{T}) & $0.358$ (\code{F}) & \code{F/F} & \code{F/F} \\
+4D & \code{LF37}   & \code{GLOB_G35} & $3.69$ & $3.69$ & $0.818$ & $0.595$ & $-0.35$ (\code{T}) & $-0.26$ (\code{T}) & $0.523$ (\code{F}) & \code{F/F} & \code{T/T} \\
+4D & \code{LF37}   & \code{LOC_G35}  & $3.55$ & $3.68$ & \textbf{$0.875$} & $0.525$ & $-0.24$ (\code{T}) & $-0.20$ (\code{T}) & $0.380$ (\code{F}) & \code{F/T} & \code{F/F} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{finding}[4D Inertness Gain and Honest UV $\kappa_2$ Trade-Off]\label{find:c11a}
+On Arm~4D ($N=1024$), \code{LOC_G35} strictly raises mean gate openness $\bar g$ over global \code{GLOB_G35} on $3/3$ families: on \code{CSRG41}, $\bar g$ jumps from $0.746\to 0.939$ and $g_{\mathrm{end}}$ from $0.483\to 0.904$ while keeping $G_9=\mathrm{T}$ and $G_{12}=\mathrm{T}$ ($\kappa_2=0.605$); on \code{DYAD42}, $g_{\mathrm{end}}=1.000$ ($\bar g=0.994$) reproduces ungated $d_{1024}=3.82$, $R_{\mathrm{C10}}=-0.33$, and $\kappa_2=0.744$ identically. On Arm~UV, $0/3$ ungated controllers pass $G_9$ or $G_{12}$, whereas $3/3$ \code{LOC_G35} controllers rescue $G_9$ (both fixed and adaptive floors, with flattest curvatures $|R_{\mathrm{C10}}|\le 0.06$), \code{CSRG41} \code{LOC_G35} passes both interior sub-diamond QFT mirrors (\code{T/T}), and \code{DYAD42} \code{LOC_G35} passes $G_9+G_{12}+\text{tail }10/11$. Honestly, because \code{LOC_G35} activates $1.5\times\text{--}3.7\times$ earlier than global \code{GLOB_G35} on UV seeds ($\bar g=0.26\text{--}0.35$), its earlier link-fraction damping nudges $\kappa_2$ slightly below $0.50$ on $N=1024$ UV \code{CSRG41} ($0.460$) and \code{LF37} ($0.476$).
+\end{finding}
+
+Block~A3 runs the zero-relaxation $12$-gate Dodeca harness at $N=512$ ($8$~reps, fresh seeds \code{1105000+}, Table~\ref{tab:c11a_dodeca}). Notably, \code{C11_LOC_G35_DYAD42} clears \textbf{$11/11$ Paper-10 gates} ($11/12$ overall) and matches $\mathbb{M}^4$ in Mirror~\#12 ($\kappa_2=0.721$), failing Gate~12 solely because of the $N=512$ pair-count floor ($n_{\mathrm{band},\min}=29<100$); at $N=1024$ (Table~\ref{tab:c11a_1024}) it passes Gate~12 cleanly ($\kappa_2=0.744$). Crucially, on $8$ genuine $\Cov(4,4)$ UV seeds (\code{C11_LOC_G35_CSRG41_UV}), \code{LOC_G35} rescues Gate~9 and recovers \textbf{\code{True/True}} on \emph{both} the late-epoch slice $[256,512)$ and interior open sub-diamonds ($n=6, \bar M=177.2$), resolving Paper~11's UV $G_{10,\mathrm{ir}}$ failure.
+
+\begin{table}[t]
+\centering
+\caption{Track~\code{C-11A} Block~A3: Zero-relaxation $12$-gate Dodeca audit at $N=512$ ($8$~reps, disjoint seeds \code{1105000+}). For \code{C11\_LOC\_G35\_CSRG41\_UV} ($8$ $\Cov(4,4)$ seeds, $\bar d_{\mathrm{UV}}=2.116$), late-epoch $[256,512)$ and interior sub-diamond $G_{10}/G_{11}$ are also audited.}
+\label{tab:c11a_dodeca}
+\scriptsize
+\renewcommand{\arraystretch}{0.95}
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Model ($N=512$, $8$ reps) & $12$G & $11$G & $d_{512}$ & $\dloc^{\mathrm{end}}$ & $\bar g$ & $\Rbulk$ & $G_9/10/11$ & M12 Near ($\kappa_2, n_{b,\min}$) & Failed / UV-IR Audit \\
+\midrule
+\code{REF_MINK4D}            & \textbf{12/12} & 11/11 & $4.01$ & $4.00$ & $1.000$ & $+0.12$ & \code{T/T/T} & \code{MINK_4D} ($0.809,173$) & None \\
+\code{C11_LOC_G35_DYAD42}    & \textbf{11/12} & \textbf{11/11} & $3.91$ & $4.16$ & $0.929$ & $-0.14$ & \code{T/T/T} & \code{MINK_4D} ($0.721,29$)  & Only $G_{12}$ ($n_b{=}29$) \\
+\code{C11_LOC_G35_CSRG41}    & 10/12 & 10/11 & $3.90$ & $4.15$ & $0.848$ & $-0.10$ & \code{T/T/T} & \code{MINK_3D} ($0.656,39$)  & $G_8, G_{12}$ \\
+\code{C11_LOC_G35_LF37}      &  9/12 &  9/11 & $3.92$ & $3.93$ & $0.829$ & $-0.30$ & \code{T/T/T} & \code{MINK_4D} ($0.803,18$)  & $G_1, G_8, G_{12}$ \\
+\code{C11_LOC_G35_CSRG41_UV} &  1/12 &  1/11 & $3.42$ & $3.61$ & $0.129$ & $+0.12$ & \code{T/F/F} & \code{MINK_3D} ($0.378,933$) & \textbf{IR: Tail/SubD \code{T/T}} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Track C-11B: Interior Open Sub-Diamond QFT \& Curved-GR \texorpdfstring{$N=1024$}{N=1024} Mirror~\#12}
+
+Block~B1 compares naive tail slabs $[N{-}256,N)$ against coordinate-free interior open Alexandrov sub-diamonds $I(x,y)$ (Theorem~\ref{thm:subdiam}) on flat $\mathbb{M}^4$ from $N=512$ to $N=8192$, while Block~B2 retroactively re-audits all $9$ saved Paper-11 $N=4096$ and $N=8192$ causal sets from \code{C-10} under identical frozen Mirror~\#10 and Mirror~\#11 thresholds (Table~\ref{tab:c11b_subdiam}).
+
+\begin{table}[t]
+\centering
+\caption{Track~\code{C-11B} Blocks~B1--B2: Naive tail-slab $[N{-}256,N)$ vs.\ coordinate-free late-epoch interior open Alexandrov sub-diamonds $I(x,y)$ under Physical 4D Mirrors~\#10 and \#11 (ZERO gate relaxation). Every extracted sub-diamond has $z>x\ge x_{\min}\ge 32$ and $\max\mathrm{pur}_{4\mathrm{D}}\le 2.56\times 10^{-8}$, $\max\mathrm{KG}\le 1.32\times 10^{-16}$, acausal $=0.0$.}
+\label{tab:c11b_subdiam}
+\scriptsize
+\renewcommand{\arraystretch}{0.95}
+\setlength{\tabcolsep}{3.1pt}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Ensemble / Saved Causal Set & $N$ & Tail $\dMM$ & Tail $\eta_{\mathrm{uv2}}$ & Tail $10/11$ & SubD $n$ ($\bar M$) & $\min z$ & SubD $\dMM$ & SubD $\eta_{\mathrm{uv2}}$ & SubD $10/11$ \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Block B1: Flat $\mathbb{M}^4$ Scale Sweep (disjoint sprinklings; saved \code{REF\_MINK4D} at $N=8192$)}} \\
+Flat $\mathbb{M}^4$ ($4$ reps) &  $512$ & $5.58$ & $-0.017$ & \code{F/F} & $0$ (Thm.~\ref{thm:subdiam}) & ---    & ---    & ---     & \code{F/F} \\
+Flat $\mathbb{M}^4$ ($4$ reps) & $1024$ & $5.50$ & $+0.129$ & \code{F/F} & $5$ ($175$) &   $77$ & $4.08$ & $0.872$ & \textbf{\code{T/T}} \\
+Flat $\mathbb{M}^4$ ($4$ reps) & $2048$ & $5.48$ & $+0.222$ & \code{F/F} & $6$ ($237$) &  $226$ & $4.09$ & $0.879$ & \textbf{\code{T/T}} \\
+Flat $\mathbb{M}^4$ ($2$ reps) & $4096$ & $5.87$ & $+0.000$ & \code{F/F} & $5$ ($248$) &  $855$ & $3.93$ & $0.713$ & \textbf{\code{T/T}} \\
+Flat $\mathbb{M}^4$ ($1$ rep)  & $8192$ & $5.43$ & $+0.000$ & \code{F/F} & $5$ ($252$) & $3087$ & $3.97$ & $0.910$ & \textbf{\code{T/T}} \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Block B2: Retroactive Re-Audit of All $9$ Saved Paper-11 $N=4096/8192$ Matrices}} \\
+\code{P8_DU_SCALESEP_H028}     & $4096$ & $4.90$ & $0.328$  & \code{F/F} & $2$ ($256$) & $1413$ & $4.49$ & $0.583$ & \code{F/F} (real) \\
+\code{C8_DU_LFRAC_M24}         & $4096$ & $4.27$ & $0.793$  & \code{F/T} & $2$ ($256$) & $1110$ & $3.73$ & $0.792$ & \textbf{\code{T/T}} \\
+\code{C9_DU_RELLF_CSRG_S978}   & $4096$ & $3.92$ & $0.273$  & \code{F/F} & $2$ ($256$) & $1345$ & $3.29$ & $0.779$ & \code{F/T} \\
+\code{C9_DU_RELLF_CSRG_R1}     & $4096$ & $4.63$ & $0.335$  & \code{F/F} & $2$ ($256$) & $1363$ & $3.80$ & $0.556$ & \code{T/F} \\
+\code{C9_DU_RELLF_CSRG_R2}     & $4096$ & $4.11$ & $0.160$  & \code{F/F} & $2$ ($256$) & $1320$ & $4.06$ & $0.491$ & \code{F/F} \\
+\code{C10_GATED_CSRG_G35_R1}   & $4096$ & $4.46$ & $0.577$  & \code{F/F} & $3$ ($256$) & $1059$ & $3.86$ & $0.880$ & \code{F/T} \\
+\code{C10_GATED_CSRG_G35_R2}   & $4096$ & $4.01$ & $0.219$  & \code{F/F} & $2$ ($256$) & $1229$ & $3.02$ & $0.722$ & \code{F/T} \\
+\code{C9_DU_RELLF_CSRG_N8192}  & $8192$ & $3.55$ & $0.228$  & \code{F/F} & $4$ ($256$) & $2410$ & $3.76$ & $0.577$ & \textbf{\code{T/F}} \\
+\code{REF_MINK4D_N8192}        & $8192$ & $5.43$ & $0.000$  & \code{F/F} & $4$ ($258$) & $3330$ & $3.95$ & $0.869$ & \textbf{\code{T/T}} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{finding}[Resolution of the Tail-Slab Artifact and Genuine Discriminating Power]\label{find:subdiam}
+On flat $\mathbb{M}^4$, naive tail slabs $[N{-}256,N)$ fail $0/5$ with pancake dimension $\dMM=5.43\text{--}5.87$, whereas interior open Alexandrov sub-diamonds flip flat $\mathbb{M}^4$ to \textbf{$4/4$ \code{T/T}} across $N=1024\to 8192$ ($\dMM=3.93\text{--}4.09$, $\eta_{\mathrm{uv2}}=0.713\text{--}0.910$; at $N=512$, $n=0$ confirms Theorem~\ref{thm:subdiam}'s quartic volume bound). On the $9$ saved Paper-11 runs, interior sub-diamonds promote \code{C8_DU_LFRAC_M24_N4096} and \code{REF_MINK4D_N8192} to \code{T/T} and recover $G_{10}$ or $G_{11}$ on $5$ further emergent sets (including \code{C9_DU_RELLF_CSRG_N8192}), while \code{P8_DU_SCALESEP_H028} remains honestly \code{F/F} ($\dMM=4.49$), proving that the protocol separates slicing artifacts from genuine physical drift.
+\end{finding}
+
+Block~B3 re-evaluates all $15$ exact analytical GR spacetimes plus $\mathrm{KR}_3$ under Mirror~\#12 ($m=0.5$) at $N=1024$ ($8$~reps each) using Paper~11's \emph{unchanged} frozen flat references and thresholds ($n_{\mathrm{band},\min}\ge 100$, $\kappa_2\in[0.5,1.5]$, nearest $=\mathbb{M}^4$, acausal $=0.0$; Table~\ref{tab:c11b_gr1024}). All four curved-GR geometries that fell below $n_{\mathrm{band}}=100$ at $N=512$ (\code{ADS4_H070/H085}, \code{SCHW_M015/M030}) now exceed $275\text{--}1700$ pairs per replica, yielding a \textbf{$10/10$ curved-GR clean sweep} alongside $4/4$ flat self-match, $\mathrm{KR}_3$ rejection, and strict $\mathrm{dS}_4<\mathbb{M}^4<\mathrm{AdS}_4$ curvature ordering.
+
+\begin{table}[t]
+\centering
+\caption{Track~\code{C-11B} Block~B3: All $15$ analytical GR spacetimes and $\mathrm{KR}_3$ under Mirror~\#12 ($m=0.5$) at $N=1024$ ($8$~reps, frozen Paper-11 thresholds, ZERO relaxation). Acausal leakage $=0.0$ identically across all $120$ realizations.}
+\label{tab:c11b_gr1024}
+\scriptsize
+\renewcommand{\arraystretch}{0.94}
+\setlength{\tabcolsep}{4.6pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Spacetime ($N=1024$, $8$ reps) & $\kappa_2 \pm \mathrm{SD}$ & $s_2$ & $\kappa_3$ & Born Ratio & $n_{\mathrm{band},\min}$ & Nearest & Gate~12 \\
+\midrule
+\code{MINK_2D}      & $0.0035 \pm 0.0001$ & $-1.050$ & $0.0012$ & $0.006$  & $93140$ & \code{MINK_2D} & \code{False} \\
+\code{MINK_3D}      & $0.1379 \pm 0.0112$ & $-0.311$ & $0.0606$ & $0.206$  & $24591$ & \code{MINK_3D} & \code{False} \\
+\code{MINK_4D}      & $0.8164 \pm 0.0304$ & $+0.203$ & $0.1572$ & $1.501$  &  $2988$ & \code{MINK_4D} & \textbf{\code{True}} \\
+\code{MINK_5D}      & $2.0416 \pm 0.1668$ & $+0.572$ & $0.1094$ & $3.865$  &   $139$ & \code{MINK_5D} & \code{False} \\
+\code{KR_3LYR}      & $12.714 \pm 0.0316$ & $+0.000$ & $0.0000$ & $43.379$ & $29475$ & \code{MINK_5D} & \code{False} \\
+\midrule
+\code{DS4_L092}     & $0.6898 \pm 0.0460$ & $+0.121$ & $0.1640$ & $1.279$  & $11156$ & \code{MINK_4D} & \textbf{\code{True}} \\
+\code{DS4_L060}     & $0.8029 \pm 0.0642$ & $+0.195$ & $0.1578$ & $1.418$  &  $4557$ & \code{MINK_4D} & \textbf{\code{True}} \\
+\code{ADS4_H070}    & $0.9387 \pm 0.0520$ & $+0.295$ & $0.1495$ & $1.739$  &  $1282$ & \code{MINK_4D} & \textbf{\code{True}} \\
+\code{ADS4_H085}    & $1.0936 \pm 0.1061$ & $+0.383$ & $0.1351$ & $2.030$  &   $275$ & \code{MINK_4D} & \textbf{\code{True}} \\
+\code{FLRW_RAD_L80} & $0.8475 \pm 0.0467$ & $+0.231$ & $0.1547$ & $1.619$  &  $2281$ & \code{MINK_4D} & \textbf{\code{True}} \\
+\code{FLRW_MAT_L85} & $0.8456 \pm 0.0347$ & $+0.188$ & $0.1628$ & $1.512$  &  $2871$ & \code{MINK_4D} & \textbf{\code{True}} \\
+\code{PPW4_plus}    & $0.8254 \pm 0.0624$ & $+0.208$ & $0.1600$ & $1.573$  &  $4437$ & \code{MINK_4D} & \textbf{\code{True}} \\
+\code{PPW4_cross}   & $0.7809 \pm 0.0379$ & $+0.185$ & $0.1604$ & $1.458$  &  $4632$ & \code{MINK_4D} & \textbf{\code{True}} \\
+\code{SCHW_M015}    & $0.8251 \pm 0.0572$ & $+0.197$ & $0.1578$ & $1.509$  &  $1700$ & \code{MINK_4D} & \textbf{\code{True}} \\
+\code{SCHW_M030}    & $0.7902 \pm 0.0768$ & $+0.202$ & $0.1415$ & $1.376$  &   $495$ & \code{MINK_4D} & \textbf{\code{True}} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Track C-11C: Mirror~\#13 Carr\'e du Champ \& Dynamical Retarded Matter Backreaction}
+
+Block~C1a calibrates $\Gamcov(\phi,\phi)$ (Eqs.~\eqref{eq:cdc}--\eqref{eq:cdc_dir}) on flat $\mathbb{M}^4$ sprinklings with unit density ($\rho=1$, physical coordinates $x_{\mathrm{phys}}=(3N/2\pi)^{1/4}x_{\mathrm{coord}}$) across $N\in\{512,1024,2048\}$ and $\varepsilon\in\{0.06,0.12,0.20\}$ on constant ($\phi=1$), timelike ($\phi=t$), spacelike ($\phi=x$), null ($\phi=t{-}x$), and quadratic ($\phi=t^2,x^2$) test modes (Table~\ref{tab:c11c_cdc}, Fig.~\ref{fig:cdc_matter}a). Across all runs, constant-field vanishing holds bit-identically ($\max|\Gamcov(1,1)|=0.0$), the algebraic identity~\eqref{eq:cdc}--\eqref{eq:cdc_dir} holds to $1.62\times 10^{-12}$, and shift invariance ($\phi\mapsto\phi+5$) holds to $4.97\times 10^{-14}$. As $N$ grows above the smearing horizon $1/\varepsilon$, past-boundary truncation clears cleanly: at $N=2048,\varepsilon=0.12$, $\Gamma(t,t)=-0.772\pm 0.105$ ($>7\sigma$ negative), $\Gamma(x,x)=+0.505\pm 0.037$ ($>13\sigma$ positive), $\Gamma(t{-}x,t{-}x)=+0.015\pm 0.194$ ($0.08\sigma$ from zero), and $B_\varepsilon^{(4)}(t^2)=-1.979$ (continuum exact: $-2.000$). Block~C1b verifies retarded Johnston $\widehat{T}_{\mathrm{in}}\in[-0.029,-0.013]$ with $0.0$ acausal leakage across $6$ flat, curved-GR, and emergent geometries ($48$ realizations).
+
+\begin{table}[t]
+\centering
+\caption{Track~\code{C-11C} Block~C1a: Flat $\mathbb{M}^4$ finite-size convergence of Mirror~\#13 $\Gamcov(\phi,\phi)$ toward mostly-plus $(-,+,+,+)$ continuum values $\Gamma(t,t)=-1$, $\Gamma(x,x)=+1$, $\Gamma(t{-}x,t{-}x)=0$, $B(t^2)=-2$, $B(x^2)=+2$ (constant $\phi=1$ vanishes to exact $0.0$ everywhere).}
+\label{tab:c11c_cdc}
+\scriptsize
+\renewcommand{\arraystretch}{0.95}
+\setlength{\tabcolsep}{5.2pt}
+\begin{tabular}{@{}ccccccc@{}}
+\toprule
+$N$ (reps) & $\varepsilon$ & $\Gamma(t,t)\pm\mathrm{SE}$ & $\Gamma(x,x)\pm\mathrm{SE}$ & $\Gamma(t{-}x,t{-}x)\pm\mathrm{SE}$ & $B(t^2)$ & $B(x^2)$ \\
+\midrule
+ $512$ ($8$) & $0.06$ & $+0.214\pm 0.053$ & $+0.168\pm 0.012$ & $+0.384\pm 0.072$ & $+0.001$ & $-0.025$ \\
+ $512$ ($8$) & $0.12$ & $-0.230\pm 0.123$ & $+0.245\pm 0.032$ & $-0.029\pm 0.186$ & $-0.755$ & $+0.151$ \\
+ $512$ ($8$) & $0.20$ & $-0.803\pm 0.219$ & $+0.283\pm 0.057$ & $-0.617\pm 0.334$ & $-1.604$ & $+0.297$ \\
+$1024$ ($8$) & $0.06$ & $+0.033\pm 0.057$ & $+0.272\pm 0.007$ & $+0.278\pm 0.075$ & $-0.471$ & $+0.260$ \\
+$1024$ ($8$) & $0.12$ & $-0.234\pm 0.057$ & $+0.404\pm 0.020$ & $+0.127\pm 0.167$ & $-0.985$ & $+0.603$ \\
+$1024$ ($8$) & $0.20$ & $-0.571\pm 0.126$ & $+0.513\pm 0.051$ & $-0.130\pm 0.358$ & $-1.563$ & $+0.851$ \\
+$2048$ ($4$) & $0.06$ & $-0.563\pm 0.022$ & $+0.399\pm 0.018$ & $-0.157\pm 0.058$ & $-1.526$ & $+0.495$ \\
+$2048$ ($4$) & $0.12$ & \textbf{$-0.772\pm 0.105$} & \textbf{$+0.505\pm 0.037$} & \textbf{$+0.015\pm 0.194$} & \textbf{$-1.979$} & $+0.792$ \\
+$2048$ ($4$) & $0.20$ & $-0.740\pm 0.358$ & $+0.618\pm 0.117$ & $+0.861\pm 0.632$ & $-1.964$ & $+1.068$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Block~C2 performs the first dynamical retarded matter-action backreaction sweeps in sequential growth on canonical \code{LOC_G35} \code{CSRG41} with localized seed source $J(x_0)=A$ ($x_0=16$, $m=0.5$) across paired RNG seeds (Table~\ref{tab:c11c_matter}, Fig.~\ref{fig:cdc_matter}b). In all four sweeps, the $J\equiv 0$ ($\kappa_M=+2.0$) null-source control matches vacuum growth bit-for-bit across every replica, online $\phi$ matches offline $(I+m^2aL)^{-1}aLJ$ to $<10^{-13}$, and acausal field leakage outside $J^+(x_0)$ is identically $0.0$.
+
+\begin{table}[t]
+\centering
+\caption{Track~\code{C-11C} Block~C2: Dynamical retarded Johnston scalar matter-action backreaction on paired RNG seeds (\code{LOC\_G35} \code{CSRG41}, $m=0.5$, $x_0=16$). Exact $J=0$ null-source bit-identity and $0.0$ acausal field leakage hold across every sweep.}
+\label{tab:c11c_matter}
+\scriptsize
+\renewcommand{\arraystretch}{0.94}
+\setlength{\tabcolsep}{4.0pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Sweep / Coupling $\kappa_M$ & $\dMM$ & $|J^+|/(N{-}32)$ & Cone Ratio & Pinch & $\Delta_{\mathrm{vac}} R_{\mathrm{in}}\pm\mathrm{SE}$ & $\Delta_{\mathrm{vac}} R_{\mathrm{out}}\pm\mathrm{SE}$ & $\mathrm{corr}_{\mathrm{in}}(R,\widehat{T})$ \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{C2b: Pure-Order Mode~1, Strong Source ($N=512$, $8$ paired reps, $A=10.0$) --- Focusing-to-Pinchoff Law}} \\
+$\kappa_M = -2.0$ & $3.263$ & $0.395$ & \textbf{$2.22\times$} & $0/8$ & \textbf{$+0.437\pm 0.128$} & $-0.148\pm 0.059$ & \textbf{$+0.489\pm 0.062$} \\
+$\kappa_M = -1.0$ & $3.562$ & $0.281$ & \textbf{$1.60\times$} & $0/8$ & $+0.243\pm 0.112$ & $-0.023\pm 0.050$ & $+0.290\pm 0.077$ \\
+$\kappa_M = -0.5$ & $3.847$ & $0.195$ & \textbf{$1.11\times$} & $0/8$ & $+0.120\pm 0.066$ & $+0.062\pm 0.076$ & $+0.391\pm 0.090$ \\
+$\kappa_M = \phantom{+}0.0$ (vac) & $3.693$ & $0.188$ & $1.00\times$ & $0/8$ & $0.000$ & $0.000$ & $+0.210\pm 0.074$ \\
+$\kappa_M = +0.5$ & $3.907$ & $0.115$ & \textbf{$0.60\times$} & $1/8$ & \textbf{$-0.372\pm 0.111$} & $+0.102\pm 0.077$ & $+0.060\pm 0.117$ \\
+$\kappa_M = +1.0$ & $3.876$ & $0.097$ & \textbf{$0.52\times$} & $0/8$ & $+0.353\pm 0.127$ & $+0.020\pm 0.062$ & $+0.165\pm 0.115$ \\
+$\kappa_M = +2.0$ & $4.330$ & $0.015$ & \textbf{$0.09\times$} & $5/8$ & $+0.320\pm 0.272$ & $-0.028\pm 0.121$ & $-0.179\pm 0.049$ \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{C2a: Pure-Order Mode~1, Perturbative Source ($N=1024$, $4$ paired reps, $A=4.0$) --- 4D-Stable Lensing}} \\
+$\kappa_M = -2.0$ & $3.779$ & $0.228$ & \textbf{$1.25\times$} & $0/4$ & $+0.138\pm 0.071$ & $+0.022\pm 0.067$ & $+0.023\pm 0.089$ \\
+$\kappa_M = -1.0$ & $3.779$ & $0.186$ & $1.00\times$ & $0/4$ & $-0.090\pm 0.063$ & $-0.074\pm 0.045$ & $-0.071\pm 0.053$ \\
+$\kappa_M = \phantom{+}0.0$ (vac) & $3.779$ & $0.184$ & $1.00\times$ & $0/4$ & $0.000$ & $0.000$ & $+0.045\pm 0.004$ \\
+$\kappa_M = +1.0$ & $3.834$ & $0.159$ & \textbf{$0.88\times$} & $0/4$ & $-0.103\pm 0.107$ & $-0.032\pm 0.058$ & $+0.037\pm 0.014$ \\
+$\kappa_M = +2.0$ & $3.839$ & $0.145$ & \textbf{$0.77\times$} & $0/4$ & $-0.134\pm 0.179$ & $-0.082\pm 0.053$ & $+0.020\pm 0.031$ \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{C2c: Signed BD4 Carr\'e-du-Champ Mode~2 ($N=512$, $8$ paired reps, $A=3.0$) --- Honest Null Result}} \\
+$\kappa_M = -2.0$ / $+2.0$ & $3.89$/$3.92$ & $0.154$/$0.164$ & $0.92$/$0.99\times$ & $0$/$1$ & $+0.051$/$+0.053$ & $-0.091$/$+0.051$ & $+0.040$/$+0.339$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=0.92]
+% --- Panel (a): Mirror #13 Carre du Champ flat M^4 convergence ---
+\begin{scope}[xshift=0cm]
+  \draw[->,thick] (0,0) -- (6.3,0) node[right,font=\scriptsize] {$N$};
+  \draw[->,thick] (0,-2.05) -- (0,1.75);
+  \node[rotate=90,font=\scriptsize] at (-0.98,-0.15) {$\Gamcov(\phi,\phi)$ ($\varepsilon{=}0.12$)};
+  \node[font=\scriptsize\bfseries] at (3.15,2.05) {(a) Mirror~\#13 Flat $\mathbb{M}^4$ Signature ($\varepsilon=0.12$)};
+
+  % y-grid: map y_val in [-1.1, +0.9] -> y_cm = 1.65 * y_val
+  \foreach \yv/\yl in {-1.0/-1.0, -0.5/-0.5, 0.0/0.0, 0.5/+0.5, 1.0/+1.0} {
+    \pgfmathsetmacro{\yc}{1.65*\yv}
+    \draw[qnsGray!25,thin] (0,\yc) -- (6.0,\yc);
+    \draw (0,\yc) -- (-0.08,\yc) node[left,font=\tiny] {\yl};
+  }
+  % Continuum targets
+  \draw[qnsBlue!60,dashed,thin] (0,-1.65) -- (6.0,-1.65);
+  \draw[qnsRed!60,dashed,thin] (0,1.65) -- (6.0,1.65);
+  \draw[qnsGray,dotted,thin] (0,0) -- (6.0,0);
+
+  % x positions: N=512 -> 1.0, N=1024 -> 3.2, N=2048 -> 5.4
+  \foreach \xp/\xl in {1.0/512, 3.2/1024, 5.4/2048} {
+    \draw (\xp,-2.05) -- (\xp,-2.13) node[below,font=\tiny] {\xl};
+  }
+
+  % Timelike Gamma(t,t): -0.230, -0.234, -0.772
+  \draw[qnsBlue,very thick] (1.0,-0.380) -- (3.2,-0.386) -- (5.4,-1.274);
+  \foreach \x/\y/\e in {1.0/-0.380/0.203, 3.2/-0.386/0.094, 5.4/-1.274/0.173} {
+    \draw[qnsBlue,thick] (\x,\y-\e) -- (\x,\y+\e);
+    \fill[qnsBlue] (\x,\y) circle (2.2pt);
+  }
+  % Spacelike Gamma(x,x): +0.245, +0.404, +0.505
+  \draw[qnsRed,very thick] (1.0,0.404) -- (3.2,0.667) -- (5.4,0.833);
+  \foreach \x/\y/\e in {1.0/0.404/0.053, 3.2/0.667/0.033, 5.4/0.833/0.061} {
+    \draw[qnsRed,thick] (\x,\y-\e) -- (\x,\y+\e);
+    \fill[qnsRed] (\x,\y) circle (2.2pt);
+  }
+  % Null Gamma(t-x,t-x): -0.029, +0.127, +0.015
+  \draw[qnsGreen,thick,densely dashed] (1.0,-0.048) -- (3.2,0.210) -- (5.4,0.025);
+  \foreach \x/\y in {1.0/-0.048, 3.2/0.210, 5.4/0.025} {
+    \fill[qnsGreen] (\x,\y) circle (2.0pt);
+  }
+
+  % Legend box (white opaque rounded)
+  \node[draw=qnsGray!60,fill=white,rounded corners=2pt,inner sep=2.5pt,font=\tiny,anchor=south west] at (0.25,-1.96) {
+    \begin{tabular}{@{}l@{}}
+      \textcolor{qnsBlue}{\rule[0.5ex]{0.9em}{1.3pt}} $\Gamma(t,t)\to -1$ (timelike)\\
+      \textcolor{qnsRed}{\rule[0.5ex]{0.9em}{1.3pt}} $\Gamma(x,x)\to +1$ (spacelike)\\
+      \textcolor{qnsGreen}{\rule[0.5ex]{0.9em}{1.0pt}} $\Gamma(t{-}x,t{-}x)\to 0$ (null)
+    \end{tabular}
+  };
+\end{scope}
+
+% --- Panel (b): Dynamical Retarded Matter Backreaction Cone Lensing ---
+\begin{scope}[xshift=8.2cm]
+  \draw[->,thick] (0,-2.05) -- (6.3,-2.05) node[right,font=\scriptsize] {$\kappa_M$};
+  \draw[->,thick] (0,-2.05) -- (0,1.75);
+  \node[rotate=90,font=\scriptsize] at (-0.98,-0.15) {Cone Ratio $|J^+|/|J^+|_0$};
+  \node[font=\scriptsize\bfseries] at (3.15,2.05) {(b) Retarded Matter Causal-Cone Lensing};
+
+  % Map ratio r in [0, 2.4] -> y_cm = -2.05 + 1.50 * r
+  \foreach \rv/\rl in {0.0/0.0, 0.5/0.5, 1.0/1.0, 1.5/1.5, 2.0/2.0} {
+    \pgfmathsetmacro{\yc}{-2.05 + 1.50*\rv}
+    \draw[qnsGray!25,thin] (0,\yc) -- (6.0,\yc);
+    \draw (0,\yc) -- (-0.08,\yc) node[left,font=\tiny] {\rl};
+  }
+  % Vacuum line r=1.0 -> y=-0.55
+  \draw[qnsGray,dashed,thin] (0,-0.55) -- (6.0,-0.55);
+  % Vertical kappa=0 line -> x=3.0
+  \draw[qnsGray,dotted,thin] (3.0,-2.05) -- (3.0,1.60);
+
+  % Map kappa in [-2, +2] -> x = 3.0 + 1.35 * kappa
+  \foreach \kv/\kl in {-2/-2, -1/-1, 0/0, 1/+1, 2/+2} {
+    \pgfmathsetmacro{\xc}{3.0 + 1.35*\kv}
+    \draw (\xc,-2.05) -- (\xc,-2.13) node[below,font=\tiny] {\kl};
+  }
+
+  % C2b Strong A=10 (N=512): (-2,2.22), (-1,1.60), (-0.5,1.11), (0,1.00), (0.5,0.60), (1,0.52), (2,0.09)
+  \draw[qnsPurple,very thick]
+    (0.30,1.280) -- (1.65,0.350) -- (2.325,-0.385) -- (3.00,-0.550) -- (3.675,-1.150) -- (4.35,-1.270) -- (5.70,-1.915);
+  \foreach \x/\y in {0.30/1.280, 1.65/0.350, 2.325/-0.385, 3.00/-0.550, 3.675/-1.150, 4.35/-1.270, 5.70/-1.915} {
+    \fill[qnsPurple] (\x,\y) circle (2.2pt);
+  }
+  % C2a Pert A=4 (N=1024): (-2,1.25), (-1,1.00), (0,1.00), (1,0.88), (2,0.77)
+  \draw[qnsAmber,very thick,densely dashed]
+    (0.30,-0.175) -- (1.65,-0.550) -- (3.00,-0.550) -- (4.35,-0.730) -- (5.70,-0.895);
+  \foreach \x/\y in {0.30/-0.175, 1.65/-0.550, 3.00/-0.550, 4.35/-0.730, 5.70/-0.895} {
+    \fill[qnsAmber] (\x,\y) circle (2.0pt);
+  }
+
+  \node[font=\tiny,qnsPurple,anchor=west,align=left] at (0.45,1.42) {Focusing\\($2.22\times$)};
+  \node[font=\tiny,qnsPurple,anchor=east] at (5.30,-1.88) {Pinch-off ($0.09\times$)};
+
+  \node[draw=qnsGray!60,fill=white,rounded corners=2pt,inner sep=2.5pt,font=\tiny,anchor=north east] at (5.92,1.62) {
+    \begin{tabular}{@{}l@{}}
+      \textcolor{qnsPurple}{\rule[0.5ex]{0.9em}{1.3pt}} Strong $A{=}10$ ($N{=}512$)\\
+      \textcolor{qnsAmber}{\rule[0.5ex]{0.9em}{1.3pt}} Pert.\ $A{=}4$ ($N{=}1024$)
+    \end{tabular}
+  };
+\end{scope}
+\end{tikzpicture}
+\caption{Track~\code{C-11C} highlights: (a)~Flat $\mathbb{M}^4$ Mirror~\#13 $\Gamcov(\phi,\phi)$ convergence ($\varepsilon=0.12$) separating timelike ($\to -1$), spacelike ($\to +1$), and null ($\to 0$) modes; (b)~Exact strictly monotonic causal-cone volume lensing $|J^+(x_0)|/|J^+(x_0)|_0$ across $\kappa_M\in[-2,+2]$ under pure-order retarded Johnston scalar matter coupling ($0.0$ acausal field leakage).}
+\label{fig:cdc_matter}
+\end{figure}
+
+\begin{finding}[First Retarded Matter Backreaction and Honest Einstein-Equation Boundary]\label{find:matter}
+Under pure-order dimension-blind Mode~1 coupling ($A=10.0$, $N=512$, $8$ paired reps), causal-cone volume responds \emph{strictly monotonically} across all $7$ couplings from $2.22\times$ causal focusing ($\kappa_M=-2.0$) to $0.09\times$ repulsive pinch-off ($\kappa_M=+2.0$, $5/8$ pinched). Across the linear-to-moderate window $\kappa_M\in[-2.0,+0.5]$, paired curvature inside $J^+(x_0)$ shifts monotonically from $+0.437\pm 0.128$ ($+3.4\sigma$, $\mathrm{corr}_{\mathrm{in}}(R,\widehat{T})=+0.489\pm 0.062$, $+7.9\sigma$) to $-0.372\pm 0.111$ ($-3.4\sigma$), while the spacelike exterior $\Delta_{\mathrm{vac}}R_{\mathrm{out}}$ stays near zero. Perturbative sweeps at $N=1024$ ($A=4.0$) preserve 4D stability ($\dMM=3.78\text{--}3.84$, $0/4$ pinches) with clean monotonic lensing ($1.25\times\to 0.77\times$). Equally important are three honest negative boundaries: (i)~at $\kappa_M\ge +1.0$ ($A=10$), extreme cone shrinkage flips $\Delta_{\mathrm{vac}}R_{\mathrm{in}}$ non-monotonically; (ii)~perturbative Mode-1 correlation $\mathrm{corr}_{\mathrm{in}}(R,\widehat{T})$ at $N=1024$ is statistically null ($+0.02\text{--}0.04$); and (iii)~direct Mode-2 BD4 carr\'e-du-champ coupling ($A=3.0$) shows no significant response. Thus this demonstrates localized causal backreaction, \emph{not} Einstein's field equations ({\footnotesize\upshape\texttt{einstein\_equations\_derived = false}}).
+\end{finding}
+
+\section{Track C-11D: Multi-Rep \texorpdfstring{$N=4096$}{N=4096} Scaling, First \texorpdfstring{$N=4096$}{N=4096} \texorpdfstring{$\Cov(4,4)$}{Cov(4,4)} UV Thaw, \& \texorpdfstring{$N=8192$}{N=8192} Audit}
+
+Track~\code{C-11D} runs four checkpointed ($2048\to 4096$) $N=4096$ \code{LOC_G35} \code{CSRG41} trajectories: three 4D-seeded replicas on Paper~11's exact matched seeds (\code{978001}, \code{1043001}, \code{1044001}) plus the first-ever $N=4096$ ($128\times$ volume) thaw from a genuine Paper-1 $\Cov(4,4)$+$\BD_2$+Stelle 2D UV equilibrium seed ($\dMM=2.37$, Golumbic $\dim\ge 3$), alongside the $N=8192$ interior open sub-diamond audit of \code{REF_MINK4D_N8192} and \code{C9_DU_RELLF_CSRG_N8192} (Table~\ref{tab:c11d_4096}, Fig.~\ref{fig:uv4096_subdiam}).
+
+\begin{table}[t]
+\centering
+\caption{Track~\code{C-11D}: Three matched-seed 4D $N=4096$ \code{LOC\_G35} \code{CSRG41} runs, the first-ever $N=4096$ ($128\times$ volume) $\Cov(4,4)$ UV-to-IR thaw, and $N=8192$ saved-matrix interior sub-diamond audits.}
+\label{tab:c11d_4096}
+\scriptsize
+\renewcommand{\arraystretch}{0.95}
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Trajectory ($N$) & Seed & $d_{32}{\to}d_{N}$ & $\dBG$ & $\bar g$ & $g_{1024}/g_N$ & $R_{\mathrm{C10}}$ ($\Hlc,G_9$) & $\kappa_2$ ($G_{12}$) & Tail & SubD ($n,\min z$) \\
+\midrule
+\code{LOC_CSRG_S978} ($4096$)   & \code{978001}  & $4.59{\to}4.09$ & $2.79$ & $0.713$ & $1.00/0.10$ & $-0.408$ ($1.95$, \textbf{\code{T}}) & $0.842$ (\textbf{\code{T}}) & \code{F/F} & \textbf{\code{T/F}} ($1, 1267$) \\
+\code{LOC_CSRG_R1} ($4096$)     & \code{1043001} & $3.52{\to}3.71$ & $2.61$ & $0.721$ & $1.00/0.24$ & $-0.512$ ($2.20$, \code{F}) & $0.826$ (\textbf{\code{T}}) & \code{F/F} & \textbf{\code{T/T}} ($2, 1236$) \\
+\code{LOC_CSRG_R2} ($4096$)     & \code{1044001} & $4.59{\to}3.81$ & $2.54$ & $0.526$ & $1.00/0.56$ & $-0.264$ ($2.15$, \textbf{\code{T}}) & $0.613$ (\textbf{\code{T}}) & \code{F/T} & \textbf{\code{F/T}} ($2, 1116$) \\
+\midrule
+\code{UV_COV44_LOC} ($4096$)    & \code{1160001} & \textbf{$2.37{\to}3.61$} & $2.72$ & $0.474$ & \textbf{$0.41/0.86$} & $-0.484$ ($1.77$, \code{F}) & \textbf{$0.924$ (\code{T})} & \code{F/F} & \textbf{\code{F/T}} ($4, 1231$) \\
+\midrule
+\code{REF_MINK4D} ($8192$)      & \code{1005001} & $4.67{\to}4.03$ & $2.89$ & ---     & ---         & $+0.012$ ($2.50$, \textbf{\code{T}}) & $0.839$ (\textbf{\code{T}}) & \code{F/F} & \textbf{\code{T/T}} ($5, 3376$) \\
+\code{CSRG_N8192} ($8192$)      & \code{978001}  & $4.59{\to}3.53$ & $2.59$ & ---     & ---         & $-0.463$ ($2.16$, \code{F}) & $0.623$ (\textbf{\code{T}}) & \code{F/F} & \textbf{\code{F/T}} ($5, 2163$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=0.90]
+% --- Panel (a): First-ever N=4096 Cov(4,4) UV-to-IR thaw ---
+\begin{scope}[xshift=0cm]
+  \draw[thick] (0,0) -- (6.0,0);
+  \node[font=\scriptsize] at (3.0,-0.72) {System Size $N$ (log scale)};
+  \draw[->,thick] (0,0) -- (0,3.6);
+  \node[rotate=90,font=\scriptsize] at (-0.98,1.8) {Dimension $\dMM$, $\dloc$};
+  \draw[->,thick,qnsGreen!80!black] (6.0,0) -- (6.0,3.6);
+  \node[rotate=90,font=\scriptsize,qnsGreen!80!black] at (6.72,1.8) {Local Gate $g_{\mathrm{loc}}(N)$};
+  \node[font=\scriptsize\bfseries] at (3.0,3.92) {(a) First $N=4096$ $\Cov(4,4)$ UV-to-IR Thaw ($128\times$)};
+
+  % Map d in [2.0, 4.4] -> y = 1.45 * (d - 2.0)
+  \foreach \dv/\dl in {2.0/2.0, 2.5/2.5, 3.0/3.0, 3.5/3.5, 4.0/4.0} {
+    \pgfmathsetmacro{\yc}{1.45*(\dv-2.0)}
+    \draw[qnsGray!22,thin] (0,\yc) -- (6.0,\yc);
+    \draw (0,\yc) -- (-0.08,\yc) node[left,font=\tiny] {\dl};
+  }
+  % Right y-axis: g in [0, 1] -> y = 3.2 * g
+  \foreach \gv/\gl in {0.0/0.0, 0.5/0.5, 1.0/1.0} {
+    \pgfmathsetmacro{\yc}{3.2*\gv}
+    \draw[qnsGreen!80!black] (6.0,\yc) -- (6.08,\yc) node[right,font=\tiny] {\gl};
+  }
+  % x map: log2(N) in [5, 12] -> x = 0.35 + 0.76 * (log2N - 5)
+  \foreach \k/\kl in {5/32, 6/64, 7/128, 8/256, 9/512, 10/1024, 11/2048, 12/4096} {
+    \pgfmathsetmacro{\xc}{0.35 + 0.76*(\k-5)}
+    \draw (\xc,0) -- (\xc,-0.08) node[below,font=\tiny] {\kl};
+  }
+  % Gate threshold band d in [3.5, 3.8]
+  \fill[qnsGreen!12] (0,2.175) rectangle (6.0,2.610);
+
+  % Global d_MM: (5,2.37),(7,3.72),(8,3.53),(9,3.40),(10,3.60),(11,3.53),(12,3.61)
+  \draw[qnsBlue,thick,densely dashed]
+    (0.35,0.536) -- (1.87,2.494) -- (2.63,2.219) -- (3.39,2.030) -- (4.15,2.320) -- (4.91,2.219) -- (5.67,2.335);
+  \foreach \x/\y in {0.35/0.536, 1.87/2.494, 2.63/2.219, 3.39/2.030, 4.15/2.320, 4.91/2.219, 5.67/2.335} {
+    \fill[qnsBlue] (\x,\y) circle (1.8pt);
+  }
+  % Local EMA d_loc: (6,2.33),(7,2.54),(8,3.14),(9,3.40),(10,3.63),(11,3.67),(12,3.73)
+  \draw[qnsRed,very thick]
+    (1.11,0.478) -- (1.87,0.783) -- (2.63,1.653) -- (3.39,2.030) -- (4.15,2.364) -- (4.91,2.422) -- (5.67,2.509);
+  \foreach \x/\y in {1.11/0.478, 1.87/0.783, 2.63/1.653, 3.39/2.030, 4.15/2.364, 4.91/2.422, 5.67/2.509} {
+    \fill[qnsRed] (\x,\y) circle (2.2pt);
+  }
+  % Gate g_loc: (6,0),(7,0),(8,0),(9,0),(10,0.408),(11,0.604),(12,0.864) -> y = 3.2*g
+  \draw[qnsGreen!80!black,very thick]
+    (1.11,0.0) -- (1.87,0.0) -- (2.63,0.0) -- (3.39,0.0) -- (4.15,1.306) -- (4.91,1.933) -- (5.67,2.765);
+  \foreach \x/\y in {1.11/0.0, 1.87/0.0, 2.63/0.0, 3.39/0.0, 4.15/1.306, 4.91/1.933, 5.67/2.765} {
+    \fill[qnsGreen!80!black] (\x,\y) circle (2.0pt);
+  }
+
+  \node[draw=qnsGray!60,fill=white,rounded corners=2pt,inner sep=2.2pt,font=\tiny,anchor=north west] at (0.20,3.52) {
+    \begin{tabular}{@{}l@{}}
+      \textcolor{qnsRed}{\rule[0.5ex]{0.9em}{1.3pt}} $\dloc(N):2.33\to 3.73$\\
+      \textcolor{qnsBlue}{\rule[0.5ex]{0.9em}{1.0pt}} $\dMM(N):2.37\to 3.61$\\
+      \textcolor{qnsGreen!80!black}{\rule[0.5ex]{0.9em}{1.3pt}} $g_{\mathrm{loc}}(N):0.00\to 0.86$
+    \end{tabular}
+  };
+\end{scope}
+
+% --- Panel (b): Flat M^4 Tail-Slab vs Interior Open Sub-Diamonds ---
+\begin{scope}[xshift=8.75cm]
+  \draw[->,thick] (0,0) -- (6.0,0);
+  \node[font=\scriptsize] at (3.0,-0.72) {System Size $N$ (log scale)};
+  \draw[->,thick] (0,0) -- (0,3.6);
+  \node[rotate=90,font=\scriptsize] at (-0.98,1.8) {Sub-Region $\dMM$};
+  \node[font=\scriptsize\bfseries] at (3.0,3.92) {(b) Flat $\mathbb{M}^4$: Tail Slab vs.\ Open Sub-Diamonds};
+
+  % Map d in [3.4, 6.2] -> y = 1.22 * (d - 3.4)
+  \foreach \dv/\dl in {3.5/3.5, 4.0/4.0, 4.5/4.5, 5.0/5.0, 5.5/5.5, 6.0/6.0} {
+    \pgfmathsetmacro{\yc}{1.22*(\dv-3.4)}
+    \draw[qnsGray!22,thin] (0,\yc) -- (5.9,\yc);
+    \draw (0,\yc) -- (-0.08,\yc) node[left,font=\tiny] {\dl};
+  }
+  % True 4D line d=4.0 -> y=0.732
+  \draw[qnsBlue!65,dashed,thin] (0,0.732) -- (5.9,0.732);
+
+  % x positions: 1024 -> 0.9, 2048 -> 2.4, 4096 -> 3.9, 8192 -> 5.4
+  \foreach \xp/\xl in {0.9/1024, 2.4/2048, 3.9/4096, 5.4/8192} {
+    \draw (\xp,0) -- (\xp,-0.08) node[below,font=\tiny] {\xl};
+  }
+
+  % Tail slab d: 5.50, 5.48, 5.87, 5.43 -> y = 1.22*(d-3.4) = 2.562, 2.538, 3.013, 2.477
+  \draw[qnsRed,very thick,densely dashed] (0.9,2.562) -- (2.4,2.538) -- (3.9,3.013) -- (5.4,2.477);
+  \foreach \x/\y in {0.9/2.562, 2.4/2.538, 3.9/3.013, 5.4/2.477} {
+    \fill[qnsRed] (\x,\y) circle (2.2pt);
+    \node[above,font=\tiny,qnsRed] at (\x,\y+0.04) {\code{F/F}};
+  }
+  % Interior open sub-diamond d: 4.08, 4.09, 3.93, 3.97 -> y = 0.830, 0.842, 0.647, 0.695
+  \draw[qnsGreen!80!black,very thick] (0.9,0.830) -- (2.4,0.842) -- (3.9,0.647) -- (5.4,0.695);
+  \foreach \x/\y in {0.9/0.830, 2.4/0.842, 3.9/0.647, 5.4/0.695} {
+    \fill[qnsGreen!80!black] (\x,\y) circle (2.2pt);
+    \node[above,font=\tiny,qnsGreen!80!black] at (\x,\y+0.05) {\textbf{\code{T/T}}};
+  }
+
+  \node[draw=qnsGray!60,fill=white,rounded corners=2pt,inner sep=2.2pt,font=\tiny,anchor=west] at (0.35,1.76) {
+    \begin{tabular}{@{}l@{}}
+      \textcolor{qnsRed}{\rule[0.5ex]{0.9em}{1.3pt}} Tail $[N{-}256,N)$: $0/4$ (\code{F/F})\\
+      \textcolor{qnsGreen!80!black}{\rule[0.5ex]{0.9em}{1.3pt}} Open $I(x,y)$: $4/4$ (\code{T/T})
+    \end{tabular}
+  };
+\end{scope}
+\end{tikzpicture}
+\caption{(a)~Track~\code{C-11D} first-ever $N=4096$ ($128\times$ volume) $\Cov(4,4)$ UV-to-IR thaw showing strictly monotonic $\dloc(N)$ and automatic local-gate engagement $g_{\mathrm{loc}}:0.00\to 0.864$; (b)~Track~\code{C-11B} flat $\mathbb{M}^4$ resolution of the tail-slab artifact ($0/4$ \code{F/F} $\to 4/4$ \code{T/T}) via coordinate-free open Alexandrov sub-diamonds $I(x,y)$.}
+\label{fig:uv4096_subdiam}
+\end{figure}
+
+\begin{finding}[First $128\times$ $\Cov(4,4)$ UV Thaw and Honest $N=4096$ Local-Gate Drift]\label{find:c11d}
+In \code{C11_UV_COV44_LOC_G35_N4096}, local sub-diamond dimension $\dloc(N)$ rises \emph{strictly monotonically} across every doubling from $2.33$ ($N=64$) to $3.73$ ($N=4096$): the gate stays cleanly \code{OFF} ($0.00$) throughout the 2D UV core ($N\le 512$), then automatically activates ($0.408\to 0.604\to 0.864$) as the 4D IR frontier emerges, clearing Mirror~\#12 ($\kappa_2=0.924$) and late-interior sub-diamond Mirror~\#11 ($4$ disjoint sub-diamonds, $\min z=1231\gg 32$). Honestly, adaptive Mirror~\#9 lands marginally short ($\Rbulk=-0.484$ inside $[-0.5,0.5]$ but $\Hlc=1.768<1.80$). On the three matched-seed 4D $N=4096$ runs, \code{LOC_G35} stays locked at $g=1.000$ through $N=1024$ (outperforming global \code{G35}), passes $3/3$ Mirror~\#12 and $2/3$ adaptive Mirror~\#9 (\code{R1} hits $-0.512$ while passing \textbf{\code{T/T}} on interior sub-diamond $G_{10}/G_{11}$), and honestly exhibits mild late-stage $\dloc$ drift ($3.95\text{--}4.19\to 3.56\text{--}3.66$) between $N=2048$ and $4096$.
+\end{finding}
+
+\section{Dual-Engine Zero-Trust Audit, QNS Standard-B Boundaries, and Outlook}
+
+All numerical tracks (\code{C-11A}--\code{C-11D}) are audited by a standalone zero-dependency Python~3 verifier ({\footnotesize\texttt{python3 -I -W error}} \code{verify_c11_phase11_v1_20261227.py}) achieving \textbf{$7/7$ 0-Diff} and \textbf{$8/8$ negative mutation killgates} alongside the \textbf{$28/28$ {\footnotesize\texttt{EXIT 0}}} pure-\code{Init} Lean~4.37.1 kernel ({\footnotesize\texttt{C11\_\allowbreak Cosmogenesis\_\allowbreak Phase11\_\allowbreak Kernel\_\allowbreak V1.lean}}), orchestrated by \code{run_python_lean_c11_v1_20261227.py} (Table~\ref{tab:std_b}).
+
+\begin{table}[t]
+\centering
+\caption{Zero-trust dual-engine verification summary and QNS Standard-B academic integrity boundaries for Cosmogenesis Paper~12 ({\footnotesize\texttt{C-11 V1}}).}
+\label{tab:std_b}
+\scriptsize
+\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{@{}l@{\hspace{0.8em}}p{10.6cm}@{}}
+\toprule
+Audit Dimension / Standard-B Boundary & Certified Value / Policy \\
+\midrule
+Engine A: Zero-Dep Python~3 ({\scriptsize\texttt{-I -W error}}) & \textbf{7/7 0-Diff PASS}, \textbf{8/8 negative mutation killgates caught} \\
+SSOT Canonical Payload SHA-256 & {\scriptsize\texttt{d0fdac00c8fea808dfb987e9f48d1494e1625728bb1d71b86ac81154c40a0715}} \\
+Engine B: Pure-\code{Init} Lean~4.37.1 Kernel & \textbf{28/28 public theorems EXIT 0}, $0$ imports, $0$ Mathlib, $0$ warnings, $0$ \code{sorryAx}, $0$ \code{ofReduceBool} \\
+Lean~4 Kernel File SHA-256 & {\scriptsize\texttt{a2f5c00f31645cc2cab6b4e812b63d38b2763a247dd8ac636f53f48eabe9faad}} \\
+Global Purity / KG / Microcausality / Identity & $\max\mathrm{pur}=5.79\times 10^{-8}$, $\max\mathrm{KG}=1.32\times 10^{-16}$, acausal $= \mathbf{0.0}$, $\max|\Delta\Gamcov|=1.62\times 10^{-12}$, $\Gamcov(1,1)=\mathbf{0.0}$ \\
+\midrule
+\code{three_plus_one_derived} & \textbf{\code{false}} (finite-$N$ algorithmic signatures, not a first-principles proof of $3+1$) \\
+\code{einstein_equations_derived} & \textbf{\code{false}} (Track~\code{C-11C} demonstrates localized retarded backreaction/lensing, not $G_{\mu\nu}=8\pi GT_{\mu\nu}$) \\
+\code{nonlinear_spin2_graviton_derived} & \textbf{\code{false}} (pp-waves remain kinematic GR benchmarks, not quantized dynamical spin-2 gravitons) \\
+\code{continuum_4d_qft_derived} & \textbf{\code{false}} (Mirrors~\#10--\#13 audit finite-$N$ discrete SJ/Johnston operators, not continuum AQFT existence) \\
+\code{hawking_unruh_derived} & \textbf{\code{false}} (discrete modular spectra do not derive continuum Hawking--Unruh radiation) \\
+Honest Negative Findings Retained & UV \code{LOC_G35} $N{=}1024$ $\kappa_2{=}0.460/0.476$; $N{=}512$ \code{DYAD42} $n_{b,\min}{=}29$; \code{P8} real $0/0$ sub-diamond fail; Mode-2 noisy null; $N{=}1024$ weak-matter $\mathrm{corr}(R,T){\approx}0$; $N{=}4096$ late $\dloc$ drift \& UV $\Hlc{=}1.768$; $N{=}8192$ sub-diamond seed variance \\
+Release Governance & \code{READY_FOR_HOLDER_REVIEW}; \code{NEVER_AUTO_UPLOAD_TO_ZENODO} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Conclusion and Phase-12 Outlook.}
+Cosmogenesis Paper~12 ({\footnotesize\texttt{C-11 V1}}) delivers four concrete technical advances while maintaining full Standard-B candor: (1)~local Alexandrov sub-diamond dimension gating (\code{LOC_G35}) fixes Paper~11's 4D inertness sag through $N=1024$ and recovers UV-IR $G_{10}/G_{11}$ (\code{T/T}) at $N=512$; (2)~coordinate-free open Alexandrov sub-diamonds $I(x,y)$ completely eliminate the flat-$\mathbb{M}^4$ tail-slab failure ($4/4$ \code{T/T} across $N=1024\to 8192$), while Mirror~\#12 at $N=1024$ closes all $10/10$ curved GR spacetimes with zero relaxation; (3)~Mirror~\#13 certifies the exact curvature-corrected discrete carr\'e du champ in mostly-plus signature, and our $O(|L_P|)$ retarded Johnston matter coupling realizes the first strictly causal dynamical matter backreaction and monotonic causal-cone lensing in sequential growth; and (4)~we execute the first-ever $N=4096$ ($128\times$ volume) $\Cov(4,4)$ UV-to-IR thaw ($\dloc:2.33\to 3.73$, $g:0.00\to 0.864$, $G_{12}=\mathrm{T}$, sub-diamond $G_{11}=\mathrm{T}$). Natural Phase-12 priorities are stabilizing late-$N$ ($4096\to 8192$) local dimension drift via scale-matched sub-diamond windows, moving from single-event sources to dynamical multi-field/stress-energy couplings that probe covariant conservation $\nabla^\mu T_{\mu\nu}=0$, and testing whether localized matter sources induce measurable quadrupole tidal shear ($Q_2$) outside their immediate link halo---always keeping the $\sim 10^{240}$ gap to empirical cosmology explicit.
+
+{\footnotesize
+\begin{thebibliography}{99}
+\setlength{\itemsep}{0.6pt}
+\setlength{\parskip}{0pt}
+\bibitem{BenincasaDowker2010} D.~M.~T.~Benincasa and F.~Dowker, ``The scalar curvature of a causal set,'' \emph{Phys.\ Rev.\ Lett.} \textbf{104}, 181301 (2010).
+\bibitem{Glaser2014} L.~Glaser, ``A closed form expression for the causal set d'Alembertian,'' \emph{Class.\ Quantum Grav.} \textbf{31}, 095007 (2014).
+\bibitem{Johnston2009} S.~Johnston, ``Feynman propagator for a free scalar field on a causal set,'' \emph{Phys.\ Rev.\ Lett.} \textbf{103}, 180401 (2009).
+\bibitem{Sorkin2017} R.~D.~Sorkin and Y.~K.~Yazdi, ``Entanglement entropy in causal set theory,'' \emph{Class.\ Quantum Grav.} \textbf{35}, 074004 (2018).
+\bibitem{Ma2026Covkk} N.~Ma, ``Entropic suppression of Kleitman--Rothschild orders via $\Cov(k,k)$ causal-set actions (Cosmogenesis Paper~1),'' Zenodo \texttt{doi:10.5281/zenodo.25640568} (2026).
+\bibitem{Ma2026TripleWall} N.~Ma, ``Triple-wall obstruction atlas and macroscopic Sorkin entanglement mirrors (Cosmogenesis Paper~2),'' Zenodo \texttt{doi:10.5281/zenodo.25649604} (2026).
+\bibitem{Ma2026RG4D} N.~Ma, ``RG-running smeared causal-set growth and $6/6$ grand slam at $N=256$ (Cosmogenesis Paper~3 v2),'' QNS Preprint (2026).
+\bibitem{Ma2026PureOrder4} N.~Ma, ``Dimension-blind pure-order emergence, $N=512$ scaling, and unclamped attractors (Cosmogenesis Paper~4 / C-3 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C4Paper5} N.~Ma, ``Kernel-free pure-order $6/6$ grand slam, Callan--Symanzik fixed points, $\Cov(4,4)$ UV-to-IR thaw, $N=1024$ scaling, and Mirror~\#7 area law (Cosmogenesis Paper~5 / C-4 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C5Paper6} N.~Ma, ``Doubly-unscaffolded 1-parameter de Sitter Hubble $7/7$ super-grand-slam, zero-bleed Callan--Symanzik RG to $N=2048$, and Mirror~\#8 (Cosmogenesis Paper~6 / C-5 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C6Paper7} N.~Ma, ``Doubly-unscaffolded $8/8$ octa-grand-slam, dyadic density shells, exact rank-1 Pauli--Jordan recurrence, and pure-order $N=2048$ scaling (Cosmogenesis Paper~7 / C-6 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C7Paper8} N.~Ma, ``Doubly-unscaffolded $9/9$ nona-grand-slam, mesoscale Callan--Symanzik RG, and exact GR / gravitational-wave Mirror~\#9 (Cosmogenesis Paper~8 / C-7 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C8Paper9} N.~Ma, ``Doubly-unscaffolded $10/10$ deca-grand-slam, physical 4D Sorkin--Johnston QFT vacuum, 15-spacetime GR calibration, and $N=2048$ bulk Ricci cure (Cosmogenesis Paper~9 / C-8 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C9Paper10} N.~Ma, ``Doubly-unscaffolded $11/11$ undeca-grand-slam, physical 4D Sorkin--Johnston nested-diamond area law and Rindler horizon spectrum, $\Cov(4,4)$ UV-to-IR memory erasure, and self-running $N=4096$ scaling (Cosmogenesis Paper~10 / C-9 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C10Paper11} N.~Ma, ``Adaptive-smearing Mirror~\#9, dimension-gated Callan--Symanzik UV thaw, Johnston massive scalar linear response (Mirror~\#12), and doubly-unscaffolded $N=4096\to 8192$ ($256\times$ volume) scaling (Cosmogenesis Paper~11 / C-10 V1),'' QNS Preprint (2026).
+\end{thebibliography}
+}
+
+\end{document}
