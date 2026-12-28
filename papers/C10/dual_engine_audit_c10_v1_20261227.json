@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-27",
+  "dual_engine_status": "PASS_0DIFF_PYTHON_AND_LEAN4_PURE_INIT",
+  "lean4_engine": {
+    "axioms": {
+      "QNS.Cosmogenesis.Phase10.adaptive_eps_agrees_with_c9_above_old_floor": "'QNS.Cosmogenesis.Phase10.adaptive_eps_agrees_with_c9_above_old_floor' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "QNS.Cosmogenesis.Phase10.adaptive_eps_clamp_bounds": "'QNS.Cosmogenesis.Phase10.adaptive_eps_clamp_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "QNS.Cosmogenesis.Phase10.adaptive_eps_floor_binding_thresholds": "'QNS.Cosmogenesis.Phase10.adaptive_eps_floor_binding_thresholds' does not depend on any axioms",
+      "QNS.Cosmogenesis.Phase10.adaptive_eps_floor_bound_flag": "'QNS.Cosmogenesis.Phase10.adaptive_eps_floor_bound_flag' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "QNS.Cosmogenesis.Phase10.adaptive_eps_inverse_kbar_antitone": "'QNS.Cosmogenesis.Phase10.adaptive_eps_inverse_kbar_antitone' depends on axioms: [propext]",
+      "QNS.Cosmogenesis.Phase10.adaptive_eps_lower_floor_never_increases": "'QNS.Cosmogenesis.Phase10.adaptive_eps_lower_floor_never_increases' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "QNS.Cosmogenesis.Phase10.adaptive_eps_resolution_gain": "'QNS.Cosmogenesis.Phase10.adaptive_eps_resolution_gain' does not depend on any axioms",
+      "QNS.Cosmogenesis.Phase10.bessel_j1_leading_positivity_grid": "'QNS.Cosmogenesis.Phase10.bessel_j1_leading_positivity_grid' does not depend on any axioms",
+      "QNS.Cosmogenesis.Phase10.bessel_j1_series_coefficients": "'QNS.Cosmogenesis.Phase10.bessel_j1_series_coefficients' does not depend on any axioms",
+      "QNS.Cosmogenesis.Phase10.dodeca_strict_gate_refinement": "'QNS.Cosmogenesis.Phase10.dodeca_strict_gate_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "QNS.Cosmogenesis.Phase10.gate12_window_selects_4d": "'QNS.Cosmogenesis.Phase10.gate12_window_selects_4d' does not depend on any axioms",
+      "QNS.Cosmogenesis.Phase10.gate_exact_off_and_on": "'QNS.Cosmogenesis.Phase10.gate_exact_off_and_on' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "QNS.Cosmogenesis.Phase10.gate_inert_when_fully_on": "'QNS.Cosmogenesis.Phase10.gate_inert_when_fully_on' does not depend on any axioms",
+      "QNS.Cosmogenesis.Phase10.gated_csrg_flow_frozen_or_sign_preserving": "'QNS.Cosmogenesis.Phase10.gated_csrg_flow_frozen_or_sign_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "QNS.Cosmogenesis.Phase10.gated_penalty_vanishes_when_off": "'QNS.Cosmogenesis.Phase10.gated_penalty_vanishes_when_off' depends on axioms: [propext]",
+      "QNS.Cosmogenesis.Phase10.ir_slices_disjoint_from_uv_seed": "'QNS.Cosmogenesis.Phase10.ir_slices_disjoint_from_uv_seed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "QNS.Cosmogenesis.Phase10.mirror12_frozen_kappa2_dimension_order": "'QNS.Cosmogenesis.Phase10.mirror12_frozen_kappa2_dimension_order' does not depend on any axioms",
+      "QNS.Cosmogenesis.Phase10.mirror12_two_link_normalisation": "'QNS.Cosmogenesis.Phase10.mirror12_two_link_normalisation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "QNS.Cosmogenesis.Phase10.n8192_volume_bookkeeping": "'QNS.Cosmogenesis.Phase10.n8192_volume_bookkeeping' does not depend on any axioms",
+      "QNS.Cosmogenesis.Phase10.restrict_prefix_consistent": "'QNS.Cosmogenesis.Phase10.restrict_prefix_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "QNS.Cosmogenesis.Phase10.retarded_product_support": "'QNS.Cosmogenesis.Phase10.retarded_product_support' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "QNS.Cosmogenesis.Phase10.smoothstep_endpoints_and_midpoint": "'QNS.Cosmogenesis.Phase10.smoothstep_endpoints_and_midpoint' does not depend on any axioms",
+      "QNS.Cosmogenesis.Phase10.smoothstep_range_grid": "'QNS.Cosmogenesis.Phase10.smoothstep_range_grid' does not depend on any axioms",
+      "QNS.Cosmogenesis.Phase10.smoothstep_reflection_symmetry_grid": "'QNS.Cosmogenesis.Phase10.smoothstep_reflection_symmetry_grid' does not depend on any axioms",
+      "QNS.Cosmogenesis.Phase10.smoothstep_strict_monotone_grid": "'QNS.Cosmogenesis.Phase10.smoothstep_strict_monotone_grid' does not depend on any axioms",
+      "QNS.Cosmogenesis.Phase10.sumRange_zero_of_terms_zero": "'QNS.Cosmogenesis.Phase10.sumRange_zero_of_terms_zero' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "imports_count": 0,
+    "kernel_file": "C10_Cosmogenesis_Phase10_Kernel_V1.lean",
+    "kernel_sha256": "60c95030204ab5918e0cef5fd22600ef971f2233934ad6faa41abe61fd6416aa",
+    "lean_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+    "mathlib_dependencies": 0,
+    "ofReduceBool_count": 0,
+    "sorryAx_count": 0,
+    "theorems_verified": 26,
+    "warnings_count": 0
+  },
+  "module": "C10_V1_Cosmogenesis_Phase10_AdaptiveEps_GatedCSRG_Mirror12_N8192",
+  "python_engine": {
+    "canonical_payload_sha256": "84d275967c03163d07b388cbef4279b75f16b00ab93fd73a4d1831381218d57e",
+    "flags": [
+      "-I",
+      "-W",
+      "error"
+    ],
+    "global_max_acausal_leakage": 0.0,
+    "global_max_kg_residual": 1.1769770278391248e-16,
+    "global_max_sj4_purity": 1.5312526203832514e-08,
+    "global_max_sj_purity": 2.2279241828261406e-06,
+    "python_version": "3.12.16",
+    "ssot_file": "verify_c10_phase10_v1_ssot_20261227.json",
+    "ssot_sha256": "0e673ce46f5adaf668881ff77cc056a8bd24deaf702bf471d080eb87c7b8b567",
+    "suites_passed": "7/7",
+    "verifier_file": "verify_c10_phase10_v1_20261227.py",
+    "verifier_sha256": "345f2a0bf8731a4e2499618cfb573a1615fb99d9c5d5ec3860e5fb1cad75d6b5",
+    "zero_diff_runs": 2
+  },
+  "standard_b_boundaries": {
+    "continuum_4d_qft_derived": false,
+    "einstein_equations_derived": false,
+    "hawking_unruh_derived": false,
+    "honest_negative_ablations_retained": true,
+    "never_auto_upload_to_zenodo": true,
+    "nonlinear_spin2_graviton_derived": false,
+    "three_plus_one_derived": false,
+    "zero_relaxation_paper10_gates_1_to_11": true
+  }
+}

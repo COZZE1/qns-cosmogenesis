@@ -1,0 +1,152 @@
+{
+  "canonical_payload_sha256": "84d275967c03163d07b388cbef4279b75f16b00ab93fd73a4d1831381218d57e",
+  "payload": {
+    "all_suites_passed": true,
+    "date": "2026-12-27",
+    "module": "C10_V1_Cosmogenesis_Phase10_Standalone_Verifier",
+    "suite1_exact_algebra_mirror": {
+      "passed": true,
+      "theorems_mirrored": 26
+    },
+    "suite2_crypto_purity_causality": {
+      "global_max_acausal_leakage": 0.0,
+      "global_max_kg_residual": 1.1769770278391248e-16,
+      "global_max_sj4_purity": 1.5312526203832514e-08,
+      "global_max_sj_purity": 2.2279241828261406e-06,
+      "passed": true,
+      "pinned_tracks_verified": 4
+    },
+    "suite3_c10a_adaptive_eps_rescue": {
+      "all_replays_bit_exact": true,
+      "csrg_4096_c10_G9": true,
+      "csrg_4096_c10_R": -0.42423,
+      "csrg_4096_c9_G9": false,
+      "flat_eps_512_to_8192": [
+        0.0493,
+        0.03086,
+        0.01952,
+        0.01296,
+        0.00863
+      ],
+      "flat_huy_c10_512_to_8192": [
+        1.7414,
+        2.0867,
+        2.3438,
+        2.4002,
+        2.5021
+      ],
+      "huygens_4096_c9_to_c10": {
+        "C8_DU_LFRAC_M24": [
+          1.28794,
+          2.02902
+        ],
+        "C9_DU_RELLF_CSRG": [
+          1.0349,
+          2.11205
+        ],
+        "P8_DU_SCALESEP_H028": [
+          1.43824,
+          2.04973
+        ]
+      },
+      "passed": true
+    },
+    "suite4_c10b_gated_uv_thaw": {
+      "arm4d_g35_adaptive_pass": -0.35098,
+      "arm4d_g35_c9_marginal_fail_honest": -0.45523,
+      "passed": true,
+      "uv_g35_3family_g9_g12_recovery": true,
+      "uv_g35_kappa2": {
+        "CSRG41": 0.69601,
+        "DYAD42": 0.75314,
+        "LF37": 0.66371
+      },
+      "uv_ungated_kappa2": {
+        "CSRG41": 0.28517,
+        "DYAD42": 0.11362,
+        "LF37": 0.17187
+      }
+    },
+    "suite5_c10c_mirror12_and_12gate": {
+      "c5_replays_identical": "6/6",
+      "curv_kappa2_ladder": [
+        0.656,
+        0.7663,
+        0.8343,
+        0.886,
+        1.1108
+      ],
+      "flat_m12_self_match": "4/4",
+      "gr4_g12_pass_at_n512": "7/11",
+      "gr4_nearest_mink4d": "11/11",
+      "passed": true,
+      "twelve_of_twelve_models": [
+        "P7_DU_DYAD_H033",
+        "REF_MINK4D"
+      ]
+    },
+    "suite6_c10d_n8192_and_multirep_n4096": {
+      "csrg_n8192_R_c10": -0.46276,
+      "csrg_n8192_d8192": 3.529,
+      "csrg_n8192_huy_c10": 2.15799,
+      "csrg_n8192_k2": 0.62301,
+      "csrg_n8192_lambda_end": 0.5664,
+      "multirep_n4096": {
+        "C10_GATED_CSRG_G35_N4096_R1": {
+          "G9_c10": false,
+          "R_c10": -0.51619,
+          "R_c9": -0.26362,
+          "d_4096": 3.6285,
+          "huy_c10": 2.20063,
+          "huy_c9": 1.29552,
+          "k2_4096": 0.74968
+        },
+        "C10_GATED_CSRG_G35_N4096_R2": {
+          "G9_c10": true,
+          "R_c10": -0.28909,
+          "R_c9": 0.4899,
+          "d_4096": 3.6186,
+          "huy_c10": 2.28603,
+          "huy_c9": 1.31281,
+          "k2_4096": 0.39918
+        },
+        "C9_DU_RELLF_CSRG_N4096_R1": {
+          "G9_c10": false,
+          "R_c10": -0.56957,
+          "R_c9": -0.37878,
+          "d_4096": 3.8494,
+          "huy_c10": 1.96437,
+          "huy_c9": 1.24589,
+          "k2_4096": 0.84919
+        },
+        "C9_DU_RELLF_CSRG_N4096_R2": {
+          "G9_c10": false,
+          "R_c10": -0.60986,
+          "R_c9": -1.33877,
+          "d_4096": 3.7822,
+          "huy_c10": 1.81398,
+          "huy_c9": 1.05774,
+          "k2_4096": 1.39714
+        }
+      },
+      "passed": true,
+      "prefix_replay_identical": true,
+      "ref_n8192_R_c10": 0.01157
+    },
+    "suite7_standard_b_and_killgates": {
+      "killgates_triggered": "8/8",
+      "passed": true,
+      "standard_b_boundaries": {
+        "continuum_4d_qft_derived": false,
+        "einstein_equations_derived": false,
+        "hawking_unruh_derived": false,
+        "honest_negative_ablations_retained": true,
+        "never_auto_upload_to_zenodo": true,
+        "nonlinear_spin2_graviton_derived": false,
+        "three_plus_one_derived": false,
+        "zero_relaxation_paper10_gates_1_to_11": true
+      }
+    },
+    "suites_passed": 7
+  }
+}

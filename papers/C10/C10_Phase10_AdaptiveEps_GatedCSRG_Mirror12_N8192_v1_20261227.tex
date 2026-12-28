@@ -1,0 +1,577 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.85cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,patterns,calc,shapes.geometric}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\newcommand{\code}[1]{{\footnotesize\upshape\ttfamily\nolinkurl{#1}}}
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{finding}{Empirical Finding}
+\newtheorem{remark}{Remark}
+
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\dMM}{d_{\mathrm{MM}}}
+\newcommand{\dBG}{d_{\mathrm{BG}}}
+\newcommand{\SEE}{\mathrm{SEE}}
+\newcommand{\Tr}{\mathrm{Tr}}
+\newcommand{\BD}{\mathrm{BD}}
+\newcommand{\Rbulk}{\langle \hat{R}_{\mathrm{BD}}\rangle_{\mathrm{bulk}}}
+\newcommand{\Hlc}{\mathcal{H}_{\mathrm{LC}}}
+\newcommand{\Llc}{\mathcal{L}_{\mathrm{LC}}}
+\newcommand{\Tmod}{T_{\mathrm{mod}}}
+\newcommand{\nBE}{n_{\mathrm{BE}}}
+\newcommand{\kbar}{\bar{k}}
+
+\definecolor{qnsBlue}{RGB}{24,78,158}
+\definecolor{qnsRed}{RGB}{188,42,42}
+\definecolor{qnsGreen}{RGB}{26,128,74}
+\definecolor{qnsAmber}{RGB}{196,118,16}
+\definecolor{qnsPurple}{RGB}{112,48,160}
+\definecolor{qnsGray}{RGB}{95,105,115}
+
+\title{\textbf{Adaptive-Smearing Mirror~\#9, Dimension-Gated Callan--Symanzik UV Thaw, Johnston Massive Scalar Linear Response (Mirror~\#12), and Doubly-Unscaffolded \texorpdfstring{$N=4096{\to}8192$}{N=4096->8192} (\texorpdfstring{$256\times$}{256x} Volume) Scaling}}
+
+\author{Nanjie Ma\thanks{\raggedright Independent Researcher, Quantum Narrative School (QNS). ORCID: \href{https://orcid.org/0009-0002-4415-1209}{\nolinkurl{0009-0002-4415-1209}}, \texttt{phoenix-mx@hotmail.com}.}}
+\date{December 27, 2026 (Version 1.0 --- Cosmogenesis Paper 11)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Paper~10 (\texttt{C-9 V1}) of the Quantum Narrative School (QNS) causal-set cosmogenesis programme~\cite{Ma2026C9Paper10} introduced unclamped Callan--Symanzik self-running link-fraction dynamics (\code{mode=41}), calibrated physical 4D Sorkin--Johnston (SJ) nested-diamond area laws and Rindler horizons (Mirror~\#11), cleared an $11/11$ doubly-unscaffolded gate suite at $N=512$, and pushed pure-order growth to $N=4096$ ($128\times$ seed volume). Yet four concrete limitations remained open under QNS Standard~B: (i)~Mirror~\#9's fixed smearing floor $\varepsilon_{\min}=0.04$ saturated above $\kbar>13.75$ ($N\ge 1024$), blunting light-cone sharpness at $N=4096$; (ii)~link-fraction and CSRG controllers over-damped genuine Paper-1 $\Cov(4,4)$ 2D ultraviolet (UV) seeds at $N=1024$; (iii)~no independent retarded massive-scalar propagation diagnostic existed outside the Benincasa--Dowker operator family; and (iv)~doubly-unscaffolded growth had not been tested beyond a single $N=4096$ trajectory or pushed to $N=8192$ ($256\times$ seed volume). Here, in Phase~10 (\texttt{C-10 V1}), we address all four frontiers using an 8192-bit C99+LAPACK engine accelerated by an exact bit-identical downset/upset complement Pauli--Jordan theorem ($>4.3\times$ speedup at $N\ge 2048$, $0$-bit difference against Paper~10). Across four production tracks (\texttt{C-10A}--\texttt{C-10D}; global max kinematic SJ purity $2.23\times 10^{-6}<10^{-4}$; global max physical 4D SJ purity $1.53\times 10^{-8}<10^{-4}$; global max discrete Klein--Gordon residual $1.18\times 10^{-16}<10^{-10}$; exact $0.0$ acausal and cross-commutator leakage across every solve), audited by a zero-trust dual-engine suite ($7/7$ zero-dependency Python~3 \code{0-Diff} verifier with $8/8$ negative mutation killgates + $26/26$ zero-import pure-\code{Init} Lean~4.37.1 kernel), we report both our positive results and negative findings:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1.0pt]
+\item \textbf{Adaptive-$\varepsilon$ Mirror~\#9 \& Bit-Exact $N=4096$ Replay (Track~C-10A):} Lowering the smearing floor tenfold to $\varepsilon=\mathrm{clamp}(0.55/\kbar, 0.004, 0.35)$ with zero relaxation of Gate~9 thresholds keeps flat 4D sprinklings off the floor through $N=8192$ ($\varepsilon: 0.0493\to 0.00863$, $\Hlc: 1.741\to 2.502$, $\Rbulk=+0.012$). All three Paper-10 $N=4096$ trajectories replay bit-exactly ($d_{\mathrm{MM}}$ and C-9 Mirror~\#9 match $3/3$). At $N=4096$, adaptive $\varepsilon$ lifts Huygens sharpness across every model: on \code{P8_DU_SCALESEP_H028} ($1.438\to 2.050$, cutting $\Rbulk$ $7.0\times$ from $-3.417$ to $-0.485$, still outside $|\Rbulk|\le 0.45$ and exposed by Mirror~\#12 at $\kappa_2=2.487$), on \code{C8_DU_LFRAC_M24} ($1.288\to 2.029$, $\kappa_2=0.850$, while $\Rbulk=-0.459$ misses $0.45$ by $0.009$), and \textbf{rescues \code{C9_DU_RELLF_CSRG} to $G_9=\mathrm{True}$} ($\varepsilon=0.0167$, $\Hlc:\,1.035\to \mathbf{2.112}$, $\Rbulk=-0.424$, $\kappa_2=0.721$).
+\item \textbf{Dimension-Gated UV Thaw \& Honest Trade-Offs (Track~C-10B):} Multiplying both the link-fraction penalty and the CSRG flow by a global-dimension smoothstep gate $g=\mathrm{smoothstep}((\dMM-d_0)/w)$ with $d_0=3.5, w=0.3$ (\code{G35}, selected on a disjoint 2-rep screen) rescues genuine $\Cov(4,4)$ UV thaws at $N=1024$ ($4$ reps) across all three controller families: ungated \code{DYAD42} ($d=3.05, \Rbulk=+0.924, G_9=\mathrm{F}, G_{12}=\mathrm{F}$) and \code{LF37} ($d=3.16, +0.466, \mathrm{F}/\mathrm{F}$) and \code{CSRG41} ($d=3.31, +0.306, \mathrm{T}/\mathrm{F}$) all recover $G_9=\mathrm{True}$, $G_{12}=\mathrm{True}$ ($\kappa_2=0.664\text{--}0.753$, nearest \code{MINK_4D}), and $G_{11,\mathrm{ir}}=\mathrm{True}$ under \code{G35}. We honestly document three limitations: all three gated UV models fail $G_{10,\mathrm{ir}}$ on $[768,1024)$; on 4D-seeded controls \code{G35} is not inert ($\bar{g}=0.840$, shifting $\Rbulk^{\mathrm{C9}}$ to $-0.455$, marginal $G_9^{\mathrm{C9}}=\mathrm{F}$ though $G_9^{\mathrm{adapt}}=\mathrm{T}$); and the UV rescue acts mainly by holding the link-fraction controller mostly off ($\bar{g}=0.19\text{--}0.25$) while $\dMM$ climbs.
+\item \textbf{Mirror~\#12 Calibration \& $12$-Gate Dodeca Harness (Track~C-10C):} We introduce \textbf{Mirror~\#12}, the exact retarded linear response $K_m=(I+m^2 a L)^{-1}aL$ of a massive test scalar under Johnston's 4D link propagator ($a=1/(2\pi\sqrt{6})$), auditing exact retarded support ($0.0$ acausal leakage), two-link plateau $\kappa_2=8\pi a^2\langle L^2\rangle_{[32,128)}$, slope $s_2$, three-link plateau $\kappa_3$, and continuum Born ratio. Across $15$ analytical spacetimes ($N=512, 8$ reps), Mirror~\#12 achieves $4/4$ flat self-match ($\kappa_2: 0.0038\to 0.1429\to 0.8343\to 1.8321$), rejects $\mathrm{KR}_3$ ($\kappa_2=6.811$), resolves a monotonic $\mathrm{dS}_4\to\mathbb{M}^4\to\mathrm{AdS}_4$ ladder ($0.656\to 0.766\to 0.834\to 0.886\to 1.111$), and maps $11/11$ 4D GR spacetimes to \code{MINK_4D} within $\kappa_2\in[0.5,1.5]$, while $4/11$ fail Gate~12 solely due to $N=512$ band-count statistics ($<100$ pairs). On the zero-relaxation $12$-gate harness ($N=512, 8$ reps, $6/6$ exact C-9 replay), \code{REF_MINK4D} and doubly-unscaffolded \code{P7_DU_DYAD_H033} ($\kappa_2=1.031$) clear $12/12$, whereas gated \code{G35} models do not yield a new $12/12$ ($10/12$ and $9/12$, M12 nearest \code{MINK_3D}). Mirror~\#12 is strictly a test-scalar propagator diagnostic and does \emph{not} derive gravity or Einstein dynamics.
+\item \textbf{Doubly-Unscaffolded $N=8192$ ($256\times$ Volume) \& Multi-Rep $N=4096$ Scaling (Track~C-10D):} Pushing \code{C9_DU_RELLF_CSRG} to $N=8192$ with the same seed (\code{978001}) reproduces every Paper-10 $N\le 4096$ checkpoint bit-identically ($8/8$) and continues unclamped self-running ($\lambda_{\mathrm{lf}}: 2.00\to 0.5664$, $>11\times$ above floor), eliminating the C-9 fixed-floor collapse ($\Rbulk=+1.564, \Hlc=0.724$) to yield $\Hlc^{\mathrm{adapt}}=\mathbf{2.158}$ ($3.0\times$ lift) and $\kappa_2=0.623$ (4D band), while honestly showing slow drift to $\dMM(8192)=3.53$ and $\Rbulk^{\mathrm{adapt}}=-0.463$ (missing $0.45$ by $0.013$, $G_9=\mathrm{F}$). Across four fresh-seed $N=4096$ trajectories ($2$ ungated CSRG + $2$ \code{G35} gated CSRG), adaptive $\varepsilon$ lifts Huygens cleanly on $4/4$ ($1.81\text{--}2.29$) and rescues \code{GATED_R2} to $G_9=\mathrm{T}$ ($\Rbulk=-0.289$), while exposing real seed variance ($\Rbulk=-0.516\text{ to }-0.610$ on $3/4$) and showing that $256$-element tail slabs $[N{-}256,N)$ at $N\ge 4096$ fail $G_{10}/G_{11}$ even on flat $\mathrm{MINK}_{4\mathrm{D}}$ ($N=8192$).
+\end{enumerate}
+{\sloppy Under QNS Standard~B, all five conservative boundaries ({\footnotesize\texttt{three\_\allowbreak plus\_\allowbreak one\_\allowbreak derived}}, {\footnotesize\texttt{einstein\_\allowbreak equations\_\allowbreak derived}}, {\footnotesize\texttt{nonlinear\_\allowbreak spin2\_\allowbreak graviton\_\allowbreak derived}}, {\footnotesize\texttt{continuum\_\allowbreak 4d\_\allowbreak qft\_\allowbreak derived}}, and {\footnotesize\texttt{hawking\_\allowbreak unruh\_\allowbreak derived}}) remain strictly {\footnotesize\texttt{false}}; these finite-$N$ algorithmic benchmarks remain separated from empirical cosmological or sky predictions by roughly $10^{240}$ in spacetime volume and by the absence of dynamical gravity, matter fields, and physical units. Certified by Python~3 ({\footnotesize\texttt{7/7 0-Diff}}, SHA-256 \code{84d275967c03163d...}) and Lean~4.37.1 ({\footnotesize\texttt{26/26 EXIT 0}}, $0$ imports, $0$ warnings, $0$ \code{sorryAx}).\par}
+\end{abstract}
+
+\noindent\textbf{Keywords:} Causal set quantum gravity; adaptive smearing; Mirror~\#9; dimension-gated Callan--Symanzik RG; $\Cov(4,4)$ UV thaw; Johnston link propagator; Mirror~\#12; $12$-gate Dodeca harness; doubly-unscaffolded $N=8192$ scaling; bit-exact Pauli--Jordan complement acceleration; Lean~4 formal verification.
+
+\section{Introduction: Four Open Phase-10 Frontiers and Honest Scope}
+
+Across Papers~1--10 of the QNS causal-set cosmogenesis programme~\cite{Ma2026Covkk,Ma2026TripleWall,Ma2026RG4D,Ma2026PureOrder4,Ma2026C4Paper5,Ma2026C5Paper6,Ma2026C6Paper7,Ma2026C7Paper8,Ma2026C8Paper9,Ma2026C9Paper10}, doubly-unscaffolded pure-order growth (simultaneously free of Benincasa--Dowker $\BD_d$ kernels, hardcoded dimension~$4$, external element clocks~$n$, and power-law exponents~$\gamma$) was scaled to $N=4096$ and audited across $11$ independent structural, curvature, wave-propagation, and physical 4D Sorkin--Johnston (SJ) QFT mirrors. Paper~10 (\texttt{C-9 V1}) explicitly flagged four unresolved technical bottlenecks:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1.2pt]
+\item \textbf{Mirror~\#9 Smearing-Floor Saturation at $N\ge 4096$:} The fixed floor $\varepsilon_{\min}=0.04$ in $\varepsilon=\mathrm{clamp}(0.55/\kbar, 0.04, 0.35)$ binds whenever the mean link valence exceeds $\kbar^*=0.55/0.04=13.75$ (already at $N=1024$ in flat 4D, where $\kbar\approx 18$, and severely at $N=4096$, where $\kbar\approx 32\text{--}66$). Over-smearing blurs the retarded light cone $G_R=(B_\varepsilon^{(4)})^{-1}$, depressing Huygens sharpness $\Hlc$ on \code{C8_DU_LFRAC_M24} ($1.288<1.35$) and \code{C9_DU_RELLF_CSRG} ($1.035<1.35$) even where bulk Ricci curvature sits inside the flat band.
+\item \textbf{2D $\Cov(4,4)$ UV-Seed Over-Damping Under Link-Fraction Controllers:} While plain dyadic growth (\code{P7_DU_DYAD}) thaws genuine Paper-1 $\Cov(4,4)$ 2D UV seeds ($d_{\mathrm{UV}}\approx 2.06$) to $G_{9,1024}=\mathrm{True}$, adding link-fraction or CSRG stiffness caused positive-curvature over-damping at $N=1024$ ($\Rbulk=+0.56\text{ to }+0.92$, $d\approx 3.05\text{--}3.31$).
+\item \textbf{Independent Retarded Massive-Scalar Propagation Probe (Mirror~\#12):} Mirrors~\#9--\#11 all rely on the smeared Benincasa--Dowker d'Alembertian $B_\varepsilon^{(4)}$. An independent propagation audit based on Johnston's discrete massive scalar retarded propagator $K_m=(I+m^2 a L)^{-1}aL$~\cite{Johnston2009}—built purely from the link adjacency matrix $L$ with zero smearing parameter~$\varepsilon$—provides a stringent orthogonal test of whether grown causal sets support 4D multi-link path counts and continuum-like retarded response.
+\item \textbf{Computational Barrier Beyond $N=4096$:} Paper~10's fused evaluator scaled as $O(N^4)$ because its Pauli--Jordan spectral term $\Tr((DD^\top)^2)$ executed a dense triple bitset loop over candidate past sets covering up to $67\%\text{--}100\%$ of the poset, requiring $\sim 40\text{--}70$~minutes per $N=4096$ trajectory and projecting $>10$~hours for a single $N=8192$ run on two CPU cores.
+\end{enumerate}
+
+In Phase~10 (\texttt{C-10 V1}), we resolve the algorithmic wall via an exact bit-identical downset/upset complement theorem (Section~\ref{sec:kernel}), execute all four production tracks (\texttt{C-10A}--\texttt{C-10D}), formally verify the analytical skeleton in pure-\code{Init} Lean~4.37.1 ($26/26$ theorems) and standalone Python~3 ($7/7$ suites, $8/8$ killgates), and report every negative result and failure mode alongside our positive findings. We emphasize from the outset that this programme remains far from observational or astrophysical predictions: our largest sets ($N=8192$) sit $\sim 10^{240}$ orders of magnitude below a Hubble volume and lack dynamical Einstein equations, physical matter sectors, and dimensionful units.
+
+\section{Analytical Foundations, Exact Complement Acceleration, and Lean~4 Kernel}\label{sec:kernel}
+
+All exact algebraic properties of Phase~10 are doubly certified by Suite~1 of \code{verify_c10_phase10_v1_20261227.py} and zero-import pure-\code{Init} Lean~4.37.1 in \code{C10_Cosmogenesis_Phase10_Kernel_V1.lean} ($26/26$ public theorems, $0$ imports, $0$ Mathlib, $0$ warnings, $0$ \code{sorryAx}, $0$ \code{Lean.ofReduceBool}).
+
+\begin{theorem}[Adaptive Mirror~\#9 Smearing Floor and Dimension-Gated CSRG Controller]\label{thm:eps_gate}
+Let $\kbar=L_{\mathrm{tot}}/N\ge 1$ be the mean link valence and $\dMM(n)=\dMM(\rho(n))$ the global Myrheim--Meyer dimension at step~$n$.
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt]
+\item \textbf{Adaptive Smearing Law (Lean Theorems~1--7):} Define $\varepsilon_{\mathrm{C10}}(\kbar)=\mathrm{clamp}(0.55/\kbar,\,0.004,\,0.35)$ and $\varepsilon_{\mathrm{C9}}(\kbar)=\mathrm{clamp}(0.55/\kbar,\,0.04,\,0.35)$. Then $0.004\le\varepsilon_{\mathrm{C10}}(\kbar)\le\varepsilon_{\mathrm{C9}}(\kbar)\le 0.35$ everywhere; $\varepsilon_{\mathrm{C10}}(\kbar)=\varepsilon_{\mathrm{C9}}(\kbar)$ identically whenever $\kbar\le 13.75$; and the binding threshold rises exactly $10\times$ from $\kbar^*_{\mathrm{C9}}=13.75$ to $\kbar^*_{\mathrm{C10}}=137.5$, leaving flat 4D sprinklings ($\kbar\approx 43.66$ at $N=4096$, $63.75$ at $N=8192$) strictly off the floor.
+\item \textbf{Smoothstep Dimension Gate (Lean Theorems~8--15):} For threshold $d_0$ and transition width $w>0$, let $s(x)=3x^2-2x^3$ on $[0,1]$ and define
+\begin{equation}\label{eq:gate}
+  g(n) = s\!\left(\mathrm{clamp}\!\left(\frac{\dMM(n)-d_0}{w},\,0,\,1\right)\right).
+\end{equation}
+Then $s(0)=0$, $s(\tfrac{1}{2})=\tfrac{1}{2}$, $s(1)=1$, $s(x)+s(1-x)=1$, $s$ is strictly increasing on $[0,1]$, $g(n)=0$ identically for $\dMM(n)\le d_0$, and $g(n)=1$ identically for $\dMM(n)\ge d_0+w$. Multiplying the link-fraction penalty and the CSRG log-coupling step by $g(n)$,
+\begin{equation}\label{eq:gated_csrg}
+  E_{\mathrm{lf}}^{\mathrm{gated}} = g(n)\,\lambda_{\mathrm{lf}}(n)\,E_{\mathrm{lf}}^{\mathrm{rel}}(P_n), \qquad
+  \Delta\ln\lambda_{\mathrm{lf}}(n) = g(n)\,k_\rho\,\mathrm{clip}(L_{\mathrm{ex}}^{\mathrm{pick}}, -1, 1.5),
+\end{equation}
+identically shuts off both the penalty and the coupling drift when $\dMM\le d_0$, preserves negative-feedback sign whenever $g(n)>0$, and coincides bit-identically with the ungated C-9 controller whenever $\dMM\ge d_0+w$.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Mirror~\#12: Johnston Link-Propagator Retarded Linear Response and Dodeca Refinement]\label{thm:m12}
+Let $L$ be the $N\times N$ causal link matrix in a natural past-to-future labelling ($L_{ij}=0$ for $j\ge i$), $a=(2\pi\sqrt{6})^{-1}$ in units of sprinkling density $\rho=1$, and $m>0$ a test scalar mass. Define the retarded Johnston propagator $K_m=(I+m^2 aL)^{-1}aL=\sum_{r\ge 1}(-m^2)^{r-1}a^r L^r$~\cite{Johnston2009}, solved exactly column-wise by forward substitution ($L$ nilpotent).
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt]
+\item \textbf{Exact Retarded Support (Lean Theorems~16--17):} Every product of strictly lower-triangular kernels is strictly lower-triangular, so $(K_m)_{xy}=0$ identically whenever $x\notin J^+(y)$ (exact $0.0$ acausal leakage).
+\item \textbf{Two-Link and Three-Link Born Plateaus \& Continuum Comparison (Lean Theorems~18--20):} Since $8\pi a^2=(3\pi)^{-1}$ (exact rational identity $8\cdot 3=24=2^2\cdot 6$), the dimensionless two-link Born observable $\kappa_2(x,y)=8\pi a^2 (L^2)_{xy}$ has continuum 4D expectation~$1$ independent of Alexandrov interval cardinality $M=|I(y,x)|$, while $\kappa_3(x,y)=64\pi a^3(L^3)_{xy}/\tau^2$ ($\tau=(24M/\pi)^{1/4}$) probes three-link paths and $K_m(x,y)/K_{\mathrm{cont}}(m,\tau)$ compares the full retarded response against the continuum massive bulk kernel $K_{\mathrm{cont}}(m,\tau)=-\frac{m}{4\pi\tau}J_1(m\tau)$ ($J_1$ series denominators $2,16,384,18432$; leading positivity $m\tau<\sqrt{8}$).
+\item \textbf{Frozen Reference Ordering, Gate~12, and $12/12$ Refinement (Lean Theorems~21--26):} On flat $\mathrm{MINK}_{2\mathrm{D}\text{--}5\mathrm{D}}$ ($N=512$, $8$ sprinklings, frozen in \code{c10_mirror12_frozen_refs_20261227.json} prior to classifying any grown model), the band-averaged plateau $\kappa_2$ over $M\in[32,128)$ is strictly ordered ($0.0037<0.1351<0.8126<1.8685$). Gate~12 requires exact $0.0$ acausal leakage, minimum replica band count $n_{\mathrm{band}}\ge 100$ (flat 4D minimum $196$), $\kappa_2\in[0.5,1.5]$, and nearest standardized vector $(\kappa_2, s_2, \log_{10}\kappa_3)$ equal to \code{MINK_4D}. Clearing $12/12$ strictly refines Paper-10 Gates~1--11 with zero relaxation, nested sequential restrictions satisfy $\mathrm{restrict}_{n_1}(\mathrm{restrict}_{n_2}(M))=\mathrm{restrict}_{n_1}(M)$ for $n_1\le n_2$, $8192=256\times 32=2\times 4096$, and late-epoch IR slices $[768,1024)$, $[3840,4096)$, $[7936,8192)$ are $100\%$ disjoint from the $32$-element UV seed.
+\end{enumerate}
+\end{theorem}
+
+\begin{proposition}[Bit-Exact Downset/Upset Complement Pauli--Jordan Acceleration]\label{prop:pj_accel}
+At growth step $n$, let $D_n=P_n-F_n\in\{-1,0,+1\}^{n\times n}$ be the global Pauli--Jordan matrix and $G_n=D_n D_n^\top\in\mathbb{Z}^{n\times n}$ its symmetric Gram matrix (stored in \code{int16_t}, exact for all $n\le 8192$). For any candidate downset $P\subseteq\{0,\dots,n-1\}$ with complement upset $Q=\{0,\dots,n-1\}\setminus P$, no element $c\in Q$ can precede any $a\in P$, hence $(D_n)_{ac}=-\mathbf{1}_{c\in F_Q[a]}$ where $F_Q[a]=\mathrm{fut}[a]\cap Q$. Consequently, for all $a,b\in P$,
+\begin{equation}\label{eq:pj_comp}
+  (D_P D_P^\top)_{ab} = (G_n)_{ab} - |F_Q[a]\cap F_Q[b]|,
+\end{equation}
+and writing $S_{\mathrm{glob}}=\sum_{u<v}(G_n)_{uv}^2$, $r_u=\sum_{v\neq u}(G_n)_{uv}^2$, and active set $A=\{a\in P: F_Q[a]\neq\emptyset\}$,
+\begin{equation}\label{eq:pj_inc_exc}
+  \sum_{\substack{a<b\\ a,b\in P}}(D_P D_P^\top)_{ab}^2 = \Bigl(S_{\mathrm{glob}}-\sum_{u\in Q} r_u + \sum_{\substack{u<v\\ u,v\in Q}}(G_n)_{uv}^2\Bigr) + \sum_{\substack{a<b\\ a,b\in A}} m_{ab}\bigl(m_{ab}-2(G_n)_{ab}\bigr),
+\end{equation}
+where $m_{ab}=|F_Q[a]\cap F_Q[b]|$. Maintaining $G_n$, $r_u$, and $S_{\mathrm{glob}}$ costs $O(n^2)$ per accepted element ($<1\,$s total across $N=8192$), eliminates building \code{past_c} whenever $|Q|<|P|$, and combined with AVX2 $1\times 4$ nibble-LUT popcount (with portable fallback) accelerates $N\ge 2048$ growth by $4.3\times$ to $5.3\times$ with $0$-bit difference verified across all $4{,}376{,}620$ checkpoint data bytes and $3/3$ Paper-10 $N=4096$ replays.
+\end{proposition}
+
+\section{Track C-10A: Adaptive-Smearing Mirror~\#9 and \texorpdfstring{$N=4096$}{N=4096} Bit-Exact Replay}
+
+Track~C-10A audits Theorem~\ref{thm:eps_gate}(1) across two blocks (Table~\ref{tab:c10a}):
+\begin{itemize}[leftmargin=1.5em,itemsep=1.2pt]
+\item \textbf{Block~A2 (Flat 4D Calibration, $N=512\text{--}8192$):} Across $3$ independent sprinklings per $N\in\{512,1024,2048,4096\}$ plus a fresh $N=8192$ sprinkling (seed \code{1181920}), the C-9 and C-10 rules agree identically at $N=512$ ($\kbar=11.16<13.75$, $\varepsilon=0.0493$, $\Hlc=1.741$). For $N\ge 1024$, the C-9 floor pins $\varepsilon=0.0400$ and stalls $\Hlc$ near $2.05\text{--}2.14$, whereas C-10 tracks $0.55/\kbar$ smoothly down to $\varepsilon=0.00863$ at $N=8192$ (never hitting the $0.004$ floor), driving $\Hlc$ monotonically upward ($1.741\to 2.087\to 2.344\to 2.400\to\mathbf{2.502}$) while $\Rbulk$ converges toward zero ($+0.121\to +0.089\to +0.031\to +0.016\to\mathbf{+0.012}$) and $\kappa_2$ holds steady at $0.80\text{--}0.84$ (Figure~\ref{fig:m12_huy}b).
+\item \textbf{Block~A1 (Bit-Exact Paper-10 $N=4096$ Replay \& Rescue):} Replaying all three Paper-10 $N=4096$ trajectories with the 8192-bit engine (\code{P8_DU_SCALESEP_H028} seed \code{972001}, \code{C8_DU_LFRAC_M24} seed \code{974001}, and the $4096$-prefix of \code{C9_DU_RELLF_CSRG_N8192} seed \code{978001}) reproduces every recorded $\dMM$ checkpoint ($512\text{--}4096$) and C-9 Mirror~\#9 metric bit-identically ($3/3$ exact). Removing the $0.04$ floor rescues light-cone sharpness across every model:
+  \begin{enumerate}[leftmargin=1.4em,itemsep=0.8pt]
+  \item \code{P8_DU_SCALESEP_H028} ($\kbar=66.04$, $\varepsilon: 0.0400\to 0.00833$): adaptive $\varepsilon$ cuts the bulk Ricci artifact $7.04\times$ ($-3.417\to -0.485$) and lifts $\Hlc$ ($1.438\to 2.050$). Crucially, P8 still fails Gate~9 ($|-0.485|>0.45$) and is independently exposed as non-4D link-dense by Mirror~\#12 ($\kappa_2=2.487$, $3.1\times$ above flat 4D), confirming that the Paper-9/10 link-excess pathology is physical rather than purely a smearing artifact.
+  \item \code{C8_DU_LFRAC_M24} ($\kbar=32.30$, $\varepsilon: 0.0400\to 0.01703$): $\Hlc$ jumps from $1.288$ (below $1.35$) to $\mathbf{2.029}$, wavefront decay rises ($0.411\to 0.585$), and Mirror~\#12 matches flat 4D ($\kappa_2=0.850, s_2=+0.216$). Yet at finer $\varepsilon$, $\Rbulk$ shifts from $-0.288$ to $-0.459$, missing $|\Rbulk|\le 0.45$ by $0.009$ ($G_9=\mathrm{False}$)—a clean empirical confirmation of Paper~10's Eleventh Obstruction (large-$N$ dilution of the absolute penalty).
+  \item \code{C9_DU_RELLF_CSRG} ($\kbar=32.96$, $\varepsilon: 0.0400\to 0.01669$): \textbf{rescued to $G_9^{\mathrm{adapt}}=\mathrm{True}$}—$\Hlc$ more than doubles ($1.035\to \mathbf{2.112}$), wavefront decay rises ($0.351\to 0.592$), bulk Ricci remains inside the flat band ($\Rbulk=-0.424$, $|\Rbulk|\le 0.45$), and Mirror~\#12 confirms 4D structure ($\kappa_2=0.721, s_2=+0.111$). Among all three Paper-10 $N=4096$ trajectories, only the unclamped self-running CSRG dynamics clears Gate~9 at $128\times$ volume with zero threshold relaxation.
+  \end{enumerate}
+\end{itemize}
+
+\begin{table}[t]
+\centering
+\caption{Track~C-10A: Flat 4D adaptive-$\varepsilon$ calibration ($N=512\text{--}8192$, Block~A2, top) and bit-exact Paper-10 $N=4096$ replay with frozen C-9 ($\varepsilon\ge 0.04$) vs.\ C-10 adaptive ($\varepsilon\ge 0.004$) Mirror~\#9 (Block~A1, bottom; $3/3$ bit-exact replay).}
+\label{tab:c10a}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+Ensemble / Trajectory & $\kbar$ & $\varepsilon_{\mathrm{C9}}$ & $\Rbulk^{\mathrm{C9}}$ & $\Hlc^{\mathrm{C9}}$ & $G_9^{\mathrm{C9}}$ & $\varepsilon_{\mathrm{C10}}$ & $\Rbulk^{\mathrm{C10}}$ & $\Hlc^{\mathrm{C10}}$ & $G_9^{\mathrm{C10}}$ & $\kappa_2^{(12)}$ \\
+\midrule
+\code{MINK_4D} ($N{=}512$, $3$ reps) & $11.16$ & $0.0493$ & $+0.121$ & $1.741$ & \textbf{T} & $0.0493$ & $+0.121$ & $1.741$ & \textbf{T} & $0.814$ \\
+\code{MINK_4D} ($N{=}1024$, $3$ reps) & $17.83$ & $0.0400$ & $+0.073$ & $1.962$ & \textbf{T} & $0.0309$ & $+0.089$ & $2.087$ & \textbf{T} & $0.798$ \\
+\code{MINK_4D} ($N{=}2048$, $3$ reps) & $28.20$ & $0.0400$ & $+0.031$ & $2.054$ & \textbf{T} & $0.0195$ & $+0.031$ & $2.344$ & \textbf{T} & $0.836$ \\
+\code{MINK_4D} ($N{=}4096$, $3$ reps) & $42.43$ & $0.0400$ & $-0.007$ & $2.088$ & \textbf{T} & $0.0130$ & $+0.016$ & $2.400$ & \textbf{T} & $0.838$ \\
+\code{MINK_4D} ($N{=}8192$, $1$ rep) & $63.75$ & $0.0400$ & $+0.012$ & $2.143$ & \textbf{T} & $0.0086$ & $+0.012$ & $\mathbf{2.502}$ & \textbf{T} & $0.839$ \\
+\midrule
+\code{P8_DU_SCALESEP_H028} ($N{=}4096$) & $66.04$ & $0.0400$ & $-3.417$ & $1.438$ & F & $0.0083$ & $-0.485$ & $2.050$ & F & $2.487$ \\
+\code{C8_DU_LFRAC_M24} ($N{=}4096$) & $32.30$ & $0.0400$ & $-0.288$ & $1.288$ & F & $0.0170$ & $-0.459$ & $2.029$ & F & $0.850$ \\
+\code{C9_DU_RELLF_CSRG} ($N{=}4096$) & $32.96$ & $0.0400$ & $-0.183$ & $1.035$ & F & $0.0167$ & $-0.424$ & $\mathbf{2.112}$ & \textbf{T} & $0.721$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\fbox{\resizebox{0.97\textwidth}{!}{%
+\begin{tikzpicture}
+% ==================== PANEL (a): Mirror #12 kappa2(M) dimensional profile ====================
+\begin{scope}[xshift=0cm, yshift=0cm]
+  % x in [0.4, 6.0]: bins b=0..6 ([4,8) to [256,512)), x = 0.7 + 0.82*b
+  % y in [0.30, 4.30]: kappa2 in [0, 2.0], y = 0.30 + 2.00 * k2
+  \draw[fill=qnsGreen!12, draw=none] (0.4, 1.30) rectangle (6.1, 3.30);
+  \draw[qnsGreen!60!black, dashed, thin] (0.4, 1.30) -- (6.1, 1.30);
+  \draw[qnsGreen!60!black, dashed, thin] (0.4, 3.30) -- (6.1, 3.30);
+  \draw[qnsBlue!20, fill=qnsBlue!8] (2.75, 0.30) rectangle (4.39, 4.25);
+  \draw[->, thick] (0.4, 0.30) -- (6.3, 0.30) node[right, font=\scriptsize] {Bin $M$};
+  \draw[->, thick] (0.4, 0.30) -- (0.4, 4.42);
+  \node[rotate=90, font=\scriptsize] at (-0.30, 2.35) {$\kappa_2(M)$};
+  \foreach \b/\lbl in {0/4, 1/8, 2/16, 3/32, 4/64, 5/128, 6/256} {
+    \pgfmathsetmacro{\xx}{0.7 + 0.82 * \b}
+    \draw (\xx, 0.23) -- (\xx, 0.37);
+    \node[below, font=\tiny] at (\xx, 0.22) {\lbl};
+  }
+  \foreach \kv/\lbl in {0.0/0.0, 0.5/0.5, 1.0/1.0, 1.5/1.5, 2.0/2.0} {
+    \pgfmathsetmacro{\yy}{0.30 + 2.00 * \kv}
+    \draw (0.33, \yy) -- (0.47, \yy);
+    \node[left, font=\tiny] at (0.31, \yy) {\lbl};
+  }
+  % MINK_5D (C1): 0.451, 0.780, 1.253, 1.823, 1.565, 0.909
+  \draw[qnsRed, thick] (0.70, 1.20) -- (1.52, 1.86) -- (2.34, 2.81) -- (3.16, 3.95) -- (3.98, 3.43) -- (4.80, 2.12);
+  \foreach \p in {(0.70,1.20),(1.52,1.86),(2.34,2.81),(3.16,3.95),(3.98,3.43),(4.80,2.12)} \fill[qnsRed] \p circle (1.9pt);
+  % MINK_4D (C1): 0.380, 0.566, 0.716, 0.811, 0.820, 0.710, 0.146
+  \draw[qnsBlue, very thick] (0.70, 1.06) -- (1.52, 1.43) -- (2.34, 1.73) -- (3.16, 1.92) -- (3.98, 1.94) -- (4.80, 1.72) -- (5.62, 0.59);
+  \foreach \p in {(0.70,1.06),(1.52,1.43),(2.34,1.73),(3.16,1.92),(3.98,1.94),(4.80,1.72),(5.62,0.59)} \fill[qnsBlue] \p circle (2.2pt);
+  % C8 N=4096: 0.216, 0.490, 0.799, 0.928, 0.773, 0.398, 0.082
+  \draw[qnsPurple, thick, dashed] (0.70, 0.73) -- (1.52, 1.28) -- (2.34, 1.90) -- (3.16, 2.16) -- (3.98, 1.85) -- (4.80, 1.10) -- (5.62, 0.46);
+  \foreach \p in {(0.70,0.73),(1.52,1.28),(2.34,1.90),(3.16,2.16),(3.98,1.85),(4.80,1.10),(5.62,0.46)} \fill[qnsPurple] \p circle (1.8pt);
+  % MINK_3D (C1): 0.215, 0.206, 0.175, 0.144, 0.117, 0.099, 0.061
+  \draw[qnsAmber, thick] (0.70, 0.73) -- (1.52, 0.71) -- (2.34, 0.65) -- (3.16, 0.59) -- (3.98, 0.53) -- (4.80, 0.50) -- (5.62, 0.42);
+  \foreach \p in {(0.70,0.73),(1.52,0.71),(2.34,0.65),(3.16,0.59),(3.98,0.53),(4.80,0.50),(5.62,0.42)} \fill[qnsAmber] \p circle (1.7pt);
+  % MINK_2D (C1): 0.053, 0.022, 0.010, 0.005, 0.002, 0.001, 0.001
+  \draw[qnsGray, thick] (0.70, 0.41) -- (1.52, 0.34) -- (2.34, 0.32) -- (3.16, 0.31) -- (3.98, 0.30) -- (4.80, 0.30) -- (5.62, 0.30);
+  \node[font=\tiny, text=qnsBlue!80!black] at (3.57, 4.10) {Band $[32,128)$};
+  \node[font=\tiny, text=qnsGreen!60!black, anchor=west] at (0.48, 3.10) {Gate~12 $[0.5,1.5]$};
+  % Clean top-right legend box (white fill prevents dashed Gate-12 line crossing text)
+  \draw[fill=white, fill opacity=0.92, text opacity=1, draw=black!20, rounded corners=1.5pt] (4.44, 2.86) rectangle (6.26, 4.28);
+  \draw[qnsRed, thick] (4.52, 4.12) -- (4.82, 4.12);
+  \node[font=\tiny, right] at (4.84, 4.12) {$\mathbb{M}^5$ ($1.87$)};
+  \draw[qnsBlue, very thick] (4.52, 3.84) -- (4.82, 3.84);
+  \node[font=\tiny, right] at (4.84, 3.84) {$\mathbb{M}^4$ ($0.81$)};
+  \draw[qnsPurple, thick, dashed] (4.52, 3.56) -- (4.82, 3.56);
+  \node[font=\tiny, right] at (4.84, 3.56) {\code{C8} $4096$ ($0.85$)};
+  \draw[qnsAmber, thick] (4.52, 3.28) -- (4.82, 3.28);
+  \node[font=\tiny, right] at (4.84, 3.28) {$\mathbb{M}^3$ ($0.14$)};
+  \draw[qnsGray, thick] (4.52, 3.00) -- (4.82, 3.00);
+  \node[font=\tiny, right] at (4.84, 3.00) {$\mathbb{M}^2$ ($0.004$)};
+  \node[font=\footnotesize\bfseries] at (3.25, 4.74) {(a) Mirror~\#12 Two-Link Profile $\kappa_2(M)$};
+\end{scope}
+
+% ==================== PANEL (b): Adaptive-eps Huygens Sharpness H_LC vs N ====================
+\begin{scope}[xshift=8.4cm, yshift=0cm]
+  % x in [0.4, 6.0]: N = 512, 1024, 2048, 4096, 8192 -> x = 0.8 + 1.25 * k (k=0..4)
+  % y in [0.30, 4.30]: H_LC in [0.6, 2.6], y = 0.30 + 1.95 * (H - 0.6)
+  \draw[fill=qnsGreen!12, draw=none] (0.4, 1.7625) rectangle (6.1, 4.25);
+  \draw[qnsGreen!60!black, dashed, thin] (0.4, 1.7625) -- (6.1, 1.7625);
+  \draw[->, thick] (0.4, 0.30) -- (6.3, 0.30) node[right, font=\scriptsize] {$N$};
+  \draw[->, thick] (0.4, 0.30) -- (0.4, 4.42);
+  \node[rotate=90, font=\scriptsize] at (-0.30, 2.35) {$\Hlc$};
+  \foreach \k/\lbl in {0/512, 1/1024, 2/2048, 3/4096, 4/8192} {
+    \pgfmathsetmacro{\xx}{0.8 + 1.25 * \k}
+    \draw (\xx, 0.23) -- (\xx, 0.37);
+    \node[below, font=\tiny] at (\xx, 0.22) {\lbl};
+  }
+  \foreach \hv/\lbl in {0.6/0.6, 1.0/1.0, 1.5/1.5, 2.0/2.0, 2.5/2.5} {
+    \pgfmathsetmacro{\yy}{0.30 + 1.95 * (\hv - 0.6)}
+    \draw (0.33, \yy) -- (0.47, \yy);
+    \node[left, font=\tiny] at (0.31, \yy) {\lbl};
+  }
+  % Flat 4D C10 adaptive: 1.741, 2.087, 2.344, 2.400, 2.502 -> y = 2.525, 3.200, 3.701, 3.810, 4.009
+  \draw[qnsBlue, very thick] (0.80, 2.525) -- (2.05, 3.200) -- (3.30, 3.701) -- (4.55, 3.810) -- (5.80, 4.009);
+  \foreach \p in {(0.80,2.525),(2.05,3.200),(3.30,3.701),(4.55,3.810),(5.80,4.009)} \fill[qnsBlue] \p circle (2.1pt);
+  % Flat 4D C9 fixed floor: 1.741, 1.962, 2.054, 2.088, 2.143 -> y = 2.525, 2.956, 3.135, 3.202, 3.309
+  \draw[qnsBlue!55, thick, dashed] (0.80, 2.525) -- (2.05, 2.956) -- (3.30, 3.135) -- (4.55, 3.202) -- (5.80, 3.309);
+  \foreach \p in {(0.80,2.525),(2.05,2.956),(3.30,3.135),(4.55,3.202),(5.80,3.309)} \fill[qnsBlue!55] \p circle (1.7pt);
+  % CSRG C10 adaptive: 1.727, 1.953, 2.026, 2.112, 2.158 -> y = 2.498, 2.938, 3.081, 3.248, 3.338
+  \draw[qnsRed, very thick] (0.80, 2.498) -- (2.05, 2.938) -- (3.30, 3.081) -- (4.55, 3.248) -- (5.80, 3.338);
+  \foreach \p in {(0.80,2.498),(2.05,2.938),(3.30,3.081),(4.55,3.248),(5.80,3.338)} \fill[qnsRed] \p circle (2.0pt);
+  % CSRG C9 fixed floor: 1.583, 1.515, 1.362, 1.035, 0.724 -> y = 2.217, 2.084, 1.786, 1.148, 0.542
+  \draw[qnsRed!75, thick, dotted] (0.80, 2.217) -- (2.05, 2.084) -- (3.30, 1.786) -- (4.55, 1.148) -- (5.80, 0.542);
+  \foreach \p in {(0.80,2.217),(2.05,2.084),(3.30,1.786),(4.55,1.148),(5.80,0.542)} \fill[qnsRed!75] \p circle (1.8pt);
+  % C8 C10 adaptive: 1.835, 2.000, 1.941, 2.029 -> y = 2.708, 3.030, 2.915, 3.087
+  \draw[qnsPurple, thick] (0.80, 2.708) -- (2.05, 3.030) -- (3.30, 2.915) -- (4.55, 3.087);
+  \foreach \p in {(0.80,2.708),(2.05,3.030),(3.30,2.915),(4.55,3.087)} \fill[qnsPurple] \p circle (1.8pt);
+  % C8 C9 fixed: 1.835, 1.649, 1.468, 1.288 -> y = 2.708, 2.346, 1.993, 1.642
+  \draw[qnsPurple!65, thick, dotted] (0.80, 2.708) -- (2.05, 2.346) -- (3.30, 1.993) -- (4.55, 1.642);
+  \foreach \p in {(0.80,2.708),(2.05,2.346),(3.30,1.993),(4.55,1.642)} \fill[qnsPurple!65] \p circle (1.6pt);
+  \node[font=\tiny, text=qnsGreen!60!black, anchor=west] at (0.48, 1.63) {Gate~9 ($\Hlc\ge 1.35$)};
+  % Clean 2-column white-backed legend in lower-left quadrant (well clear of all curves)
+  \draw[fill=white, fill opacity=0.95, text opacity=1, draw=black!20, rounded corners=1.5pt] (0.48, 0.44) rectangle (4.58, 1.38);
+  \draw[qnsBlue, very thick] (0.56, 1.20) -- (0.82, 1.20);
+  \node[font=\tiny, right] at (0.84, 1.20) {$\mathbb{M}^4$ C-10 ($2.50$)};
+  \draw[qnsBlue!55, thick, dashed] (0.56, 0.91) -- (0.82, 0.91);
+  \node[font=\tiny, right] at (0.84, 0.91) {$\mathbb{M}^4$ C-9 ($2.14$)};
+  \draw[qnsRed, very thick] (0.56, 0.62) -- (0.82, 0.62);
+  \node[font=\tiny, right] at (0.84, 0.62) {\code{CSRG} C-10 ($2.16$)};
+  \draw[qnsRed!75, thick, dotted] (2.64, 1.20) -- (2.90, 1.20);
+  \node[font=\tiny, right] at (2.92, 1.20) {\code{CSRG} C-9 ($0.72$)};
+  \draw[qnsPurple, thick] (2.64, 0.91) -- (2.90, 0.91);
+  \node[font=\tiny, right] at (2.92, 0.91) {\code{C8} C-10 ($2.03$)};
+  \draw[qnsPurple!65, thick, dotted] (2.64, 0.62) -- (2.90, 0.62);
+  \node[font=\tiny, right] at (2.92, 0.62) {\code{C8} C-9 ($1.29$)};
+  \node[font=\footnotesize\bfseries] at (3.25, 4.74) {(b) Adaptive-$\varepsilon$ Mirror~\#9 Huygens Recovery};
+\end{scope}
+\end{tikzpicture}%
+}}
+\caption{(a)~Track~C-10C Mirror~\#12 two-link plateau profile $\kappa_2(M)$ vs.\ interval cardinality $M$ across flat $\mathbb{M}^2\text{--}\mathbb{M}^5$ ($N=512$, $8$ reps) and \code{C8_DU_LFRAC_M24} ($N=4096$). (b)~Track~C-10A/D Huygens sharpness $\Hlc$ under the frozen C-9 floor ($\varepsilon\ge 0.04$) vs.\ C-10 adaptive $\varepsilon\ge 0.004$ across $N=512\text{--}8192$ for flat $\mathbb{M}^4$, \code{C9_DU_RELLF_CSRG}, and \code{C8_DU_LFRAC_M24}.}
+\label{fig:m12_huy}
+\end{figure}
+
+\section{Track C-10B: Dimension-Gated UV Thaw and Honest Trade-Offs}
+
+To test whether dimension gating~\eqref{eq:gate}--\eqref{eq:gated_csrg} resolves Paper~10's UV-seed over-damping without cherry-picking, we first ran a disjoint 2-rep screening batch (\code{screen_c10_gate_20261227.py}, UV seed \code{991555}, growth seeds \code{991000+131r}) across $(d_0,w)\in\{(3.0,0.5),(3.0,0.8),(3.25,0.5),(3.5,0.3)\}$, which selected \code{G35} ($d_0=3.5, w=0.3$). We then froze \code{G35} and ran Track~C-10B on completely fresh disjoint seeds at $N=1024$ ($4$ reps): an \textbf{Arm~UV} batch initialized from certified $\dim\le 2$ Paper-1 $\Cov(4,4)$ seeds (\code{1010555}, growth \code{1010000+131r}), plus an \textbf{Arm~4D} control batch initialized from flat 4D seeds (\code{1020000+131r}). Table~\ref{tab:c10b} and Figure~\ref{fig:uv_n8192}a report all $12$ runs in full:
+\begin{itemize}[leftmargin=1.5em,itemsep=1.2pt]
+\item \textbf{Three-Family UV Rescue ($G_9$ and $G_{12}$):} Without gating, \code{DYAD42} ($d=3.05, \Rbulk=+0.924, \kappa_2=0.114$) and \code{LF37} ($d=3.16, +0.466, \kappa_2=0.172$) fail both Gate~9 and Gate~12 (\code{MINK_3D}), while ungated \code{CSRG41} ($d=3.31, +0.306$) clears Gate~9 marginally yet remains 3D-like under Mirror~\#12 ($\kappa_2=0.285$, \code{MINK_3D}, $G_{12}=\mathrm{False}$). Turning on \code{G35} restores \textbf{both} $G_9=\mathrm{True}$ (under both C-9 fixed floor and C-10 adaptive $\varepsilon$) and $G_{12}=\mathrm{True}$ (\code{MINK_4D}) across all three controller families: \code{DYAD42_G35} ($d=3.58, \Rbulk=-0.193, \kappa_2=0.753$), \code{LF37_G35} ($d=3.60, -0.212, \kappa_2=0.664$), and \code{CSRG41_G35} ($d=3.58, -0.150, \kappa_2=0.696$). A threshold sweep on CSRG (\code{G30}$\to$\code{G32}$\to$\code{G35}) shows monotonic gate throttling ($\bar{g}: 1.00\to 0.675\to 0.428\to 0.188$) and monotonic $\kappa_2$ recovery ($0.285\to 0.282\to 0.360\to 0.696$), with only \code{G35} crossing into the 4D Gate-12 band.
+\item \textbf{Three Honest Limitations:} First, on the late-epoch IR slice $[768,1024)$, all three \code{G35} UV models pass Mirror~\#11 ($G_{11,\mathrm{ir}}=\mathrm{True}$) but \emph{fail} Mirror~\#10 ($G_{10,\mathrm{ir}}=\mathrm{False}$, matching \code{P7_DYAD} and 4D-seeded \code{CSRG41}), whereas ungated \code{UV__CSRG41} and \code{UV__CSRG41_G30} pass $G_{10,\mathrm{ir}}=\mathrm{True}$. Second, on the 4D-seed control arm, \code{G35} is \emph{not inert} ($\bar{g}_{256\text{--}1024}=0.840$ because $\dMM$ dips below $3.8$ near $N=1024$): it nudges $\Rbulk^{\mathrm{C9}}$ from $-0.409$ ($G_9^{\mathrm{C9}}=\mathrm{T}$) to $-0.455$ ($G_9^{\mathrm{C9}}=\mathrm{F}$, missing $0.45$ by $0.005$, though $G_9^{\mathrm{adapt}}=\mathrm{T}$ with $\Rbulk=-0.351$ and $G_{12}=\mathrm{T}$ with $\kappa_2=0.713$), whereas \code{G32} stays nearly inert ($\bar{g}=0.941$, $G_9^{\mathrm{C9}}=\mathrm{T}$). Third, in the UV arm $\bar{g}_{256\text{--}1024}=0.188\text{--}0.255$ shows that \code{G35} succeeds mainly by keeping link-fraction stiffening mostly dormant while $\dMM$ climbs from $2.06\to 3.58$.
+\end{itemize}
+
+\begin{table}[t]
+\centering
+\caption{Track~C-10B: Dimension-gated UV thaw ($N=1024$, $4$ reps, disjoint fresh $\Cov(4,4)$ seeds \code{1010555}, top) and 4D-seed control arm (\code{1020000}, bottom; max SJ4 purity $1.53\times 10^{-8}$, max KG residual $1.18\times 10^{-16}$, exact $0.0$ acausal/cross leakage).}
+\label{tab:c10b}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrrrr@{}}
+\toprule
+Arm / Model ($4$ reps) & $\dMM^{(1024)}$ & $\bar{g}_{256\text{--}1024}$ & $\Rbulk^{\mathrm{C9}}$ & $\Hlc^{\mathrm{C9}}$ & $G_9^{\mathrm{C9}}$ & $\Rbulk^{\mathrm{C10}}$ & $G_9^{\mathrm{C10}}$ & $\kappa_2^{(12)}$ & $s_2^{(12)}$ & M12 ($G_{12}$) & $G_{10}/G_{11}^{\mathrm{ir}}$ \\
+\midrule
+\code{UV__P7_DYAD} & $3.59$ & $1.000$ & $-0.356$ & $1.60$ & \textbf{T} & $-0.169$ & \textbf{T} & $0.991$ & $+0.216$ & \code{MINK_4D} (\textbf{T}) & F / \textbf{T} \\
+\code{UV__DYAD42} & $3.05$ & $1.000$ & $+0.924$ & $1.65$ & F & $+0.924$ & F & $0.114$ & $-0.880$ & \code{MINK_3D} (F) & F / F \\
+\code{UV__DYAD42_G35} & $3.58$ & $0.208$ & $-0.193$ & $1.62$ & \textbf{T} & $-0.096$ & \textbf{T} & $\mathbf{0.753}$ & $+0.037$ & \code{MINK_4D} (\textbf{T}) & F / \textbf{T} \\
+\code{UV__LF37} & $3.16$ & $1.000$ & $+0.466$ & $1.83$ & F & $+0.456$ & F & $0.172$ & $-0.761$ & \code{MINK_3D} (F) & F / F \\
+\code{UV__LF37_G35} & $3.60$ & $0.255$ & $-0.212$ & $1.65$ & \textbf{T} & $-0.150$ & \textbf{T} & $\mathbf{0.664}$ & $-0.057$ & \code{MINK_4D} (\textbf{T}) & F / \textbf{T} \\
+\code{UV__CSRG41} & $3.31$ & $1.000$ & $+0.306$ & $1.64$ & \textbf{T} & $+0.293$ & \textbf{T} & $0.285$ & $-0.503$ & \code{MINK_3D} (F) & \textbf{T} / \textbf{T} \\
+\code{UV__CSRG41_G30} & $3.32$ & $0.675$ & $+0.331$ & $1.68$ & \textbf{T} & $+0.337$ & \textbf{T} & $0.282$ & $-0.432$ & \code{MINK_3D} (F) & \textbf{T} / \textbf{T} \\
+\code{UV__CSRG41_G32} & $3.45$ & $0.428$ & $+0.144$ & $1.63$ & \textbf{T} & $+0.103$ & \textbf{T} & $0.360$ & $-0.331$ & \code{MINK_3D} (F) & F / \textbf{T} \\
+\code{UV__CSRG41_G35} & $3.58$ & $0.188$ & $-0.150$ & $1.59$ & \textbf{T} & $-0.128$ & \textbf{T} & $\mathbf{0.696}$ & $+0.116$ & \code{MINK_4D} (\textbf{T}) & F / \textbf{T} \\
+\midrule
+\code{4D__CSRG41} & $3.66$ & $1.000$ & $-0.409$ & $1.70$ & \textbf{T} & $-0.313$ & \textbf{T} & $0.605$ & $-0.302$ & \code{MINK_4D} (\textbf{T}) & F / F \\
+\code{4D__CSRG41_G32} & $3.73$ & $0.941$ & $-0.383$ & $1.70$ & \textbf{T} & $-0.294$ & \textbf{T} & $0.648$ & $-0.272$ & \code{MINK_4D} (\textbf{T}) & F / \textbf{T} \\
+\code{4D__CSRG41_G35} & $3.78$ & $0.840$ & $-0.455$ & $1.71$ & F & $-0.351$ & \textbf{T} & $0.713$ & $-0.171$ & \code{MINK_4D} (\textbf{T}) & F / \textbf{T} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Track C-10C: Mirror~\#12 Calibration and 12-Gate Dodeca Audit}
+
+Track~C-10C calibrates Mirror~\#12 across five blocks (Tables~\ref{tab:c10c_gr} and~\ref{tab:c10c_12g}; exact $0.0$ acausal leakage across every solve):
+\begin{itemize}[leftmargin=1.5em,itemsep=1.2pt]
+\item \textbf{Blocks~C1--C2 (Frozen References \& $15$-Spacetime Analytical GR Calibration, $N=512, 8$ reps):} Freezing $(\kappa_2, s_2, \log_{10}\kappa_3)$ on flat $\mathrm{MINK}_{2\mathrm{D}\text{--}5\mathrm{D}}$ (\code{C1}, seeds \code{1200000+}) gives clean dimensional separation ($\kappa_2=0.0037, 0.1351, 0.8126, 1.8685$; $s_2=-1.053,-0.278,+0.181,+0.666$). On the disjoint $15$-spacetime evaluation batch (\code{C2}, seeds \code{1300000+}), Mirror~\#12 achieves $4/4$ exact flat self-match, rejects $\mathrm{KR}_3$ ($\kappa_2=6.811, \kappa_3=0.0$), and maps \textbf{all $11/11$ 4D GR spacetimes} to nearest manifold \code{MINK_4D} with $\kappa_2\in[0.656,1.111]\subset[0.5,1.5]$. Furthermore, constant-curvature spacetimes follow a strictly monotonic $\kappa_2$ ordering reflecting geodesic focusing: $\mathrm{dS}_4(0.92)\ (0.656) < \mathrm{dS}_4(0.60)\ (0.766) < \mathbb{M}^4\ (0.834) < \mathrm{AdS}_4(0.70)\ (0.886) < \mathrm{AdS}_4(0.85)\ (1.111)$, while polarized vacuum pp-waves preserve $SO(2)$ invariance ($0.747$ vs.\ $0.762$). \emph{Honest statistical limitation:} because Gate~12 enforces $n_{\mathrm{band}}\ge 100$ per replica (frozen before any growth run), the $4$ spacetimes with fewest large intervals at $N=512$ (\code{ADS4_H070} $73$, \code{ADS4_H085} $14$, \code{SCHW_M015} $87$, \code{SCHW_M030} $14$) fail Gate~12 solely on sample count ($7/11$ pass at $N=512$).
+\item \textbf{Blocks~C3--C4 (Mass Scan \& Finite-Density Convergence):} On flat $\mathrm{MINK}_{4\mathrm{D}}$ ($N=1024, 4$ reps), the Born-band ratio tracks continuum $K_{\mathrm{cont}}$ closely at small mass ($m=0.1\Rightarrow 0.909$, $m=0.25\Rightarrow 1.021$), rises moderately at our calibration mass ($m=0.5\Rightarrow 1.654$), and turns pathological at $m=1.0$ ($-4.444$) because $m\tau$ crosses the first zero of $J_1(x)$ near $x\approx 3.83$. Across $N=512\to 4096$ (\code{C4}), flat $\kappa_2$ stabilizes at a finite-density plateau near $0.82$ ($0.740, 0.847, 0.819, 0.824$, rising to $0.839$ at $N=8192$), while $\kappa_3$ climbs slowly ($0.138\to 0.160\to 0.164\to 0.173\to 0.177$)—still far below its asymptotic continuum limit~$1$ at tractable $N$, an honest finite-density effect we document explicitly.
+\item \textbf{Block~C5 ($12$-Gate Dodeca Audit at $N=512, 8$ reps):} Zero relaxation is permitted on Paper-10 Gates~1--11; all $6/6$ legacy rows replay Paper-10 \texttt{C-9C} bit-identically (scalars, Gates~1--11, and Mirror~\#9 $\Rbulk$ match $6/6$). Alongside flat \code{REF_MINK4D} ($12/12$, $\kappa_2=0.824$), doubly-unscaffolded \code{P7_DU_DYAD_H033} clears all \textbf{$12/12$ gates} ($\kappa_2=1.031, s_2=+0.028, n_{\mathrm{band}}=107$). \code{C8_DU_LFRAC_H028_M24} passes Gate~12 ($\kappa_2=0.760$, \code{MINK_4D}, $10/12$ overall), whereas \code{C9_DU_RELLF_CSRG} ($9/12$, $\kappa_2=0.738$, \code{MINK_4D}) misses Gate~12 on $n_{\mathrm{band}}=67<100$ and \code{P8_DU_SCALESEP_H028} ($10/12$) has $1$ replica with $n_{\mathrm{band}}=0$. Critically, gating does \emph{not} create a new $12/12$ model at $N=512$: both \code{C10_GATED_CSRG_G35} ($10/12$, $s_2=-0.817$) and \code{C10_GATED_LF37_G35} ($9/12$, $s_2=-0.491$) are classified as \code{MINK_3D} by Mirror~\#12 at $N=512$.
+\end{itemize}
+
+\begin{table}[t]
+\centering
+\caption{Track~C-10C Block~C2: Mirror~\#12 calibration across $15$ exact analytical spacetimes ($N=512$, $8$ reps, $m=0.5$, exact $0.0$ acausal leakage). Blocks~C3 (mass scan) and C4 (flat density scan) are summarized below the rule.}
+\label{tab:c10c_gr}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrl@{}}
+\toprule
+Spacetime ($N{=}512, 8$ reps) & $\kappa_2$ & $\mathrm{SD}(\kappa_2)$ & $s_2$ & $\kappa_3$ & Born ratio & $\min n_{\mathrm{band}}$ & $d_4^{(12)}$ & Nearest & Gate~12 \\
+\midrule
+\code{MINK_2D} & $0.0038$ & $0.000$ & $-1.068$ & $0.0013$ & $0.01$ & $23{,}484$ & $1.506$ & \code{MINK_2D} & F \\
+\code{MINK_3D} & $0.1429$ & $0.013$ & $-0.301$ & $0.0604$ & $0.23$ & $4{,}066$ & $0.570$ & \code{MINK_3D} & F \\
+\code{MINK_4D} & $\mathbf{0.8343}$ & $0.126$ & $+0.247$ & $0.1316$ & $1.50$ & $145$ & $\mathbf{0.055}$ & \code{MINK_4D} & \textbf{T} \\
+\code{MINK_5D} & $1.8321$ & $0.855$ & $+0.588$ & $0.0940$ & $3.51$ & $0$ & $0.697$ & \code{MINK_5D} & F \\
+\code{KR_3LYR} & $6.8107$ & $0.054$ & $+1.000$ & $0.0000$ & $17.46$ & $16{,}384$ & $4.744$ & \code{MINK_5D} & F \\
+\midrule
+\code{DS4_L092} & $0.6560$ & $0.041$ & $+0.080$ & $0.1587$ & $1.12$ & $1{,}466$ & $0.119$ & \code{MINK_4D} & \textbf{T} \\
+\code{DS4_L060} & $0.7663$ & $0.026$ & $+0.184$ & $0.1448$ & $1.40$ & $229$ & $0.029$ & \code{MINK_4D} & \textbf{T} \\
+\code{ADS4_H070} & $0.8860$ & $0.093$ & $+0.304$ & $0.1373$ & $1.56$ & $73$ & $0.097$ & \code{MINK_4D} & F ($n_b{<}100$) \\
+\code{ADS4_H085} & $1.1108$ & $0.172$ & $+0.469$ & $0.1141$ & $1.99$ & $14$ & $0.275$ & \code{MINK_4D} & F ($n_b{<}100$) \\
+\code{FLRW_RAD_L80} & $0.7875$ & $0.165$ & $+0.202$ & $0.1385$ & $1.38$ & $291$ & $0.028$ & \code{MINK_4D} & \textbf{T} \\
+\code{FLRW_MAT_L85} & $0.8430$ & $0.114$ & $+0.236$ & $0.1394$ & $1.52$ & $147$ & $0.045$ & \code{MINK_4D} & \textbf{T} \\
+\code{PPW4_plus} & $0.7465$ & $0.067$ & $+0.164$ & $0.1431$ & $1.29$ & $357$ & $0.043$ & \code{MINK_4D} & \textbf{T} \\
+\code{PPW4_cross} & $0.7625$ & $0.058$ & $+0.165$ & $0.1506$ & $1.34$ & $438$ & $0.033$ & \code{MINK_4D} & \textbf{T} \\
+\code{SCHW_M015} & $0.8261$ & $0.061$ & $+0.261$ & $0.1468$ & $1.43$ & $87$ & $0.055$ & \code{MINK_4D} & F ($n_b{<}100$) \\
+\code{SCHW_M030} & $0.7812$ & $0.158$ & $+0.271$ & $0.1273$ & $1.30$ & $14$ & $0.074$ & \code{MINK_4D} & F ($n_b{<}100$) \\
+\midrule
+\multicolumn{10}{@{}l}{\textbf{Block~C3 (Mass scan, $\mathbb{M}^4$, $N{=}1024, 4$ reps):} Born ratio $= 0.909$ ($m{=}0.1$), $1.021$ ($0.25$), $1.654$ ($0.5$), $-4.444$ ($1.0$, near $J_1$ zero).} \\
+\multicolumn{10}{@{}l}{\textbf{Block~C4 (Flat density, $\mathbb{M}^4$, $2$ reps):} $\kappa_2 = 0.740, 0.847, 0.819, 0.824$; $\kappa_3 = 0.138\to 0.173$ ($N=512\to 4096$).} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Track~C-10C Block~C5: Zero-relaxation $12$-gate Dodeca audit at $N=512$ ($8$ reps; $6/6$ legacy rows match Paper-10 \texttt{C-9C} bit-identically; max kinematic SJ purity $2.23\times 10^{-6}$, max SJ4 purity $1.26\times 10^{-8}$, max KG residual $1.18\times 10^{-16}$, acausal/cross $=0.0$).}
+\label{tab:c10c_12g}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrll@{}}
+\toprule
+Model ($N{=}512, 8$ reps) & $\dMM^{(512)}$ & $\Rbulk$ & $\kappa_2$ & $s_2$ & $\kappa_3$ & $\min n_b$ & M12 & Score & Failed Gates \\
+\midrule
+\code{REF_MINK4D} & $3.99$ & $+0.150$ & $0.824$ & $+0.224$ & $0.139$ & $236$ & \code{MINK_4D} & \textbf{12/12} & none \\
+\code{P7_DU_DYAD_H033} & $4.00$ & $-0.032$ & $1.031$ & $+0.028$ & $0.138$ & $107$ & \code{MINK_4D} & \textbf{12/12} & none \\
+\code{P8_DU_SCALESEP_H028} & $4.03$ & $+0.088$ & $0.877$ & $-0.134$ & $0.111$ & $0$ & \code{MINK_4D} & 10/12 & $G_8, G_{12}$ ($n_b{=}0$) \\
+\code{C8_DU_LFRAC_H028_M24} & $3.90$ & $-0.461$ & $0.760$ & $-0.435$ & $0.128$ & $247$ & \code{MINK_4D} & 10/12 & $G_1, G_9$ \\
+\code{C9_DU_RELLF_CSRG} & $3.79$ & $-0.213$ & $0.738$ & $-0.308$ & $0.121$ & $67$ & \code{MINK_4D} & 9/12 & $G_1, G_8, G_{12}$ ($n_b{=}67$) \\
+\code{C10_GATED_CSRG_G35} & $3.77$ & $-0.247$ & $0.583$ & $-0.817$ & $0.133$ & $336$ & \code{MINK_3D} & 10/12 & $G_1, G_{12}$ (3D) \\
+\code{C10_GATED_LF37_G35} & $3.76$ & $-0.362$ & $0.595$ & $-0.491$ & $0.123$ & $270$ & \code{MINK_3D} & 9/12 & $G_1, G_8, G_{12}$ (3D) \\
+\code{C9_DU_DYAD_THAW} & $3.60$ & $+0.090$ & $0.560$ & $-0.273$ & $0.108$ & $460$ & \code{MINK_3D} & 2/12 & global UV ($G_7, G_9$ pass) \\
+\code{C10_GATED_CSRG_G35_THAW} & $3.47$ & $+0.057$ & $0.452$ & $-0.275$ & $0.103$ & $938$ & \code{MINK_3D} & 1/12 & global UV ($G_9$ pass) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Track C-10D: Doubly-Unscaffolded \texorpdfstring{$N=8192$}{N=8192} (\texorpdfstring{$256\times$}{256x} Volume) and Multi-Rep \texorpdfstring{$N=4096$}{N=4096} Scaling}
+
+Powered by Proposition~\ref{prop:pj_accel}, Track~C-10D pushes doubly-unscaffolded pure-order growth to $N=8192$ ($256\times$ the $32$-element seed volume) and adds four fresh-seed $N=4096$ trajectories (Tables~\ref{tab:c10d_8192}--\ref{tab:c10d_mr} and Figure~\ref{fig:uv_n8192}b):
+\begin{itemize}[leftmargin=1.5em,itemsep=1.2pt]
+\item \textbf{Block~D1 (\code{C9_DU_RELLF_CSRG_N8192}, seed \code{978001}):} Because growth is sequential, the first $4096$ elements must match Paper~10's \code{C9_DU_RELLF_CSRG_N4096} causal set bit-identically; all eight nested checkpoints $N=32\dots 4096$ match $8/8$ with zero difference (\code{prefix_replay_identical = True}). Continuing through $N=8192$ ($4{,}258\,$s total across $11$ bit-exact segments) preserves unclamped self-running ($\lambda_{\mathrm{lf}}: 2.00\to 0.736\to \mathbf{0.5664}$, $>11.3\times$ above $c_{\mathrm{lo}}=0.05$). Under the frozen C-9 floor ($\varepsilon=0.04$), Mirror~\#9 collapses at $N=8192$ ($\Rbulk=+1.564, \Hlc=0.724<1$); adaptive $\varepsilon=0.0149$ eliminates this smearing blow-up, driving $\Hlc$ monotonically upward across every doubling ($1.727\to 1.953\to 2.026\to 2.112\to \mathbf{2.158}$, $2.98\times$ C-9) while Mirror~\#12 remains inside the 4D band ($\kappa_2=0.623$, $110{,}983$ band pairs, $0.0$ acausal leakage). Honestly, at $256\times$ volume we also expose slow secular drift: $\dMM$ eases from $3.60\to 3.53$, height scaling rises to $\alpha_h(32{\to}8192)=0.421$ ($\dBG^{(4096)}=2.59$), and $\Rbulk^{\mathrm{C10}}=-0.463$ misses $|\Rbulk|\le 0.45$ by $0.013$ ($G_9^{\mathrm{C10}}=\mathrm{F}$).
+\item \textbf{Block~D2 (Fresh-Seed Multi-Rep $N=4096$):} Two fresh ungated CSRG trajectories (\code{R1/R2}, seeds \code{1041001/1042001}) and two fresh \code{G35}-gated CSRG trajectories (\code{1043001/1044001}) audit seed-to-seed variance at $128\times$ volume (Table~\ref{tab:c10d_mr}). Under the frozen C-9 floor, $0/4$ clear Gate~9 ($\Hlc=1.058\text{--}1.313<1.35$, with \code{CSRG_R2} suffering a $-1.339$ smearing spike). Adaptive $\varepsilon$ lifts Huygens cleanly above $1.80$ on \textbf{$4/4$ trajectories} ($\Hlc=1.814\text{--}2.286$) and \textbf{rescues \code{GATED_G35_N4096_R2} to $G_9=\mathrm{True}$} ($\Rbulk=-0.289$, $\Hlc=2.286$), while $3/4$ sit in Mirror~\#12's 4D band ($\kappa_2=0.750\text{--}1.397$; \code{GATED_R2} dips to $0.399$). Crucially, multi-rep testing reveals genuine $N=4096$ seed variance: ungated \code{R1/R2} and \code{GATED_R1} land at $\Rbulk^{\mathrm{C10}}=-0.570,-0.610,-0.516$ ($G_9=\mathrm{F}$), and gating throttles downward CSRG relaxation once $\dMM$ dips into $[3.5,3.8]$ ($g(4096)=0.35\text{--}0.39$, holding $\lambda_{\mathrm{lf}}=2.09\text{--}2.28$ vs.\ $0.98\text{--}1.14$ ungated).
+\item \textbf{Block~D3 (Flat $\mathrm{MINK}_{4\mathrm{D}}$ at $N=8192$ \& Tail-Slab Geometric Diagnostic):} The full flat 4D diamond at $N=8192$ confirms $\dMM=4.03$ ($h=19$, $\alpha_h=0.333$, $\dBG^{(4096)}=2.89$), $\Rbulk^{\mathrm{C10}}=+0.012$, $\Hlc^{\mathrm{C10}}=2.502$ ($G_9=\mathrm{True}$), and $\kappa_2=0.839$. Notably, the lower half-cone prefix $N=4096$ of a time-sorted diamond naturally exhibits higher $\dMM=5.40$ until the upper cone closes at $N=8192$, and the $256$-element trailing time-index slab $[7936,8192)$ ($3.1\%$ of volume, an inverted cone-tip wafer rather than a balanced causal diamond) fails $G_{10}/G_{11}$ \emph{even on flat $\mathrm{MINK}_{4\mathrm{D}}$} (as on all five grown $N\ge 4096$ sets, all with purity $\le 2.96\times 10^{-10}$, KG $\le 1.12\times 10^{-16}$, acausal/cross $=0.0$). This cleanly identifies a finite-slice protocol limitation: at $N\ge 4096$, deep-IR QFT audits must extract interior Alexandrov sub-diamonds rather than fixed-size tail slabs.
+\end{itemize}
+
+\begin{figure}[t]
+\centering
+\fbox{\resizebox{0.97\textwidth}{!}{%
+\begin{tikzpicture}
+% ==================== PANEL (a): Track C-10B UV-Thaw kappa2 Recovery under G35 ====================
+\begin{scope}[xshift=0cm, yshift=0cm]
+  % y in [0.30, 4.30]: kappa2 in [0, 1.2], y = 0.30 + 3.25 * k2
+  \draw[fill=qnsGreen!12, draw=none] (0.4, 1.925) rectangle (6.1, 4.25);
+  \draw[qnsGreen!60!black, dashed, thin] (0.4, 1.925) -- (6.1, 1.925);
+  \draw[->, thick] (0.4, 0.30) -- (6.25, 0.30);
+  \draw[->, thick] (0.4, 0.30) -- (0.4, 4.42);
+  \node[rotate=90, font=\scriptsize] at (-0.30, 2.35) {$\kappa_2^{(12)}$ ($N{=}1024$)};
+  \foreach \kv/\lbl in {0.0/0.0, 0.3/0.3, 0.6/0.6, 0.9/0.9, 1.2/1.2} {
+    \pgfmathsetmacro{\yy}{0.30 + 3.25 * \kv}
+    \draw (0.33, \yy) -- (0.47, \yy);
+    \node[left, font=\tiny] at (0.31, \yy) {\lbl};
+  }
+  % Paired bars: DYAD42 (0.114 -> 0.753), LF37 (0.172 -> 0.664), CSRG41 (0.285 -> 0.696), plus P7 ref (0.991)
+  \foreach \x/\ku/\kg/\lbl in {
+    1.25/0.114/0.753/\code{DYAD42},
+    2.80/0.172/0.664/\code{LF37},
+    4.35/0.285/0.696/\code{CSRG41}%
+  } {
+    \pgfmathsetmacro{\yu}{0.30 + 3.25 * \ku}
+    \pgfmathsetmacro{\yg}{0.30 + 3.25 * \kg}
+    \draw[fill=qnsRed!65, draw=black!70] (\x-0.46, 0.30) rectangle (\x-0.04, \yu);
+    \draw[fill=qnsBlue!75, draw=black!70] (\x+0.04, 0.30) rectangle (\x+0.46, \yg);
+    \node[font=\tiny, above] at (\x-0.25, \yu) {\ku};
+    \node[font=\tiny, above] at (\x+0.25, \yg) {\kg};
+    \node[font=\tiny, below] at (\x, 0.25) {\lbl};
+  }
+  % P7 baseline bar at x=5.55 (0.991)
+  \pgfmathsetmacro{\yp}{0.30 + 3.25 * 0.991}
+  \draw[fill=qnsGreen!65, draw=black!70] (5.30, 0.30) rectangle (5.80, \yp);
+  \node[font=\tiny, above] at (5.55, \yp) {0.991};
+  \node[font=\tiny, below] at (5.55, 0.25) {\code{P7}};
+  % Legend
+  \draw[fill=qnsRed!65, draw=black!70] (0.58, 3.88) rectangle (0.86, 4.06);
+  \node[font=\tiny, right] at (0.88, 3.97) {Ungated ($G_{12}{=}\mathrm{F}$, 3D)};
+  \draw[fill=qnsBlue!75, draw=black!70] (0.58, 3.58) rectangle (0.86, 3.76);
+  \node[font=\tiny, right] at (0.88, 3.67) {Gated \code{G35} ($G_9{=}G_{12}{=}\mathbf{\mathrm{T}}$)};
+  \node[font=\tiny, text=qnsGreen!60!black, anchor=west] at (0.48, 3.24) {Shaded: Gate~12 ($\kappa_2\ge 0.5$)};
+  \node[font=\footnotesize\bfseries] at (3.25, 4.74) {(a) Track~C-10B: $\Cov(4,4)$ UV Thaw Rescue};
+\end{scope}
+
+% ==================== PANEL (b): Track C-10D N=32 -> 8192 d_MM Trajectory ====================
+\begin{scope}[xshift=8.4cm, yshift=0cm]
+  % x in [0.4, 6.0]: log2(N/32) in [0..8] -> x = 0.65 + 0.66 * k
+  % y in [0.30, 4.30]: d_MM in [3.2, 5.0], y = 0.30 + 2.15 * (d - 3.2)
+  \draw[fill=qnsGreen!10, draw=none] (0.4, 0.945) rectangle (6.1, 2.450);
+  \draw[qnsBlue!45, dashed, thin] (0.4, 2.020) -- (6.1, 2.020);
+  \draw[->, thick] (0.4, 0.30) -- (6.3, 0.30) node[right, font=\scriptsize] {$N$};
+  \draw[->, thick] (0.4, 0.30) -- (0.4, 4.42);
+  \node[rotate=90, font=\scriptsize] at (-0.30, 2.35) {$\dMM(N)$};
+  \foreach \k/\lbl in {0/32, 2/128, 4/512, 6/2048, 7/4096, 8/8192} {
+    \pgfmathsetmacro{\xx}{0.65 + 0.66 * \k}
+    \draw (\xx, 0.23) -- (\xx, 0.37);
+    \node[below, font=\tiny] at (\xx, 0.22) {\lbl};
+  }
+  \foreach \dv/\lbl in {3.2/3.2, 3.6/3.6, 4.0/4.0, 4.4/4.4, 4.8/4.8} {
+    \pgfmathsetmacro{\yy}{0.30 + 2.15 * (\dv - 3.2)}
+    \draw (0.33, \yy) -- (0.47, \yy);
+    \node[left, font=\tiny] at (0.31, \yy) {\lbl};
+  }
+  % CSRG_N8192 (seed 978001): 4.59, 4.25, 4.29, 4.05, 3.57, 3.84, 3.68, 3.60, 3.53
+  \draw[qnsRed, very thick] (0.65,3.29) -- (1.31,2.56) -- (1.97,2.65) -- (2.63,2.13) -- (3.29,1.09) -- (3.95,1.67) -- (4.61,1.32) -- (5.27,1.16) -- (5.93,1.01);
+  \foreach \p in {(0.65,3.29),(1.31,2.56),(1.97,2.65),(2.63,2.13),(3.29,1.09),(3.95,1.67),(4.61,1.32),(5.27,1.16),(5.93,1.01)} \fill[qnsRed] \p circle (2.0pt);
+  % CSRG_R1 (seed 1041001): 3.90, 4.44, 4.83, 4.52, 3.70, 3.75, 3.65, 3.85
+  \draw[qnsBlue, thick] (0.65,1.80) -- (1.31,2.96) -- (1.97,3.81) -- (2.63,3.14) -- (3.29,1.37) -- (3.95,1.49) -- (4.61,1.28) -- (5.27,1.70);
+  \foreach \p in {(0.65,1.80),(1.31,2.96),(1.97,3.81),(2.63,3.14),(3.29,1.37),(3.95,1.49),(4.61,1.28),(5.27,1.70)} \fill[qnsBlue] \p circle (1.6pt);
+  % CSRG_R2 (seed 1042001): 4.59, 4.61, 4.31, 4.13, 4.04, 4.11, 4.02, 3.78
+  \draw[qnsBlue!65, thick, dashed] (0.65,3.29) -- (1.31,3.33) -- (1.97,2.69) -- (2.63,2.29) -- (3.29,2.10) -- (3.95,2.26) -- (4.61,2.06) -- (5.27,1.55);
+  \foreach \p in {(0.65,3.29),(1.31,3.33),(1.97,2.69),(2.63,2.29),(3.29,2.10),(3.95,2.26),(4.61,2.06),(5.27,1.55)} \fill[qnsBlue!65] \p circle (1.5pt);
+  % GATED_R1 (seed 1043001): 3.52, 3.87, 3.72, 3.97, 4.05, 3.92, 3.66, 3.63
+  \draw[qnsPurple, thick] (0.65,0.99) -- (1.31,1.75) -- (1.97,1.42) -- (2.63,1.95) -- (3.29,2.12) -- (3.95,1.85) -- (4.61,1.29) -- (5.27,1.22);
+  \foreach \p in {(0.65,0.99),(1.31,1.75),(1.97,1.42),(2.63,1.95),(3.29,2.12),(3.95,1.85),(4.61,1.29),(5.27,1.22)} \fill[qnsPurple] \p circle (1.5pt);
+  % GATED_R2 (seed 1044001): 4.59, 4.24, 3.67, 3.86, 3.77, 3.76, 3.61, 3.62
+  \draw[qnsAmber, thick, dotted] (0.65,3.29) -- (1.31,2.53) -- (1.97,1.30) -- (2.63,1.72) -- (3.29,1.54) -- (3.95,1.50) -- (4.61,1.18) -- (5.27,1.20);
+  \foreach \p in {(0.65,3.29),(1.31,2.53),(1.97,1.30),(2.63,1.72),(3.29,1.54),(3.95,1.50),(4.61,1.18),(5.27,1.20)} \fill[qnsAmber] \p circle (1.5pt);
+  % Flat MINK_4D at N=8192 (d=4.03)
+  \node[fill=qnsGreen!80!black, draw=black, regular polygon, regular polygon sides=4, inner sep=1.7pt] at (5.93, 2.075) {};
+  % Compact top-right legend
+  \draw[qnsRed, very thick] (3.45, 4.10) -- (3.85, 4.10);
+  \node[font=\tiny, right] at (3.88, 4.10) {\code{CSRG} $8192$ ($3.53$)};
+  \draw[qnsBlue, thick] (3.45, 3.80) -- (3.85, 3.80);
+  \node[font=\tiny, right] at (3.88, 3.80) {\code{CSRG} R1/R2 ($3.85/3.78$)};
+  \draw[qnsPurple, thick] (3.45, 3.50) -- (3.85, 3.50);
+  \node[font=\tiny, right] at (3.88, 3.50) {\code{G35} R1/R2 ($3.63/3.62$)};
+  \node[fill=qnsGreen!80!black, draw=black, regular polygon, regular polygon sides=4, inner sep=1.3pt] at (3.65, 3.20) {};
+  \node[font=\tiny, right] at (3.88, 3.20) {$\mathbb{M}^4$ $8192$ ($4.03$)};
+  \node[font=\tiny, text=qnsBlue!75, anchor=east] at (6.05, 2.34) {4D target ($4.0$)};
+  \node[font=\footnotesize\bfseries] at (3.25, 4.74) {(b) Track~C-10D: $N=32\to 8192$ ($256\times$) Scaling};
+\end{scope}
+\end{tikzpicture}%
+}}
+\caption{(a)~Track~C-10B Mirror~\#12 two-link recovery across all three controller families on genuine Paper-1 $\Cov(4,4)$ 2D UV seeds ($N=1024, 4$ reps). (b)~Track~C-10D nested $\dMM(N)$ trajectories through $N=8192$ ($256\times$ seed volume) and multi-rep $N=4096$ fresh-seed runs (shaded band: $3.5\le\dMM\le 4.2$).}
+\label{fig:uv_n8192}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{Track~C-10D Blocks~D1 \& D3: Nested checkpoint evolution of doubly-unscaffolded \code{C9_DU_RELLF_CSRG_N8192} (seed \code{978001}, $8/8$ bit-exact prefix replay of Paper-10 $N\le 4096$) vs.\ flat \code{REF_MINK4D_N8192} through $N=8192$ ($256\times$ seed volume).}
+\label{tab:c10d_8192}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+Trajectory / Prefix $N$ & $\dMM$ & $h$ & $\kbar$ & $\varepsilon_{\mathrm{C10}}$ & $\Rbulk^{\mathrm{C9}}$ & $\Hlc^{\mathrm{C9}}$ & $\Rbulk^{\mathrm{C10}}$ & $\Hlc^{\mathrm{C10}}$ & $G_9^{\mathrm{C10}}$ & $\kappa_2^{(12)}$ \\
+\midrule
+\code{CSRG_N8192} ($N{=}512$) & $3.57$ & $7$ & $15.57$ & $0.0353$ & $-0.431$ & $1.583$ & $-0.322$ & $1.727$ & \textbf{T} & -- \\
+\code{CSRG_N8192} ($N{=}1024$) & $3.84$ & $9$ & $19.60$ & $0.0281$ & $-0.699$ & $1.515$ & $-0.464$ & $1.953$ & F & $0.901$ \\
+\code{CSRG_N8192} ($N{=}2048$) & $3.68$ & $12$ & $26.35$ & $0.0209$ & $-0.566$ & $1.362$ & $-0.416$ & $2.026$ & \textbf{T} & $0.835$ \\
+\code{CSRG_N8192} ($N{=}4096$) & $3.60$ & $18$ & $32.96$ & $0.0167$ & $-0.183$ & $1.035$ & $-0.424$ & $2.112$ & \textbf{T} & $0.721$ \\
+\code{CSRG_N8192} ($N{=}8192$) & $3.53$ & $31$ & $36.87$ & $0.0149$ & $+1.564$ & $0.724$ & $-0.463$ & $\mathbf{2.158}$ & F & $0.623$ \\
+\midrule
+\code{REF_MINK4D} ($N{=}4096$, half-cone) & $5.40$ & $11$ & $21.33$ & $0.0258$ & $-0.008$ & $1.957$ & $+0.046$ & $2.168$ & \textbf{T} & $0.763$ \\
+\code{REF_MINK4D} ($N{=}8192$, full) & $4.03$ & $19$ & $63.75$ & $0.0086$ & $+0.012$ & $2.143$ & $+0.012$ & $\mathbf{2.502}$ & \textbf{T} & $0.839$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Track~C-10D Block~D2: Fresh-seed multi-rep $N=4096$ ($128\times$ volume) comparison of ungated \code{C9_DU_RELLF_CSRG} vs.\ \code{G35}-gated \code{C10_GATED_CSRG_G35} (seeds \code{1041001}--\code{1044001}; all tail slabs $[3840,4096)$ fail $G_{10}/G_{11}$ just as flat $N{=}8192$ $[7936,8192)$).}
+\label{tab:c10d_mr}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrrrr@{}}
+\toprule
+Model ($N{=}4096$) & Seed & $\dMM^{(4096)}$ & $\alpha_h$ & $\dBG$ & $\lambda_{\mathrm{lf}}$ & $\Rbulk^{\mathrm{C9}}$ & $\Hlc^{\mathrm{C9}}$ & $\Rbulk^{\mathrm{C10}}$ & $\Hlc^{\mathrm{C10}}$ ($G_9^{\mathrm{C10}}$) & $\kappa_2^{(12)}$ & $G_{10}/G_{11}^{\mathrm{ir}}$ \\
+\midrule
+\code{CSRG_N4096_R1} & \code{1041001} & $3.85$ & $0.369$ & $2.66$ & $1.135$ & $-0.379$ & $1.246$ & $-0.570$ & $1.964$ (F) & $0.849$ & F / F \\
+\code{CSRG_N4096_R2} & \code{1042001} & $3.78$ & $0.318$ & $2.97$ & $0.984$ & $-1.339$ & $1.058$ & $-0.610$ & $1.814$ (F) & $1.397$ & F / F \\
+\code{GATED_G35_N4096_R1} & \code{1043001} & $3.63$ & $0.321$ & $2.58$ & $2.278$ & $-0.264$ & $1.296$ & $-0.516$ & $2.201$ (F) & $0.750$ & F / F \\
+\code{GATED_G35_N4096_R2} & \code{1044001} & $3.62$ & $0.420$ & $2.38$ & $2.092$ & $+0.490$ & $1.313$ & $\mathbf{-0.289}$ & $\mathbf{2.286}$ (\textbf{T}) & $0.399$ & F / F \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Zero-Trust Dual-Engine Verification and QNS Standard-B Integrity Boundaries}
+
+All four canonical JSON datasets (\code{c10a}--\code{c10d}), the frozen Mirror~\#12 flat references, the 8192-bit C99+LAPACK core (\code{c10_phase10_core.c}), the standalone Python~3 verifier (\code{verify_c10_phase10_v1_20261227.py}), and the zero-import pure-\code{Init} Lean~4.37.1 kernel (\code{C10_Cosmogenesis_Phase10_Kernel_V1.lean}) are bundled in \code{C10_Supplement_v1_20261227.zip} ($22$ files) and replayed in an isolated \code{/tmp/c10_clean_replay} environment ({\footnotesize\texttt{gcc -Wall -Wextra -Werror}} $0$ warnings + {\footnotesize\texttt{python3 -I -W error}} \code{run_python_lean_c10_v1_20261227.py}). Table~\ref{tab:std_b} locks our formal audit hashes and QNS Standard-B boundaries.
+
+\begin{table}[t]
+\centering
+\caption{Zero-trust dual-engine verification summary and QNS Standard-B academic integrity boundaries for Cosmogenesis Paper~11 ({\footnotesize\texttt{C-10 V1}}).}
+\label{tab:std_b}
+\footnotesize
+\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{@{}l@{\hspace{0.8em}}p{10.5cm}@{}}
+\toprule
+Audit Dimension / Standard-B Boundary & Certified Value / Policy \\
+\midrule
+Engine A: Zero-Dep Python~3 ({\scriptsize\texttt{-I -W error}}) & \textbf{7/7 suites PASS}, 2 independent runs \textbf{0-Diff}, \textbf{8/8 negative mutation killgates} \\
+SSOT Canonical Payload SHA-256 & {\scriptsize\texttt{84d275967c03163d07b388cbef4279b75f16b00ab93fd73a4d1831381218d57e}} \\
+Engine B: Pure-\code{Init} Lean~4.37.1 Kernel & \textbf{26/26 public theorems EXIT 0}, $0$ imports, $0$ Mathlib, $0$ warnings, $0$ \code{sorryAx}, $0$ \code{ofReduceBool} \\
+Lean~4 Kernel File SHA-256 & {\scriptsize\texttt{60c95030204ab5918e0cef5fd22600ef971f2233934ad6faa41abe61fd6416aa}} \\
+Global SJ / KG / Microcausality Bounds & $\max\mathrm{pur}_{\mathrm{kin}}=2.23\times 10^{-6}$, $\max\mathrm{pur}_{4\mathrm{D}}=1.53\times 10^{-8}$, $\max\mathrm{KG}=1.18\times 10^{-16}$, acausal/cross $= \mathbf{0.0}$ \\
+\midrule
+\code{three_plus_one_derived} & \textbf{\code{false}} (emergent 4D diagnostics are finite-$N$ algorithmic signatures, not a first-principles proof of $3+1$) \\
+\code{einstein_equations_derived} & \textbf{\code{false}} (Mirrors~\#9 and \#12 probe fixed-background BD curvature and test-scalar response, not $G_{\mu\nu}=8\pi GT_{\mu\nu}$) \\
+\code{nonlinear_spin2_graviton_derived} & \textbf{\code{false}} (pp-waves are kinematic GR benchmarks, not quantized dynamical spin-2 gravitons) \\
+\code{continuum_4d_qft_derived} & \textbf{\code{false}} (Mirrors~\#10--\#12 audit finite-$N$ discrete SJ/Johnston propagators, not continuum Wightman/AQFT existence) \\
+\code{hawking_unruh_derived} & \textbf{\code{false}} (discrete modular spectra do not constitute a derivation of continuum Hawking--Unruh radiation) \\
+Honest Negative Findings Retained & UV \code{G35} $G_{10,\mathrm{ir}}=\mathrm{F}$; 4D \code{G35} non-inert ($\Rbulk^{\mathrm{C9}}{=}-0.455$); no new $12/12$ at $N{=}512$; M12 $n_b{<}100$ on $4/11$ GR; $N{=}8192$ $\Rbulk{=}-0.463$; $N{=}4096$ seed variance; tail-slab $[N{-}256,N)$ IR failure \\
+Release Governance & \code{READY_FOR_HOLDER_REVIEW}; \code{NEVER_AUTO_UPLOAD_TO_ZENODO} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Conclusion and Phase 11 Outlook}
+
+Cosmogenesis Paper~11 (\texttt{C-10 V1}) resolves all four Phase-10 engineering and diagnostic targets while strictly documenting where current controllers fail: (1)~lowering Mirror~\#9's smearing floor $10\times$ to $\varepsilon_{\min}=0.004$ restores light-cone sharpness across flat 4D ($N=512\to 8192$, $\Hlc\to 2.502$), replays all three Paper-10 $N=4096$ models bit-exactly, and rescues \code{C9_DU_RELLF_CSRG} to $G_9=\mathrm{True}$ ($\Hlc=2.112, \Rbulk=-0.424, \kappa_2=0.721$) while exposing P8's physical link-excess ($\kappa_2=2.487$) and C8's marginal $-0.459$ dilution; (2)~dimension-gating at \code{G35} rescues both $G_9$ and $G_{12}$ on genuine $\Cov(4,4)$ UV seeds across all three controller families at $N=1024$, at the documented cost of deep-IR $G_{10}$ loss and slight 4D non-inertness; (3)~Mirror~\#12 introduces a smearing-free Johnston massive-scalar retarded response probe certified across $15$ GR spacetimes and delivers a doubly-unscaffolded $12/12$ Dodeca pass (\code{P7_DU_DYAD_H033}), while confirming that gating produces no new $12/12$ at $N=512$; and (4)~our bit-exact downset/upset complement Pauli--Jordan acceleration pushes doubly-unscaffolded growth to $N=8192$ ($256\times$ seed volume, $\Hlc=2.158, \kappa_2=0.623$, honest $\Rbulk=-0.463$ drift) plus four fresh-seed $N=4096$ trajectories ($4/4$ Huygens recovery, \code{GATED_R2} $G_9=\mathrm{True}$, honest seed variance on $3/4$).
+
+Looking toward Phase~11 (Paper~12), four sober priorities emerge: (1)~designing a local-diamond (rather than global-$\dMM$) gate that remains strictly inert on 4D seeds while rescuing deep-IR $G_{10}$ on UV thaws and taming $N=4096\text{--}8192$ seed variance; (2)~replacing fixed-size tail slabs $[N{-}256,N)$ with interior Alexandrov sub-diamonds for $N\ge 4096$ Mirrors~\#10--\#11 and testing Mirror~\#12's $4/11$ curved-GR band-count deficits at $N=1024\text{--}2048$; (3)~introducing dynamical matter-action coupling (moving beyond fixed-background test scalars) to probe whether discrete curvature responds to localized scalar sources; and (4)~bridging finite-$N$ algorithmic benchmarks toward continuum effective-field-theory scaling—always keeping the vast gap to observational cosmology transparent under QNS Standard~B.
+
+{\footnotesize
+\begin{thebibliography}{99}
+\setlength{\itemsep}{0.6pt}
+\setlength{\parskip}{0pt}
+\bibitem{BenincasaDowker2010} D.~M.~T.~Benincasa and F.~Dowker, ``The scalar curvature of a causal set,'' \emph{Phys.\ Rev.\ Lett.} \textbf{104}, 181301 (2010).
+\bibitem{Glaser2014} L.~Glaser, ``A closed form expression for the causal set d'Alembertian,'' \emph{Class.\ Quantum Grav.} \textbf{31}, 095007 (2014).
+\bibitem{Johnston2009} S.~Johnston, ``Feynman propagator for a free scalar field on a causal set,'' \emph{Phys.\ Rev.\ Lett.} \textbf{103}, 180401 (2009).
+\bibitem{Sorkin2017} R.~D.~Sorkin and Y.~K.~Yazdi, ``Entanglement entropy in causal set theory,'' \emph{Class.\ Quantum Grav.} \textbf{35}, 074004 (2018).
+\bibitem{Ma2026Covkk} N.~Ma, ``Entropic suppression of Kleitman--Rothschild orders via $\Cov(k,k)$ causal-set actions (Cosmogenesis Paper~1),'' Zenodo \texttt{doi:10.5281/zenodo.25640568} (2026).
+\bibitem{Ma2026TripleWall} N.~Ma, ``Triple-wall obstruction atlas and macroscopic Sorkin entanglement mirrors (Cosmogenesis Paper~2),'' Zenodo \texttt{doi:10.5281/zenodo.25649604} (2026).
+\bibitem{Ma2026RG4D} N.~Ma, ``RG-running smeared causal-set growth and $6/6$ grand slam at $N=256$ (Cosmogenesis Paper~3 v2),'' QNS Preprint (2026).
+\bibitem{Ma2026PureOrder4} N.~Ma, ``Dimension-blind pure-order emergence, $N=512$ scaling, and unclamped attractors (Cosmogenesis Paper~4 / C-3 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C4Paper5} N.~Ma, ``Kernel-free pure-order $6/6$ grand slam, Callan--Symanzik fixed points, $\Cov(4,4)$ UV-to-IR thaw, $N=1024$ scaling, and Mirror~\#7 area law (Cosmogenesis Paper~5 / C-4 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C5Paper6} N.~Ma, ``Doubly-unscaffolded 1-parameter de Sitter Hubble $7/7$ super-grand-slam, zero-bleed Callan--Symanzik RG to $N=2048$, and Mirror~\#8 (Cosmogenesis Paper~6 / C-5 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C6Paper7} N.~Ma, ``Doubly-unscaffolded $8/8$ octa-grand-slam, dyadic density shells, exact rank-1 Pauli--Jordan recurrence, and pure-order $N=2048$ scaling (Cosmogenesis Paper~7 / C-6 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C7Paper8} N.~Ma, ``Doubly-unscaffolded $9/9$ nona-grand-slam, mesoscale Callan--Symanzik RG, and exact GR / gravitational-wave Mirror~\#9 (Cosmogenesis Paper~8 / C-7 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C8Paper9} N.~Ma, ``Doubly-unscaffolded $10/10$ deca-grand-slam, physical 4D Sorkin--Johnston QFT vacuum, 15-spacetime GR calibration, and $N=2048$ bulk Ricci cure (Cosmogenesis Paper~9 / C-8 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C9Paper10} N.~Ma, ``Doubly-unscaffolded $11/11$ undeca-grand-slam, physical 4D Sorkin--Johnston nested-diamond area law and Rindler horizon spectrum, $\Cov(4,4)$ UV-to-IR memory erasure, and self-running $N=4096$ scaling (Cosmogenesis Paper~10 / C-9 V1),'' QNS Preprint (2026).
+\end{thebibliography}
+}
+
+\end{document}
