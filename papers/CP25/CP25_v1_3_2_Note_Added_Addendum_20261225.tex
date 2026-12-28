@@ -1,0 +1,78 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\emergencystretch=4em
+\DeclareUrlCommand\code{\def\UrlFont{\footnotesize\ttfamily}}
+
+\title{\textbf{Companion Paper 25 (CP25) v1.3.2 Addendum:\\
+Note Added, Covering-Class Related Work, Dynamical Positioning ($d_{\mathrm{UV}}\approx 2$), and Claim Boundary}}
+
+\author{Nanjie Ma\thanks{Independent Researcher, Quantum Narrative School (QNS). ORCID: \href{https://orcid.org/0009-0002-4415-1209}{0009-0002-4415-1209}. Email: \texttt{phoenix-mx@hotmail.com}.}}
+\date{December 25, 2026}
+
+\begin{document}
+\maketitle
+
+\noindent\textbf{Target Zenodo Record:} \code{10.5281/zenodo.22769118} (New version addendum; does \emph{not} alter or replace Theorems 1--14 of CP25 v1.2).\\
+\textbf{Combinatorial Companion:} \code{G3_CP25_Cov22_Martin_Boundary_Closure_v1_20261225.pdf} (no DOI until deposited).\\
+\textbf{Dynamical Companion (Published):} \href{https://doi.org/10.5281/zenodo.25640568}{\code{10.5281/zenodo.25640568}} (\code{Covkk_KR_Suppression_2D_Continuum_Scaling_v1_20261225}).
+
+\section*{Note Added (25 December 2026, v1.3.2)}
+
+This note does not alter Theorems 1--14 of CP25 v1.2. It records three later facts that clarify how those theorems should be \emph{read} and how the bounded-degree covering family fits into causal-set quantum gravity.
+
+\paragraph{Combinatorics of $\mathrm{Cov}(2,2)$.}
+CP25 v1.2 left open whether the nested last-cut polytopes $W_M$ are nonempty for every $M \ge 3$, and whether $K_{\mathrm{covr}}$ contains mixed extreme points strictly outside the closed convex hull of Dirac threads, satisfying the stronger every-layer inequality $f_N(\mu_N^{(1/4)}) \le 3/4$ for all $N \ge 3$ (strictly $< 3/4$ for $N \ge 5$, with $\lim_{N\to\infty} f_N = 0$), which implies the deposited $\liminf_n F_n \le 3/4$ bar. A companion combinatorial supplement (Ma, 25 December 2026, filename \code{G3_CP25_Cov22_Supplement_v1}; no DOI until deposited) identifies covering reverse with the law of uniform random linear-extension prefixes---so
+\[
+  \dim(C) \;=\; \frac{e(C)\,2^{N - |\max(C)|}}{|\mathrm{Aut}(C)|}
+\]
+---and exhibits an uncountable family $\{\mu^{(q)} : q \in (0, 1/2)\}$ of mixed extreme points of $K_{\mathrm{covr}}$ with $f_N \to 0$. The single parameter $q = 1/4$ lies in every $W_M$ ($M \ge 3$) and is not a Dirac thread. An explicit finite Dirac family $C_S$ satisfies
+\[
+  a_3(C_S) \;=\; a_4(C_S) \;=\; \frac{2 + 9S}{3(1 + 4S)} \;<\; \frac{3}{4}
+\]
+analytically for every $S \ge 1$, with zero-float verification of the complete downward profiles for $S = 1, 2, 3$ through $M = 15$. Thus the two combinatorial items of \S10 are paid \textbf{on this kernel}. The identification is with a classical object (linear extensions / central measures on a branching graph). It is not a new enumerative theorem, and it is not a classification of the Martin boundary of the covering graph. The leftover coordinate $r$ of CP20 remains unconstrained by covariance plus coherence. Lean~4.37.1 in the supplement audits seven algebraic inequalities; it does not formalise extremality or the SLLN.
+
+\paragraph{Related work (covering classes, not titles).}
+The ambient measure class is order-invariant measures on causal sets (Brightwell--Luczak~\cite{BrightwellLuczak2011,BrightwellLuczak2012}). Their structural theorems describe extreme order-invariant measures and uniqueness when incomparability neighbourhoods are uniformly bounded. They do not introduce the last-cut coordinates $f_N$, the polytopes $W_M$, or the $\mathrm{Cov}(2,2)$ covering graph. After the reverse identification, the setting is an instance of central measures on a graded graph (Vershik--Kerov); the $3/4$ last-cut remains specific to this covering kernel.
+
+\paragraph{What this kernel is not.}
+$\mathrm{Cov}(2,2)$ has bounded covering arity. Lorentz-invariant manifoldlike causal sets in dimension $d \ge 2$ cannot: there is no measurable equivariant map from Minkowski sprinklings to a finite set of directions, hence no finite-valency graph attached to a sprinkling (Bombelli--Henson--Sorkin~\cite{BHS2009}), and manifoldlike causal sets have unbounded link valency (Glaser--Surya~\cite{GlaserSurya2013}). Covering growth is already distinguished in v1.2 from Rideout--Sorkin sequential growth. CP25 remains a combinatorial dynamics paper. It does not derive $3+1$ Lorentzian spacetime, a clock, or a collar.
+
+\paragraph{Subsequent dynamical positioning (\texttt{10.5281/zenodo.25640568}, December 2026).}
+While fixed-arity $\mathrm{Cov}(2,2)$ itself jams glassily in finite-$N$ Metropolis dynamics ($8/9$ runs non-converged at $N=32,64$) and is not a $(3+1)$-dimensional manifoldlike phase, relaxing the uniform covering bound to $\mathrm{Cov}(4,4)$ collapses Kleitman--Rothschild entropy from $\Theta(N^2)$ to $O(N\ln N)$ (theorem) and yields coordinate-free $(1+1)$-dimensional continuum scaling under $\mathrm{BD2} + \text{Stelle } R^2$ across $N=32\to 96$ (Ma~\cite{Ma2026Covkk}, \href{https://doi.org/10.5281/zenodo.25640568}{\texttt{10.5281/zenodo.25640568}}): height exponent $\alpha = 0.5845$ versus $0.5843$ for flat 2D Minkowski ($0.03\%$ difference; unconstrained $\mathcal{P}_N$ stalls at $0.1163$), UV/IR Myrheim--Meyer dimension $1.970/1.975$ at $N=96$, $400/400$ equilibrium samples machine-certified strictly outside $\Omega_{2\mathrm{D}}$ with order dimension $\ge 3$, and $p=0.5$ coarse-grained infrared link valency growing monotonically past the microscopic cap $4$ ($4.45 \to 7.63$) while self-healing the UV micro-interval bump. Together with subsequent negative audits of local 4D bounded-degree actions and non-local equilibrium/sequential mimics, this positions the bounded-degree covering family rigorously as an \textbf{ultra-early Planck seed and $d_{\mathrm{UV}}\approx 2$ ultraviolet phase}---consistent with dimensional-reduction scenarios in quantum gravity---rather than a derivation of $(3+1)$-dimensional spacetime, which remains explicitly open (\code{three_plus_one_derived = false}).
+
+\section*{Claim Boundary Summary (v1.3.2)}
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}p{0.46\textwidth}p{0.48\textwidth}@{}}
+\toprule
+\textbf{Supported by CP25 v1.2 + G3 + \texttt{25640568}} & \textbf{Explicitly Not Claimed} \\
+\midrule
+$W_M \neq \emptyset$ for all $M \ge 3$ via $\mu^{(1/4)}$ on $\mathrm{Cov}(2,2)$. & Full classification of the Martin boundary of $\mathrm{Cov}(2,2)$. \\
+Uncountable mixed extreme family $\{\mu^{(q)}\}$ with $f_N \to 0$; $q = 1/4$ strictly outside the closed convex hull of Dirac threads. & Absorbing G3 Theorems 1--4 into CP25 v1.2 theorem numbering. \\
+Finite Dirac family $C_S$ satisfies $a_3 = a_4 = \frac{2+9S}{3(1+4S)} < \frac{3}{4}$ ($\forall S \ge 1$); zero-float profiles through $M = 15$. & Formalising extremality or the SLLN in Lean 4 (Lean audits 7 algebraic inequalities only). \\
+Exact identification of covering reverse with uniform random linear-extension prefixes. & Leftover coordinate $r$ (CP20) fixed by covariance plus coherence. \\
+Relaxed $\mathrm{Cov}(4,4)$ achieves KR entropy collapse $O(N\ln N)$ and coordinate-free $d_{\mathrm{UV}}\approx 2$ scaling outside $\Omega_{2\mathrm{D}}$~\cite{Ma2026Covkk}; $\mathrm{Cov}(2,2)$ retained as Step-0 seed. & Derivation of $(3+1)$-dimensional spacetime, cosmogenesis, a UV-to-IR 4D transition, a Lorentzian clock, or a collar (\code{three_plus_one_derived = false}). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{thebibliography}{9}
+\bibitem{BrightwellLuczak2011} G.~Brightwell and M.~Luczak, \emph{Order-invariant measures on causal sets}, Ann.\ Appl.\ Probab.\ \textbf{21} (2011), 1493--1536, arXiv:0901.0240.
+\bibitem{BrightwellLuczak2012} G.~Brightwell and M.~Luczak, \emph{Order-invariant measures on fixed causal sets}, Combin.\ Probab.\ Comput.\ \textbf{21} (2012), 330--357, arXiv:0901.0242.
+\bibitem{BHS2009} L.~Bombelli, J.~Henson, and R.~D.~Sorkin, \emph{Discreteness without symmetry breaking: a theorem}, Mod.\ Phys.\ Lett.\ A \textbf{24} (2009), 2579--2587, arXiv:gr-qc/0605006.
+\bibitem{GlaserSurya2013} L.~Glaser and S.~Surya, \emph{Towards a definition of locality in a manifoldlike causal set}, Phys.\ Rev.\ D \textbf{88} (2013), 124026, arXiv:1309.3403.
+\bibitem{Ma2026Covkk} N.~Ma, \emph{Bounded-Degree Covering Constraints Suppress Kleitman--Rothschild Entropy and Yield Coordinate-Free $(1+1)$-Dimensional Continuum Scaling Outside 2D-Orders}, Zenodo Preprint (25 December 2026), \href{https://doi.org/10.5281/zenodo.25640568}{doi:10.5281/zenodo.25640568}.
+\end{thebibliography}
+
+\end{document}

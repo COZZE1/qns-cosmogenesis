@@ -1,0 +1,358 @@
+{
+  "schema_en": "origin_finite_capacity_axiomatic_classification_v1",
+  "date_local_en": "2026-12-13",
+  "honest_note": "Zero-float pure-Python certification of the Step-0 Origin-Station Finite-Capacity Axiomatic Classification (Theorems 1-4): order-intrinsic support, exact radius-1 Hasse-cover forcing at q=2 with sharp q=3 R=2 stacked diamond chain witness, unique Pareto minimality of Cov(2,2) in (q, max S), and universal finite-capacity vs. Rideout-Sorkin Bell-causality impossibility at sharp n = q_0 + 1 for every q_0 >= 2. Addresses origin-station S1 gap. Does not force q=2 over q>=3 without minimality/economy; occupancy F2 = 0; n_T = 0; Standard A = 1; A3939 KEEP; A1216 KEEP; not Lorentz payment.",
+  "python_version": "3.12.8",
+  "zero_float_inequalities": true,
+  "killgates_triggered": [],
+  "part_a_order_intrinsic_support": {
+    "georgiou_raw_nonantichain_n3_fail_verified": true,
+    "spectator_rule_n4_le_outcomes": {
+      "0,1,2,3": true,
+      "0,1,3,2": false,
+      "0,3,1,2": false
+    },
+    "past_intrinsic_cov22_classes_n1_to_6": 52,
+    "past_intrinsic_cov22_linear_extensions_verified": 270,
+    "linear_extension_invariance_violations": 0
+  },
+  "part_b_hasse_cover_forcing_q2": {
+    "full_downset_halting_counts": {
+      "1": {
+        "1": 1,
+        "2": 1,
+        "3": 0
+      },
+      "2": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 0
+      },
+      "3": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 5,
+        "5": 0
+      },
+      "4": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 5,
+        "5": 16,
+        "6": 0
+      }
+    },
+    "R_eq_q_plus_1_halting_counts": {
+      "1": {
+        "1": 1,
+        "2": 1,
+        "3": 0
+      },
+      "2": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 0
+      },
+      "3": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 5,
+        "5": 0
+      },
+      "4": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 5,
+        "5": 16,
+        "6": 0
+      }
+    },
+    "R_eq_q_1D_chain_collapse_counts": {
+      "1": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "2": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      },
+      "3": {
+        "1": 1,
+        "2": 1,
+        "3": 2,
+        "4": 5,
+        "5": 1,
+        "6": 1,
+        "7": 1
+      }
+    },
+    "q2_R1_W_n_counts_n1_to_7": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 4,
+      "5": 11,
+      "6": 33,
+      "7": 118
+    },
+    "q2_R1_min_P_port_for_n_ge_2": 3,
+    "q3_R2_stacked_diamond_sharpness": [
+      {
+        "m_diamonds": 1,
+        "n": 4,
+        "max_R2_spend": 3
+      },
+      {
+        "m_diamonds": 2,
+        "n": 7,
+        "max_R2_spend": 3
+      },
+      {
+        "m_diamonds": 3,
+        "n": 10,
+        "max_R2_spend": 3
+      },
+      {
+        "m_diamonds": 5,
+        "n": 16,
+        "max_R2_spend": 3
+      },
+      {
+        "m_diamonds": 10,
+        "n": 31,
+        "max_R2_spend": 3
+      },
+      {
+        "m_diamonds": 20,
+        "n": 61,
+        "max_R2_spend": 3
+      }
+    ]
+  },
+  "part_c_pareto_minimality": {
+    "qp_grid_n1_to_5": {
+      "q=1,p=1": {
+        "counts_n1_to_5": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "has_split": false,
+        "has_join": false,
+        "min_step_delta_P": 0,
+        "port_monotone": true
+      },
+      "q=1,p=2": {
+        "counts_n1_to_5": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "has_split": false,
+        "has_join": false,
+        "min_step_delta_P": 0,
+        "port_monotone": true
+      },
+      "q=1,p=3": {
+        "counts_n1_to_5": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "has_split": false,
+        "has_join": false,
+        "min_step_delta_P": 0,
+        "port_monotone": true
+      },
+      "q=2,p=1": {
+        "counts_n1_to_5": [
+          1,
+          1,
+          2,
+          3,
+          6
+        ],
+        "has_split": true,
+        "has_join": false,
+        "min_step_delta_P": 1,
+        "port_monotone": true
+      },
+      "q=2,p=2": {
+        "counts_n1_to_5": [
+          1,
+          1,
+          2,
+          4,
+          11
+        ],
+        "has_split": true,
+        "has_join": true,
+        "min_step_delta_P": 0,
+        "port_monotone": true
+      },
+      "q=2,p=3": {
+        "counts_n1_to_5": [
+          1,
+          1,
+          2,
+          4,
+          11
+        ],
+        "has_split": true,
+        "has_join": true,
+        "min_step_delta_P": 0,
+        "port_monotone": true
+      },
+      "q=3,p=1": {
+        "counts_n1_to_5": [
+          1,
+          1,
+          2,
+          4,
+          8
+        ],
+        "has_split": true,
+        "has_join": false,
+        "min_step_delta_P": 2,
+        "port_monotone": true
+      },
+      "q=3,p=2": {
+        "counts_n1_to_5": [
+          1,
+          1,
+          2,
+          5,
+          14
+        ],
+        "has_split": true,
+        "has_join": true,
+        "min_step_delta_P": 1,
+        "port_monotone": true
+      },
+      "q=3,p=3": {
+        "counts_n1_to_5": [
+          1,
+          1,
+          2,
+          5,
+          15
+        ],
+        "has_split": true,
+        "has_join": true,
+        "min_step_delta_P": 0,
+        "port_monotone": true
+      }
+    },
+    "q2_p3_nonmonotone_P_witness": {
+      "n_before": 5,
+      "P_before": 6,
+      "n_after": 6,
+      "P_after": 5,
+      "delta_P": -1
+    },
+    "unique_pareto_min_split_and_join": {
+      "q": 2,
+      "p": 2
+    }
+  },
+  "part_d_bell_impossibility": {
+    "q0_1_chain_vacuous_bell": true,
+    "universal_star_witnesses_q0_2_to_8": [
+      {
+        "q0": 2,
+        "sharp_cardinality_n": 3,
+        "root_out_deg_in_C": 2,
+        "spectators_deleted": 1,
+        "root_out_deg_in_B": 1,
+        "X_illegal_in_C_legal_in_B": true
+      },
+      {
+        "q0": 3,
+        "sharp_cardinality_n": 4,
+        "root_out_deg_in_C": 3,
+        "spectators_deleted": 2,
+        "root_out_deg_in_B": 1,
+        "X_illegal_in_C_legal_in_B": true
+      },
+      {
+        "q0": 4,
+        "sharp_cardinality_n": 5,
+        "root_out_deg_in_C": 4,
+        "spectators_deleted": 3,
+        "root_out_deg_in_B": 1,
+        "X_illegal_in_C_legal_in_B": true
+      },
+      {
+        "q0": 5,
+        "sharp_cardinality_n": 6,
+        "root_out_deg_in_C": 5,
+        "spectators_deleted": 4,
+        "root_out_deg_in_B": 1,
+        "X_illegal_in_C_legal_in_B": true
+      },
+      {
+        "q0": 6,
+        "sharp_cardinality_n": 7,
+        "root_out_deg_in_C": 6,
+        "spectators_deleted": 5,
+        "root_out_deg_in_B": 1,
+        "X_illegal_in_C_legal_in_B": true
+      },
+      {
+        "q0": 7,
+        "sharp_cardinality_n": 8,
+        "root_out_deg_in_C": 7,
+        "spectators_deleted": 6,
+        "root_out_deg_in_B": 1,
+        "X_illegal_in_C_legal_in_B": true
+      },
+      {
+        "q0": 8,
+        "sharp_cardinality_n": 9,
+        "root_out_deg_in_C": 8,
+        "spectators_deleted": 7,
+        "root_out_deg_in_B": 1,
+        "X_illegal_in_C_legal_in_B": true
+      }
+    ],
+    "cov22_birth_history_counts_n1_to_5": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 6,
+      "5": 27
+    },
+    "cov22_forced_bell_pairs_n1_to_5_match_CP28": {
+      "1": 0,
+      "2": 0,
+      "3": 2,
+      "4": 14,
+      "5": 170
+    }
+  },
+  "elapsed_sec": 0.057,
+  "canonical_payload_sha256": "b1226d138fc48a8e2048be369f9d726e2ded97655bb832fab01c75d923d5981b",
+  "generated_at_utc": "2026-12-12T19:41:36.520008+00:00"
+}

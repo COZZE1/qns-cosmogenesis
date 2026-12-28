@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="generator" content="pack_cp166_167_20261213.py"/>
+<title>Axiomatic Classification of Step-0 Finite-Capacity Sequential Poset Growth Laws: Order-Intrinsic Support, the (q, R) Ancestor-Radius Phase Diagram, Pareto Minimality of Cov(2,2), and Universal Bell-Causality Impossibility</title>
+<style>
+html { color: #1a1a1a; background-color: #fdfdfd; }
+body {
+  margin: 0 auto; max-width: 42em;
+  padding: 2.5em 3em 3em;
+  hyphens: auto; overflow-wrap: break-word;
+  text-rendering: optimizeLegibility; font-kerning: normal;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.55;
+}
+.companion-nav {
+  font-family: system-ui, sans-serif; font-size: 0.88em;
+  margin-bottom: 2em; padding: 0.75em 1em;
+  border: 1px solid #ddd; background: #f8f8f8;
+}
+.companion-nav a { color: #333; }
+h1 { font-size: 1.65em; margin-top: 0; }
+h2 { margin-top: 1.4em; border-bottom: 1px solid #eee; padding-bottom: 0.2em; }
+h3 { margin-top: 1.2em; }
+p { margin: 0.85em 0; }
+a { color: #1a1a1a; }
+code {
+  font-family: Menlo, Monaco, Consolas, monospace; font-size: 0.88em;
+}
+pre {
+  margin: 1em 0; padding: 0.75em 1em;
+  background: #f5f5f5; overflow-x: auto;
+  font-size: 0.82em; line-height: 1.35;
+}
+pre code { background: transparent; padding: 0; }
+table {
+  margin: 1em 0; border-collapse: collapse; width: 100%;
+  font-size: 0.92em;
+}
+th, td {
+  border: 1px solid #ccc; padding: 0.35em 0.55em;
+  vertical-align: top; word-break: break-word;
+}
+th { background: #f0f0f0; }
+hr { border: none; border-top: 1px solid #1a1a1a; margin: 1.5em 0; }
+blockquote {
+  margin: 1em 0 1em 1.5em; padding-left: 1em;
+  border-left: 3px solid #ccc; color: #444;
+}
+@media print {
+  body { font-size: 11pt; max-width: none; padding: 18mm 16mm; }
+  .companion-nav { display: none; }
+  a[href]::after { content: none !important; }
+  mjx-container[jax="CHTML"][display="true"] { break-inside: avoid; }
+}
+div.theorem, div.lemma, div.corollary, div.definition,
+div.proposition, div.remark, div.proof, div.thebibliography {
+  margin: 1em 0;
+  padding: 0.55em 0.85em;
+  border-left: 3px solid #555;
+  background: #fafafa;
+}
+mjx-container[jax="CHTML"][display="true"] {
+  margin: 0.85em 0 !important;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+@media print {
+  mjx-container[jax="CHTML"][display="true"] { font-size: 0.86em; }
+}
+
+.figure-inline-svg { margin: 1em 0; text-align: center; }
+.figure-inline-svg svg { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+
+@media print { table { font-size: 0.78em; } }
+</style>
+
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)'], ['$', '$']],
+    displayMath: [['\\[', '\\]'], ['$$', '$$']],
+    tags: 'all',
+    tagSide: 'right',
+    packages: {'[+]': ['ams', 'noerrors']},
+    macros: {
+      allowbreak: '',
+
+      Cross: '\\operatorname{Cross}',
+      CPC: '\\operatorname{CPC}',
+      op: '\\mathrm{op}',
+      tc: '\\operatorname{tc}',
+      supp: '\\operatorname{supp}',
+      Vol: '\\operatorname{Vol}',
+      vol: '\\operatorname{vol}',
+      adj: '\\operatorname{adj}',
+      im: '\\operatorname{im}',
+      TP: '\\operatorname{TP}',
+      width: '\\operatorname{width}',
+      qedhere: '',
+      Rpref: '\\mathcal{R}_{\\mathrm{pref}}',
+      RSL: '\\mathcal{R}_{\\mathrm{SL}}',
+      Mtwo: '\\mathcal{M}_2',
+      Mtwoun: '\\mathcal{M}_2^{\\mathrm{un}}',
+      Kmin: 'K_{\\min}',
+      WayB: '\\mathrm{WayB}',
+      LHS: '\\mathrm{LHS}',
+      RHS: '\\mathrm{RHS}',
+      FULLp: '\\mathrm{(FULL\\text{-}}p\\mathrm{)}'
+    }
+  },
+  startup: {
+    pageReady: () => {
+      return MathJax.startup.defaultPageReady().then(() => {
+        document.documentElement.setAttribute('data-mathjax-ready', '1');
+      });
+    }
+  }
+};
+</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml-full.js"></script>
+
+</head>
+<body>
+<nav class="companion-nav" aria-label="Companion programme navigation">
+<strong>QNM Companion Paper</strong> ·
+<a href="../README.md">Companion Papers index</a> ·
+<a href="../../The Nature of Reality The Quantum Narrative Matrix Hypothesis.html">Main manuscript (programme hold)</a>
+</nav>
+<h1>Axiomatic Classification of Step-0 Finite-Capacity Sequential Poset Growth Laws: Order-Intrinsic Support, the (q, R) Ancestor-Radius Phase Diagram, Pareto Minimality of Cov(2,2), and Universal Bell-Causality Impossibility</h1>
+<blockquote><p><strong>Preprint Version 1.0.</strong> Isolated zero-float Python verification (<code>python -I</code>, Python 3.12.8): exit 0 in 0.057 s (canonical payload SHA-256 <code>b1226d138fc48a8e...</code>). Finite checks do not replace peer review of the general theorems.</p></blockquote>
+<p><strong>Author:</strong> Nanjie Ma<br/>
+<strong>Affiliation:</strong> Independent Researcher<br/>
+<strong>Email:</strong> <a href="mailto:phoenix-mx@hotmail.com">phoenix-mx@hotmail.com</a><br/>
+<strong>ORCID:</strong> <a href="https://orcid.org/0009-0002-4415-1209">0009-0002-4415-1209</a><br/>
+<strong>Date:</strong> December 13, 2026<br/>
+<strong>MSC2020:</strong> Primary 06A07, 05A15; Secondary 83C27, 60C05<br/>
+<strong>Keywords:</strong> Combinatorics; partial orders; sequential growth; covering processes; causal sets; Bell causality; order-intrinsic support; zero-float verification</p>
+<hr/>
+<h2>Abstract</h2>
+<p>Rideout–Sorkin classical sequential growth (CSG) is characterized axiomatically among past-first poset birth processes by Bell causality and discrete general covariance, yielding a coupling sequence <span class="math inline">\(\{t_k\}\)</span>. By contrast, bounded-valence covering growth <span class="math inline">\(\mathrm{Cov}(2,2)\)</span> tracks scarce local out-capacity (ports) on the current poset rather than selecting arbitrary past down-sets, and violates Rideout–Sorkin Bell causality already at three elements. This raises a clean axiomatic question: without stipulating Hasse covers or <span class="math inline">\(\mathrm{Cov}(2,2)\)</span> in advance, which step-0 finite-capacity sequential poset growth laws are order-intrinsic, non-halting, and capable of non-linear causality (both splits and joins)?</p>
+<p>We prove four sharp classification theorems:</p>
+<ol type="1">
+<li><strong>Order-Intrinsic Support Characterization (Theorem 1):</strong> Among monotone finite-capacity step-0 sequential poset growth rules starting at the singleton, past-intrinsic consumption <span class="math inline">\(C(P_n, A) = C(D)\)</span> (depending solely on the generated strict down-set <span class="math inline">\(D = \downarrow A\)</span>) guarantees <span class="math inline">\(100\%\)</span> linear-extension invariance of legality. Conversely, raw non-antichain attachment consumption (Georgiou-type) fails order-intrinsic legality at <span class="math inline">\(n = 3\)</span>, and spectator-sensitive consumption fails at <span class="math inline">\(n = 4\)</span>.</li>
+<li><strong>Exact All-<span class="math inline">\((q, R)\)</span> Ancestor-Radius Phase Diagram &amp; Hasse-Cover Forcing at <span class="math inline">\(q = 2\)</span> (Theorem 2):</strong> Under uniform capacity <span class="math inline">\(q \ge 1\)</span> and radius-<span class="math inline">\(R\)</span> Hasse-ancestor consumption (<span class="math inline">\(R \in \{1, 2, \dots, \infty\}\)</span>):
+<ul>
+<li>whenever <span class="math inline">\(R \ge q + 1\)</span> (including full down-set consumption <span class="math inline">\(R = \infty\)</span>), <strong>every</strong> reachable poset halts at <span class="math inline">\(|P| \le q + 1\)</span>;</li>
+<li>whenever <span class="math inline">\(R = q\)</span>, <strong>every</strong> reachable poset of size <span class="math inline">\(|P| \ge q + 2\)</span> collapses to the pure <span class="math inline">\(1\)</span>D chain <span class="math inline">\(C_{|P|}\)</span> (zero splits, zero joins);</li>
+<li>at minimal binary capacity <span class="math inline">\(q = 2\)</span>, the non-collapse condition <span class="math inline">\(1 \le R \le q - 1\)</span> <strong>uniquely forces <span class="math inline">\(R = 1\)</span> (Hasse-cover consumption only)</strong>, yielding <span class="math inline">\(\mathrm{Cov}(2,2)\)</span>;</li>
+<li>the boundary <span class="math inline">\(R = q - 1\)</span> is sharp: at <span class="math inline">\((q, R) = (3, 2)\)</span>, the infinite stacked diamond chain <span class="math inline">\(D_4^{(m)}\)</span> (<span class="math inline">\(3m + 1\)</span> vertices) obeys radius-<span class="math inline">\(2\)</span> spend <span class="math inline">\(\le 3\)</span> everywhere with <span class="math inline">\(m\)</span> splits and <span class="math inline">\(m\)</span> joins.</li>
+</ul></li>
+<li><strong>Unique Pareto Minimality and Capacity Monotonicity of <span class="math inline">\(\mathrm{Cov}(2,2)\)</span> (Theorem 3):</strong> Among all non-halting, order-intrinsic, step-0, zero-running-parameter, finite-capacity split-and-join classes <span class="math inline">\(\mathrm{Cov}(S, q)\)</span> (<span class="math inline">\(1 \in S\)</span>), <span class="math inline">\(\mathrm{Cov}(2,2)\)</span> is the unique Pareto minimum in <span class="math inline">\((q, \max S)\)</span>, with conservation law <span class="math inline">\(L + P_{\mathrm{port}} = qN\)</span> and monotone residual capacity (<span class="math inline">\(\Delta P_{\mathrm{port}} \ge 0\)</span> at every birth) if and only if <span class="math inline">\(\max S \le q\)</span>.</li>
+<li><strong>Universal Finite-Capacity vs. Bell-Causality Impossibility (Theorem 4):</strong> For <strong>any</strong> legal-implies-positive sequential poset growth law whose unique minimum has finite out-capacity <span class="math inline">\(q_0 &lt; \infty\)</span>, Bell causality holds vacuously at <span class="math inline">\(q_0 = 1\)</span> (pure chain) and <strong>must fail at exact sharp cardinality <span class="math inline">\(n = q_0 + 1\)</span></strong> for every <span class="math inline">\(q_0 \ge 2\)</span> (witnessed by the star <span class="math inline">\(S_{1, q_0}\)</span>).</li>
+</ol>
+<p>All theorems are accompanied by a pure-Python zero-float exhaustive verification script (exit 0 in <span class="math inline">\(&lt; 0.1\)</span> s) reproducing all small-order universes, exact sharp witnesses, and the Companion 28 forced Bell-pair sequence <span class="math inline">\(0, 0, 2, 14, 170\)</span>.</p>
+
+<hr/>
+<h2 id="introduction-and-axiomatic-setting">1. Introduction and Axiomatic Setting</h2>
+<p>In discrete sequential poset growth, two contrasting dynamical paradigms share the language of finite rooted partial orders built one new maximal element at a time: - <strong>Past-first Bell-causal laws</strong> (Rideout–Sorkin classical sequential growth [Rideout–Sorkin 2000]): each newborn samples a precursor subset <span class="math inline">\(S\)</span> of the entire already-grown poset, taking <span class="math inline">\(\downarrow S\)</span> as its strict past with no vertex out-capacity cap. Rideout and Sorkin proved that Markovianity, discrete general covariance, and Bell causality uniquely classify this family by a coupling sequence <span class="math inline">\(\{t_k\}\)</span>. - <strong>Frontier/capacity-first laws</strong> (covering growth <span class="math inline">\(\mathrm{Cov}(2,2)\)</span> [Companion 28; Companion 30; Covering Process Consolidation <code>10.5281/zenodo.24489947</code>]): each element is born with scarce finite out-capacity (two ports) consumed by upper covers, violating Rideout–Sorkin Bell causality already at <span class="math inline">\(n = 3\)</span>.</p>
+<p>Previous work studied <span class="math inline">\(\mathrm{Cov}(2,2)\)</span> after stipulating Hasse-cover consumption and valence <span class="math inline">\((2,2)\)</span> from the start. Here we ask the converse axiomatic question: starting only from <strong>step-0 well-foundedness</strong>, <strong>uniform finite out-capacity <span class="math inline">\(q \ge 1\)</span></strong>, and <strong>order-intrinsic support</strong> (without stipulating Hasse covers or arity <span class="math inline">\((2,2)\)</span> in advance), what sequential poset growth classes survive non-halting and non-linear causality (both splits and joins)?</p>
+<h3 id="formal-setup">Formal Setup</h3>
+<p>A <em>step-0 finite-capacity sequential poset growth rule</em> starts from the singleton <span class="math inline">\(P_1 = \{r\}\)</span> (<span class="math inline">\(n = 1\)</span>). At step <span class="math inline">\(n \to n + 1\)</span>, a new maximal element <span class="math inline">\(v\)</span> attaches above a nonempty subset <span class="math inline">\(A \subseteq P_n\)</span>, generating its strict causal past <span class="math inline">\(D := J^-(v) = \downarrow A \subseteq P_n\)</span>. Each element starts at birth with uniform finite integer out-capacity <span class="math inline">\(q \ge 1\)</span> (zero running parameters). Each birth <span class="math inline">\((P_n, A)\)</span> decrements by <span class="math inline">\(1\)</span> the remaining capacity of every vertex in a <em>consumption set</em> <span class="math inline">\(C(P_n, A) \subseteq D\)</span> (never replenished), and is legal if and only if every <span class="math inline">\(u \in C(P_n, A)\)</span> currently has remaining capacity <span class="math inline">\(\ge 1\)</span>.</p>
+<p>A rule has <strong>order-intrinsic support</strong> (discrete general covariance of legality) if a finite labelled poset <span class="math inline">\(P\)</span> is reachable along <em>some</em> legal birth sequence if and only if <strong>every</strong> linear extension of <span class="math inline">\(P\)</span> is a legal birth sequence.</p>
+<p><strong>Epistemic Scope Boundary.</strong> This work is a contribution in order theory and the axiomatics of sequential poset growth. It does <strong>not</strong> force <span class="math inline">\(q = 2\)</span> over <span class="math inline">\(q \ge 3\)</span> without a minimality or economy principle; it does <strong>not</strong> derive <span class="math inline">\(3+1\)</span> Lorentzian geometry, spacetime events, Einstein dynamics, or QFT from covering combinatorics (which is excluded at the fine level by Companion 30); and it does <strong>not</strong> occupy leftover interpolating sequential type.</p>
+<hr />
+<h2 id="theorem-1-order-intrinsic-support-characterization">2. Theorem 1: Order-Intrinsic Support Characterization</h2>
+<h3 id="theorem-1-order-intrinsic-support">Theorem 1 (Order-Intrinsic Support)</h3>
+<ol type="1">
+<li><em>(Sufficiency of past-intrinsic consumption):</em> If <span class="math inline">\(C(P_n, A) = C(D)\)</span> depends solely on the isomorphism class of the generated strict down-set <span class="math inline">\(D = \downarrow A\)</span>, then every reachable poset <span class="math inline">\(P\)</span> has order-intrinsic support: for every vertex <span class="math inline">\(u \in P\)</span>, the total capacity consumed along any linear extension of <span class="math inline">\(P\)</span> equals <span class="math inline">\(c_P(u) = |\{v \in P \setminus \{u\} : u \in C(J^-_P(v))\}|\)</span>, independent of the linear extension.</li>
+<li><em>(Failure of raw non-antichain attachment consumption at <span class="math inline">\(n = 3\)</span>):</em> Under Georgiou-type raw attachment consumption <span class="math inline">\(C(P_n, A) = A\)</span> allowing comparable pairs at <span class="math inline">\(q = 2\)</span>, the <span class="math inline">\(3\)</span>-chain <span class="math inline">\(C_3 = (0 \lessdot 1 \lessdot 2)\)</span> is reached both via <span class="math inline">\(A_2 = \{1\}\)</span> (leaving root <span class="math inline">\(0\)</span> with capacity <span class="math inline">\(1\)</span>) and via <span class="math inline">\(A_2 = \{0, 1\}\)</span> (leaving root <span class="math inline">\(0\)</span> with capacity <span class="math inline">\(0\)</span>). Hence attaching <span class="math inline">\(3 \gtrdot \{0\}\)</span> to build <span class="math inline">\(P_4 = \{0 &lt; 1 &lt; 2,\; 0 &lt; 3\}\)</span> is legal along one birth history and illegal along another on the same intermediate poset <span class="math inline">\(C_3\)</span>.</li>
+<li><em>(Failure of spectator-sensitive consumption at <span class="math inline">\(n = 4\)</span>):</em> If <span class="math inline">\(C(P_n, D)\)</span> adds the root <span class="math inline">\(r\)</span> whenever an incomparable spectator <span class="math inline">\(w \in P_n \setminus D\)</span> exists, then on <span class="math inline">\(P_4 = \{0 &lt; 1 &lt; 2,\; 0 &lt; 3\}\)</span> at <span class="math inline">\(q = 2\)</span>, linear extension <span class="math inline">\((0, 1, 2, 3)\)</span> is legal while linear extension <span class="math inline">\((0, 1, 3, 2)\)</span> fails legality at vertex <span class="math inline">\(2\)</span> because spectator <span class="math inline">\(3\)</span> triggers an extra spend on root <span class="math inline">\(0\)</span>.</li>
+</ol>
+<p><em>Proof.</em> (1) Along any linear extension <span class="math inline">\((v_1, \dots, v_n)\)</span> of <span class="math inline">\(P\)</span>, every strict predecessor <span class="math inline">\(u \prec_P v_k\)</span> must appear before <span class="math inline">\(v_k\)</span>, so the strict down-set of <span class="math inline">\(v_k\)</span> inside the prefix <span class="math inline">\(P_{k-1}\)</span> equals <span class="math inline">\(J^-_P(v_k)\)</span> identically. Hence <span class="math inline">\(C(J^-_P(v_k))\)</span> and the cumulative spend <span class="math inline">\(c_P(u)\)</span> are invariant across all linear extensions of <span class="math inline">\(P\)</span>. Parts (2) and (3) follow by direct trace on <span class="math inline">\(C_3\)</span> and <span class="math inline">\(P_4\)</span> (verified exhaustively in Part A of the script, together with <span class="math inline">\(0\)</span> violations across all <span class="math inline">\(52\)</span> unlabeled <span class="math inline">\(\mathrm{Cov}(2,2)\)</span> classes and all <span class="math inline">\(270\)</span> linear extensions for <span class="math inline">\(n = 1..6\)</span>). <span class="math inline">\(\square\)</span></p>
+<hr />
+<h2 id="theorem-2-exact-all-q-r-ancestor-radius-phase-diagram">3. Theorem 2: Exact All-<span class="math inline">\((q, R)\)</span> Ancestor-Radius Phase Diagram</h2>
+<p>For integers <span class="math inline">\(q \ge 1\)</span> and <span class="math inline">\(R \in \{1, 2, \dots, \infty\}\)</span>, define <em>radius-<span class="math inline">\(R\)</span> Hasse-ancestor consumption</em> by <span class="math display">\[C_R(D) := \bigl\{u \in D : \mathrm{dist}_{\mathrm{Hasse}}(u, v) \le R\bigr\},\]</span> where <span class="math inline">\(\mathrm{dist}_{\mathrm{Hasse}}(u, v)\)</span> is the shortest directed path length from <span class="math inline">\(u\)</span> to <span class="math inline">\(v\)</span> in the Hasse diagram of <span class="math inline">\(D \cup \{v\}\)</span> (so <span class="math inline">\(R = 1\)</span> is pure Hasse-cover consumption <span class="math inline">\(C_1(D) = \max(D)\)</span>, and <span class="math inline">\(R = \infty\)</span> is full down-set consumption <span class="math inline">\(C_\infty(D) = D\)</span>). Let <span class="math inline">\(\mathcal{U}(q, R)\)</span> be the set of all finite rooted posets reachable from the singleton under capacity <span class="math inline">\(q\)</span>, consumption <span class="math inline">\(C_R\)</span>, and nonempty Hasse antichains of size <span class="math inline">\(\le q\)</span>.</p>
+<h3 id="theorem-2-all-q-r-phase-diagram-and-unique-hasse-cover-forcing-at-q-2">Theorem 2 (All-<span class="math inline">\((q, R)\)</span> Phase Diagram and Unique Hasse-Cover Forcing at <span class="math inline">\(q = 2\)</span>)</h3>
+<ol type="1">
+<li><strong>Universal Finite Halting (<span class="math inline">\(R \ge q + 1\)</span>, including <span class="math inline">\(R = \infty\)</span>):</strong> Every poset <span class="math inline">\(P \in \mathcal{U}(q, R)\)</span> satisfies <span class="math inline">\(|P| \le q + 1\)</span>.</li>
+<li><strong>Universal <span class="math inline">\(1\)</span>D-Chain Collapse (<span class="math inline">\(R = q\)</span>):</strong> Every poset <span class="math inline">\(P \in \mathcal{U}(q, q)\)</span> with <span class="math inline">\(|P| \ge q + 2\)</span> is the pure <span class="math inline">\(1\)</span>D chain <span class="math inline">\(C_{|P|}\)</span> (zero splits, zero joins); any poset containing a split halts at <span class="math inline">\(|P| \le q + 1\)</span>.</li>
+<li><strong>Unique Radius-<span class="math inline">\(1\)</span> Hasse-Cover Forcing at Minimal Binary Capacity (<span class="math inline">\(q = 2\)</span>):</strong> At <span class="math inline">\(q = 2\)</span>, <span class="math inline">\(R = 1\)</span> (Hasse covers only) is the <strong>unique</strong> ancestor-consumption radius avoiding finite halting and <span class="math inline">\(1\)</span>D-chain collapse, and yields precisely <span class="math inline">\(\mathcal{U}(2, 1) = \mathrm{Cov}(2,2)\)</span>.</li>
+<li><strong>Exact Sharpness of <span class="math inline">\(R \le q - 1\)</span> at <span class="math inline">\((q, R) = (3, 2)\)</span>:</strong> For every <span class="math inline">\(m \ge 1\)</span>, the stacked diamond chain <span class="math inline">\(D_4^{(m)}\)</span> on <span class="math inline">\(3m + 1\)</span> vertices (root <span class="math inline">\(c_0\)</span>; for <span class="math inline">\(i = 1, \dots, m\)</span>, vertices <span class="math inline">\(a_i, b_i \gtrdot c_{i-1}\)</span> and join <span class="math inline">\(c_i \gtrdot \{a_i, b_i\}\)</span>) satisfies <span class="math inline">\(c_{D_4^{(m)}, R=2}(u) \le 3\)</span> for every vertex <span class="math inline">\(u\)</span>, hence <span class="math inline">\(D_4^{(m)} \in \mathcal{U}(3, 2)\)</span> with <span class="math inline">\(m\)</span> splits and <span class="math inline">\(m\)</span> joins.</li>
+</ol>
+<p><em>Proof.</em> 1. Suppose <span class="math inline">\(P\)</span> is a rooted poset of size <span class="math inline">\(q + 2\)</span> with unique minimum <span class="math inline">\(r\)</span>. Any shortest Hasse path from <span class="math inline">\(r\)</span> to <span class="math inline">\(v \in P \setminus \{r\}\)</span> traverses at most <span class="math inline">\(q + 1\)</span> edges, so <span class="math inline">\(\mathrm{dist}_{\mathrm{Hasse}}(r, v) \le q + 1 \le R\)</span> for all <span class="math inline">\(q + 1\)</span> non-root vertices <span class="math inline">\(v\)</span>. Hence <span class="math inline">\(c_P(r) = q + 1 &gt; q\)</span>, impossible. 2. Let <span class="math inline">\(P \in \mathcal{U}(q, q)\)</span> have <span class="math inline">\(N := |P| \ge q + 2\)</span>, and write <span class="math inline">\(d(v) := \mathrm{dist}_{\mathrm{Hasse}}(r, v)\)</span>. Since <span class="math inline">\(c_P(r) \le q\)</span>, at most <span class="math inline">\(q\)</span> vertices <span class="math inline">\(v \in P \setminus \{r\}\)</span> satisfy <span class="math inline">\(d(v) \le q\)</span>. Because <span class="math inline">\(N - 1 \ge q + 1\)</span>, some vertex <span class="math inline">\(w \in P\)</span> has <span class="math inline">\(d(w) \ge q + 1\)</span>. Let <span class="math inline">\(r = u_0 \lessdot u_1 \lessdot \dots \lessdot u_q \lessdot u_{q+1}\)</span> be a shortest Hasse path of length <span class="math inline">\(q + 1\)</span> from <span class="math inline">\(r\)</span>. The <span class="math inline">\(q\)</span> vertices <span class="math inline">\(u_1, \dots, u_q\)</span> lie at distances <span class="math inline">\(1, \dots, q\)</span> from <span class="math inline">\(r\)</span> and therefore exhaust all <span class="math inline">\(q\)</span> units of <span class="math inline">\(r\)</span>’s capacity. No other vertex can have <span class="math inline">\(d(v) \le q\)</span>, so <span class="math inline">\(u_1, \dots, u_q\)</span> are the unique vertices at distances <span class="math inline">\(1, \dots, q\)</span>, forming an initial chain <span class="math inline">\(u_0 \lessdot \dots \lessdot u_q\)</span>. By induction on <span class="math inline">\(k = q, \dots, N - 1\)</span>, suppose <span class="math inline">\(\{u_0, \dots, u_k\}\)</span> is a pure chain below all remaining elements of <span class="math inline">\(P\)</span>. Vertex <span class="math inline">\(u_{k - q + 1}\)</span> has already been consumed <span class="math inline">\(q - 1\)</span> times by <span class="math inline">\(\{u_{k - q + 2}, \dots, u_k\}\)</span> (at distances <span class="math inline">\(1, \dots, q - 1\)</span>), leaving only <span class="math inline">\(1\)</span> unit of capacity. Every Hasse child <span class="math inline">\(z\)</span> of <span class="math inline">\(u_k\)</span> satisfies <span class="math inline">\(\mathrm{dist}_{\mathrm{Hasse}}(u_{k - q + 1}, z) \le q = R\)</span> (along <span class="math inline">\(u_{k-q+1} \lessdot \dots \lessdot u_k \lessdot z\)</span>) and thus consumes <span class="math inline">\(u_{k - q + 1}\)</span>. Consequently <span class="math inline">\(u_k\)</span> has at most one Hasse child <span class="math inline">\(u_{k+1}\)</span>, forcing <span class="math inline">\(P = C_N\)</span>. 3. At <span class="math inline">\(q = 2\)</span>: <span class="math inline">\(R \ge 3\)</span> halts at <span class="math inline">\(N \le 3\)</span>, and <span class="math inline">\(R = 2\)</span> collapses every <span class="math inline">\(N \ge 4\)</span> to <span class="math inline">\(C_N\)</span> (leaving only the dead-end V-shape <span class="math inline">\(V_3\)</span> at <span class="math inline">\(N = 3\)</span>). Thus <span class="math inline">\(R = 1\)</span> is uniquely forced and yields <span class="math inline">\(\mathcal{U}(2, 1) = \mathrm{Cov}(2,2)\)</span>. 4. In <span class="math inline">\(D_4^{(m)}\)</span> under <span class="math inline">\(R = 2\)</span>, each <span class="math inline">\(c_i\)</span> (<span class="math inline">\(0 \le i &lt; m\)</span>) has children <span class="math inline">\(a_{i+1}, b_{i+1}\)</span> and grandchild <span class="math inline">\(c_{i+1}\)</span> (total spend <span class="math inline">\(3\)</span>); each <span class="math inline">\(a_i, b_i\)</span> has child <span class="math inline">\(c_i\)</span> and grandchildren <span class="math inline">\(a_{i+1}, b_{i+1}\)</span> when <span class="math inline">\(i &lt; m\)</span> (total spend <span class="math inline">\(\le 3\)</span>); and <span class="math inline">\(c_m\)</span> spends <span class="math inline">\(0\)</span>. Hence <span class="math inline">\(D_4^{(m)} \in \mathcal{U}(3, 2)\)</span> for all <span class="math inline">\(m \ge 1\)</span>. <span class="math inline">\(\square\)</span></p>
+<hr />
+<h2 id="theorems-3-and-4-pareto-minimality-and-universal-bell-impossibility">4. Theorems 3 and 4: Pareto Minimality and Universal Bell Impossibility</h2>
+<h3 id="theorem-3-pareto-minimality-and-capacity-monotonicity-of-mathrmcov22">Theorem 3 (Pareto Minimality and Capacity Monotonicity of <span class="math inline">\(\mathrm{Cov}(2,2)\)</span>)</h3>
+<p>For any Hasse-cover (<span class="math inline">\(R = 1\)</span>) finite-capacity class <span class="math inline">\(\mathrm{Cov}(S, q)\)</span> with <span class="math inline">\(q \ge 1\)</span> and parent-arity set <span class="math inline">\(S \subseteq \mathbb{Z}_{\ge 1}\)</span> containing <span class="math inline">\(1\)</span> (required for step-0 start at <span class="math inline">\(n = 1\)</span>), let <span class="math inline">\(L(P)\)</span> be the Hasse edge count and <span class="math inline">\(P_{\mathrm{port}}(P) := q|P| - L(P)\)</span> the total residual port count:</p>
+<ol type="1">
+<li>Every <span class="math inline">\(P \in \mathrm{Cov}(S, q)\)</span> satisfies <span class="math inline">\(L(P) + P_{\mathrm{port}}(P) = q|P|\)</span> and <span class="math inline">\(P_{\mathrm{port}}(P) \ge q\)</span> (every maximal element has <span class="math inline">\(q\)</span> free ports), so <span class="math inline">\(\mathrm{Cov}(S, q)\)</span> never halts.</li>
+<li>Each birth of arity <span class="math inline">\(k \in S\)</span> changes residual capacity by <span class="math inline">\(\Delta P_{\mathrm{port}} = q - k\)</span>. Thus <span class="math inline">\(P_{\mathrm{port}}\)</span> is monotonically non-decreasing along <strong>every</strong> birth sequence if and only if <span class="math inline">\(\max S \le q\)</span>. In <span class="math inline">\(\mathrm{Cov}(2,2)\)</span>, <span class="math inline">\(P_{\mathrm{port}}(P) = 2 + n_{T_1}(P) \ge 3\)</span> for all <span class="math inline">\(|P| \ge 2\)</span>; whereas in <span class="math inline">\(\mathrm{Cov}(\{1,2,3\}, 2)\)</span>, a legal <span class="math inline">\(T_3\)</span> birth on a <span class="math inline">\(3\)</span>-leaf binary tree (<span class="math inline">\(n = 5 \to 6\)</span>) strictly decreases <span class="math inline">\(P_{\mathrm{port}}\)</span> from <span class="math inline">\(6\)</span> to <span class="math inline">\(5\)</span> (<span class="math inline">\(\Delta P = -1\)</span>).</li>
+<li>Splitting requires <span class="math inline">\(q \ge 2\)</span> (<span class="math inline">\(q = 1\)</span> yields chains only) and joining requires <span class="math inline">\(\max S \ge 2\)</span> (<span class="math inline">\(\max S = 1\)</span> yields trees only). Therefore <span class="math inline">\(\mathrm{Cov}(2,2)\)</span> (<span class="math inline">\(q = 2, S = \{1, 2\}\)</span>) is the <strong>unique Pareto-minimal class</strong> in <span class="math inline">\((q, \max S)\)</span> among all non-halting, order-intrinsic, step-0, zero-running-parameter, finite-capacity split-and-join sequential poset growth classes (and the unique minimal class under capacity-bounded arity <span class="math inline">\(S = \{1, \dots, q\}\)</span>). <span class="math inline">\(\square\)</span></li>
+</ol>
+<h3 id="theorem-4-universal-finite-capacity-vs.-rideoutsorkin-bell-causality-impossibility">Theorem 4 (Universal Finite-Capacity vs. Rideout–Sorkin Bell-Causality Impossibility)</h3>
+<p><em>Let <span class="math inline">\(\mathcal{P}\)</span> be any sequential poset growth law (Markov or non-Markov, uniform or state-dependent, any consumption radius <span class="math inline">\(R \ge 1\)</span>) in which the unique minimum <span class="math inline">\(r\)</span> has finite Hasse out-capacity <span class="math inline">\(q_0 \ge 1\)</span> (forbidding <span class="math inline">\(d^+(r) &gt; q_0\)</span>) and every legal arity-<span class="math inline">\(1\)</span> birth on an unsaturated vertex has strictly positive probability.</em> 1. <em>If <span class="math inline">\(q_0 = 1\)</span>, every reachable poset is a <span class="math inline">\(1\)</span>D chain <span class="math inline">\(C_n\)</span>; no incomparable spectator exists, so Rideout–Sorkin Bell causality holds vacuously.</em> 2. <em>For every finite <span class="math inline">\(q_0 \ge 2\)</span>, Rideout–Sorkin Bell causality <strong>must fail at exact sharp cardinality <span class="math inline">\(n = q_0 + 1\)</span></strong>, witnessed on the <span class="math inline">\((q_0 + 1)\)</span>-element star <span class="math inline">\(C = S_{1, q_0}\)</span>.</em></p>
+<p><em>Proof.</em> On <span class="math inline">\(C = S_{1, q_0}\)</span> (root <span class="math inline">\(r\)</span> covered by leaves <span class="math inline">\(a_1, \dots, a_{q_0}\)</span>), let <span class="math inline">\(X\)</span> be a new child of <span class="math inline">\(\{r\}\)</span> (precursor <span class="math inline">\(P_X = \{r\}\)</span>, illegal in <span class="math inline">\(C\)</span> because <span class="math inline">\(d^+_C(r) = q_0\)</span>, so <span class="math inline">\(\mathbb{P}(C \to C_X) = 0\)</span>) and let <span class="math inline">\(Y\)</span> be a new child of <span class="math inline">\(\{a_1\}\)</span> (precursor <span class="math inline">\(P_Y = \{r, a_1\}\)</span>, legal in <span class="math inline">\(C\)</span>, so <span class="math inline">\(\mathbb{P}(C \to C_Y) &gt; 0\)</span>). Deleting the <span class="math inline">\(q_0 - 1 \ge 1\)</span> spectator leaves <span class="math inline">\(\{a_2, \dots, a_{q_0}\}\)</span> produces <span class="math inline">\(B := C[P_X \cup P_Y] = \{r, a_1\} \cong C_2\)</span>, where <span class="math inline">\(d^+_B(r) = 1 &lt; q_0\)</span>, making <span class="math inline">\(X\)</span> legal in <span class="math inline">\(B\)</span> (<span class="math inline">\(\mathbb{P}(B \to B_X) &gt; 0\)</span>). The ratio <span class="math inline">\(\mathbb{P}(X)/\mathbb{P}(Y)\)</span> vanishes in <span class="math inline">\(C\)</span> and is strictly positive in <span class="math inline">\(B\)</span>, violating Bell causality. Sharpness holds because for any <span class="math inline">\(n \le q_0\)</span>, every vertex of an <span class="math inline">\(n\)</span>-element rooted poset has out-degree <span class="math inline">\(\le n - 1 &lt; q_0\)</span>, so capacity saturation cannot trigger below <span class="math inline">\(q_0 + 1\)</span>. <span class="math inline">\(\square\)</span></p>
+<hr />
+<h2 id="zero-float-verification-ledger">5. Zero-Float Verification Ledger</h2>
+<p>All finite audits execute from scratch in <code>verify_origin_finite_capacity_axioms_20261213.py</code> under isolated <code>python -I</code> (pure Python 3 standard library, zero floating-point arithmetic, exit 0, 0 killgates):</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Part</th>
+<th>Audited Universe / Witness</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Part A</td>
+<td>Georgiou <span class="math inline">\(n = 3\)</span> raw-pair failure; spectator <span class="math inline">\(n = 4\)</span> failure; all <span class="math inline">\(52\)</span> <span class="math inline">\(\mathrm{Cov}(2,2)\)</span> classes &amp; <span class="math inline">\(270\)</span> linear extensions (<span class="math inline">\(n = 1..6\)</span>)</td>
+<td><span class="math inline">\(0\)</span> invariance violations</td>
+</tr>
+<tr>
+<td>Part B</td>
+<td><span class="math inline">\(R = \infty\)</span> and <span class="math inline">\(R = q + 1\)</span> halting (<span class="math inline">\(q = 1..4\)</span>); <span class="math inline">\(R = q\)</span> <span class="math inline">\(1\)</span>D-chain collapse (<span class="math inline">\(q = 1..3\)</span>); <span class="math inline">\(q = 2, R = 1\)</span> <span class="math inline">\(|W_n| = 1,1,2,4,11,33,118\)</span>; <span class="math inline">\(q = 3, R = 2\)</span> stacked diamonds <span class="math inline">\(D_4^{(m)}\)</span> (<span class="math inline">\(m = 1..20\)</span>, <span class="math inline">\(n = 61\)</span>)</td>
+<td><span class="math inline">\(100\%\)</span> exact match</td>
+</tr>
+<tr>
+<td>Part C</td>
+<td><span class="math inline">\((q, p)\)</span> grid <span class="math inline">\(\{1,2,3\}^2\)</span> (<span class="math inline">\(n = 1..5\)</span>); explicit <span class="math inline">\(q = 2, p = 3\)</span> <span class="math inline">\(\Delta P = -1\)</span> witness at <span class="math inline">\(n = 5 \to 6\)</span></td>
+<td><span class="math inline">\(\mathrm{Cov}(2,2)\)</span> unique Pareto minimum</td>
+</tr>
+<tr>
+<td>Part D</td>
+<td>Sharp star witnesses <span class="math inline">\(S_{1, q_0}\)</span> (<span class="math inline">\(q_0 = 2..8\)</span>); vacuous Bell at <span class="math inline">\(q_0 = 1\)</span>; birth-labelled <span class="math inline">\(\mathrm{Cov}(2,2)\)</span> forced Bell pairs <span class="math inline">\(n = 1..5\)</span></td>
+<td><code>0, 0, 2, 14, 170</code> exact match with Companion 28 Prop. 6</td>
+</tr>
+</tbody>
+</table>
+<h2 id="references">References</h2>
+<ul>
+<li>L. Bombelli, J. Lee, D. Meyer, and R. D. Sorkin, <em>Space-time as a causal set</em>, Phys. Rev. Lett. <strong>59</strong> (1987), 521–524. DOI: <code>10.1103/PhysRevLett.59.521</code>.</li>
+<li>G. Brightwell and N. Georgiou, <em>Continuum limits for classical sequential growth models</em>, Random Structures &amp; Algorithms <strong>36</strong> (2010), 218–250. DOI: <code>10.1002/rsa.20296</code>.</li>
+<li>N. Georgiou, <em>The random binary growth model</em>, Random Structures &amp; Algorithms <strong>27</strong> (2005), 520–552. DOI: <code>10.1002/rsa.20073</code>.</li>
+<li>N. Ma, <em>The covering process: recognition, enumeration, path-entropy, and singularity to Poisson sprinkling</em>, Zenodo Preprint (2026). DOI: <code>10.5281/zenodo.24489947</code>.</li>
+<li>N. Ma, <em>Covering-seed manifold-likeness exclusion</em>, Zenodo Preprint (2026). DOI: <code>10.5281/zenodo.23385450</code>.</li>
+<li>N. Ma, <em>Canonical seed measure, all-<span class="math inline">\(N\)</span> envelope, and size-<span class="math inline">\(10\)</span> reconstruction</em>, Zenodo Preprint (2026). DOI: <code>10.5281/zenodo.23699787</code>.</li>
+<li>D. P. Rideout and R. D. Sorkin, <em>Classical sequential growth dynamics for causal sets</em>, Phys. Rev. D <strong>61</strong> (2000), 024002. DOI: <code>10.1103/PhysRevD.61.024002</code>.</li>
+</ul>
+
+</body>
+</html>

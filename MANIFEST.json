@@ -1,4 +1,66 @@
 {
+  "CP25": {
+    "doi": "10.5281/zenodo.25649226",
+    "files": [
+      {
+        "file": "CP25_v1_3_2_Note_Added_Addendum_20261225.tex",
+        "bytes": 8790,
+        "sha256": "f2fa2a9ca9f163665291c226b80a6d05e6208a17c743165aeac7cef8d4061df9"
+      },
+      {
+        "file": "verify_cp25_v1_3_1_addendum_20261225.py",
+        "bytes": 3746,
+        "sha256": "e99d10da8eb7a3a7da2dff83af8176b39151015dc883f1af8b504f260db93873"
+      }
+    ],
+    "note": "v1.3.2 addendum source + verifier; frozen v1.2 PDF/extras on Zenodo record 22769118 (concept 22769117)"
+  },
+  "CP167": {
+    "doi": "10.5281/zenodo.25135882",
+    "files": [
+      {
+        "file": "00_LITERATURE_IDENTIFIERS_EN.md",
+        "bytes": 925,
+        "sha256": "9f832888c88cf89c2fa4fe0b48baf33e66d88f9f00c804e3d893816c61ae00ed"
+      },
+      {
+        "file": "00_REPLICATION_EN.md",
+        "bytes": 973,
+        "sha256": "b407aeda0135b234c53bdd2f7577bbf6d11b0a2cd771427b1d25e78841557def"
+      },
+      {
+        "file": "CP167_ORIGIN_FINITE_CAPACITY_POSET_GROWTH_AXIOMS_V1_20261213.html",
+        "bytes": 37501,
+        "sha256": "02bbef1faa048ef1fd62ade5e69abdba5071e2018a2302f03c6067c6a77aef4b"
+      },
+      {
+        "file": "CP167_ORIGIN_FINITE_CAPACITY_POSET_GROWTH_AXIOMS_V1_20261213.md",
+        "bytes": 18210,
+        "sha256": "8da93f5585279283d6611a8808ed249ecb33f97801e7338e3bc1f9e526251afe"
+      },
+      {
+        "file": "CP167_PUBLIC_DESCRIPTION_PASTE_EN.md",
+        "bytes": 2902,
+        "sha256": "57e23d0309325cb903e209fb0ff6a658be5f879474a6db7a9394352c8eda1a74"
+      },
+      {
+        "file": "ORIGIN_FINITE_CAPACITY_AXIOMS_20261213_LATEST.json",
+        "bytes": 8105,
+        "sha256": "243633b368764e1073ec2141322554bb070c34d562ed69f1020fa8528e022d6c"
+      },
+      {
+        "file": "REPLAY_SOP_ORIGIN_FINITE_CAPACITY_AXIOMS_V1_20261213.md",
+        "bytes": 688,
+        "sha256": "dfc8f3cd2aced9df179ac4ea02a57132eff28b97f86d01a3b8b073ea9a46f63a"
+      },
+      {
+        "file": "verify_origin_finite_capacity_axioms_20261213.py",
+        "bytes": 29414,
+        "sha256": "3315fda24f6fb749c75fbc953fed924a721900afe90b11fc37dff24896d8a7ae"
+      }
+    ],
+    "supplement_zip": "CP167_Zenodo_extras.zip"
+  },
   "C3": {
     "doi": "10.5281/zenodo.25654871",
     "supplement_zip": "C3_PureOrder_4D_Emergence_N512_Supplement_v1_20261226.zip",
