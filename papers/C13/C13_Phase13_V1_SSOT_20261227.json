@@ -1,0 +1,177 @@
+{
+  "affiliation": "Quantum Narrative School (QNS)",
+  "author": "Nanjie Ma",
+  "auto_upload_to_zenodo": "NEVER_AUTO_UPLOAD_TO_ZENODO",
+  "checks_passed": "7/7 0-Diff",
+  "global_invariants": {
+    "max_acausal": 0.0,
+    "max_bd_peierls_err": 3.7727240964743665e-14,
+    "max_carre_id_err": 1.176836406102666e-14,
+    "max_green_stokes_err": 7.445800658368808e-14,
+    "max_j_peierls_err": 2.6074978204659794e-12,
+    "max_j_skew_err": 0.0,
+    "max_kg_res": 1.884744586686164e-16,
+    "max_phi_diff": 0.0,
+    "max_purity": 2.3656533148411529e-07
+  },
+  "headline_metrics": {
+    "c13a_c12_zero_bit_compat": "3/3",
+    "c13a_n1024_6of6_pareto_counts": {
+      "GLOB_G35": 5,
+      "MSHYB_G35": 6,
+      "SCOV_LOC_G35": 5,
+      "UNGATED": 2
+    },
+    "c13a_n512_csrg41_gates12": 12,
+    "c13a_n512_dyad42_gates12": 11,
+    "c13a_n512_lf37_gates12": 10,
+    "c13b_global_max_bd_peierls_err": 2.7351481296962062e-14,
+    "c13b_global_max_j_peierls_err": 1.0833639840283196e-12,
+    "c13b_global_max_micro_leak": 0.0,
+    "c13b_realizations_total": 198,
+    "c13b_ref_n8192_sky_S3": 0.6175772188168314,
+    "c13c_n1024_quadrupole_p2_axial_rot90_z": -7.04,
+    "c13c_n512_quadrupole_m1_axial_rot90_z": 12.49,
+    "c13c_n512_quadrupole_m2_axial_rot90_z": 7.33,
+    "c13c_n512_quadrupole_p2_axial_rot90_z": -5.61,
+    "c13c_twofield_m05_wake_ratio_sweep": [
+      0.000259,
+      0.002164,
+      0.099871
+    ],
+    "c13d_4d_n4096_summary": {
+      "G10_subdiam_pass": 0,
+      "G11_subdiam_pass": 2,
+      "G12_pass": 3,
+      "G9_adaptive_pass": 1,
+      "max_m14_green_stokes_err": 2.5456355248171106e-14,
+      "max_m15_bd_peierls_err": 2.5750688256067027e-14,
+      "max_m15_j_peierls_err": 2.0332882467320704e-13,
+      "mean_H_LC_adaptive": 2.1874,
+      "mean_R_bulk_adaptive": -0.4455,
+      "mean_d_BG": 2.5437,
+      "mean_d_N": 3.7895,
+      "mean_dloc_end": 3.5397,
+      "mean_gate_32_N": 0.7636,
+      "mean_gate_end": 0.8198,
+      "mean_sky_S3": 1.0817,
+      "n_reps": 3
+    },
+    "c13d_n8192_s978": {
+      "G12_8192": true,
+      "G9_C10_8192": false,
+      "R_C10_8192": -0.49585,
+      "d_8192": 3.681,
+      "d_BG_4096": 2.6676,
+      "dloc_end": 3.3703,
+      "gate_end": 0.6514,
+      "kappa2_8192": 0.69298,
+      "m14_gs_err": 4.752373777597706e-16,
+      "m15_j_peierls": 9.359656954294935e-13,
+      "m15_sky_S3": 1.2256435123060532,
+      "sub_G10": true,
+      "sub_G11": true
+    },
+    "c13d_n8192_u2_uv_thaw": {
+      "G12_8192": true,
+      "G9_C10_8192": false,
+      "R_C10_8192": -0.60542,
+      "d_32": 2.0492,
+      "d_8192": 3.5626,
+      "d_BG_4096": 2.5463,
+      "dloc_end": 3.7473,
+      "gate_end": 0.9182,
+      "kappa2_8192": 0.98554,
+      "m14_gs_err": 7.445800658368808e-14,
+      "m15_j_peierls": 2.6074978204659794e-12,
+      "m15_sky_S3": 1.005391090426672,
+      "sub_G10": true,
+      "sub_G11": false
+    },
+    "c13d_uv_n4096_summary": {
+      "G10_subdiam_pass": 0,
+      "G11_subdiam_pass": 2,
+      "G12_pass": 3,
+      "G9_adaptive_pass": 1,
+      "max_m14_green_stokes_err": 1.6702896886687117e-14,
+      "max_m15_bd_peierls_err": 1.49601801419288e-14,
+      "max_m15_j_peierls_err": 4.393419625749008e-13,
+      "mean_H_LC_adaptive": 1.9533,
+      "mean_R_bulk_adaptive": -0.46,
+      "mean_d_BG": 2.4977,
+      "mean_d_N": 3.5765,
+      "mean_dloc_end": 3.7488,
+      "mean_gate_32_N": 0.45,
+      "mean_gate_end": 0.8657,
+      "mean_sky_S3": 1.0864,
+      "n_reps": 3
+    }
+  },
+  "killgate_details": [
+    {
+      "caught": true,
+      "killgate": "K1_c12_bit_compat_breach",
+      "reason": "C-12 0-bit compat failed for CSRG41"
+    },
+    {
+      "caught": true,
+      "killgate": "K2_mshyb_6of6_pareto_drop",
+      "reason": "N=1024 6/6 Pareto sweep dominance violated: {'UNGATED': 2, 'GLOB_G35': 5, 'SCOV_LOC_G35': 5, 'MSHYB_G35': 5}"
+    },
+    {
+      "caught": true,
+      "killgate": "K3_mirror15_peierls_breach",
+      "reason": "Mirror #15 Johnston Peierls commutator error exceeded: 1e-06"
+    },
+    {
+      "caught": true,
+      "killgate": "K4_mirror15_wake_ladder_inversion",
+      "reason": "Mirror #15 curvature ladder violated in block_b1_gr_n1024 (j_wake_m1_mean): [0.05, 0.00774, 0.01127, 0.01225, 0.01737]"
+    },
+    {
+      "caught": true,
+      "killgate": "K5_quadrupole_sign_reversal_breach",
+      "reason": "N=512 quadrupole three-way sign reversal violated"
+    },
+    {
+      "caught": true,
+      "killgate": "K6_twofield_massless_beyond_halo_breach",
+      "reason": "Massless m1=0 field leaked into beyond-halo B>=2 at k=-2.0"
+    },
+    {
+      "caught": true,
+      "killgate": "K7_n8192_mshyb_shutdown_breach",
+      "reason": "S978_8192 Obstruction #13 gate shutdown occurred: g_end=0.055"
+    },
+    {
+      "caught": true,
+      "killgate": "K8_standard_b_einstein_claim",
+      "reason": "Standard-B violation: einstein_equations_derived = True"
+    }
+  ],
+  "killgates_passed": "8/8",
+  "orcid": "0009-0002-4415-1209",
+  "paper": "Cosmogenesis Paper 14 (C-13 V1 \u2014 Phase 13)",
+  "standard_b_flags": {
+    "continuum_4d_qft_derived": false,
+    "einstein_equations_derived": false,
+    "hawking_unruh_derived": false,
+    "nonlinear_spin2_graviton_derived": false,
+    "three_plus_one_derived": false
+  },
+  "status": "READY_FOR_HOLDER_REVIEW",
+  "suite1_exact_algebraic": {
+    "centered_sky_gram_exact_psd_rowsum_zero": true,
+    "peierls_bd_exact_mass_cases": 3,
+    "peierls_johnston_exact_mass_cases": 4,
+    "quadrupole_7region_32states_exact": true,
+    "quadrupole_zero_monopole_3modes_exact": true,
+    "uncap_mshyb_vbar_tested": 2001
+  },
+  "track_sha256": {
+    "c13a": "26574c197e390c880c20a6b70b0bb4103127de6dbbe355ea8b627f21c6a806e3",
+    "c13b": "3db547dfaab626449c627ec4e488d4e7cdfc53cbe53f597f0ec15ab80e531bbd",
+    "c13c": "8acc7226597d0857b90d10a12af7e7dce37f4870ae9bffd56aaa6537dec06e49",
+    "c13d": "08c6aca4596da1e459d7396d6a0b7b65db9b2a364d32f8894e2d0b7a7ccc3473"
+  }
+}

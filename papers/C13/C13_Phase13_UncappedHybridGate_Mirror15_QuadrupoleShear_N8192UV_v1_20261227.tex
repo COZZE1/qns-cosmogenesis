@@ -1,0 +1,622 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.85cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,patterns,calc,shapes.geometric}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\newcommand{\code}[1]{{\footnotesize\upshape\ttfamily\nolinkurl{#1}}}
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{finding}{Empirical Finding}
+\newtheorem{remark}{Remark}
+
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\dMM}{d_{\mathrm{MM}}}
+\newcommand{\dBG}{d_{\mathrm{BG}}}
+\newcommand{\dloc}{d_{\mathrm{loc}}}
+\newcommand{\dglob}{d_{\mathrm{glob}}}
+\newcommand{\SEE}{\mathrm{SEE}}
+\newcommand{\Tr}{\mathrm{Tr}}
+\newcommand{\BD}{\mathrm{BD}}
+\newcommand{\Rbulk}{\langle \hat{R}_{\mathrm{BD}}\rangle_{\mathrm{bulk}}}
+\newcommand{\Hlc}{\mathcal{H}_{\mathrm{LC}}}
+\newcommand{\kbar}{\bar{k}}
+\newcommand{\vbar}{\bar{v}}
+\newcommand{\SkyS}{\mathrm{Sky}_{S3}}
+\newcommand{\SkyPR}{\mathrm{Sky}_{\mathrm{PR}}}
+\newcommand{\DiamS}{\mathrm{Diam}_{S3}}
+\newcommand{\Wwake}{W_{\mathrm{wake}}}
+\newcommand{\Qpm}{Q_{+-}}
+\newcommand{\Gamcov}{\Gamma_B^{\mathrm{cov}}}
+
+\definecolor{qnsBlue}{RGB}{24,78,158}
+\definecolor{qnsRed}{RGB}{188,42,42}
+\definecolor{qnsGreen}{RGB}{26,128,74}
+\definecolor{qnsAmber}{RGB}{196,118,16}
+\definecolor{qnsPurple}{RGB}{112,48,160}
+\definecolor{qnsGray}{RGB}{95,105,115}
+
+\title{\textbf{Uncapped Multi-Scale Hybrid Dimension Gating (\texorpdfstring{{\small\texttt{MSHYB\_G35}}}{MSHYB\_G35}), Exact Mass-Invariant Peierls Commutator Identities \& Celestial-Sphere Optical Weyl Shear (Mirror~\#15), Zero-Monopole Four-Source Beyond-Halo Quadrupole Tidal Shear, Two-Field Retarded Matter Mass Regimes, and Dual \texorpdfstring{$N=8192$}{N=8192} (\texorpdfstring{$256\times$}{256x}) 4D / \texorpdfstring{$\Cov(4,4)$}{Cov(4,4)} UV-to-IR Scaling}}
+
+\author{Nanjie Ma\thanks{\raggedright Independent Researcher, Quantum Narrative School (QNS). ORCID: \href{https://orcid.org/0009-0002-4415-1209}{\nolinkurl{0009-0002-4415-1209}}, \texttt{phoenix-mx@hotmail.com}.}}
+\date{December 27, 2026 (Version 1.0 --- Cosmogenesis Paper 14)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Building directly on Cosmogenesis Paper~13 ({\footnotesize\texttt{C-12 V1}}), we resolve all four open Phase-13 frontiers in doubly-unscaffolded causal-set cosmogenesis (zero Benincasa--Dowker $\BD_d$ kernels, zero hardcoded dimension~$4$, zero external clock~$n$, zero power-law exponent~$\gamma$) inside an upgraded $8192$-bit C99+LAPACK core ({\footnotesize\texttt{c13\_\allowbreak phase13\_\allowbreak core.c}}, $0$-bit identical to \code{C-12} when Phase-13 hooks are disabled) across four production tracks (\code{C-13A}--\code{C-13D}):
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt,topsep=2pt]
+\item \textbf{Structural Obstruction~\#13 \& Pure-Order Uncapped Hybrid Gate (\code{C-13A}):} We uncover the true mechanism of Paper~13's $N=8192$ gate sag---a \emph{Local-Gate Negative-Curvature Shutdown Loop} compounded by $M_{\mathrm{hi}}\le 384$ cap saturation ($\vbar=558.4$)---and introduce the uncapped UV-AND / IR-OR multi-scale hybrid gate \code{MSHYB_G35} ($g_{\mathrm{MSHYB}}=(1-r_{\mathrm{IR}})g_{\mathrm{glob}}g_{\mathrm{loc}}^{\mathrm{uncap}}+r_{\mathrm{IR}}\max(g_{\mathrm{glob}},g_{\mathrm{loc}}^{\mathrm{uncap}})$, $r_{\mathrm{IR}}=\mathrm{clamp}((\vbar-128)/128,0,1)$, zero upper cap, zero external clock~$n$, zero threshold retuning). At $N=1024$ ($4$~reps, $3$ families $\times 2$ arms), \code{MSHYB_G35} is the \textbf{sole gate achieving a $6/6$ clean sweep} of $G_9+G_{12}$ (vs.\ \code{GLOB_G35} $5/6$, \code{SCOV_LOC_G35} $5/6$, \code{UNGATED} $2/6$). At $N=512$ ($8$~reps, zero relaxation), zero-fixed-$k_r$ \code{C13_MSHYB_CSRG41} retains a full \textbf{$12/12$ Dodeca-Grand-Slam} ($\kappa_2=0.817$ within $0.7\%$ of flat $\mathbb{M}^4$ $0.811$; honest \code{DYAD42} $11/12$, \code{LF37} $10/12$), while \code{C13_MSHYB_CSRG41_UV} keeps $\bar g=0.008$ off in UV yet already recovers tail and sub-diamond \code{T/T}.
+\item \textbf{Mirror~\#15 Exact Mass-Invariant Peierls Commutator Identities \& Celestial-Sphere Optical Shear (\code{C-13B}):} Across \textbf{$198$ realizations} ($15$ GR spacetimes at $N=512,1024$, flat $N=256{\to}2048$, saved $N=4096,8192$), we prove and certify $(I+m^2aL)(K_m-K_m^\top)(I+m^2aL^\top)=a(L-L^\top)$ ($\le 1.47\times 10^{-14}$ on 4D GR, $\le 1.08\times 10^{-12}$ incl.\ \code{KR_3LYR}) and $(B_\varepsilon-m^2I)(G_{R,m}-G_{R,m}^\top)(B_\varepsilon^\top-m^2I)=B_\varepsilon^\top-B_\varepsilon$ ($\le 2.74\times 10^{-14}$), with literal $0.0$ spacelike microcausality leak and $0.0$ skew error. Massive wake fractions $\Wwake(0.5/1.5)$ trace a strict $5$-point curvature ladder ($\mathrm{AdS}_4<\mathbb{M}^4<\mathrm{dS}_4$) at both $N=512$ and $1024$; Schwarzschild drives a strict $3$-point optical shear ladder on $\SkyS$ ($+34.4\%$ at $N=1024$); \code{PPW4_plus}/\code{cross} obeys sharp $SO(2)$ invariance ($\Delta\SkyS\le 0.008$); and \code{KR_3LYR} is rejected by $60.6\times\text{--}62.5\times$ wake excess and $7.9\times\text{--}9.8\times$ lower $\SkyS$.
+\item \textbf{Zero-Monopole Four-Source Beyond-Halo Quadrupole Shear \& Two-Field Mass Regimes (\code{C-13C}):} Placing four spacelike sources with $\sum J_i=0$ in \code{AXIAL}, \code{ROT90}, and \code{CHECK} polarizations drives \textbf{three-way sign-reversible beyond-halo ($B_{\ge 2}$) quadrupole volume shear} at $N=512$ ($8$~reps: $z=+12.49\sigma$ at $\kappa_M=-1$, $+7.33\sigma$ at $-2$, reversing to $-5.61\sigma$ at $+2$ with $\Qpm=\mp 1.000$) and $N=1024$ ($4$~reps: $-7.04\sigma$ at $+2$), while \code{CHECK} focuses into the $45^\circ$-rotated diagonal $\times$-channel ($n_D=16.8\to 0.1$ at $512$, $30.8\to 0.2$ at $1024$). Two-field \code{matter\_mode=3} ($0.0$ acausal leak) maps all three discrete Johnston regimes: $m_1=0$ exact $0.0$ $B_{\ge 2}$ field with geometric causal-shadow focusing, $m_2=0.5$ stable sub-Nyquist wake ($0.00026\to 0.09987$), and $m_2=2.0$ super-Nyquist lattice resonance ($3.53\times 10^5$ / pinch-off $n_{B2}=0.0$).
+\item \textbf{Multi-Rep $N=4096$ Cure, First $N=8192$ \code{Sub=T/T} \& First-Ever $N=8192$ $\Cov(4,4)$ UV-to-IR Thaw (\code{C-13D}):} Across $6\times N=4096$ and $2\times N=8192$ ($256\times$ volume) runs, \code{MSHYB_G35} eliminates gate shutdown ($8/8$ $G_{12}=\mathrm{T}$, M14 $\le 7.5\times 10^{-14}$, M15 $\le 2.6\times 10^{-12}$): $N=4096$ mean $g_{\mathrm{end}}$ rises to $0.820$ (4D) and $0.866$ (UV, rescuing \code{U1} $0.000\to 0.603$ with $G_9+G_{12}=\mathrm{T/T}$); $N=8192$ \code{S978} raises $g_{\mathrm{end}}$ \textbf{$11.8\times$} ($0.055\to 0.651$) and achieves the \textbf{first-ever $N=8192$ interior sub-diamond double pass \code{Sub=T/T}} ($5$ disjoint diamonds, M14 $4.75\times 10^{-16}$); and \code{UV_MSHYB_U2} achieves the \textbf{first-ever $N=8192$ ($256\times$ volume) $\Cov(4,4)$ 2D UV-to-IR thaw} ($d_{32}=2.05\to d_{8192}=3.56$, $g_{\mathrm{end}}=0.918$, $\kappa_2=0.986$, $6$ disjoint interior 4D sub-diamonds $\bar d=4.131, G_{10}=\mathrm{T}$), while honestly exposing residual negative bulk-Ricci drift ($R_{\mathrm{C10}}=-0.496, -0.605$) of the underlying \code{CSRG41} controller.
+\end{enumerate}
+{\sloppy Under QNS Standard~B, all five conservative flags ({\footnotesize\texttt{three\_\allowbreak plus\_\allowbreak one\_\allowbreak derived}}, {\footnotesize\texttt{einstein\_\allowbreak equations\_\allowbreak derived}}, {\footnotesize\texttt{nonlinear\_\allowbreak spin2\_\allowbreak graviton\_\allowbreak derived}}, {\footnotesize\texttt{continuum\_\allowbreak 4d\_\allowbreak qft\_\allowbreak derived}}, and {\footnotesize\texttt{hawking\_\allowbreak unruh\_\allowbreak derived}}) remain strictly {\footnotesize\texttt{false}}. Certified by zero-dependency Python~3 ({\footnotesize\texttt{7/7 0-Diff}}, {\footnotesize\texttt{8/8}} killgates, SSOT SHA-256 \code{2d91533972e8fd42...}) and zero-import pure-\code{Init} Lean~4.37.1 ({\footnotesize\texttt{36/36 EXIT 0}}, $0$ imports, $0$ warnings, $0$ \code{sorryAx}, $0$ \code{Lean.ofReduceBool}).\par}
+\end{abstract}
+
+\noindent\textbf{Keywords:} Causal set quantum gravity; Structural Obstruction~\#13; uncapped UV-AND/IR-OR multi-scale hybrid gate (\code{MSHYB_G35}); exact mass-invariant Peierls commutator identities; celestial-sphere optical Sachs Weyl shear (Mirror~\#15); zero-monopole four-source traceless quadrupole tidal shear; two-field coupled retarded matter; $N=8192$ $\Cov(4,4)$ UV-to-IR thaw; Lean~4 formal verification.
+
+\section{Introduction: Four Open Phase-13 Frontiers and Honest Scope}
+
+Across Papers~1--13 of the QNS doubly-unscaffolded causal-set cosmogenesis programme~\cite{Ma2026Covkk,Ma2026TripleWall,Ma2026RG4D,Ma2026PureOrder4,Ma2026C4Paper5,Ma2026C5Paper6,Ma2026C6Paper7,Ma2026C7Paper8,Ma2026C8Paper9,Ma2026C9Paper10,Ma2026C10Paper11,Ma2026C11Paper12,Ma2026C12Paper13}, pure-order sequential growth (zero Benincasa--Dowker $\BD_d$ kernels, zero hardcoded dimension~$4$, zero external clock~$n$, zero power-law exponent~$\gamma$) has been scaled to $N=8192$ ($256\times$ seed volume) and audited across $14$ structural, curvature, wave-propagation, 4D Sorkin--Johnston (SJ) QFT, massive-scalar Johnston, discrete carr\'e du champ, and exact Green--Stokes/Cauchy-cut conservation mirrors. Paper~13 (\code{C-12}~\code{V1})~\cite{Ma2026C12Paper13} resolved Obstruction~\#12 through $N=4096$, yet left four explicit quantitative challenges open:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1.2pt]
+\item \textbf{Late-$N$ Cap Saturation \& Negative-Curvature Gate Shutdown Loop (Obstruction~\#13) plus UV Pareto Trade-Off:} At $N=8192$, Paper~13's capped scale-covariant local gate \code{SCOV_LOC_G35} ($M_{\mathrm{hi}}\le 384$) saturated once $\vbar$ exceeded $384$ ($\vbar=558.4$) and sagged to $g_{\mathrm{end}}=0.055$ ($R_{\mathrm{C10}}=-0.520$). Simultaneously, at $N=1024$ Arm~UV, \code{SCOV_LOC_G35} turned on prematurely ($\kappa_2=0.40\text{--}0.44$ vs.\ \code{GLOB_G35}'s $0.69\text{--}0.82$), leaving an unresolved UV-vs-IR Pareto trade-off between global and local gating.
+\item \textbf{Absence of an Exact Massive Algebraic Commutator \& Celestial-Sphere Optical Shear Mirror:} Mirror~\#14 certified massless Green--Stokes conservation, while no mirror audited (a)~exact mass-invariant Peierls algebraic commutator identities for \emph{both} massive Johnston propagators and massive smeared BD4 operators, (b)~massive timelike wake structure vs.\ spacelike microcausality, and (c)~pure-order celestial-sphere optical Sachs Weyl shear ($\SkyS$, $\SkyPR$, $\DiamS$) across curved GR spacetimes up to $N=8192$.
+\item \textbf{Absence of Signed Beyond-Halo Quadrupole Tidal Shear \& Multi-Species Mass Differentiation:} Paper~13's single-source backreaction honestly revealed even-parity homogenization ($\Delta Q_2<0$ for both signs of $\kappa_M$), leaving open whether a strictly zero-monopole, traceless anisotropic four-source array can induce \emph{signed, sign-reversible} quadrupole tidal shear strictly outside all immediate link halos ($B_{\ge 2}$), and how two coupled retarded matter species with distinct masses ($m_1\neq m_2$) behave across discrete lattice regimes.
+\item \textbf{No $N=8192$ ($256\times$ Volume) $\Cov(4,4)$ 2D UV-to-IR Thaw:} Paper~13 pushed UV-to-IR $\Cov(4,4)$ thaws to $N=4096$ ($128\times$) and only ran a single 4D-seeded $N=8192$ trajectory (\code{S978}, which encountered cap saturation).
+\end{enumerate}
+
+In Phase~13 (\code{C-13}~\code{V1}), we resolve all four frontiers inside an upgraded $8192$-bit C99+LAPACK core (\code{c13_phase13_core.c}, $0$-bit identical to \code{C-12} when Phase-13 hooks are disabled), certify $36/36$ theorems in zero-import pure-\code{Init} Lean~4.37.1, execute Tracks \code{C-13A}--\code{C-13D}, and preserve every negative or subtle regime transparently. Under QNS Standard~B, these $N\le 8192$ discrete systems remain $\sim 10^{240}$ orders of magnitude below observational cosmology and do \emph{not} derive $3+1$ spacetime, Einstein's field equations $G_{\mu\nu}=8\pi G T_{\mu\nu}$, vacuum dynamical spin-2 gravitons, continuum 4D QFT, or Hawking--Unruh radiation.
+
+\section{Analytical Foundations and Pure-\texorpdfstring{\code{Init}}{Init} Lean~4.37.1 Formal Kernel}\label{sec:kernel}
+
+Every exact order-theoretic, matrix-algebraic, spectral, and multi-source identity underlying Phase~13 is formally certified in \code{C13_Cosmogenesis_Phase13_Kernel_V1.lean} ($36/36$ public theorems \code{EXIT}~\code{0}, $0$ imports, $0$ Mathlib, $0$ warnings, $0$ \code{sorryAx}, $0$ \code{Lean.ofReduceBool}).
+
+\begin{theorem}[Uncapped UV-AND / IR-OR Multi-Scale Hybrid Gate \code{MSHYB\_G35}; Lean Theorems~1--12]\label{thm:mshyb}
+At birth~$n$, let $\vbar(n)=|\mathcal{R}_n|/\max(1,n-n_{\min})$ denote the intrinsic mean causal past volume per non-minimal element (zero external clock~$n$, zero hardcoded dimension~$4$). Define the uncapped scale-covariant Alexandrov sub-diamond window
+\begin{equation}\label{eq:uncap_win}
+  M_{\mathrm{lo}}(\vbar)=\max\!\big(12,\lfloor\tfrac{1}{4}\vbar\rfloor\big),\qquad
+  M_{\mathrm{hi}}(\vbar)=\max\!\big(64,\lfloor\vbar\rfloor\big),\qquad
+  M_{\mathrm{hi}}^{\mathrm{eff}}(\vbar)=\max\!\big(M_{\mathrm{hi}}(\vbar),\,M_{\mathrm{lo}}(\vbar)+16\big),
+\end{equation}
+and combine the global dimension gate $g_{\mathrm{glob}}\in[0,1]$ and uncapped local sub-diamond EMA gate $g_{\mathrm{loc}}^{\mathrm{uncap}}\in[0,1]$ via the purely order-intrinsic UV-AND / IR-OR multi-scale hybrid law
+\begin{equation}\label{eq:mshyb}
+  g_{\mathrm{MSHYB}}(n) = \big(1 - r_{\mathrm{IR}}(\vbar)\big)\,g_{\mathrm{glob}}\,g_{\mathrm{loc}}^{\mathrm{uncap}} + r_{\mathrm{IR}}(\vbar)\,\max\!\big(g_{\mathrm{glob}},\,g_{\mathrm{loc}}^{\mathrm{uncap}}\big), \quad
+  r_{\mathrm{IR}}(\vbar) = \mathrm{clamp}\!\Big(\frac{\vbar - 128}{128},\,0,\,1\Big).
+\end{equation}
+Then identically for all $\vbar\ge 0$ and $g_{\mathrm{glob}},g_{\mathrm{loc}}^{\mathrm{uncap}}\in[0,1]$:
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt]
+\item \textbf{Obstruction~\#13 Cap-Elimination:} $M_{\mathrm{hi}}(\vbar)>384=\mathrm{clamp}(\vbar,64,384)$ strictly for every $\vbar>384$, with $M_{\mathrm{lo}}$ and $M_{\mathrm{hi}}$ monotonically non-decreasing in $\vbar$ and non-empty bandwidth $M_{\mathrm{hi}}^{\mathrm{eff}}\ge M_{\mathrm{lo}}+16$.
+\item \textbf{Exact UV-AND \& IR-OR Limits:} For $\vbar\le 128$ ($r_{\mathrm{IR}}=0$), $g_{\mathrm{MSHYB}}=g_{\mathrm{glob}}g_{\mathrm{loc}}^{\mathrm{uncap}}$ (strict UV-AND, blocking premature gate activation during early UV thaw); for $\vbar\ge 256$ ($r_{\mathrm{IR}}=1$), $g_{\mathrm{MSHYB}}=\max(g_{\mathrm{glob}},g_{\mathrm{loc}}^{\mathrm{uncap}})$ (strict IR-OR).
+\item \textbf{Dual-Sandwich \& Shutdown Immunity:} $0\le g_{\mathrm{glob}}g_{\mathrm{loc}}^{\mathrm{uncap}}\le g_{\mathrm{MSHYB}}\le\max(g_{\mathrm{glob}},g_{\mathrm{loc}}^{\mathrm{uncap}})\le 1$ at every scale. At $r_{\mathrm{IR}}=1$, either a 4D global basin ($g_{\mathrm{glob}}=1$) blocks local negative-curvature shutdown ($g_{\mathrm{loc}}^{\mathrm{uncap}}\ll 1$), or an uncapped 4D local diamond ($g_{\mathrm{loc}}^{\mathrm{uncap}}=1$) blocks global UV-core drag ($g_{\mathrm{glob}}\ll 1$), yielding $g_{\mathrm{MSHYB}}=1$ identically.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Mirror~\#15 Exact Mass-Invariant Peierls Commutator Identities \& Celestial-Sphere Optical Shear; Lean Theorems~13--22]\label{thm:mirror15}
+Let $(C,\prec)$ be any finite causal set of size~$N$ with natural labeling ($x\prec z\implies x<z$), link adjacency matrix $L$ ($L_{ij}=1$ iff $j\prec_{\mathrm{link}}i$, strictly lower triangular), and smeared 4D Benincasa--Dowker--Glaser operator $B_\varepsilon$ (lower triangular with nonzero diagonal)~\cite{BenincasaDowker2010,Glaser2014}.
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt]
+\item \textbf{Exact Mass-Invariant Johnston Peierls Identity:} For any scalar mass $m\ge 0$ and link weight~$a$, let $D_m=I+m^2 a L$ and let the massive Johnston retarded propagator satisfy $D_m K_m = a L$~\cite{Johnston2009}, with antisymmetric Peierls commutator $E_m=K_m-K_m^\top$. Then identically for \emph{every} finite causal set and \emph{every} $m\ge 0$:
+\begin{equation}\label{eq:peierls_j}
+  (I + m^2 a L)\,(K_m - K_m^\top)\,(I + m^2 a L^\top) \;=\; a\,(L - L^\top),
+\end{equation}
+independent of $m^2$! (In the expansion $(D_m K_m)D_m^\top - D_m(K_m^\top D_m^\top)$, the quadratic term $m^2 a^2 L L^\top$ cancels identically.)
+\item \textbf{Exact Mass-Invariant Smeared-BD4 Peierls Identity:} For any $\mu=m^2$ such that $B_m:=B_\varepsilon-\mu I$ is invertible, let $G_{R,m}=B_m^{-1}$ and $E_{\mathrm{BD},m}=G_{R,m}-G_{R,m}^\top$. Then identically independent of $m^2$:
+\begin{equation}\label{eq:peierls_bd}
+  (B_\varepsilon - m^2 I)\,(G_{R,m} - G_{R,m}^\top)\,(B_\varepsilon^\top - m^2 I) \;=\; B_\varepsilon^\top - B_\varepsilon.
+\end{equation}
+\item \textbf{Exact Skew-Symmetry, Quadratic Annihilation \& Spacelike Microcausality:} Both commutators satisfy $E^\top=-E$, $\mathrm{diag}(E)=0$, $v^\top E v=0$ for all $v$, and $E_{ij}=0$ identically whenever $i$ and $j$ are spacelike separated ($i\not\prec j$ and $j\not\prec i$), while the off-link timelike energy fraction $\Wwake(m):=\|E_m\odot\mathbf{1}_{\mathrm{non\text{-}link}}\|_F^2/\|E_m\|_F^2$ vanishes identically at $m=0$ ($\Wwake(0)=0$) and measures genuine massive timelike wake propagation for $m>0$.
+\item \textbf{Pure-Order Celestial-Sphere Optical Sachs Weyl Shear:} For any interior event~$x$ with past Hasse link set $S^-(x)=\{y_1,\dots,y_k\}$ ($k\ge 4$), form the common-past overlap Gram matrix $C_{ab}=|J^-(y_a)\cap J^-(y_b)|/N$ and its doubly-centered Gram matrix $G_{\mathrm{sky}}=H C H$ ($H=I-\frac{1}{k}\mathbf{1}\mathbf{1}^\top$). Then $G_{\mathrm{sky}}$ is symmetric, has exact zero row sums ($G_{\mathrm{sky}}\mathbf{1}=0$), and is positive semidefinite ($v^\top G_{\mathrm{sky}}v\ge 0$). From its top three eigenvalues $\lambda_1\ge\lambda_2\ge\lambda_3\ge 0$ (representing the three principal spatial axes of the 2-sphere $S^2\subset\mathbb{R}^3$), define the dimensionless optical shear $\SkyS:=(\lambda_1-\lambda_3)/\max(\lambda_1+\lambda_2+\lambda_3,\epsilon)$ and celestial participation ratio $\SkyPR:=(\lambda_1+\lambda_2+\lambda_3)^2/(\lambda_1^2+\lambda_2^2+\lambda_3^2)$. On a round isotropic $S^2$ ($\lambda_1=\lambda_2=\lambda_3>0$), $\SkyS=0$ and $\SkyPR=3$ identically; quadrupole tidal distortion splits $\lambda_1>\lambda_3$, lifting $\SkyS>0$ and lowering $\SkyPR<3$. Evaluating the same centered Gram on the mid-epoch waist of interior Alexandrov diamonds yields $\DiamS$.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Zero-Monopole Four-Source Quadrupole Partition \& Two-Field Coupled Retarded Matter; Lean Theorems~23--36]\label{thm:quad_twofield}
+Let $(s_1,s_2,s_3,s_4)$ be four mutually spacelike-separated source events placed in cyclic order with amplitude $A>0$ in three traceless zero-monopole polarizations: \code{AXIAL} $(+A,+A,-A,-A)$, \code{ROT90} $(+A,-A,-A,+A)$, and \code{CHECK} $(+A,-A,+A,-A)$.
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt]
+\item \textbf{Exact Zero-Monopole \& Matched Power:} All three modes satisfy $\sum_{i=1}^4 J_i=0$ and $\sum_{i=1}^4 J_i^2=4A^2$. On symmetric two-source intersections, adjacent pairs interfere constructively ($(\pm 2A)^2=4A^2$) along $X=\{(1,2),(3,4)\}$ and cancel identically ($0$) along $Y=\{(2,3),(4,1)\}$ for \code{AXIAL}, swap roles identically for \code{ROT90} (exact odd-parity flip $\Qpm\to -\Qpm$ where $\Qpm:=(n_X-n_Y)/(n_X+n_Y)$), and cancel on \emph{all four} adjacent pairs while interfering constructively on diagonal pairs $D=\{(1,3),(2,4)\}$ ($45^\circ$-rotated $\times$-mode) for \code{CHECK}.
+\item \textbf{Exact 7-Region Beyond-Halo Disjoint Partition:} Excluding the four source events, every event $z\in C$ belongs to \emph{exactly one} of seven disjoint sets: spacelike exterior $R_{\mathrm{out}}$, immediate link halo $H_1=\bigcup_{i=1}^4 L_1(s_i)$, single-source multi-hop $B_{\mathrm{single}}$, beyond-halo $X$-axis overlap $n_X$, beyond-halo $Y$-axis overlap $n_Y$, beyond-halo diagonal $\times$-overlap $n_D$, and multi-source overlap $n_{\mathrm{all}}$ ($3$- or $4$-source intersection), conserving total count identically.
+\item \textbf{Two-Field Coupled Retarded Matter (\code{matter\_mode=3}):} Extending Paper~12's single-species retarded scalar action to two independent Johnston species $(\phi_1,m_1,\kappa_1)$ and $(\phi_2,m_2,\kappa_2)$ yields an additive candidate energy $E_M^{(2)}=\kappa_1 E_M(\phi_1,m_1)+\kappa_2 E_M(\phi_2,m_2)$ that reduces identically to single-field \code{matter\_mode=1} whenever $J_2\equiv 0$ or $\kappa_2=0$, maintains exact $0.0$ spacelike acausal leakage for both fields, and obeys exact Huygens vanishing ($\phi_1(z)\equiv 0$ identically for every beyond-halo event $z\in B_{\ge 2}$) when $m_1=0$.
+\end{enumerate}
+\end{theorem}
+
+\section{Track C-13A: Structural Obstruction~\#13, \texorpdfstring{{\normalsize\texttt{MSHYB\_G35}}}{MSHYB\_G35} 6/6 Sweep \& N=512 Grand Slam}
+
+Block~A1 certifies $0$-bit backward compatibility between \code{libc13_phase13_core.so} (Phase-13 hooks disabled) and \code{C-12} across all three controller families (\code{CSRG41}, \code{DYAD42}, \code{LF37}) at $N=256$, $0$-bit exactness of \code{MSHYB_G35} split-checkpointing ($140\to 256$), $0$-bit exact reduction of \code{matter\_mode=3} to \code{matter\_mode=1} at $J_2=0$, and exact $0.0$ online-vs-offline field difference and $0.0$ acausal leakage for \emph{both} coupled species.
+
+\begin{table}[t]
+\centering
+\caption{Track~\code{C-13A} Block~A1: Diagnosis of \textbf{Structural Obstruction~\#13} (``Local-Gate Negative-Curvature Shutdown Loop \& Cap Saturation'') on four saved Paper-13 (\code{C-12}) large-$N$ causal sets. Pure local gating drops on \code{R1} ($d_{\mathrm{loc}}\le 3.53\Rightarrow g_{\mathrm{loc}}\le 0.025$) and saturates the $384$ cap on $N=8192$ \code{S978} ($\vbar=558.4$), whereas pure global gating collapses on UV \code{U2} ($d_{\mathrm{glob}}=3.427\Rightarrow g_{\mathrm{glob}}=0$). Only the uncapped IR-OR hybrid \code{MSHYB\_G35} sustains strong gating across \emph{both} 4D and UV regimes.}
+\label{tab:obs13}
+\scriptsize
+\renewcommand{\arraystretch}{0.95}
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Saved \code{C-12} Causal Set & $N$ & $\vbar$ & $>384$ & $d_{\mathrm{glob}}$ ($g$) & Cap $[128,384]$ ($g$) & Uncap $[.25\vbar,\vbar]$ ($g$) & \code{MSHYB} $g_{\mathrm{IR}}$ \\
+\midrule
+\code{C12_SCOV_CSRG_N4096_S978}   & $4096$ & $318.0$ & No  & $3.780$ ($0.988$) & $3.690$ ($0.696$) & $[79,318]\to 3.863$ ($1.000$) & \textbf{$1.000$} \\
+\code{C12_SCOV_CSRG_N4096_R1}     & $4096$ & $342.4$ & No  & $3.690$ ($0.695$) & $3.528$ (\textcolor{qnsRed}{$0.025$}) & $[85,342]\to 3.402$ (\textcolor{qnsRed}{$0.000$}) & \textbf{$0.695$} \\
+\code{C12_UV_COV44_SCOV_N4096_U2} & $4096$ & $383.7$ & No  & $3.427$ (\textcolor{qnsRed}{$0.000$}) & $3.500$ (\textcolor{qnsRed}{$0.000$}) & $[95,383]\to 3.726$ ($0.846$) & \textbf{$0.846$} \\
+\code{C12_SCOV_CSRG_N8192_S978}   & $8192$ & \textbf{$558.4$} & \textcolor{qnsRed}{\textbf{Yes}} & $3.871$ ($1.000$) & $3.704$ ($0.760$) & $[139,558]\to 3.697$ ($0.729$) & \textbf{$1.000$} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:obs13} reveals the true physical mechanism of \textbf{Structural Obstruction~\#13}: late-time gate failure at $N=4096\text{--}8192$ is \emph{not} merely $M_{\mathrm{hi}}\le 384$ cap saturation ($\vbar=558.4$ on \code{S978} $N=8192$), but a self-reinforcing \textbf{Local-Gate Negative-Curvature Shutdown Loop}---negative bulk curvature ($R<0$) suppresses local Alexandrov sub-diamond dimension $\dloc$ toward $3.40\text{--}3.54$ (as on \code{R1} and $N=8192$ \code{S978}), collapsing pure local $g_{\mathrm{loc}}\to 0$ and shutting off the $E_{\mathrm{lf}}$ curvature stabilizer precisely when it is most needed! Conversely, on 2D-seeded UV thaws (\code{U2}), the ancient 2D core drags global $\dglob=3.427$ below $3.5$ ($g_{\mathrm{glob}}=0$) while the uncapped mesoscale window already reaches $3.726$ ($g_{\mathrm{loc}}^{\mathrm{uncap}}=0.846$). Combining UV-AND ($g_{\mathrm{glob}}g_{\mathrm{loc}}^{\mathrm{uncap}}$ for $\vbar\le 128$) with IR-OR ($\max(g_{\mathrm{glob}},g_{\mathrm{loc}}^{\mathrm{uncap}})$ for $\vbar\ge 256$) inside \code{MSHYB_G35} resolves \emph{both} failure modes simultaneously without retuning a single threshold.
+
+\begin{table}[t]
+\centering
+\caption{Track~\code{C-13A} Block~A2 ($N=1024$, $4$~reps, disjoint seeds): Controlled comparison of all four gate modes across all three controller families (\code{CSRG41}, \code{DYAD42}, \code{LF37}) on both Arm~4D and Arm~UV ($\Cov(4,4)$ seeds). \code{MSHYB\_G35} is the \textbf{only} gate achieving a \textbf{$6/6$ clean sweep} of simultaneous $G_9=\mathrm{T}$ and $G_{12}=\mathrm{T}$ (vs.\ \code{GLOB\_G35} $5/6$, \code{SCOV\_LOC\_G35} $5/6$, \code{UNGATED} $2/6$).}
+\label{tab:c13a_1024}
+\scriptsize
+\renewcommand{\arraystretch}{0.93}
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{@{}lllcccccccc@{}}
+\toprule
+Arm & Model & Gate & $d_{1024}$ & $g_{\mathrm{end}}$ & $R_{\mathrm{C10}}$ & $G_9$ & $\kappa_2$ & $G_{12}$ & SubD $10/11$ & $G_9{+}G_{12}$ \\
+\midrule
+4D & \code{CSRG41} & \code{UNGATED}      & $3.69$ & $1.000$ & $-0.344$ & \code{T} & $0.812$ & \code{T} & --- & \code{PASS} \\
+4D & \code{CSRG41} & \code{GLOB_G35}     & $3.70$ & $0.656$ & $-0.326$ & \code{T} & $0.974$ & \code{T} & --- & \code{PASS} \\
+4D & \code{CSRG41} & \code{SCOV_LOC_G35} & $3.69$ & $0.898$ & $-0.362$ & \code{T} & $0.957$ & \code{T} & \code{T/F} & \code{PASS} \\
+4D & \code{CSRG41} & \code{MSHYB_G35}    & $3.67$ & $0.550$ & $-0.328$ & \textbf{\code{T}} & \textbf{$1.026$} & \textbf{\code{T}} & \code{F/F} & \textbf{\code{PASS}} \\
+\midrule
+4D & \code{DYAD42} & \code{GLOB_G35}     & $3.79$ & $0.706$ & $-0.307$ & \code{T} & $0.725$ & \code{T} & --- & \code{PASS} \\
+4D & \code{DYAD42} & \code{SCOV_LOC_G35} & $3.66$ & $0.770$ & $-0.247$ & \code{T} & $0.621$ & \code{T} & \code{F/F} & \code{PASS} \\
+4D & \code{DYAD42} & \code{MSHYB_G35}    & $3.81$ & $0.711$ & $-0.309$ & \textbf{\code{T}} & \textbf{$0.712$} & \textbf{\code{T}} & \code{F/T} & \textbf{\code{PASS}} \\
+\midrule
+4D & \code{LF37}   & \code{GLOB_G35}     & $3.76$ & $0.899$ & $-0.353$ & \code{T} & \textcolor{qnsRed}{$0.567$} & \textcolor{qnsRed}{\code{F}} & --- & \textcolor{qnsRed}{\code{FAIL}} \\
+4D & \code{LF37}   & \code{SCOV_LOC_G35} & $3.79$ & $0.991$ & $-0.387$ & \code{T} & $0.791$ & \code{T} & \code{F/T} & \code{PASS} \\
+4D & \code{LF37}   & \code{MSHYB_G35}    & $3.83$ & $0.973$ & $-0.414$ & \textbf{\code{T}} & \textbf{$0.782$} & \textbf{\code{T}} & \code{F/F} & \textbf{\code{PASS}} \\
+\midrule
+UV & \code{CSRG41} & \code{UNGATED}      & $3.25$ & $1.000$ & $+0.250$ & \code{T} & \textcolor{qnsRed}{$0.245$} & \textcolor{qnsRed}{\code{F}} & --- & \textcolor{qnsRed}{\code{FAIL}} \\
+UV & \code{CSRG41} & \code{GLOB_G35}     & $3.56$ & $0.208$ & $-0.174$ & \code{T} & $0.824$ & \code{T} & --- & \code{PASS} \\
+UV & \code{CSRG41} & \code{SCOV_LOC_G35} & $3.58$ & $0.447$ & $-0.108$ & \code{T} & $0.603$ & \code{T} & \code{T/T} & \code{PASS} \\
+UV & \code{CSRG41} & \code{MSHYB_G35}    & $3.53$ & $0.067$ & $-0.214$ & \textbf{\code{T}} & \textbf{$0.855$} & \textbf{\code{T}} & \code{F/T} & \textbf{\code{PASS}} \\
+\midrule
+UV & \code{DYAD42} & \code{GLOB_G35}     & $3.60$ & $0.267$ & $-0.083$ & \code{T} & $0.692$ & \code{T} & --- & \code{PASS} \\
+UV & \code{DYAD42} & \code{SCOV_LOC_G35} & $3.43$ & $0.488$ & $+0.037$ & \code{T} & \textcolor{qnsRed}{$0.441$} & \textcolor{qnsRed}{\code{F}} & \code{T/T} & \textcolor{qnsRed}{\code{FAIL}} \\
+UV & \code{DYAD42} & \code{MSHYB_G35}    & $3.63$ & $0.310$ & $-0.092$ & \textbf{\code{T}} & \textbf{$0.623$} & \textbf{\code{T}} & \textbf{\code{T/T}} & \textbf{\code{PASS}} \\
+\midrule
+UV & \code{LF37}   & \code{GLOB_G35}     & $3.50$ & $0.054$ & $-0.171$ & \code{T} & $0.803$ & \code{T} & --- & \code{PASS} \\
+UV & \code{LF37}   & \code{SCOV_LOC_G35} & $3.53$ & $0.729$ & $-0.058$ & \code{T} & $0.532$ & \code{T} & \code{T/T} & \code{PASS} \\
+UV & \code{LF37}   & \code{MSHYB_G35}    & $3.56$ & $0.099$ & $-0.186$ & \textbf{\code{T}} & \textbf{$0.817$} & \textbf{\code{T}} & \textbf{\code{T/T}} & \textbf{\code{PASS}} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Track~\code{C-13A} Block~A3 ($N=512$, $8$~reps, zero gate relaxation): 12-Gate Dodeca audit plus Mirror~\#14 ($\Delta_{\mathrm{GS}}$) and Mirror~\#15 ($\Delta_{\mathrm{P},J}$, $\SkyS$). Zero-fixed-$k_r$ \code{C13\_MSHYB\_CSRG41} achieves a full \textbf{12/12 Dodeca-Grand-Slam} with $\kappa_2=0.817$ (within $0.7\%$ of flat $\mathbb{M}^4$ $0.811$), while \code{DYAD42} ($11/12$, marginal \code{G6} $I_{\max}=3.732$ vs.\ $3.75$) and \code{LF37} ($10/12$) are reported transparently.}
+\label{tab:c13a_512}
+\scriptsize
+\renewcommand{\arraystretch}{0.94}
+\setlength{\tabcolsep}{2.7pt}
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+Model ($N=512$, $8$~reps) & Gates/12 & $d_{64}{\to}d_{512}$ & $\bar g/g_{\mathrm{e}}$ & $R_{\mathrm{C10}}$ ($\Hlc$) & $\kappa_2$ & M14 $\Delta_{\mathrm{GS}}$ & M15 $\Delta_{\mathrm{P},J}$ & $\SkyS$ & Missed Gates \\
+\midrule
+\code{REF_MINK4D}          & \textbf{12/12} & $4.06{\to}3.96$ & $1.00/1.00$ & $+0.151$ ($1.77$) & $0.811$ & $3.5\mathrm{e}{-}14$ & $4.3\mathrm{e}{-}15$ & $0.706$ & none \\
+\code{C13_MSHYB_CSRG41}    & \textbf{12/12} & $3.95{\to}3.93$ & $.844/.878$ & $-0.164$ ($1.70$) & \textbf{$0.817$} & $1.8\mathrm{e}{-}14$ & $7.1\mathrm{e}{-}14$ & $0.753$ & none \\
+\code{C13_MSHYB_DYAD42}    & $11/12$        & $4.14{\to}3.80$ & $.859/.758$ & $-0.210$ ($1.85$) & $0.900$ & $5.0\mathrm{e}{-}15$ & $5.1\mathrm{e}{-}14$ & $0.898$ & \code{G6} ($3.732{<}3.75$) \\
+\code{C13_MSHYB_LF37}      & $10/12$        & $4.09{\to}3.82$ & $.659/.717$ & $-0.333$ ($1.66$) & $0.756$ & $2.7\mathrm{e}{-}15$ & $7.7\mathrm{e}{-}14$ & $1.050$ & \code{G6}, \code{G8} \\
+\code{C13_MSHYB_CSRG41_UV} & $1/12^*$       & $2.71{\to}3.48$ & $.008/.070$ & $+0.131$ ($1.67$) & $0.431$ & $5.9\mathrm{e}{-}15$ & $1.8\mathrm{e}{-}14$ & $0.828$ & early UV (IR \code{T/T}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{finding}[\code{MSHYB\_G35} Resolves the $N=1024$ Pareto Trade-Off ($6/6$) and Preserves 12/12 on \code{CSRG41}]\label{find:c13a}
+On Block~A2 ($N=1024$; Table~\ref{tab:c13a_1024}), \code{GLOB_G35} fails Arm~4D \code{LF37} ($\kappa_2=0.567$, $5/6$) and \code{SCOV_LOC_G35} fails Arm~UV \code{DYAD42} ($\kappa_2=0.441$, $5/6$), whereas \code{MSHYB_G35} is the \textbf{sole gate achieving a $6/6$ clean sweep} of $G_9+G_{12}$ across all three families and both arms, boosting UV $\kappa_2$ to $0.855$ (\code{CSRG41}), $0.623$ (\code{DYAD42}, \code{Sub=T/T}), and $0.817$ (\code{LF37}, \code{Sub=T/T}). On Block~A3 ($N=512$; Table~\ref{tab:c13a_512}), \code{C13_MSHYB_CSRG41} retains a complete \textbf{$12/12$ Dodeca-Grand-Slam} with $\kappa_2=0.817$ matching flat $\mathbb{M}^4$ ($0.811$) to $0.7\%$ and $\SkyS=0.753$ close to $\mathbb{M}^4$ ($0.706$), while \code{C13_MSHYB_CSRG41_UV} keeps $\bar g=0.008$ off during early thaw yet already achieves \code{T/T} on both late-epoch $[256,512)$ and $6/8$ interior open sub-diamonds ($\bar M=175.0$, nearest $\mathbb{M}^4$). Honestly, tighter UV-AND gating slightly trims \code{DYAD42} to $11/12$ (marginal \code{G6} $3.732$ vs.\ $3.75$) and \code{LF37} to $10/12$.
+\end{finding}
+
+\section{Track C-13B: Mirror~\#15 Exact Mass-Invariant Peierls Identities \& Celestial-Sphere Optical Shear}
+
+Track~\code{C-13B} benchmarks Mirror~\#15 across \textbf{$198$ independent realizations} spanning $15$ analytical GR spacetimes at $N=512$ ($8$~reps, $120$ sets) and $N=1024$ ($4$~reps, $60$ sets), a flat $\mathbb{M}^4$ scale sweep ($N=256{\to}2048$, $14$ sets), and four large saved $N=4096,8192$ sets (including \code{REF_MINK4D_N8192}, evaluated in $8.95\,\mathrm{s}$ via stochastic Hutchinson-probe Peierls verification; Table~\ref{tab:c13b}).
+
+\begin{table}[t]
+\centering
+\caption{Track~\code{C-13B}: Mirror~\#15 calibration across $15$ analytical GR spacetimes ($N=512$, $8$~reps; $N=1024$, $4$~reps) and saved $N=8192$ causal sets ($198$ total realizations). Spacelike microcausality leakage is literally $0.0$ everywhere, skew-symmetry error is $0.0$, and both mass-invariant Peierls identities hold to $\le 1.47\times 10^{-14}$ on all 4D GR manifolds ($\le 1.08\times 10^{-12}$ including dense \code{KR\_3LYR}).}
+\label{tab:c13b}
+\scriptsize
+\renewcommand{\arraystretch}{0.93}
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Manifold / Set & $\Delta_{\mathrm{P},J}^{512}$ & $\Delta_{\mathrm{P},J}^{1024}$ & $\Delta_{\mathrm{P,BD}}^{1024}$ & $W_1^{512}$ & $W_2^{512}$ & $W_1^{1024}$ & $W_2^{1024}$ & $\SkyS^{512/1024}$ & $\SkyPR^{1024}$ \\
+\midrule
+\code{MINK_2D}      & $3.5\mathrm{e}{-}16$ & $3.3\mathrm{e}{-}16$ & $5.5\mathrm{e}{-}15$ & $.0019$ & $.1429$ & $.0022$ & $.1605$ & $1.207/1.240$ & $2.356$ \\
+\code{MINK_3D}      & $1.5\mathrm{e}{-}15$ & $2.6\mathrm{e}{-}15$ & $3.2\mathrm{e}{-}15$ & $.0054$ & $.2867$ & $.0072$ & $.3668$ & $0.593/0.536$ & $2.845$ \\
+\code{MINK_4D}      & $3.6\mathrm{e}{-}15$ & $8.3\mathrm{e}{-}15$ & $3.5\mathrm{e}{-}15$ & $.0057$ & $.2635$ & $.0113$ & $.4218$ & $0.698/\mathbf{0.563}$ & $2.827$ \\
+\code{MINK_5D}      & $4.5\mathrm{e}{-}15$ & $1.5\mathrm{e}{-}14$ & $1.0\mathrm{e}{-}14$ & $.0025$ & $.1475$ & $.0073$ & $.3162$ & $0.840/0.719$ & $2.730$ \\
+\midrule
+\code{ADS4_H085}    & $3.8\mathrm{e}{-}15$ & $6.6\mathrm{e}{-}15$ & $5.6\mathrm{e}{-}15$ & \textbf{$.0026$} & \textbf{$.1491$} & \textbf{$.0053$} & \textbf{$.2484$} & $0.673/0.534$ & $2.847$ \\
+\code{ADS4_H070}    & $4.3\mathrm{e}{-}15$ & $8.3\mathrm{e}{-}15$ & $3.9\mathrm{e}{-}15$ & \textbf{$.0041$} & \textbf{$.2116$} & \textbf{$.0077$} & \textbf{$.3258$} & $0.619/0.601$ & $2.802$ \\
+\code{DS4_L060}     & $5.8\mathrm{e}{-}15$ & $1.1\mathrm{e}{-}14$ & $4.7\mathrm{e}{-}15$ & \textbf{$.0070$} & \textbf{$.3147$} & \textbf{$.0123$} & \textbf{$.4484$} & $0.615/0.615$ & $2.799$ \\
+\code{DS4_L092}     & $6.4\mathrm{e}{-}15$ & $1.2\mathrm{e}{-}14$ & $3.7\mathrm{e}{-}15$ & \textbf{$.0098$} & \textbf{$.3996$} & \textbf{$.0174$} & \textbf{$.5723$} & $0.734/0.757$ & $2.701$ \\
+\midrule
+\code{FLRW_RAD_L80} & $4.5\mathrm{e}{-}15$ & $8.8\mathrm{e}{-}15$ & $2.5\mathrm{e}{-}15$ & $.0057$ & $.2705$ & $.0110$ & $.4159$ & $0.633/0.600$ & $2.804$ \\
+\code{FLRW_MAT_L85} & $4.1\mathrm{e}{-}15$ & $1.2\mathrm{e}{-}14$ & $3.3\mathrm{e}{-}15$ & $.0053$ & $.2545$ & $.0104$ & $.4034$ & $0.584/0.554$ & $2.833$ \\
+\code{SCHW_M015}    & $4.7\mathrm{e}{-}15$ & $8.1\mathrm{e}{-}15$ & $3.2\mathrm{e}{-}15$ & $.0046$ & $.2282$ & $.0088$ & \textbf{$.3632$} & $0.738/\mathbf{0.745}$ & $2.711$ \\
+\code{SCHW_M030}    & $2.5\mathrm{e}{-}15$ & $7.3\mathrm{e}{-}15$ & $3.4\mathrm{e}{-}15$ & $.0027$ & $.1602$ & $.0061$ & \textbf{$.2762$} & $0.757/\mathbf{0.756}$ & $2.706$ \\
+\code{PPW4_plus}    & $1.0\mathrm{e}{-}14$ & $1.3\mathrm{e}{-}14$ & $3.5\mathrm{e}{-}15$ & $.0066$ & $.2990$ & $.0126$ & $.4594$ & $0.605/0.612$ & $2.807$ \\
+\code{PPW4_cross}   & $9.0\mathrm{e}{-}15$ & $9.0\mathrm{e}{-}15$ & $4.5\mathrm{e}{-}15$ & $.0068$ & $.3105$ & $.0126$ & $.4634$ & $0.610/0.604$ & $2.812$ \\
+\code{KR_3LYR}      & $2.8\mathrm{e}{-}13$ & $1.1\mathrm{e}{-}12$ & $2.4\mathrm{e}{-}14$ & \textcolor{qnsRed}{$.3535$} & $.9779$ & \textcolor{qnsRed}{$.6844$} & $.9943$ & \textcolor{qnsRed}{$0.089/0.057$} & $2.998$ \\
+\midrule
+\code{REF_MINK4D} ($8\mathrm{k}$) & --- & $3.6\mathrm{e}{-}14$ & $7.1\mathrm{e}{-}15$ & --- & --- & $.0637$ & $.9858$ & $0.618$ ($8\mathrm{k}$) & $2.793$ \\
+\code{C12_S978} ($8\mathrm{k}$)   & --- & $5.0\mathrm{e}{-}13$ & $2.7\mathrm{e}{-}14$ & --- & --- & $.0439$ & $.9797$ & $1.087$ ($8\mathrm{k}$) & $2.469$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=0.88]
+% --- Panel (a): Mirror #15 Curvature & Schwarzschild Ladders (N=1024) ---
+\begin{scope}[xshift=0cm]
+  \draw[->,thick] (0,0) -- (6.55,0);
+  \node[font=\scriptsize] at (3.25,-0.62) {GR Spacetime Calibration ($N=1024$, $4$~reps)};
+  \draw[->,thick] (0,0) -- (0,3.58);
+  \node[rotate=90,font=\scriptsize] at (-0.82,1.65) {Wake $W_2$ / Optical $\SkyS$};
+  \node[font=\scriptsize\bfseries] at (3.28,3.96) {(a) Mirror~\#15 Curvature \& Schwarzschild Ladders};
+
+  % y in [0, 1.0] -> y = 2.75 * val (leaves open strip y=[2.90,3.55] for 1-row legend)
+  \foreach \yv/\yl in {0.0/0.0, 0.2/0.2, 0.4/0.4, 0.6/0.6, 0.8/0.8, 1.0/1.0} {
+    \pgfmathsetmacro{\yc}{2.75*\yv}
+    \draw[qnsGray!22,thin] (0,\yc) -- (6.45,\yc);
+    \draw (0,\yc) -- (-0.08,\yc) node[left,font=\tiny] {\yl};
+  }
+  \draw[qnsGray!60,dashed] (3.92,0) -- (3.92,2.92);
+  \node[font=\tiny,qnsGray] at (1.96,2.96) {5-pt Curvature ($W_2$)};
+  \node[font=\tiny,qnsGray] at (5.16,2.96) {Schw ($\SkyS$) \& KR};
+
+  % 8 manifolds: AdS2, AdS1, M4, dS1, dS2 | Schw15, Schw30, KR3
+  \foreach \xp/\vw/\vs/\lbl in {
+    0.45/0.2484/0.5344/$\mathrm{AdS}_2$,
+    1.20/0.3258/0.6009/$\mathrm{AdS}_1$,
+    1.95/0.4218/0.5628/$\mathbb{M}^4$,
+    2.70/0.4484/0.6153/$\mathrm{dS}_1$,
+    3.45/0.5723/0.7571/$\mathrm{dS}_2$,
+    4.42/0.3632/0.7445/$M_{.15}$,
+    5.22/0.2762/0.7563/$M_{.30}$,
+    6.02/0.9943/0.0574/$\mathrm{KR}_3$
+  } {
+    \pgfmathsetmacro{\hw}{2.75*\vw}
+    \pgfmathsetmacro{\hs}{2.75*\vs}
+    \fill[qnsBlue!82] (\xp-0.22,0) rectangle (\xp-0.01,\hw);
+    \fill[qnsGreen!80!black] (\xp+0.01,0) rectangle (\xp+0.22,\hs);
+    \node[below,font=\tiny] at (\xp,-0.06) {\lbl};
+  }
+  % Clean red ladder arrow above bars, completely below the top legend strip!
+  \draw[->,thick,qnsRed] (0.42,2.08) -- (3.38,2.52);
+  \node[font=\tiny\bfseries,qnsRed,fill=white,inner sep=1pt,rotate=8] at (1.88,2.44) {strict $W_2$ ladder};
+
+  \node[draw=qnsGray!60,fill=white,rounded corners=2pt,inner sep=2.0pt,font=\tiny,anchor=north] at (3.30,3.56) {
+    \textcolor{qnsBlue!82}{\rule{0.65em}{0.55em}}\,Wake $W_{\mathrm{wake}}(1.5)$\qquad
+    \textcolor{qnsGreen!80!black}{\rule{0.65em}{0.55em}}\,Optical $\SkyS$
+  };
+\end{scope}
+
+% --- Panel (b): 4-Source Zero-Monopole Quadrupole Beyond-Halo Shear Q_+- ---
+\begin{scope}[xshift=9.05cm]
+  \draw[->,thick] (0,1.72) -- (6.20,1.72);
+  \draw[->,thick] (0,0) -- (0,3.58);
+  \node[font=\scriptsize] at (3.10,-0.52) {Matter Coupling $\kappa_M$ ($N=512$, $8$~reps, $B_{\ge 2}$)};
+  \node[rotate=90,font=\scriptsize] at (-0.84,1.72) {Quadrupole Shear $\Qpm$};
+  \node[font=\scriptsize\bfseries] at (3.10,3.96) {(b) Zero-Monopole 4-Source Quadrupole Shear};
+
+  % y in [-1.1, +1.1] -> y = 1.72 + 1.50 * val
+  \foreach \yv/\yl in {-1.0/-1.0, -0.5/-0.5, 0.0/0.0, 0.5/+0.5, 1.0/+1.0} {
+    \pgfmathsetmacro{\yc}{1.72 + 1.50*\yv}
+    \draw[qnsGray!22,thin] (0,\yc) -- (6.05,\yc);
+    \draw (0,\yc) -- (-0.08,\yc) node[left,font=\tiny] {\yl};
+  }
+  % x map: k in {-2,-1,0,+1,+2} -> x = 0.65 + 1.2*(k+2)
+  \foreach \kv/\kl in {-2/-2, -1/-1, 0/0, 1/+1, 2/+2} {
+    \pgfmathsetmacro{\xc}{0.65 + 1.2*(\kv+2)}
+    \draw (\xc,0.08) -- (\xc,0.0) node[below,font=\tiny] {\kl};
+  }
+
+  % AXIAL pooled: +0.764, +0.740, -0.088, -0.628, -1.000
+  \draw[qnsRed,very thick] (0.65,2.866) -- (1.85,2.830) -- (3.05,1.588) -- (4.25,0.778) -- (5.45,0.220);
+  \foreach \x/\y in {0.65/2.866, 1.85/2.830, 3.05/1.588, 4.25/0.778, 5.45/0.220} {
+    \fill[qnsRed] (\x,\y) circle (2.2pt);
+  }
+  % ROT90 pooled: -0.895, -0.766, -0.088, +0.939, +1.000
+  \draw[qnsBlue,very thick] (0.65,0.378) -- (1.85,0.571) -- (3.05,1.588) -- (4.25,3.129) -- (5.45,3.220);
+  \foreach \x/\y in {0.65/0.378, 1.85/0.571, 3.05/1.588, 4.25/3.129, 5.45/3.220} {
+    \fill[qnsBlue] (\x,\y) circle (2.2pt);
+  }
+  % CHECK mean (rep-mean Q_vol_mean): +0.013, -0.117, -0.121, +0.373, -0.150
+  \draw[qnsPurple,thick,densely dashed] (0.65,1.740) -- (1.85,1.545) -- (3.05,1.539) -- (4.25,2.280) -- (5.45,1.495);
+  \foreach \x/\y in {0.65/1.740, 1.85/1.545, 3.05/1.539, 4.25/2.280, 5.45/1.495} {
+    \fill[qnsPurple] (\x,\y) circle (1.8pt);
+  }
+
+  % Callouts in completely clean white space
+  \node[font=\tiny\bfseries,qnsGreen!70!black] at (1.85,3.14) {$+12.5\sigma$};
+  \node[font=\tiny\bfseries,qnsGreen!70!black] at (5.38,3.46) {$-5.6\sigma$};
+  \node[font=\tiny,qnsPurple,fill=white,inner sep=1.0pt,anchor=west] at (0.14,1.12) {\code{CHECK}: $n_D{=}16.8$};
+
+  \node[draw=qnsGray!60,fill=white,rounded corners=2pt,inner sep=2pt,font=\tiny,anchor=south east] at (6.02,0.12) {
+    \begin{tabular}{@{}l@{}}
+      \textcolor{qnsRed}{\rule[0.5ex]{0.9em}{1.3pt}} \code{AXIAL} ($+ + - -$)\\
+      \textcolor{qnsBlue}{\rule[0.5ex]{0.9em}{1.3pt}} \code{ROT90} ($+ - - +$)\\
+      \textcolor{qnsPurple}{\rule[0.5ex]{0.9em}{1.0pt}} \code{CHECK} ($+ - + -$, $\bar Q$)
+    \end{tabular}
+  };
+\end{scope}
+\end{tikzpicture}
+\caption{(a)~Track~\code{C-13B} Mirror~\#15 calibration at $N=1024$: strict $5$-point curvature ladder on massive wake $W_{\mathrm{wake}}(1.5)$ ($\mathrm{AdS}_4<\mathbb{M}^4<\mathrm{dS}_4$), strict $3$-point Schwarzschild Weyl shear ladder on $\SkyS$ ($\mathbb{M}^4<M_{.15}<M_{.30}$, $+34.4\%$), and decisive \code{KR\_3LYR} collapse ($\SkyS=0.057$, $9.8\times$ below $\mathbb{M}^4$); (b)~Track~\code{C-13C} zero-monopole four-source traceless quadrupole beyond-halo ($B_{\ge 2}$) shear $\Qpm(\kappa_M)$ ($N=512$, $8$~reps): clean three-way sign reversal between \code{AXIAL} and \code{ROT90} ($+12.49\sigma$ at $\kappa_M=-1$, $-5.61\sigma$ at $\kappa_M=+2$) while \code{CHECK} focuses into the $45^\circ$-rotated diagonal $\times$-channel ($n_D=16.8$ at $\kappa_M=-2.0$).}
+\label{fig:m15_quad}
+\end{figure}
+
+\begin{finding}[Exact Mass-Invariant Peierls Identities, Strict Curvature/Schwarzschild Ladders \& \code{PPW4} $SO(2)$ Invariance]\label{find:c13b}
+Across all $198$ realizations up to $N=8192$ (Table~\ref{tab:c13b}, Figure~\ref{fig:m15_quad}a), Mirror~\#15 certifies exact spacelike microcausality ($0.0$ leak for both Johnston and BD4), exact skew-symmetry ($0.0$), and machine-precision mass-invariant Peierls identities ($\Delta_{\mathrm{P},J}\le 1.47\times 10^{-14}$ on all 4D GR manifolds, $\le 1.08\times 10^{-12}$ including dense \code{KR_3LYR}; $\Delta_{\mathrm{P,BD}}\le 2.74\times 10^{-14}$). Physically: (i)~massive timelike wake fractions $\Wwake(0.5)$ and $\Wwake(1.5)$ trace a \textbf{strict $5$-point curvature ladder} $\mathrm{AdS}_4<\mathbb{M}^4<\mathrm{dS}_4$ at \emph{both} $N=512$ and $N=1024$; (ii)~Schwarzschild tidal distortion drives a \textbf{strict $3$-point ladder} on \emph{both} celestial-sphere optical shear $\SkyS$ ($N=1024$: $0.563<0.745<0.756$, $+34.4\%$) and $\Wwake(1.5)$ ($0.422>0.363>0.276$); (iii)~vacuum pp-waves (\code{PPW4_plus} vs.\ \code{cross}) satisfy sharp $SO(2)$ rotational invariance ($\Delta\SkyS=0.0048$ at $N=512$, $0.0080$ at $N=1024$; identical $\Wwake(0.5)=0.0126$); and (iv)~\code{KR_3LYR} is decisively rejected by $60.6\times\text{--}62.5\times$ excess $\Wwake(0.5)$ and $7.9\times\text{--}9.8\times$ lower $\SkyS$.
+\end{finding}
+
+\section{Track C-13C: Zero-Monopole Four-Source Beyond-Halo Quadrupole Shear \& Two-Field Mass Regimes}
+
+Block~C1 ($N=512$, $8$~paired reps) and Block~C2 ($N=1024$, $4$~paired reps) inject four mutually spacelike-separated sources $(s_1,s_2,s_3,s_4)$ with strictly zero monopole ($\sum J_i=0$, $A=10.0$, $m=0.5$) in \code{AXIAL} ($+A,+A,-A,-A$), \code{ROT90} ($+A,-A,-A,+A$), and \code{CHECK} ($+A,-A,+A,-A$) polarizations inside \code{MSHYB_G35} \code{CSRG41} growth, measuring the beyond-halo ($B_{\ge 2}$, strictly outside all four immediate link halos) volume shear $\Qpm=(n_X-n_Y)/(n_X+n_Y)$ and $45^\circ$-rotated diagonal channel $n_D$ (Table~\ref{tab:c13c_quad}). Every realization verifies exact $J=0$ bit-identity ($8/8$ and $4/4$), $\max|\Delta\phi_{\mathrm{on-off}}|=0.0$, $0.0$ acausal leakage, Mirror~\#13 $\max|\Delta\Gamcov|=1.18\times 10^{-14}$, and Mirror~\#14/\#15 conservation to $\le 3.6\times 10^{-14}$.
+
+\begin{table}[t]
+\centering
+\caption{Track~\code{C-13C} Blocks~C1 ($N=512$, $8$~reps) \& C2 ($N=1024$, $4$~reps): Strictly zero-monopole ($\sum J_i=0$) four-source traceless quadrupole shear $\Qpm=(n_X-n_Y)/(n_X+n_Y)$ strictly beyond all four immediate link halos ($B_{\ge 2}$). Note the clean \textbf{three-way sign reversal} (\code{AXIAL} vs.\ \code{ROT90} AND attractive $\kappa_M<0$ vs.\ repulsive $\kappa_M>0$), the $45^\circ$-rotated \code{CHECK} diagonal $\times$-channel ($n_D:16.8\to 0.1$ at $N=512$, $30.8\to 0.2$ at $N=1024$), and undisturbed spacelike exterior ($|\Delta R_{\mathrm{out}}|\le 0.030$).}
+\label{tab:c13c_quad}
+\scriptsize
+\renewcommand{\arraystretch}{0.93}
+\setlength{\tabcolsep}{2.3pt}
+\begin{tabular}{@{}llccccccccc@{}}
+\toprule
+$N$ & $\kappa_M$ & \code{AXIAL} $\Qpm^{\mathrm{pool}}$ ($n_X,n_Y,n_D$) & \code{ROT90} $\Qpm^{\mathrm{pool}}$ ($n_X,n_Y,n_D$) & \code{CHECK} $\bar Q$ ($n_X,n_Y,n_D$) & $z(\mathrm{AX}-\mathrm{ROT})$ & $\Delta R_{\mathrm{out}}$ \\
+\midrule
+$512$ & $-2.0$ & \textbf{$+0.764$} ($15.9,2.1,1.4$) & \textbf{$-0.895$} ($1.4,24.9,1.6$) & $+0.013$ ($1.9,4.1,\mathbf{16.8}$) & \textbf{$+7.33\sigma$} & $-0.026$ \\
+$512$ & $-1.0$ & \textbf{$+0.740$} ($19.2,2.9,1.0$) & \textbf{$-0.766$} ($1.9,14.1,3.5$) & $-0.117$ ($0.6,1.8,\mathbf{17.9}$) & \textbf{$+12.49\sigma$} & $-0.030$ \\
+$512$ & $\phantom{+}0.0$ & $-0.088$ ($3.2,3.9,7.0$) & $-0.088$ ($3.2,3.9,7.0$) & $-0.121$ ($3.2,3.9,7.0$) & $0.00\sigma$ & $+0.000$ \\
+$512$ & $+1.0$ & \textbf{$-0.628$} ($2.0,8.8,11.0$) & \textbf{$+0.939$} ($12.0,0.4,12.8$) & $+0.373$ ($13.4,5.2,\mathbf{0.6}$) & \textbf{$-3.35\sigma$} & $+0.010$ \\
+$512$ & $+2.0$ & \textbf{$-1.000$} ($0.0,17.4,9.8$) & \textbf{$+1.000$} ($5.0,0.0,16.8$) & $-0.150$ ($10.4,11.0,\mathbf{0.1}$) & \textbf{$-5.61\sigma$} & $-0.003$ \\
+\midrule
+$1024$ & $-2.0$ & \textbf{$+0.304$} ($18.2,9.8,8.8$) & \textbf{$-0.858$} ($3.2,42.5,4.0$) & $-0.060$ ($5.2,7.5,\mathbf{30.8}$) & $+1.66\sigma$ & $-0.025$ \\
+$1024$ & $\phantom{+}0.0$ & $-0.353$ ($13.5,28.2,6.0$) & $-0.353$ ($13.5,28.2,6.0$) & $-0.316$ ($13.5,28.2,6.0$) & $0.00\sigma$ & $+0.000$ \\
+$1024$ & $+2.0$ & \textbf{$-0.959$} ($1.0,48.0,15.2$) & \textbf{$+1.000$} ($49.0,0.0,13.8$) & $-0.954$ ($1.0,54.8,\mathbf{0.2}$) & \textbf{$-7.04\sigma$} & $-0.024$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Blocks~C3 and~C3B activate \code{matter\_mode=3} (two coupled retarded Johnston species, $N=512$, $8$~reps, $16$ paired orientations, exact $0.0$ acausal leakage and $0.0$ online-vs-offline diff for both species), comparing massless $m_1=0.0$ against both sub-Nyquist $m_2=0.5$ (Block~C3B) and super-Nyquist $m_2=2.0$ (Block~C3; Table~\ref{tab:c13c_twofield}).
+
+\begin{table}[t]
+\centering
+\caption{Track~\code{C-13C} Blocks~C3B ($m_1=0.0$ vs.\ $m_2=0.5$) and C3 ($m_1=0.0$ vs.\ $m_2=2.0$; $N=512$, $8$~reps, $16$ orientations): Complete three-regime discrete Johnston retarded mass map inside \code{matter\_mode=3}. Massless $m_1=0$ has exact $0.000000$ field in $B_{\ge 2}$ yet drives secondary causal-shadow focusing ($9.4\to 67.4\to 150.7$); $m_2=0.5$ forms a stable sub-Nyquist wake ($0.00026\to 0.09987$); $m_2=2.0$ hits a super-Nyquist discrete lattice resonance ($3.53\times 10^5$ amplification at $\kappa_M=-2.0$ and complete $n_{B2}=0.0$ channel pinch-off at $\kappa_M=+2.0$).}
+\label{tab:c13c_twofield}
+\scriptsize
+\renewcommand{\arraystretch}{0.93}
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}llcccccccc@{}}
+\toprule
+Regime ($m_1$ vs.\ $m_2$) & $\kappa_M$ & $n_{L1}$ ($m_1/m_2$) & $n_{B2}$ ($m_1/m_2$) & $z(\Delta n_{B2})$ & $\phi_1^2(B_2/L_1)$ & $\phi_2^2(B_2/L_1)$ & $R_{B2}$ ($m_1/m_2$) \\
+\midrule
+Sub-Nyquist ($0.0$ vs.\ $0.5$) & $+2.0$ & $0.50/0.31$ & $9.38/8.06$ & $+0.73$ & $\mathbf{0.000000}$ & \textbf{$0.00026$} & $+0.082/-0.675$ \\
+Sub-Nyquist ($0.0$ vs.\ $0.5$) & $\phantom{+}0.0$ & $14.25/14.25$ & $67.38/67.38$ & $+0.00$ & $\mathbf{0.000000}$ & \textbf{$0.00216$} & $-1.148/-1.148$ \\
+Sub-Nyquist ($0.0$ vs.\ $0.5$) & $-2.0$ & $62.44/63.19$ & $150.69/151.06$ & $-0.10$ & $\mathbf{0.000000}$ & \textbf{$0.09987$} & $+0.015/+0.002$ \\
+\midrule
+Super-Nyquist ($0.0$ vs.\ $2.0$) & $+2.0$ & $0.69/\mathbf{0.00}$ & $5.62/\mathbf{0.00}$ & \textbf{$+2.59$} & $\mathbf{0.000000}$ & $0.00000$ & $+0.251/\phantom{+}0.000$ \\
+Super-Nyquist ($0.0$ vs.\ $2.0$) & $\phantom{+}0.0$ & $16.12/16.12$ & $71.06/71.06$ & $+0.00$ & $\mathbf{0.000000}$ & $1.11815$ & $-0.698/-0.698$ \\
+Super-Nyquist ($0.0$ vs.\ $2.0$) & $-2.0$ & $7.44/7.75$ & $418.00/418.00$ & $+0.00$ & $\mathbf{0.000000}$ & \textcolor{qnsRed}{$353{,}083$} & $+0.935/+0.935$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{finding}[Signed Three-Way Quadrupole Tidal Shear Beyond Halo \& Three-Regime Coupled Mass Map]\label{find:c13c}
+Blocks~C1--C2 resolve Paper~13's even-parity homogenization boundary (Table~\ref{tab:c13c_quad}, Figure~\ref{fig:m15_quad}b): a strictly zero-monopole four-source traceless array drives a dramatic, sign-reversible beyond-halo ($B_{\ge 2}$) quadrupole volume shear $\Qpm$ at both $N=512$ (\code{AXIAL} $+0.764\to -1.000$ vs.\ \code{ROT90} $-0.895\to +1.000$; $z=+12.49\sigma$ at $\kappa_M=-1$, $z=+7.33\sigma$ at $\kappa_M=-2$, reversing to $z=-5.61\sigma$ at $\kappa_M=+2$) and $N=1024$ ($z=-7.04\sigma$ at $\kappa_M=+2$), while \code{CHECK} ($+A,-A,+A,-A$) focuses cleanly into the $45^\circ$-rotated diagonal $\times$-channel ($n_D=16.8$ at $N=512$ and $30.8$ at $N=1024$ under $\kappa_M=-2$, pinching to $0.1\text{--}0.2$ under $\kappa_M=+2$). Under strict Standard~B, this is \emph{matter-induced scalar-interference quadrupole tidal shear}---not vacuum dynamical spin-2 gravitons. Simultaneously, Blocks~C3/C3B map all three discrete Johnston retarded mass regimes (Table~\ref{tab:c13c_twofield}): (1)~$m_1=0.0$ sharp Huygens lightcone (exact $0.0$ field in $B_{\ge 2}$ casting a purely geometric causal shadow via $L_1$ expansion/pinch); (2)~$m_2=0.5$ stable sub-Nyquist massive wake ($0.00026\to 0.00216\to 0.09987$); and (3)~$m_2=2.0$ super-Nyquist discrete series instability ($3.53\times 10^5$ wake amplification at $\kappa_M=-2$ and complete $n_{B2}=0.0$ channel pinch-off at $\kappa_M=+2$, $z=+2.59\sigma$), honestly establishing the discrete lattice Nyquist mass ceiling $m_{\max}\sim O(1)$ for online Johnston backreaction.
+\end{finding}
+
+\section{Track C-13D: Multi-Rep \texorpdfstring{$N=4096$}{N=4096} Scaling, \texorpdfstring{$N=8192$}{N=8192} Obstruction~\#13 Cure \& First \texorpdfstring{$N=8192$}{N=8192} \texorpdfstring{$\Cov(4,4)$}{Cov(4,4)} UV Thaw}
+
+Track~\code{C-13D} scales the uncapped pure-order \code{MSHYB_G35} \code{CSRG41} controller across eight large-$N$ trajectories (Table~\ref{tab:c13d}): three matched-seed 4D $N=4096$ runs (Block~D1: \code{S978}, \code{R1}, \code{R2}), three matched-seed $N=4096$ ($128\times$ volume) Paper-1 $\Cov(4,4)$ 2D UV-to-IR thaws (Block~D2: \code{U1}, \code{U2}, \code{U3}), and \textbf{two bit-exact $N=8192$ ($256\times$ volume) continuations} (Block~D3): 4D \code{S978} (direct Obstruction~\#13 cure vs.\ Paper~13) and the \textbf{first-ever $N=8192$ ($256\times$ volume) $\Cov(4,4)$ 2D UV-to-IR thaw (\code{U2})}. Every trajectory is audited across all $15$ mirrors including coordinate-free late-epoch interior open Alexandrov sub-diamonds strictly disjoint from the $32$-element UV seed ($\min z\ge 1054$ at $N=4096$; $\min z=2173$ and $3214$ at $N=8192$).
+
+\begin{table}[t]
+\centering
+\caption{Track~\code{C-13D}: Matched-seed 4D $N=4096$ runs (Block~D1), 3-seed $N=4096$ $\Cov(4,4)$ UV-to-IR thaws (Block~D2), and dual $N=8192$ ($256\times$ volume) \code{MSHYB\_G35} trajectories (Block~D3: 4D \code{S978} Obstruction~\#13 cure + \textbf{first-ever $N=8192$ $\Cov(4,4)$ UV-to-IR thaw \code{U2}}). All $8/8$ trajectories clear $G_{12}=\mathrm{T}$, Mirror~\#14 ($\le 7.5\times 10^{-14}$), and Mirror~\#15 ($\le 2.6\times 10^{-12}$, $0.0$ microcausality leak).}
+\label{tab:c13d}
+\scriptsize
+\renewcommand{\arraystretch}{0.93}
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Trajectory & $d_{32}{\to}d_N$ & $\dBG$ & $\bar g/g_{\mathrm{e}}$ & $\dloc^{\mathrm{e}}$ & $R_{\mathrm{C10}}$ ($\Hlc,G_9$) & $\kappa_2$ ($G_{12}$) & SubD ($n,\min z,\bar d$) & M14 $\Delta_{\mathrm{GS}}$ & M15 $\Delta_{\mathrm{P},J}$ ($\SkyS$) \\
+\midrule
+\code{MSHYB_S978} ($4\mathrm{k}$) & $4.59{\to}3.86$ & $2.67$ & $.89/\mathbf{1.00}$ & $3.58$ & $-.487$ ($2.09$,\code{F}) & $.799$ (\textbf{\code{T}}) & \code{F/F} ($2,1216,3.83$) & $2.5\mathrm{e}{-}14$ & $1.4\mathrm{e}{-}13$ ($1.04$) \\
+\code{MSHYB_R1} ($4\mathrm{k}$)   & $3.52{\to}3.86$ & $2.62$ & $.86/\mathbf{1.00}$ & $3.76$ & $-.534$ ($2.11$,\code{F}) & $.812$ (\textbf{\code{T}}) & \code{F/T} ($2,1060,4.16$) & $5.1\mathrm{e}{-}16$ & $1.8\mathrm{e}{-}13$ ($0.94$) \\
+\code{MSHYB_R2} ($4\mathrm{k}$)   & $4.59{\to}3.64$ & $2.34$ & $.53/.46$ & $3.28$ & $-.314$ ($2.37$,\textbf{\code{T}}) & $.503$ (\textbf{\code{T}}) & \code{F/T} ($2,1289,3.31$) & $2.2\mathrm{e}{-}14$ & $2.0\mathrm{e}{-}13$ ($1.27$) \\
+\emph{D1 Mean (4D)} & $3.79$ & $2.54$ & $.76/\mathbf{.82}$ & $3.54$ & $-.446$ ($1/3$ \code{T}) & \textbf{$3/3$ \code{T}} & $0/3, 2/3$ & ${\le}2.5\mathrm{e}{-}14$ & ${\le}2.0\mathrm{e}{-}13$ ($1.08$) \\
+\midrule
+\code{UV_MSHYB_U1} ($4\mathrm{k}$) & $2.37{\to}3.67$ & $2.64$ & $.45/\mathbf{.60}$ & $3.63$ & $-.418$ ($1.93$,\textbf{\code{T}}) & $.838$ (\textbf{\code{T}}) & \code{F/T} ($3,1110,4.18$) & $1.7\mathrm{e}{-}14$ & $4.4\mathrm{e}{-}13$ ($1.08$) \\
+\code{UV_MSHYB_U2} ($4\mathrm{k}$) & $2.05{\to}3.56$ & $2.55$ & $.46/\mathbf{1.00}$ & $3.83$ & $-.494$ ($1.99$,\code{F}) & $1.037$ (\textbf{\code{T}}) & \code{F/F} ($4,1054,4.37$) & $3.9\mathrm{e}{-}15$ & $2.8\mathrm{e}{-}13$ ($0.97$) \\
+\code{UV_MSHYB_U3} ($4\mathrm{k}$) & $2.01{\to}3.50$ & $2.31$ & $.44/\mathbf{1.00}$ & $3.79$ & $-.468$ ($1.94$,\code{F}) & $.788$ (\textbf{\code{T}}) & \code{F/T} ($4,1079,4.24$) & $9.0\mathrm{e}{-}16$ & $2.1\mathrm{e}{-}13$ ($1.21$) \\
+\emph{D2 Mean (UV)} & $2.14{\to}3.58$ & $2.50$ & $.45/\mathbf{.87}$ & $3.75$ & $-.460$ ($1/3$ \code{T}) & \textbf{$3/3$ \code{T}} & $0/3, 2/3$ & ${\le}1.7\mathrm{e}{-}14$ & ${\le}4.4\mathrm{e}{-}13$ ($1.09$) \\
+\midrule
+\code{MSHYB_S978} ($8\mathrm{k}$)  & $4.59{\to}3.68$ & \textbf{$2.67$} & $.92/\mathbf{.65}$ & $3.37$ & $-.496$ ($1.94$,\code{F}) & $.693$ (\textbf{\code{T}}) & \textbf{\code{T/T}} ($5,2173,3.76$) & \textbf{$4.8\mathrm{e}{-}16$} & $9.4\mathrm{e}{-}13$ ($1.23$) \\
+\code{UV_MSHYB_U2} ($8\mathrm{k}$) & $2.05{\to}3.56$ & $2.55$ & $.71/\mathbf{.92}$ & \textbf{$3.75$} & $-.605$ ($1.74$,\code{F}) & \textbf{$.986$ (\code{T})} & \textbf{\code{T/F}} ($6,3214,\mathbf{4.13}$) & $7.4\mathrm{e}{-}14$ & $2.6\mathrm{e}{-}12$ ($1.01$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[scale=0.88]
+% --- Panel (a): Obstruction #13 Gate Rescue (g_end across C-12 SCOV vs C-13 MSHYB) ---
+\begin{scope}[xshift=0cm]
+  \draw[->,thick] (0,0) -- (6.30,0);
+  \draw[->,thick] (0,0) -- (0,3.62);
+  \node[rotate=90,font=\scriptsize] at (-0.82,1.65) {Terminal Gate $g_{\mathrm{end}}$};
+  \node[font=\scriptsize\bfseries] at (3.15,3.96) {(a) Obstruction~\#13 Gate Rescue ($N=4096\text{--}8192$)};
+
+  % y in [0, 1.0] -> y = 2.65 * val (leaves clean strip y=[2.95,3.55] for horizontal legend!)
+  \foreach \yv/\yl in {0.0/0.0, 0.2/0.2, 0.4/0.4, 0.6/0.6, 0.8/0.8, 1.0/1.0} {
+    \pgfmathsetmacro{\yc}{2.65*\yv}
+    \draw[qnsGray!22,thin] (0,\yc) -- (6.15,\yc);
+    \draw (0,\yc) -- (-0.08,\yc) node[left,font=\tiny] {\yl};
+  }
+
+  % 6 evenly spaced bar groups across x in [0.55..5.65]
+  \foreach \xp/\vc/\vm/\lbl in {
+    0.58/0.659/0.820/4D $4\mathrm{k}$,
+    1.60/0.228/1.000/\code{R1} $4\mathrm{k}$,
+    2.62/0.540/0.866/UV $4\mathrm{k}$,
+    3.64/0.000/0.603/\code{U1} $4\mathrm{k}$,
+    4.66/0.055/0.651/\code{S978}\,$8\mathrm{k}$
+  } {
+    \pgfmathsetmacro{\hc}{2.65*\vc}
+    \pgfmathsetmacro{\hm}{2.65*\vm}
+    \fill[qnsRed!78] (\xp-0.27,0) rectangle (\xp-0.02,\hc);
+    \fill[qnsGreen!80!black] (\xp+0.02,0) rectangle (\xp+0.27,\hm);
+    \node[below,font=\tiny] at (\xp,-0.06) {\lbl};
+  }
+  % U2 8k (first-ever N=8192 UV thaw, MSHYB only)
+  \pgfmathsetmacro{\hu}{2.65*0.918}
+  \fill[qnsBlue!85] (5.56,0) rectangle (5.86,\hu);
+  \node[below,font=\tiny] at (5.71,-0.06) {\code{U2}\,$8\mathrm{k}^*$};
+
+  % Callouts cleanly positioned above bars
+  \node[font=\tiny\bfseries,qnsGreen!65!black] at (1.74,2.80) {$4.4\times$};
+  \node[font=\tiny\bfseries,qnsGreen!65!black] at (4.80,1.88) {$11.8\times$};
+  \node[font=\tiny\bfseries,qnsBlue] at (5.71,2.60) {$0.92$};
+
+  % Clean horizontal 1-row legend bar in open top strip (clear of y-axis arrow)
+  \node[draw=qnsGray!60,fill=white,rounded corners=2pt,inner sep=2.0pt,font=\tiny,anchor=north] at (3.32,3.56) {
+    \textcolor{qnsRed!78}{\rule{0.6em}{0.5em}}\,\code{C-12}\,\code{SCOV}\;\;
+    \textcolor{qnsGreen!80!black}{\rule{0.6em}{0.5em}}\,\code{C-13}\,\code{MSHYB}\;\;
+    \textcolor{qnsBlue!85}{\rule{0.6em}{0.5em}}\,First $8\mathrm{k}$ UV (\code{U2})
+  };
+\end{scope}
+
+% --- Panel (b): First-Ever N=8192 Cov(4,4) UV-to-IR Thaw (U2) 5-Octave Trajectory ---
+\begin{scope}[xshift=9.05cm]
+  \draw[->,thick] (0,0) -- (6.20,0);
+  \node[font=\scriptsize] at (3.10,-0.62) {System Size $N$ ($\log_2 N$: $32\to 8192$, $256\times$ vol.)};
+  \draw[->,thick] (0,0) -- (0,3.62);
+  \node[rotate=90,font=\scriptsize] at (-0.82,1.65) {Dim.\ $d$ / Gate $2{+}2g$};
+  \node[font=\scriptsize\bfseries] at (3.10,3.96) {(b) First $N=8192$ $\Cov(4,4)$ UV-to-IR Thaw (\code{U2})};
+
+  % y in [1.8, 4.4] -> y = 1.32 * (val - 1.8)
+  \foreach \dv/\dl in {2.0/2.0, 2.5/2.5, 3.0/3.0, 3.5/3.5, 4.0/4.0} {
+    \pgfmathsetmacro{\yc}{1.32*(\dv-1.8)}
+    \draw[qnsGray!22,thin] (0,\yc) -- (6.05,\yc);
+    \draw (0,\yc) -- (-0.08,\yc) node[left,font=\tiny] {\dl};
+  }
+  % Gate band [3.5, 3.8] -> y = [2.244, 2.640]
+  \fill[qnsGreen!14] (0,2.244) rectangle (6.05,2.640);
+
+  % x map: log2(N) in [5..13] -> x = 0.35 + 0.69*(k-5)
+  \foreach \k/\kl in {5/32, 6/64, 7/128, 8/256, 9/512, 10/1k, 11/2k, 12/4k, 13/8k} {
+    \pgfmathsetmacro{\xc}{0.35 + 0.69*(\k-5)}
+    \draw (\xc,0) -- (\xc,-0.08) node[below,font=\tiny] {\kl};
+  }
+
+  % U2 global d_MM: 2.05, 2.84, 3.01, 3.45, 3.52, 3.50, 3.56, 3.56, 3.56
+  \draw[qnsBlue,very thick] (0.35,0.330) -- (1.04,1.373) -- (1.73,1.597) -- (2.42,2.178) -- (3.11,2.270) -- (3.80,2.244) -- (4.49,2.323) -- (5.18,2.323) -- (5.87,2.323);
+  \foreach \x/\y in {0.35/0.330, 1.04/1.373, 1.73/1.597, 2.42/2.178, 3.11/2.270, 3.80/2.244, 4.49/2.323, 5.18/2.323, 5.87/2.323} {
+    \fill[qnsBlue] (\x,\y) circle (2.0pt);
+  }
+  % U2 uncapped local d_loc (N=64..8192): 2.54, 2.79, 3.22, 3.53, 3.99, 4.07, 3.83, 3.75
+  \draw[qnsGreen!80!black,very thick] (1.04,0.977) -- (1.73,1.307) -- (2.42,1.874) -- (3.11,2.284) -- (3.80,2.891) -- (4.49,2.996) -- (5.18,2.680) -- (5.87,2.574);
+  \foreach \x/\y in {1.04/0.977, 1.73/1.307, 2.42/1.874, 3.11/2.284, 3.80/2.891, 4.49/2.996, 5.18/2.680, 5.87/2.574} {
+    \fill[qnsGreen!80!black] (\x,\y) circle (2.0pt);
+  }
+  % U2 gate plotted as 2.0 + 2.0*g -> g=0,0,0,0,0,0.456,1.000,0.918
+  \draw[qnsAmber,thick,densely dashed] (1.04,0.264) -- (1.73,0.264) -- (2.42,0.264) -- (3.11,0.264) -- (3.80,0.264) -- (4.49,1.468) -- (5.18,2.904) -- (5.87,2.688);
+  \foreach \x/\y in {1.04/0.264, 3.80/0.264, 4.49/1.468, 5.18/2.904, 5.87/2.688} {
+    \fill[qnsAmber] (\x,\y) circle (1.9pt);
+  }
+  % Interior 6 sub-diamonds mean d = 4.131 at 8k -> y = 3.077
+  \node[star,star points=5,star point ratio=2.2,fill=qnsPurple,inner sep=1.4pt] at (5.87,3.077) {};
+  \node[font=\tiny\bfseries,qnsPurple,anchor=east] at (6.02,3.44) {$6$ SubD $\bar d{=}4.13$ ($G_{10}$)};
+
+  % Compact legend in open north-west quadrant (wide clearance from SubD label!)
+  \node[draw=qnsGray!60,fill=white,rounded corners=2pt,inner sep=1.8pt,font=\tiny,anchor=north west] at (0.14,3.52) {
+    \begin{tabular}{@{}l@{}}
+      \textcolor{qnsBlue}{\rule[0.5ex]{0.8em}{1.3pt}} $\dMM^{\mathrm{glob}}$\\
+      \textcolor{qnsGreen!80!black}{\rule[0.5ex]{0.8em}{1.3pt}} $\dloc^{\mathrm{uncap}}$\\
+      \textcolor{qnsAmber}{\rule[0.5ex]{0.8em}{1.0pt}} Gate $2{+}2g$
+    \end{tabular}
+  };
+\end{scope}
+\end{tikzpicture}
+\caption{(a)~Track~\code{C-13D} Structural Obstruction~\#13 cure across $N=4096\text{--}8192$: \code{MSHYB\_G35} eliminates local negative-curvature gate shutdown across every regime (\code{R1} $4.4\times$, \code{U1} $0.000\to 0.603$, \code{S978} $8\mathrm{k}$ $11.8\times$, and first $8\mathrm{k}$ UV \code{U2} $g_{\mathrm{end}}=0.918$); (b)~Five-octave trajectory ($N=32\to 8192$, $256\times$ volume) of the \textbf{first-ever $N=8192$ $\Cov(4,4)$ 2D UV-to-IR thaw (\code{U2})}, showing textbook UV-AND hold ($g=0$ through $N=1024$) transitioning cleanly to IR-OR lock ($g=1.00\to 0.92$) with six disjoint interior 4D sub-diamonds ($\min z=3214$, $\bar d=4.131$, $G_{10}=\mathrm{T}$).}
+\label{fig:mshyb_n8192}
+\end{figure}
+
+\begin{finding}[Obstruction~\#13 Cure Across $8/8$ Runs, First $N=8192$ \code{Sub=T/T} \& First $N=8192$ $\Cov(4,4)$ UV Thaw vs.\ Honest Late-$N$ Curvature Drift]\label{find:c13d}
+Across all eight large-$N$ trajectories (Table~\ref{tab:c13d}, Figure~\ref{fig:mshyb_n8192}), \code{MSHYB_G35} completely eliminates Obstruction~\#13 total gate shutdown: Block~D1 (4D $N=4096$) raises mean $g_{\mathrm{end}}$ to $0.820$ ($2.71\times$ Paper~12's $0.302$, $+24.4\%$ over Paper~13's $0.659$, including \code{R1} $4.39\times$ $0.228\to 1.000$) and lifts mean $d_{4096}$ ($3.70\to 3.79$) and $\dBG$ ($2.49\to 2.54$); Block~D2 (UV $N=4096$) raises mean $g_{\mathrm{end}}$ $+60.3\%$ ($0.540\to 0.866$, rescuing \code{U1} from $0.000\to 0.603$ with $G_9+G_{12}=\mathrm{T/T}$, $\kappa_2=0.838$ within $0.1\%$ of $\mathbb{M}^4$, and upgrading \code{U3} to \code{Sub=F/T} with interior $\bar d=4.24$). At $N=8192$ ($256\times$ volume, Block~D3): (i)~\code{MSHYB_S978} raises $g_{\mathrm{end}}$ \textbf{$11.8\times$} ($0.055\to 0.651$) even when $\dloc^{\mathrm{end}}=3.37$ would crash pure local gating to $0.000$, raises $\dBG$ ($2.46\to 2.67$), passes $G_{12}$ across all five octaves $512\to 8192$, achieves the \textbf{first-ever $N=8192$ interior sub-diamond double pass \code{Sub=T/T} ($G_{10}+G_{11}$)} on $5$ disjoint diamonds ($\min z=2173$), and holds Mirror~\#14 $\Delta_{\mathrm{GS}}=4.75\times 10^{-16}$ ($\Delta_{\mathrm{rec}}=0.0$) and Mirror~\#15 $\Delta_{\mathrm{P},J}=9.36\times 10^{-13}$; and (ii)~\code{UV_MSHYB_U2} achieves the \textbf{first-ever $N=8192$ ($256\times$ volume) $\Cov(4,4)$ 2D UV-to-IR thaw} ($d_{32}=2.05\to d_{8192}=3.56$, $\dBG:2.05\to 2.25\to 2.39\to 2.55$, $\dloc^{\mathrm{end}}=3.75$, $g_{\mathrm{end}}=0.918$, four consecutive macro octaves $G_{12}=\mathrm{T}$ with $\kappa_2=0.986$, $6$ disjoint late interior sub-diamonds $\min z=3214$ averaging $\bar d=\mathbf{4.131}$ with $G_{10}=\mathrm{T}$, Mirror~\#14 $7.45\times 10^{-14}$, Mirror~\#15 $2.61\times 10^{-12}$, $\SkyS=1.005$). \textbf{Honest Negative Scientific Discovery:} Keeping $E_{\mathrm{lf}}$ actively gated ON across $N=4096\text{--}8192$ cleanly separates \emph{gate shutdown} (cured by \code{MSHYB_G35}) from an intrinsic late-$N$ negative bulk-Ricci drift of the underlying \code{CSRG41} link-fraction controller itself: only $1/3$ D1 (\code{R2} $-0.314$), $1/3$ D2 (\code{U1} $-0.418$), and $0/2$ D3 (\code{S978} $-0.496$, \code{U2} $-0.605$) clear $|R_{\mathrm{C10}}|\le 0.45$ (and \code{U2} $8\mathrm{k}$ has $G_{11,\mathrm{sub}}=\mathrm{F}$), pinpointing curvature-feedback self-running controllers for Phase~14.
+\end{finding}
+
+\section{Dual-Engine Zero-Trust Audit, QNS Standard-B Boundaries, and Outlook}
+
+All numerical tracks (\code{C-13A}--\code{C-13D}) are audited by a standalone zero-dependency Python~3 verifier ({\footnotesize\texttt{python3 -I -W error}} \code{verify_c13_phase13_v1_20261227.py}) achieving \textbf{$7/7$ 0-Diff} (including Suite~1 exact integer/rational algebraic mirrors of Theorems~\ref{thm:mshyb}--\ref{thm:quad_twofield}) and \textbf{$8/8$ active negative mutation killgates} alongside the \textbf{$36/36$ {\footnotesize\texttt{EXIT 0}}} zero-import pure-\code{Init} Lean~4.37.1 formal kernel ({\footnotesize\texttt{C13\_\allowbreak Cosmogenesis\_\allowbreak Phase13\_\allowbreak Kernel\_\allowbreak V1.lean}}), orchestrated by \code{run_python_lean_c13_v1_20261227.py} (Table~\ref{tab:std_b}).
+
+\begin{table}[t]
+\centering
+\caption{Zero-trust dual-engine verification summary and QNS Standard-B academic integrity boundaries for Cosmogenesis Paper~14 ({\footnotesize\texttt{C-13 V1}}).}
+\label{tab:std_b}
+\scriptsize
+\renewcommand{\arraystretch}{0.94}
+\begin{tabular}{@{}l@{\hspace{0.8em}}p{10.6cm}@{}}
+\toprule
+Audit Dimension / Standard-B Boundary & Certified Value / Policy \\
+\midrule
+Engine A: Zero-Dep Python~3 ({\scriptsize\texttt{-I -W error}}) & \textbf{7/7 0-Diff PASS} (incl.\ Suite~1 exact $\mathbb{Z}/\mathbb{Q}$ Peierls \& MSHYB mirrors), \textbf{8/8 negative mutation killgates caught} \\
+SSOT Canonical Payload SHA-256 & {\scriptsize\texttt{2d91533972e8fd4296179cf474c909257ab6299871e6dfcdafe42a9bd50e2720}} \\
+Engine B: Pure-\code{Init} Lean~4.37.1 Kernel & \textbf{36/36 public theorems EXIT 0}, $0$ imports, $0$ Mathlib, $0$ warnings, $0$ \code{sorryAx}, $0$ \code{ofReduceBool} \\
+Lean~4 Kernel File SHA-256 & {\scriptsize\texttt{648ed9a7c5c68002a273093b6a40969b55b5e6b25213a23bc0a6090a127f2169}} \\
+Global Purity / KG / Microcausality / M14--15 & $\max\mathrm{pur}=2.37\times 10^{-7}$, $\max\mathrm{KG}=1.88\times 10^{-16}$, acausal/micro-leak $= \mathbf{0.0}$, skew $= \mathbf{0.0}$, $\Delta_{\mathrm{GS}}\le 7.45\times 10^{-14}$, $\Delta_{\mathrm{P},J}\le 2.61\times 10^{-12}$ ($\le 1.47\times 10^{-14}$ on 4D GR), $\Delta_{\mathrm{P,BD}}\le 3.77\times 10^{-14}$, $\Delta\Gamcov\le 1.18\times 10^{-14}$, $\Delta\phi_{\mathrm{on-off}}=\mathbf{0.0}$ \\
+\midrule
+\code{three_plus_one_derived} & \textbf{\code{false}} (finite-$N$ algorithmic signatures, not a first-principles derivation of $3+1$) \\
+\code{einstein_equations_derived} & \textbf{\code{false}} (Tracks~\code{C-13B}/\code{C-13C} certify exact scalar Peierls commutators and matter-induced quadrupole shear, not $G_{\mu\nu}=8\pi GT_{\mu\nu}$) \\
+\code{nonlinear_spin2_graviton_derived} & \textbf{\code{false}} (Track~\code{C-13C}'s signed $\Qpm$ is matter-induced scalar-interference tidal shear, \emph{not} vacuum dynamical spin-2 gravitational waves) \\
+\code{continuum_4d_qft_derived} & \textbf{\code{false}} (Mirrors~\#10--\#15 audit finite-$N$ discrete SJ/Johnston/BD4 operators, not continuum AQFT existence) \\
+\code{hawking_unruh_derived} & \textbf{\code{false}} (discrete modular spectra do not derive continuum Hawking--Unruh radiation) \\
+Honest Negative Findings Retained & $N{=}512$ \code{DYAD42} $11/12$ (marginal \code{G6} $3.732$) \& \code{LF37} $10/12$; $m_2{=}2.0$ super-Nyquist discrete Johnston resonance ($3.53\times 10^5$); late-$N$ \code{CSRG41} negative-Ricci drift ($R_{\mathrm{C10}}{=}-0.487$ to $-0.605$, $G_9{=}\mathrm{F}$ on $2/3$ D1, $2/3$ D2, $2/2$ D3); \code{U2} $8\mathrm{k}$ $G_{11,\mathrm{sub}}{=}\mathrm{F}$; $\sim 10^{240}$ cosmology volume gap \\
+Release Governance & \code{READY_FOR_HOLDER_REVIEW}; \code{NEVER_AUTO_UPLOAD_TO_ZENODO} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Conclusion and Phase-14 Outlook.}
+Cosmogenesis Paper~14 ({\footnotesize\texttt{C-13 V1}}) resolves all four Phase-13 frontiers while preserving strict QNS Standard-B transparency: (1)~diagnosing Structural Obstruction~\#13's negative-curvature local-gate shutdown loop and introducing the uncapped UV-AND/IR-OR pure-order hybrid gate \code{MSHYB_G35} wins a unique $6/6$ clean sweep at $N=1024$, preserves a full $12/12$ Dodeca-Grand-Slam on zero-fixed-$k_r$ \code{CSRG41} at $N=512$, and eliminates gate shutdown across $8/8$ $N=4096\text{--}8192$ runs; (2)~Mirror~\#15 proves and numerically certifies exact mass-invariant Johnston and BD4 Peierls commutator identities, $0.0$ spacelike microcausality, strict $5$-point curvature wake and $3$-point Schwarzschild $\SkyS$ ladders, and $SO(2)$ \code{PPW4} invariance across $198$ realizations up to $N=8192$; (3)~Track~\code{C-13C} achieves strictly zero-monopole, three-way sign-reversible beyond-halo quadrupole tidal shear ($+12.49\sigma$ to $-7.04\sigma$, plus $45^\circ$ \code{CHECK} $\times$-channel focusing) and maps all three discrete Johnston mass regimes ($m=0$ Huygens shadow / $m=0.5$ sub-Nyquist wake / $m=2.0$ super-Nyquist resonance); and (4)~Track~\code{C-13D} achieves the first-ever $N=8192$ interior sub-diamond double pass (\code{S978} \code{Sub=T/T}, $11.8\times$ gate rescue) and the \textbf{first-ever $N=8192$ ($256\times$ volume) $\Cov(4,4)$ 2D UV-to-IR thaw} (\code{U2}, $g_{\mathrm{end}}=0.918$, $6$ disjoint interior 4D sub-diamonds $\bar d=4.131, G_{10}=\mathrm{T}$). Natural Phase-14 priorities are directly targeting the newly isolated large-$N$ negative-Ricci drift ($R_{\mathrm{C10}}\approx -0.50\text{ to }-0.61$ at $N=8192$) via pure-order curvature-stabilizing self-running laws, probing multi-species gravitational lensing/backreaction in the sub-Nyquist regime ($m\le 0.7$), and pushing multi-seed $N=8192$ UV-to-IR thaws toward simultaneous $G_9+G_{10,\mathrm{sub}}+G_{11,\mathrm{sub}}+G_{12}+\text{M14}+\text{M15}$ all-pass---always keeping the $\sim 10^{240}$ volume gap to observational cosmology explicit.
+
+\vspace{-4pt}
+{\scriptsize
+\begin{thebibliography}{99}
+\setlength{\itemsep}{0.3pt}
+\setlength{\parskip}{0pt}
+\bibitem{BenincasaDowker2010} D.~M.~T.~Benincasa and F.~Dowker, ``The scalar curvature of a causal set,'' \emph{Phys.\ Rev.\ Lett.} \textbf{104}, 181301 (2010).
+\bibitem{Glaser2014} L.~Glaser, ``A closed form expression for the causal set d'Alembertian,'' \emph{Class.\ Quantum Grav.} \textbf{31}, 095007 (2014).
+\bibitem{Johnston2009} S.~Johnston, ``Feynman propagator for a free scalar field on a causal set,'' \emph{Phys.\ Rev.\ Lett.} \textbf{103}, 180401 (2009).
+\bibitem{Sorkin2017} R.~D.~Sorkin and Y.~K.~Yazdi, ``Entanglement entropy in causal set theory,'' \emph{Class.\ Quantum Grav.} \textbf{35}, 074004 (2018).
+\bibitem{Ma2026Covkk} N.~Ma, ``Entropic suppression of Kleitman--Rothschild orders via $\Cov(k,k)$ causal-set actions (Cosmogenesis Paper~1),'' Zenodo \texttt{doi:10.5281/zenodo.25640568} (2026).
+\bibitem{Ma2026TripleWall} N.~Ma, ``Triple-wall obstruction atlas and macroscopic Sorkin entanglement mirrors (Cosmogenesis Paper~2),'' Zenodo \texttt{doi:10.5281/zenodo.25649604} (2026).
+\bibitem{Ma2026RG4D} N.~Ma, ``RG-running smeared causal-set growth and $6/6$ grand slam at $N=256$ (Cosmogenesis Paper~3 v2),'' QNS Preprint (2026).
+\bibitem{Ma2026PureOrder4} N.~Ma, ``Dimension-blind pure-order emergence, $N=512$ scaling, and unclamped attractors (Cosmogenesis Paper~4 / C-3 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C4Paper5} N.~Ma, ``Kernel-free pure-order $6/6$ grand slam, Callan--Symanzik fixed points, $\Cov(4,4)$ UV-to-IR thaw, $N=1024$ scaling, and Mirror~\#7 area law (Cosmogenesis Paper~5 / C-4 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C5Paper6} N.~Ma, ``Doubly-unscaffolded 1-parameter de Sitter Hubble $7/7$ super-grand-slam, zero-bleed Callan--Symanzik RG to $N=2048$, and Mirror~\#8 (Cosmogenesis Paper~6 / C-5 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C6Paper7} N.~Ma, ``Doubly-unscaffolded $8/8$ octa-grand-slam, dyadic density shells, exact rank-1 Pauli--Jordan recurrence, and pure-order $N=2048$ scaling (Cosmogenesis Paper~7 / C-6 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C7Paper8} N.~Ma, ``Doubly-unscaffolded $9/9$ nona-grand-slam, mesoscale Callan--Symanzik RG, and exact GR / gravitational-wave Mirror~\#9 (Cosmogenesis Paper~8 / C-7 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C8Paper9} N.~Ma, ``Doubly-unscaffolded $10/10$ deca-grand-slam, physical 4D Sorkin--Johnston QFT vacuum, 15-spacetime GR calibration, and $N=2048$ bulk Ricci cure (Cosmogenesis Paper~9 / C-8 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C9Paper10} N.~Ma, ``Doubly-unscaffolded $11/11$ undeca-grand-slam, physical 4D Sorkin--Johnston nested-diamond area law and Rindler horizon spectrum, $\Cov(4,4)$ UV-to-IR memory erasure, and self-running $N=4096$ scaling (Cosmogenesis Paper~10 / C-9 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C10Paper11} N.~Ma, ``Adaptive-smearing Mirror~\#9, dimension-gated Callan--Symanzik UV thaw, Johnston massive scalar linear response (Mirror~\#12), and doubly-unscaffolded $N=4096\to 8192$ ($256\times$ volume) scaling (Cosmogenesis Paper~11 / C-10 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C11Paper12} N.~Ma, ``Local Alexandrov sub-diamond dimension gating, coordinate-free interior QFT audits, exact curvature-corrected discrete carr\'e du champ (Mirror~\#13), dynamical retarded Johnston matter backreaction, and first $N=4096$ ($128\times$ volume) $\Cov(4,4)$ UV-to-IR thaw (Cosmogenesis Paper~12 / C-11 V1),'' QNS Preprint (2026).
+\bibitem{Ma2026C12Paper13} N.~Ma, ``Scale-covariant local Alexandrov dimension gating (\code{SCOV_LOC_G35}), exact discrete causal-set Green--Stokes / Cauchy-cut symplectic flux conservation (Mirror~\#14), two-source retarded matter interference \& beyond-halo tidal audits, multi-seed $N=4096$ $\Cov(4,4)$ UV-to-IR thaw, and first $N=8192$ scale-covariant scaling (Cosmogenesis Paper~13 / C-12 V1),'' QNS Preprint (2026).
+\end{thebibliography}
+}
+
+\end{document}
