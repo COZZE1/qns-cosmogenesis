@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-26",
+  "lean_engine": {
+    "axioms_audit": {
+      "C6CosmogenesisPhase6.brightwell_gregory_and_kr_separation": "'C6CosmogenesisPhase6.brightwell_gregory_and_kr_separation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C6CosmogenesisPhase6.downset_future_intersection_empty": "'C6CosmogenesisPhase6.downset_future_intersection_empty' does not depend on any axioms",
+      "C6CosmogenesisPhase6.downset_past_subset_identity": "'C6CosmogenesisPhase6.downset_past_subset_identity' does not depend on any axioms",
+      "C6CosmogenesisPhase6.dyadic_shell_monotone_density_preservation": "'C6CosmogenesisPhase6.dyadic_shell_monotone_density_preservation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C6CosmogenesisPhase6.dyadic_shell_width_doubling_and_partition": "'C6CosmogenesisPhase6.dyadic_shell_width_doubling_and_partition' does not depend on any axioms",
+      "C6CosmogenesisPhase6.dyadic_variance_suppression_hierarchy": "'C6CosmogenesisPhase6.dyadic_variance_suppression_hierarchy' does not depend on any axioms",
+      "C6CosmogenesisPhase6.extensive_pj_telescoping_sum": "'C6CosmogenesisPhase6.extensive_pj_telescoping_sum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C6CosmogenesisPhase6.geodesic_volume_scatter_nonneg": "'C6CosmogenesisPhase6.geodesic_volume_scatter_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C6CosmogenesisPhase6.hubble_desitter_1param_strict_decay": "'C6CosmogenesisPhase6.hubble_desitter_1param_strict_decay' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C6CosmogenesisPhase6.octa_grand_slam_strict_gate_refinement": "'C6CosmogenesisPhase6.octa_grand_slam_strict_gate_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C6CosmogenesisPhase6.poisson_tail_singleton_tv_lower_bound": "'C6CosmogenesisPhase6.poisson_tail_singleton_tv_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C6CosmogenesisPhase6.rank1_pauli_jordan_tr2_exact_recurrence": "'C6CosmogenesisPhase6.rank1_pauli_jordan_tr2_exact_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C6CosmogenesisPhase6.rank1_pauli_jordan_tr4_block_expansion": "'C6CosmogenesisPhase6.rank1_pauli_jordan_tr4_block_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "C6CosmogenesisPhase6.sorkin_yazdi_and_glaser_bd4_anchors": "'C6CosmogenesisPhase6.sorkin_yazdi_and_glaser_bd4_anchors' does not depend on any axioms"
+    },
+    "imports_count": 0,
+    "kernel_file": "C6_Cosmogenesis_Phase6_Kernel_V1.lean",
+    "kernel_sha256": "3421ad0b7583c3bfe2d963808f390a0e7cc21daeb7a4df5fd33b12ac3a736399",
+    "lean_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+    "theorems_verified": "14/14",
+    "zero_ofReduceBool": true,
+    "zero_sorryAx": true,
+    "zero_warnings": true
+  },
+  "module": "C6_V1_Cosmogenesis_Phase6_8of8_Dyadic_Rank1PJ_DU_N2048",
+  "overall_status": "PASS",
+  "python_engine": {
+    "canonical_payload_sha256": "d0743fc212ac0733792a40fcb3337ecc64bde2a0a4bc3fba7289e3ec41cd45f9",
+    "global_max_sj_purity": 1.1830269111437957e-06,
+    "python_version": "3.12.16",
+    "ssot_file": "verify_c6_phase6_v1_ssot_20261226.json",
+    "ssot_sha256": "8f263b39aa28f2f1fd98a762ac0d008b66ee1388a62fa2f87c0bea0ca127420c",
+    "standard_b_flags": {
+      "doubly_unscaffolded_1param_desitter_8of8_achieved": true,
+      "du_n1024_and_n2048_imax_drift_cured": true,
+      "du_pureorder_n2048_64x_scaling_achieved": true,
+      "eight_of_eight_octa_grand_slam_achieved": true,
+      "eighth_obstruction_extensive_global_pj_mapped": true,
+      "extensive_global_pj_obstruction_verified": true,
+      "finite_6rep_seed_sensitivity_disclosed": true,
+      "kernelfree_8of8_quadruple_achieved": true,
+      "mesoscale_imed_fixed_w1_residual_open": true,
+      "rank1_pj_tr4_exact_integer_parity_certified": true,
+      "seventh_obstruction_poisson_tail_inversion_proved": true,
+      "three_plus_one_derived": false
+    },
+    "suites_passed": "7/7",
+    "verifier_file": "verify_c6_phase6_v1_20261226.py",
+    "verifier_sha256": "5fa41d69f519f8a61f0cc2199d0e94f4fe7aa51924e3a2b56e5a0b640db3f500",
+    "zero_diff_determinism": true,
+    "zero_warnings": true
+  },
+  "standard": "QNS Standard B Dual-Engine Audit"
+}
