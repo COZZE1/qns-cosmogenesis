@@ -1,0 +1,210 @@
+{
+  "affiliation": "Quantum Narrative School (QNS)",
+  "author": "Nanjie Ma",
+  "auto_upload_to_zenodo": "NEVER_AUTO_UPLOAD_TO_ZENODO",
+  "checks_passed": "7/7 0-Diff",
+  "global_invariants": {
+    "max_acausal": 0.0,
+    "max_carre_id_err": 6.8833827526759706e-15,
+    "max_cauchy_drift": 5.3436651849848055e-12,
+    "max_green_stokes_err": 5.329335776574746e-12,
+    "max_kg_res": 1.1908433846003607e-16,
+    "max_noether_err": 1.6263032587282567e-07,
+    "max_noether_id_err": 1.3552527156068805e-07,
+    "max_phi_diff": 0.0,
+    "max_purity": 3.5737156589126923e-07,
+    "max_reciprocity_err": 5.394600813198713e-13
+  },
+  "headline_metrics": {
+    "c12a_c11_zero_bit_compat": "3/3",
+    "c12a_n512_double_dodeca": {
+      "C12_SCOV_CSRG41": 12,
+      "C12_SCOV_DYAD42": 12,
+      "C12_SCOV_LF37": 11
+    },
+    "c12a_obstruction12_4096_lift": {
+      "C11_LOC_G35_CSRG_N4096_R1": [
+        3.5929,
+        4.2475
+      ],
+      "C11_LOC_G35_CSRG_N4096_R2": [
+        3.6363,
+        4.1043
+      ],
+      "C11_LOC_G35_CSRG_N4096_S978": [
+        3.5788,
+        4.7586
+      ],
+      "C11_UV_COV44_LOC_G35_N4096": [
+        3.7078,
+        4.4531
+      ]
+    },
+    "c12b_huygens_jump_4d_over_3d": {
+      "N1024": 30.03,
+      "N512": 23.81
+    },
+    "c12b_mirror14_summary": {
+      "global_max_acausal_adv_leak": 0.0,
+      "global_max_acausal_ret_leak": 0.0,
+      "global_max_cauchy_drift": 5.3436651849848055e-12,
+      "global_max_green_stokes_err": 5.329335776574746e-12,
+      "global_max_noether_err": 2.6764984280308543e-13,
+      "global_max_noether_id_err": 3.0826290361135504e-13,
+      "global_max_reciprocity_err": 5.394600813198713e-13,
+      "n_flat_sweep": 14,
+      "n_realizations_b1": 180,
+      "n_saved_large": 4,
+      "ppw_so2_delta_absR_512": 26.1366,
+      "ppw_so2_delta_lkSh_1024": 0.10614,
+      "ppw_so2_delta_lkSh_512": 0.10059
+    },
+    "c12c_beyond_halo_A8_B2_ratios": {
+      "+0.0": 1.0,
+      "+1.0": 0.8126,
+      "+2.0": 0.5332,
+      "-1.0": 1.3356,
+      "-2.0": 1.5366
+    },
+    "c12c_beyond_halo_A8_dR_B2_m2": 0.7261,
+    "c12c_twosource_r12_ratios": {
+      "+1.0": {
+        "DIPOLE": 1.4254,
+        "S1": 0.403,
+        "S2": 0.4011,
+        "SAME": 0.222
+      },
+      "+2.0": {
+        "DIPOLE": 1.4086,
+        "S1": 0.1138,
+        "S2": 0.0522,
+        "SAME": 0.0448
+      },
+      "-1.0": {
+        "DIPOLE": 1.7668,
+        "S1": 1.6586,
+        "S2": 1.6698,
+        "SAME": 3.1735
+      },
+      "-2.0": {
+        "DIPOLE": 2.1698,
+        "S1": 2.1884,
+        "S2": 2.2724,
+        "SAME": 3.9832
+      }
+    },
+    "c12d_n8192_scov_s978": {
+      "G12_8192": true,
+      "G9_adaptive_8192": false,
+      "H_adaptive_8192": 1.8616,
+      "R_adaptive_8192": -0.52039,
+      "d_8192": 3.8712,
+      "dloc_end": 3.5426,
+      "gate_end": 0.0548,
+      "gate_mean_32_8192": 0.7146,
+      "kappa2_8192": 0.81463,
+      "m14_green_stokes_err": 2.4764779653424517e-14,
+      "subdiam_G10_G11": [
+        true,
+        false
+      ]
+    },
+    "c12d_summary_4d_3rep_n4096": {
+      "G10_subdiam_pass": 2,
+      "G11_subdiam_pass": 3,
+      "G12_pass": 3,
+      "G9_adaptive_pass": 2,
+      "max_m14_green_stokes_err": 5.843804088932963e-14,
+      "mean_H_LC_adaptive": 2.1201,
+      "mean_R_bulk_adaptive": -0.4152,
+      "mean_d_BG": 2.4889,
+      "mean_d_N": 3.6978,
+      "mean_dloc_end": 3.6884,
+      "mean_gate_32_N": 0.7768,
+      "mean_gate_end": 0.6596,
+      "n_reps": 3
+    },
+    "c12d_summary_uv_3rep_n4096": {
+      "G10_subdiam_pass": 1,
+      "G11_subdiam_pass": 2,
+      "G12_pass": 3,
+      "G9_adaptive_pass": 3,
+      "max_m14_green_stokes_err": 1.5966100420198883e-14,
+      "mean_H_LC_adaptive": 1.9178,
+      "mean_R_bulk_adaptive": -0.388,
+      "mean_d_BG": 2.5022,
+      "mean_d_N": 3.5532,
+      "mean_dloc_end": 3.6346,
+      "mean_gate_32_N": 0.553,
+      "mean_gate_end": 0.5393,
+      "n_reps": 3
+    }
+  },
+  "killgate_details": [
+    {
+      "caught": true,
+      "killgate": "K1_c11_bit_compat_breach",
+      "reason": "C-11 0-bit compat failed for CSRG41"
+    },
+    {
+      "caught": true,
+      "killgate": "K2_n512_double_dodeca_drop",
+      "reason": "Expected 12/12 Dodeca-Grand-Slam for C12_SCOV_CSRG41, got 11"
+    },
+    {
+      "caught": true,
+      "killgate": "K3_mirror14_green_stokes_breach",
+      "reason": "Green-Stokes conservation bound exceeded: 1e-06"
+    },
+    {
+      "caught": true,
+      "killgate": "K4_mirror14_curvature_ladder_inversion",
+      "reason": "Mirror #14 dS<M4<AdS ladder violated in block_b1_gr_n1024: [0.5, 0.22035, 0.24294, 0.34314, 0.38684]"
+    },
+    {
+      "caught": true,
+      "killgate": "K5_twosource_dipole_reopening_breach",
+      "reason": "Repulsive dipole interference channel reopening violated"
+    },
+    {
+      "caught": true,
+      "killgate": "K6_beyond_halo_acausal_leakage",
+      "reason": "Acausal leakage non-zero: 1e-12"
+    },
+    {
+      "caught": true,
+      "killgate": "K7_uv4096_3rep_g9_drop",
+      "reason": "Block D2 UV Cov(4,4) N=4096 3/3 G9+G12 failed: {'G10_subdiam_pass': 1, 'G11_subdiam_pass': 2, 'G12_pass': 3, 'G9_adaptive_pass': 2, 'max_m14_green_stokes_err': 1.5966100420198883e-14, 'mean_H_LC_adaptive': 1.9178, 'mean_R_bulk_adaptive': -0.388, 'mean_d_BG': 2.5022, 'mean_d_N': 3.5532, 'mean_dloc_end': 3.6346, 'mean_gate_32_N': 0.553, 'mean_gate_end': 0.5393, 'n_reps': 3}"
+    },
+    {
+      "caught": true,
+      "killgate": "K8_standard_b_einstein_claim",
+      "reason": "Standard-B violation: einstein_equations_derived = True"
+    }
+  ],
+  "killgates_passed": "8/8",
+  "orcid": "0009-0002-4415-1209",
+  "paper": "Cosmogenesis Paper 13 (C-12 V1 \u2014 Phase 12)",
+  "standard_b_flags": {
+    "continuum_4d_qft_derived": false,
+    "einstein_equations_derived": false,
+    "hawking_unruh_derived": false,
+    "nonlinear_spin2_graviton_derived": false,
+    "three_plus_one_derived": false
+  },
+  "status": "READY_FOR_HOLDER_REVIEW",
+  "suite1_exact_algebraic": {
+    "cauchy_invariant_cuts_exact": 7,
+    "four_region_partition_exact": true,
+    "green_stokes_cuts_exact": 11,
+    "lagrange_q2_exact": true,
+    "scov_vbar_tested": 1001,
+    "symmetric_noether_exact": true
+  },
+  "track_sha256": {
+    "c12a": "ea9f104ad450ac47f49a5cbbb15c610d7968b403fc95a6c936c21eb3ddb2debd",
+    "c12b": "a7e4370803e35e504ab5662bb6816af738f84f82a8b39cc77b0b83ec8d6e41bc",
+    "c12c": "ea28f2ae0f2ca2166632ad199f77bb54fb0f438f2c9b1dae343c5edc06e270a8",
+    "c12d": "c79516684e2614f940b656a8898201c5f752b239ab53e6b848a6b6dc39596f95"
+  }
+}
