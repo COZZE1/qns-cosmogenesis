@@ -1,7 +1,7 @@
 # QNS Cosmogenesis
 
 Reproduction supplements for the Quantum Narrative School (QNS) cosmogenesis
-papers C3–C14, the CP25 programme charter, and CP167 by Nanjie Ma (ORCID 0009-0002-4415-1209).
+papers C3–C15, the CP25 programme charter, and CP167 by Nanjie Ma (ORCID 0009-0002-4415-1209).
 
 Each paper is published on Zenodo (preprint, open access, CC BY 4.0).
 This repository mirrors the published supplement packages — C core,
@@ -30,6 +30,7 @@ published packages (see `MANIFEST.json` for SHA-256 hashes).
 | C12 | `papers/C12/` | [10.5281/zenodo.25704177](https://zenodo.org/records/25704177) |
 | C13 | `papers/C13/` | [10.5281/zenodo.25704255](https://zenodo.org/records/25704255) |
 | C14 | `papers/C14/` | [10.5281/zenodo.25711496](https://zenodo.org/records/25711496) |
+| C15 | `papers/C15/` | [10.5281/zenodo.25727131](https://zenodo.org/records/25727131) |
 
 Earlier programme papers (Covkk, Triple Wall, RG Running) are on
 Zenodo and listed at <https://www.q-n-s.com>. CP25's frozen v1.2 main
@@ -50,14 +51,13 @@ one-click: gcc, LAPACK/BLAS, and Lean must be installed first.
 These are preprints; external audit/reproduction is still outstanding.
 The Python verifiers check dataset consistency and the Lean kernels
 check algebraic/calibration identities — neither is a formal proof of
-the emergence claims. As of C14:
+the emergence claims. As of C15:
 
 - 12/12 gate results hold only at N=512 (C12: two models; C13: one
-  model, no 13/13). C14's new controller scores 11/12 at N=512 — no
-  new 12/12, no 13/13. At N=8192 the bulk-Ricci drift is cured
-  (|R_C10| <= 0.2257 across the eight large-N trajectories; S978
-  R = -0.22573, U2 R = -0.1162), but that is not a full gate pass
-  at N=8192.
+  model; C15: restored, 8 reps; no 13/13). C14's controller scored
+  11/12 at N=512. C15 cures UV Obstruction #15 at N=4096 and largely
+  at N=8192 U2, but N=8192 is not a full gate pass (S978
+  G10_sub=False by 0.055, U2 G9=False R=-0.497 by 0.047).
 - `three_plus_one_derived=false`, `einstein_equations_derived=false`,
   `nonlinear_spin2_graviton_derived=false`,
   `continuum_4d_qft_derived=false`, `hawking_unruh_derived=false`.

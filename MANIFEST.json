@@ -1177,5 +1177,100 @@
         "sha256": "5e2d76da77d31693c40e25573a91e4e6591f6c3e877fbc72dcd6ae6dcb8ab0f7"
       }
     ]
+  },
+  "C15": {
+    "doi": "10.5281/zenodo.25727131",
+    "files": [
+      {
+        "file": "C15_Cosmogenesis_Phase15_Kernel_V1.lean",
+        "bytes": 53127,
+        "sha256": "8146f5a2ccdb65255cc9267486d7c311fde7bc33dae6ce2f5f37746226ba6ed4"
+      },
+      {
+        "file": "C15_DualEngine_Verification_Report_20261228.json",
+        "bytes": 3224,
+        "sha256": "c1c15b7c2b40088e894f1ca7aa8f84ef1cedaa94ab0c122c1d9c47d046925633"
+      },
+      {
+        "file": "C15_Phase15_SgnVCSRG45_Mirror17_ImpactLensing_N8192_v1_20261228.tex",
+        "bytes": 78204,
+        "sha256": "a9176627b53805ba3f08aeb1b893b901e67f61e78a4dcc5187bfa57991ef7db0"
+      },
+      {
+        "file": "C15_Phase15_V1_SSOT_20261228.json",
+        "bytes": 12378,
+        "sha256": "4e80999f5c2990f4383560189ccfe4761cae77b72f86dff258ad6874834eadf2"
+      },
+      {
+        "file": "README.txt",
+        "bytes": 5238,
+        "sha256": "9e3af4b153fd693047a73d75cff21341106760d1e0db7b1fe8c072a844e89d59"
+      },
+      {
+        "file": "c15_common_20261228.py",
+        "bytes": 21544,
+        "sha256": "27ef8c180de6ad5cacc809ff0096904c928a78d79eff63de74830b48eaba401d"
+      },
+      {
+        "file": "c15_phase15_core.c",
+        "bytes": 423958,
+        "sha256": "e6e6ab962a77190eb323b2a6244efd95964a7decb898741d73d1e0a28a46af5d"
+      },
+      {
+        "file": "c15a_vcsrg45_study_20261228.json",
+        "bytes": 87554,
+        "sha256": "28cb93b410cb4de70677e7c7822c279b82d3a1aba1721ad8235468e2d3adeae3"
+      },
+      {
+        "file": "c15b_mirror17_fiedler_forman_20261228.json",
+        "bytes": 43567,
+        "sha256": "04386ac10de92e35a45c2693517e7201e7554cecbb939ad246c7509ad1a098ff"
+      },
+      {
+        "file": "c15c_impact_shapiro_binary_20261228.json",
+        "bytes": 62947,
+        "sha256": "c5197a0986328aa8ff0004f1d64b2f09403cac4d6478417134439a80c4cac2cc"
+      },
+      {
+        "file": "c15d_n8192_dualcure_uv_thaw_20261228.json",
+        "bytes": 297263,
+        "sha256": "18d0dc22742aeaa3367d07f547550495f49ffe241da6fee3c3e67e670b64c866"
+      },
+      {
+        "file": "run_c15a_vcsrg45_study_20261228.py",
+        "bytes": 18954,
+        "sha256": "f035e77289ce5e8ebea69d3404adc9ad8675872aa020e6d6dbafb46f1d490947"
+      },
+      {
+        "file": "run_c15b_mirror17_fiedler_forman_20261228.py",
+        "bytes": 8078,
+        "sha256": "af51f270727560cf3d463435813962e6de37b6a4ce535d34a89df90ceb92948b"
+      },
+      {
+        "file": "run_c15c_impact_shapiro_binary_20261228.py",
+        "bytes": 26676,
+        "sha256": "ae0a0637bcef7e6274ad8ec61101e90b25a3208b4f6b035480db0d3f326653b1"
+      },
+      {
+        "file": "run_c15d_n8192_dualcure_uv_thaw_20261228.py",
+        "bytes": 16010,
+        "sha256": "b0e3b69b32488ef11029c78711182f63f7f3dab03f58f08e114b4e3a3270ea9d"
+      },
+      {
+        "file": "run_python_lean_c15_v1_20261228.py",
+        "bytes": 4760,
+        "sha256": "ace7650e8c44cc8dc60e9149f192bfcc343f1de2aab1daa1ee01d98e9c9955e3"
+      },
+      {
+        "file": "screen_c15_phase0_20261228.py",
+        "bytes": 6328,
+        "sha256": "2c2026fbab6f57596542f4cf6d0de8e2b068daeca592b76d53f7f1fc0af0b510"
+      },
+      {
+        "file": "verify_c15_phase15_v1_20261228.py",
+        "bytes": 36540,
+        "sha256": "282ad172ac41b5b22cbbe9bf123f7a1d5fa14d9949545e802f45418047a654ef"
+      }
+    ]
   }
 }
