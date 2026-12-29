@@ -1,7 +1,7 @@
 # QNS Cosmogenesis
 
 Reproduction supplements for the Quantum Narrative School (QNS) cosmogenesis
-papers C3–C15, the CP25 programme charter, and CP167 by Nanjie Ma (ORCID 0009-0002-4415-1209).
+papers C3–C17, the CP25 programme charter, and CP167 by Nanjie Ma (ORCID 0009-0002-4415-1209).
 
 Each paper is published on Zenodo (preprint, open access, CC BY 4.0).
 This repository mirrors the published supplement packages — C core,
@@ -31,6 +31,8 @@ published packages (see `MANIFEST.json` for SHA-256 hashes).
 | C13 | `papers/C13/` | [10.5281/zenodo.25704255](https://zenodo.org/records/25704255) |
 | C14 | `papers/C14/` | [10.5281/zenodo.25711496](https://zenodo.org/records/25711496) |
 | C15 | `papers/C15/` | [10.5281/zenodo.25727131](https://zenodo.org/records/25727131) |
+| C16 | `papers/C16/` | [10.5281/zenodo.25745831](https://zenodo.org/records/25745831) |
+| C17 | `papers/C17/` | [10.5281/zenodo.25746071](https://zenodo.org/records/25746071) |
 
 Earlier programme papers (Covkk, Triple Wall, RG Running) are on
 Zenodo and listed at <https://www.q-n-s.com>. CP25's frozen v1.2 main
@@ -51,13 +53,16 @@ one-click: gcc, LAPACK/BLAS, and Lean must be installed first.
 These are preprints; external audit/reproduction is still outstanding.
 The Python verifiers check dataset consistency and the Lean kernels
 check algebraic/calibration identities — neither is a formal proof of
-the emergence claims. As of C15:
+the emergence claims. As of C17:
 
 - 12/12 gate results hold only at N=512 (C12: two models; C13: one
-  model; C15: restored, 8 reps; no 13/13). C14's controller scored
-  11/12 at N=512. C15 cures UV Obstruction #15 at N=4096 and largely
-  at N=8192 U2, but N=8192 is not a full gate pass (S978
-  G10_sub=False by 0.055, U2 G9=False R=-0.497 by 0.047).
+  model; C15: restored, 8 reps; C16/C17: retained, 8 reps; no 13/13).
+  C14's controller scored 11/12 at N=512. C16 reaches zero-deficit
+  N=8192 on the UV arm only, while the 4D arm fails all four gates
+  (Structural Obstruction #16). C17 cures Obstruction #16 and both
+  arms pass the main N=8192 gates, but G11_sub fails on both arms
+  and U2 is within 0.0014 of the G9 threshold
+  (dual_arm_zero_deficit=false).
 - `three_plus_one_derived=false`, `einstein_equations_derived=false`,
   `nonlinear_spin2_graviton_derived=false`,
   `continuum_4d_qft_derived=false`, `hawking_unruh_derived=false`.

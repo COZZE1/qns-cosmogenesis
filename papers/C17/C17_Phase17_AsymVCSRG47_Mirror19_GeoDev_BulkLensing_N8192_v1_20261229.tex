@@ -1,0 +1,542 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.55cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,patterns,calc,shapes.geometric}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\newcommand{\code}[1]{{\footnotesize\upshape\ttfamily\nolinkurl{#1}}}
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{finding}{Empirical Finding}
+\newtheorem{remark}{Remark}
+
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\dMM}{d_{\mathrm{MM}}}
+\newcommand{\dBG}{d_{\mathrm{BG}}}
+\newcommand{\dloc}{d_{\mathrm{loc}}}
+\newcommand{\Tr}{\mathrm{Tr}}
+\newcommand{\BD}{\mathrm{BD}}
+\newcommand{\Hlc}{\mathcal{H}_{\mathrm{LC}}}
+\newcommand{\kbar}{\bar{k}}
+\newcommand{\vbar}{\bar{v}}
+\newcommand{\fpred}{f_0^{\mathrm{pred}}}
+\newcommand{\Faug}{F_{\mathrm{aug}}}
+\newcommand{\kOR}{\kappa_{\mathrm{OR}}^{0}}
+\newcommand{\kLLY}{\kappa_{\mathrm{LLY}}}
+\newcommand{\lflr}{\lambda_{\mathrm{flr}}}
+\newcommand{\llf}{\lambda_{\mathrm{lf}}}
+\newcommand{\Wmid}{\mathcal{W}_{\mathrm{mid}}}
+\newcommand{\fgeo}{f_{\mathrm{geo}}}
+\newcommand{\ATR}{\mathcal{A}_{\mathrm{TR}}}
+\newcommand{\SSA}{S_{\mathrm{SA2}}}
+
+\definecolor{qnsBlue}{RGB}{24,78,158}
+\definecolor{qnsRed}{RGB}{188,42,42}
+\definecolor{qnsGreen}{RGB}{26,128,74}
+\definecolor{qnsAmber}{RGB}{196,118,16}
+\definecolor{qnsPurple}{RGB}{112,48,160}
+\definecolor{qnsGray}{RGB}{95,105,115}
+
+\title{\textbf{Asymmetric Sag-Only Equilibrium \texorpdfstring{{\small\texttt{VCSRG47-ASYM}}}{VCSRG47-ASYM}, Dual-Complement Exact \texorpdfstring{$0$}{0}-Bit Collapse, Triangle-Free Spectral Action \& Alexandrov Geodesic Deviation (Mirror~\#19), \texorpdfstring{$N=2048$}{N=2048} Pure-Order Intrinsic Bulk Lensing, and Complete Cure of Structural Obstruction~\#16 at \texorpdfstring{$N=8192$}{N=8192}}}
+
+\author{Nanjie Ma\thanks{\raggedright Independent Researcher, Quantum Narrative School (QNS). ORCID: \href{https://orcid.org/0009-0002-4415-1209}{\nolinkurl{0009-0002-4415-1209}}, \texttt{phoenix-mx@hotmail.com}.}}
+\date{December 29, 2026 (Version 1.0 --- Cosmogenesis Paper 18)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Building directly on Cosmogenesis Paper~17 ({\footnotesize\ttfamily C-16~V1}), we resolve Structural Obstruction~\#16 and advance all four Phase-17 frontiers of doubly-unscaffolded causal-set cosmogenesis (zero Benincasa--Dowker $\BD_d$ kernels, zero hardcoded dimension~$4$, zero external clock~$n$, zero power-law exponent~$\gamma$, zero extra checkpoint state) inside an upgraded $8192$-bit C99+LAPACK engine ({\footnotesize\ttfamily c17\_\allowbreak phase17\_\allowbreak core.c}, $0$-bit identical to \code{C-16} on all six legacy modes) under a \emph{single} locked canonical parameter set:
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt,topsep=2pt]
+\item \textbf{Exact $0$-Bit Dual-Complement Bilinear Collapse \& Asymmetric \code{VCSRG47-ASYM} (\code{C-17A}):} By maintaining the candidate-independent past-diamond sum $T_{\mathrm{tot}}[q]=\sum_{u\neq v\prec q} G[u,v]$ in $O(1)$ per node ($T_{\mathrm{tot}}[q]\mathrel{+}=c_q(c_q-1)$) and combining Gram-transpose $\Tr((FF^\top)^2)=\Tr((F^\top F)^2)$ with exact bilinear inclusion--exclusion over the tiny non-maximal frontier $Q_{\mathrm{act}}\subseteq Q$, we achieve certified \textbf{$0$-bit identical speedups up to $1.534\times$} at $N=4096{\to}4136$ (\code{U2}: $20.98\,\mathrm{s}\to 13.68\,\mathrm{s}$; \code{S978}: $1.435\times$; $N=1024$: $1.182\times$) with $6/6$ $0$-bit backward compatibility against \code{LIB16_ORIG}. Introducing \textbf{\code{VCSRG47-ASYM}} ({\footnotesize\ttfamily mode=47}, zero new parameters beyond \code{VCSRG46-FLR}, Phase-0 locked at $\lflr=0.45$ via tightest stress-discharge pinning $\Delta\llf=+0.0570$) keeps a soft lower sag barrier for $\llf<\lflr^{\mathrm{eff}}$ while restoring \textbf{$100\%$ full $-c_{\mathrm{rel}}$ upward discharge} for all $\llf\ge 2\lflr^{\mathrm{eff}}$. At $N=512$ ($8$~reps, zero relaxation), \code{C17_VCSRG47_ASYM} preserves the full \textbf{$12/12$ Dodeca-Grand-Slam} ($0$-bit silent for $\vbar\le 64$: $d=4.002$, $R_{\mathrm{C10}}=-0.324$, $\kappa_2=0.703$, $\lambda_2=0.1939$, $\kLLY=-0.2020$, $\Wmid=1.6453$), and sweeps \textbf{$4/4$ $G_9$ and $4/4$ $G_{12}$} on the $N=1024$ UV arm (beating \code{VCSRG46-FLR}'s $3/4$ $G_{12}$).
+\item \textbf{Mirror~\#19 Exact Triangle-Free Spectral Action Moments \& Time-Symmetric Alexandrov Geodesic Deviation (\code{C-17B}):} Across \textbf{$204$ realizations} up to $N=8192$ ($192$ cross-checked against exact dense LAPACK \code{dsyev_} eigenvalues to \textbf{$\le 7.45\times 10^{-15}$}), we certify literal $0.0$ $\Tr(A_{\mathrm{norm}}^3)$, machine-precision $M_3-3M_2+2M_1\le 1.82\times 10^{-12}$, non-negative $3$-way $4$-cycle holonomy decomposition $\Tr(A_{\mathrm{norm}}^4)=S_{4,\mathrm{diag}}+S_{4,\mathrm{wedge}}+S_{4,\mathrm{cyc4}}$, literal $0.0$ Alexandrov layer-sum error, and exact geodesic-bundle bounds. Using the time-symmetric proper-time fraction $u(z)=L_{\mathrm{in}}(z)/(L_{\mathrm{in}}(z)+L_{\mathrm{out}}(z))$, Mirror~\#19 achieves simultaneous $4$-point Minkowski dimension ladders ($\Wmid$: $1.149<1.386<1.667<1.989$ at $N=1024$ approaching continuum rationals $(3/2,15/8,35/16,315/128)$), $5$-point $\mathrm{AdS}_4<\mathbb{M}^4<\mathrm{dS}_4$ curvature dipoles in both $S_{4,\mathrm{cyc4}}/\Tr(A_{\mathrm{norm}}^4)$ ($0.379<\dots<0.668$) and $\SSA$ ($0.0201<\dots<0.0440$), exact \code{KR_3LYR} extinction ($0.0$ $\tau\ge 4$ diamonds, $98.4\%$ $4$-cycles), and crisp detection of Obstruction~\#16 on Paper~17's \code{C16_S978@8k} ($\SSA=0.02032$, $2.60\times$ flat $\mathbb{M}^4$, $\Wmid=1.131$).
+\item \textbf{$N=2048$ Pure-Order Intrinsic Bulk Hasse Lensing, Mass Screening \& $10.02\times$ Cooperative Dipole Steering (\code{C-17C}):} Injecting spacelike sources strictly on the emergent maximal antichain $\Sigma_{512}=\max(C_{512})$ (zero external coordinates) stratified by undirected Hasse distance $d_H\in\{2,3,4,5\}$ and growing $512{\to}2048$ yields strong signed lensing on $4/4$ bins ($z=+6.96,+32.92,+2.09,+10.66$), monotone decay across $d_H=2{\to}3{\to}4$ ($\mathrm{span}=+0.6423\to +0.4754\to +0.2952$), and a finite-volume small-world rebound at $d_H=5$ ($+0.6024$)---honestly falsifying $1/d_H$ ($R^2=-0.4889$) at $N=2048$. A mass sweep $m_2\in\{0.0,0.5,1.0\}$ at $N=1024$ likewise falsifies naive Euclidean Yukawa screening ($m_2=1.0$ amplifies span to $+0.789\text{--}+0.964$). Under locked \code{VCSRG47-ASYM}, three-field cooperative binary-dipole steering (\code{matter_mode=4}) achieves exact $0.000000$ L$\leftrightarrow$R parity error, $0.0$ triple-field leak, $100\%$ $0$-bit null controls, and \textbf{$5.50\times$ ($N=512$, $\pm 0.1056$)} to \textbf{$10.02\times$ ($N=1024$, $\pm 0.2425, z=\pm 3.70$)} super-additive amplification over a single attractive lens.
+\item \textbf{Complete Obstruction~\#16 Cure \& First-Ever $8/8$ ($N=4096$ \& Dual $N=8192$) Simultaneous $G_9+G_{12}$ Across 19 Mirrors (\code{C-17D}):} Across all \textbf{$8/8$} matched-seed trajectories ($3\times 4\mathrm{k}$ 4D, $3\times 4\mathrm{k}$ UV, dual $N=8192$ \code{S978} \& \code{U2}), \code{VCSRG47-ASYM} clears \textbf{$8/8$ $G_9$} and \textbf{$8/8$ $G_{12}$} with every coupling strictly pinned in $\llf\in[0.628,1.008]$ and machine-precision Mirrors~\#14--\#19 ($\mathrm{M18}$ $\mathrm{gap}=0.0$, $\mathrm{M19}$ $\mathrm{tri}=\mathrm{ls}=0.0$). On \code{C17_VCSRG47_N8192_S978}, Structural Obstruction~\#16 is \textbf{completely cured}: $\llf$ drops $4.34\times$ ($4.371\to 1.008$), restoring $k_{\mathrm{late}}=89.3$ ($2.43\times$), $G_9=\mathrm{T}$ ($R_{\mathrm{C10}}=-0.244,\Hlc=1.87$), $G_{12}=\mathrm{T}$ ($\kappa_2=0.783$, $2.42\times$), $G_{10,\mathrm{sub}}=\mathrm{T}$ ($5$ interior sub-diamonds, $\min z=2319$), $\lambda_2=0.1687$ ($4.29\times$), $\kLLY=-0.2306$, and $\Wmid=1.378$ ($d_{\mathrm{GD}}=4.04$). On \code{C17_UV_COV44_VCSRG47_N8192_U2}, $G_9=\mathrm{T}$ ($R_{\mathrm{C10}}=-0.449,\Hlc=1.97$), $G_{12}=\mathrm{T}$ ($\kappa_2=0.967$), $G_{10,\mathrm{sub}}=\mathrm{T}$ ($6$ sub-diamonds, $\min z=3817$), $\lambda_2=0.1904$, $\kLLY=-0.2005$, and $\Wmid=1.398$ ($d_{\mathrm{GD}}=4.12$) all pass---while candidly exposing \textbf{Structural Trade-off~\#17}: stronger asymmetric discharge lowers $\llf$ on \code{U2@8k} ($0.951\to 0.673$), bringing $R_{\mathrm{C10}}$ within $0.0014$ of $-0.45$ and leaving $G_{11,\mathrm{sub}}$ narrowly below the 4D boundary on both $8\mathrm{k}$ arms (by $0.029$ on \code{S978@8k}, while \code{R1@4k} clears $G_9+G_{12}+G_{10,\mathrm{sub}}+G_{11,\mathrm{sub}}$ zero-deficit).
+\end{enumerate}
+{\sloppy Under QNS Standard~B, all five conservative flags ({\footnotesize\ttfamily three\_\allowbreak plus\_\allowbreak one\_\allowbreak derived}, {\footnotesize\ttfamily einstein\_\allowbreak equations\_\allowbreak derived}, {\footnotesize\ttfamily nonlinear\_\allowbreak spin2\_\allowbreak graviton\_\allowbreak derived}, {\footnotesize\ttfamily continuum\_\allowbreak 4d\_\allowbreak qft\_\allowbreak derived}, {\footnotesize\ttfamily hawking\_\allowbreak unruh\_\allowbreak derived}) remain strictly {\footnotesize\ttfamily false}. Certified by zero-dependency Python~3 ({\footnotesize\ttfamily 7/7 0-Diff}, {\footnotesize\ttfamily 8/8} killgates, SSOT SHA-256 {\footnotesize\ttfamily fc789ea8\allowbreak e88799b4\allowbreak 6e2851f0\allowbreak 429184be\allowbreak 2be32809\allowbreak 9676fae2\allowbreak e7b19f1c\allowbreak 47ea3bd2}) and zero-import pure-\code{Init} Lean~4.37.1 ({\footnotesize\ttfamily 64/64 EXIT~0}, $0$ imports, $0$ warnings, $0$ \code{sorryAx}, $0$ \code{Lean.ofReduceBool}).\par}
+\end{abstract}
+
+\noindent\textbf{Keywords:} Causal set quantum gravity; asymmetric Callan--Symanzik RG (\code{VCSRG47-ASYM}); Structural Obstruction~\#16 cure; Dual-Complement Bilinear Collapse; triangle-free Hasse spectral action; Alexandrov geodesic deviation (Mirror~\#19); pure-order bulk Hasse lensing; cooperative three-field dipole steering; Structural Trade-off~\#17; Lean~4 formal verification.
+
+\section{Introduction: Curing Structural Obstruction~\#16 Across Four Phase-17 Frontiers}
+
+Across Papers~1--17 of the QNS doubly-unscaffolded causal-set cosmogenesis programme~\cite{Ma2026Covkk,Ma2026TripleWall,Ma2026RG4D,Ma2026PureOrder4,Ma2026C4Paper5,Ma2026C5Paper6,Ma2026C6Paper7,Ma2026C7Paper8,Ma2026C8Paper9,Ma2026C9Paper10,Ma2026C10Paper11,Ma2026C11Paper12,Ma2026C12Paper13,Ma2026C13Paper14,Ma2026C14Paper15,Ma2026C15Paper16,Ma2026C16Paper17}, background-independent sequential growth (zero Benincasa--Dowker $\BD_d$ kernels, zero hardcoded dimension~$4$, zero external clock~$n$, zero power-law exponent~$\gamma$, zero extra checkpoint state) achieved its first-ever zero-deficit $N=8192$ ($256\times$) UV grand slam in Paper~17 ({\footnotesize\ttfamily C-16~V1})~\cite{Ma2026C16Paper17} via self-damped equilibrium \code{VCSRG46-FLR} ($\lflr=0.55$). Yet Paper~17's own matched-seed 4D run \code{C16_VCSRG46_N8192_S978} exposed \textbf{Structural Obstruction~\#16}: because \code{VCSRG46-FLR}'s symmetric in-band drift $d_{\mathrm{eq}}^{(46)}=c_{\mathrm{rel}}(\lflr^{\mathrm{eff}}/\llf - 1)$ attenuated upward discharge by $55\%$ at $\llf=1.0$ (and still $27.5\%$ at $\llf=2.0$), sustained high-$f_0$ 4D fluctuations ratcheted $\llf\to 4.371$, collapsing \code{S978@8k} across $G_9$ ($\Hlc=1.19$), $G_{12}$ ($\kappa_2=0.323$), interior sub-diamonds ($G_{10,\mathrm{sub}}=G_{11,\mathrm{sub}}=\mathrm{F}$), Fiedler gap ($\lambda_2=0.0393$), and Ollivier--Ricci ($\kLLY=-0.3244$).
+
+Phase~17 ({\footnotesize\ttfamily C-17~V1}) attacks four tightly coupled frontiers under a single locked canonical parameter set inside \code{c17_phase17_core.c}:
+\begin{enumerate}[leftmargin=1.6em,itemsep=1.2pt]
+\item \textbf{Exact $0$-Bit Branch~A Collapse \& Asymmetric \code{VCSRG47-ASYM} Cure (\code{C-17A}):} Profiling \code{LIB16} at $N=4096{\to}4116$ revealed that $100\%$ of candidate Pauli--Jordan quartic trace time sits in Branch~A ($|P|\approx 3713\gg |Q|\approx 387$, where a naive Harley--Seal $1\times 4$ AVX2 kernel actually slowed down to $0.70\times$ due to $25$-register spill on $16$-YMM hardware). Replacing the $O(|P|^2|Q|/64)$ scan with exact $0$-bit \emph{Dual-Complement Bilinear Collapse} (Theorem~\ref{thm:collapse}) cuts $N=4096{\to}4136$ wall time by up to $1.534\times$, while \emph{asymmetric sag-only} \code{VCSRG47-ASYM} ({\footnotesize\ttfamily mode=47}, Theorem~\ref{thm:vcsrg47}) restores full $-c_{\mathrm{rel}}$ upward discharge above $2\lflr^{\mathrm{eff}}$ with zero new parameters.
+\item \textbf{Mirror~\#19 Exact Spectral Action Moments \& Time-Symmetric Alexandrov Geodesic Deviation (\code{C-17B}):} Complementing Mirror~\#18's optimal transport, Mirror~\#19 couples (A)~exact triangle-free normalized Hasse spectral action moments $M_1,\dots,M_4$~\cite{Connes1996,ChamseddineConnes1997} isolating $4$-cycle holonomy $S_{4,\mathrm{cyc4}}$ (verified against dense \code{dsyev_} to $\le 7.45\times 10^{-15}$), with (B)~a pure-order time-symmetric Alexandrov geodesic-deviation waist profile $\Wmid$ whose continuum $\mathbb{M}^d$ limits follow the exact rational ladder $(1,3/2,15/8,35/16,315/128)$.
+\item \textbf{Larger-Volume $N=2048$ Pure-Order Intrinsic Bulk Hasse Lensing \& Mass Screening (\code{C-17C}):} Extending Paper~17's coordinate-free lensing from $N=1024$ to $N=2048$ ($N_{\mathrm{inj}}=512$, sources strictly on maximal antichain $\Sigma_{512}$) tests whether $1/d_H$ scaling emerges past $N=1024$'s small-world horizon, adds a three-mass screening sweep $m_2\in\{0.0,0.5,1.0\}$, and re-certifies three-field cooperative binary-dipole steering under locked \code{VCSRG47-ASYM}.
+\item \textbf{Dual-Arm $N=4096/8192$ 19-Mirror Audit (\code{C-17D}):} All six matched-seed $N=4096$ trajectories and both $N=8192$ ($256\times$) trajectories (\code{S978} and \code{U2}) are audited across all $19$ mirrors to test simultaneous Obstruction~\#16 cure on 4D and grand-slam retention on UV with complete Standard-B candor.
+\end{enumerate}
+Throughout, all finite causal sets ($N\le 8192$) remain $\sim 10^{240}$ orders of magnitude below observational cosmology; neither Mirror~\#19 nor Track~\code{C-17C} derives continuum Einstein equations $G_{\mu\nu}=8\pi G T_{\mu\nu}$, GR deflection $\Delta\theta=4GM/b$, $3+1$ spacetime, spin-$2$ gravitons, continuum 4D QFT, or Hawking--Unruh radiation.
+
+\section{Analytical Foundations and 64-Theorem Pure-\texorpdfstring{\code{Init}}{Init} Lean~4.37.1 Kernel}\label{sec:kernel}
+
+All $64$ formal theorems governing Phase~17 are machine-checked in \code{C17_Cosmogenesis_Phase17_Kernel_V1.lean} ({\footnotesize\ttfamily 64/64 EXIT~0}, $0$ imports, $0$ Mathlib, $0$ warnings, $0$ \code{sorryAx}, $0$ \code{Lean.ofReduceBool}), extending Paper~17's $56$ theorems with $8$ new Phase-17 theorems (Theorems~57--64, inventoried in Table~\ref{tab:params_mirrors}).
+
+\begin{theorem}[Exact $0$-Bit Dual-Complement Bilinear Collapse; Lean Theorem~57]\label{thm:collapse}
+For any candidate down-set $P\subseteq [n]$ with complement up-set $Q=[n]\setminus P$ ($|Q|<|P|$), global Pauli--Jordan Gram matrix $G[u,v]=G[v,u]$ ($G[u,u]=0$), and incidence matrix $F_{u,q}=\mathbf{1}[u\prec q]$ ($u\in P, q\in Q$) with $m(u,v)=|F_Q(u)\cap F_Q(v)|=(FF^\top)_{uv}$, the exact Branch~A correction $\mathrm{fixup}=\sum_{u<v\in P} m(u,v)(m(u,v)-2G[u,v])=A_1 - A_2$ collapses $0$-bit identically to:
+\begin{align}
+  A_1 &= \tfrac{1}{2}\!\left(\sum_{q\in Q}|P_q|^2 - \sum_{u\in P}|F_Q(u)|^2\right) + \sum_{q_1<q_2\in Q}|P_{q_1}\cap P_{q_2}|^2, \qquad P_q := P\cap\mathrm{past}(q), \label{eq:a1}\\
+  A_2 &= \sum_{q\in Q} T_{\mathrm{tot}}[q] - 2\!\sum_{b\in Q_{\mathrm{act}}}\sum_{u\in P_{\mathrm{act}}} G[b,u]\,|F_Q(b)\cap F_Q(u)| - 2\!\sum_{b_1<b_2\in Q_{\mathrm{act}}} G[b_1,b_2]\,|F_Q(b_1)\cap F_Q(b_2)|, \label{eq:a2}
+\end{align}
+where $Q_{\mathrm{act}}=\{b\in Q : |F_Q(b)|>0\}$ is the non-maximal sub-frontier of~$Q$ and $T_{\mathrm{tot}}[q]:=\sum_{u\neq v\prec q}G[u,v]$ is candidate-independent. When node~$n$ is inserted with past-set $P_{\mathrm{win}}$, every existing $q<n$ updates in $O(1)$ using the already-computed overlap $c_q=|\mathrm{past}(q)\cap P_{\mathrm{win}}|$:
+\begin{equation}\label{eq:ttot}
+  T_{\mathrm{tot}}^{\mathrm{new}}[q] = T_{\mathrm{tot}}^{\mathrm{old}}[q] + c_q(c_q - 1), \qquad T_{\mathrm{tot}}^{\mathrm{new}}[n] = 2\!\sum_{u<v\in P_{\mathrm{win}}} G_{\mathrm{new}}[u,v].
+\end{equation}
+\end{theorem}
+\noindent\emph{Proof sketch \& cache optimality:} Because $P_q=\mathrm{past}(q)\cap P$ and $B_q=\mathrm{past}(q)\cap Q$ partition $\mathrm{past}(q)=P_q\sqcup B_q$, expanding $\mathbf{1}_{P_q}^\top G\mathbf{1}_{P_q}=(\mathbf{1}_{\mathrm{past}(q)}-\mathbf{1}_{B_q})^\top G(\mathbf{1}_{\mathrm{past}(q)}-\mathbf{1}_{B_q})$ and summing over $q\in Q$ yields~\eqref{eq:a2} identically (formally proved for arbitrary symmetric $G$ in Lean Theorem~57). On birth~$n$, only pairs $(u,v)\in(\mathrm{past}(q)\cap P_{\mathrm{win}})^2$ with $u\neq v$ gain $+1$ in $G[u,v]$ (namely $n\succ u,v$), yielding the exact $O(1)$ increment $c_q(c_q-1)$ in~\eqref{eq:ttot}. Together with exact upper-word early exit in Branch~B (\code{af_w1[i]}), this collapses the hot inner loop from $O(|P|^2|Q|/64)$ to $O(|Q|^2|P|/64 + |Q_{\mathrm{act}}||P|\,\bar w_Q)$ while retaining zero-spill AVX2 $1\times 4$ \code{comb} kernels.
+
+\begin{theorem}[Asymmetric Sag-Only Equilibrium \code{VCSRG47-ASYM}; Lean Theorems~58--59]\label{thm:vcsrg47}
+Let $\lflr^{\mathrm{eff}}(\vbar):=\lflr\,\mathrm{clamp}((\vbar-v_0)/v_0,0,1)$ with $v_0=64.0$ and Phase-0 locked $\lflr=0.45$ (zero new parameters beyond \code{VCSRG46-FLR}). Define the asymmetric sag-only in-band drift (reusing the exact Paper~17 hinged $\beta$-function $\beta_{\mathrm{FLR}}(f_0;\llf,\vbar)$):
+\begin{equation}\label{eq:vcsrg47}
+  d_{\mathrm{eq}}^{(47)}(\llf,\vbar) := \begin{cases}
+    -c_{\mathrm{rel}}, & \lflr^{\mathrm{eff}}(\vbar)=0\;\;(\vbar\le 64,\; 0\text{-bit}\equiv\text{\code{VCSRG45}}),\\
+    +c_{\mathrm{rel}}\,\min\!\big(1,\; \lflr^{\mathrm{eff}}/\max(\llf,10^{-9})-1\big) > 0, & 0<\llf<\lflr^{\mathrm{eff}},\\
+    -c_{\mathrm{rel}}\,\min\!\big(1,\; (\llf-\lflr^{\mathrm{eff}})/\lflr^{\mathrm{eff}}\big) \le 0, & \llf\ge \lflr^{\mathrm{eff}}.
+  \end{cases}
+\end{equation}
+Then: (i)~\emph{Strict discharge dominance over \code{VCSRG46-FLR} (Lean Theorem~58):} for every $\llf>\lflr^{\mathrm{eff}}>0$, $d_{\mathrm{eq}}^{(47)}(\llf)<d_{\mathrm{eq}}^{(46)}(\llf)<0$, and for every $\llf\ge 2\lflr^{\mathrm{eff}}$ ($=0.90$), $d_{\mathrm{eq}}^{(47)}\equiv -c_{\mathrm{rel}}$ restores $100\%$ full upward discharge (curing Obstruction~\#16); (ii)~\emph{Global monotonicity, strict tail signs \& unique attracting fixed point (Lean Theorem~59):} $\beta_{\mathrm{ASYM}}$ is globally non-decreasing in~$f_0$, strictly positive above $a_{\mathrm{hi}}\fpred$, strictly negative below $a_{\mathrm{lo}}\fpred$ (preserving Obstruction~\#15 cure), with unique globally attracting in-band fixed point $\llf^*=\lflr^{\mathrm{eff}}$.
+\end{theorem}
+
+\begin{theorem}[Mirror~\#19 Triangle-Free Spectral Action Moments \& Alexandrov Geodesic Deviation; Lean Theorems~60--63]\label{thm:mirror19}
+Let $G_H=(V,E_H)$ be the undirected Hasse cover graph of a finite strict poset $(P,\prec)$, with non-isolated vertex count $N_{\mathrm{ni}}$, degrees $d_u$, normalized adjacency $(A_{\mathrm{norm}})_{uv}=(d_u d_v)^{-1/2}\mathbf{1}[(u,v)\in E_H]$, normalized Laplacian $L_H=I_{N_{\mathrm{ni}}}-A_{\mathrm{norm}}$, and Randi\'c index $R_{-1}=\sum_{(u,v)\in E_H}(d_u d_v)^{-1}$.
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt]
+\item \textbf{Exact Triangle-Free Spectral Action Moments (Lean Theorems~60--61):} Because $G_H$ is triangle-free (Lean Theorem~14), $\Tr(A_{\mathrm{norm}})=\Tr(A_{\mathrm{norm}}^3)\equiv 0$, forcing $M_1=\Tr(L_H)=N_{\mathrm{ni}}$, $M_2=N_{\mathrm{ni}}+2R_{-1}$, $M_3=N_{\mathrm{ni}}+6R_{-1}$, hence the exact third-moment identity $M_3-3M_2+2M_1\equiv 0$ and spectral variance $\SSA:=2R_{-1}/N_{\mathrm{ni}}\in[0,1]$. The fourth moment admits an exact non-negative $3$-way decomposition $M_4=N_{\mathrm{ni}}+12R_{-1}+S_{4,\mathrm{diag}}+S_{4,\mathrm{wedge}}+S_{4,\mathrm{cyc4}}$ where, writing $s_1(u,v)=\sum_{w\in N_H(u)\cap N_H(v)} d_w^{-1}$ and $s_2(u,v)=\sum_{w\in N_H(u)\cap N_H(v)} d_w^{-2}$,
+\begin{equation}\label{eq:s4}
+  S_{4,\mathrm{cyc4}} = 2\!\sum_{u<v} \frac{s_1(u,v)^2 - s_2(u,v)}{d_u d_v} \ge 0
+\end{equation}
+isolates weighted $4$-cycle holonomy (exact non-negativity proved in Lean Theorem~61).
+\item \textbf{Time-Symmetric Alexandrov Geodesic Deviation (Lean Theorems~62--63):} Inside any causal diamond $I(x,y)=\{z:x\prec z\prec y\}$ with longest-chain proper time $\tau\ge 4$ and volume $V\in[8,768]$, let $L_{\mathrm{in}}(z),L_{\mathrm{out}}(z)$ be exact longest-chain heights from~$x$ and to~$y$. Partitioning $I(x,y)$ into $K=\tau-1$ strata via the time-symmetric fraction $u(z)=L_{\mathrm{in}}(z)/(L_{\mathrm{in}}(z)+L_{\mathrm{out}}(z))\in(0,1)$ preserves exact layer-sum conservation $\sum_{b=0}^{K-1}w_b=V$, exact geodesic-bundle sandwich $(\tau-1)/V\le\fgeo=|\{z:L_{\mathrm{in}}+L_{\mathrm{out}}=\tau\}|/V\le 1$, and exact time-reversal antisymmetry $u\mapsto 1-u$ ($\ATR^{\mathrm{signed}}=(w_{\mathrm{late}}-w_{\mathrm{early}})/V\mapsto -\ATR^{\mathrm{signed}}$). Crucially, on the mid-hyperplane $t=T/2$ of flat $\mathbb{M}^d$, Lorentz symmetry enforces $\tau_{\mathrm{in}}=\tau_{\mathrm{out}}\Rightarrow u(z)=\tfrac{1}{2}$ all the way to the lightcone rim $r\to T/2$ (avoiding raw-$L_{\mathrm{in}}$ lightcone-rim distortion), yielding cross-sectional volume $\propto[u(1-u)]^{d-1}$ and the exact rational mid-slice waist compactness ladder (Lean Theorem~63):
+\begin{equation}\label{eq:wmid}
+  \Wmid(\mathbb{M}^d) := \frac{w_{\mathrm{mid}}}{V/(\tau-1)} \xrightarrow[N\to\infty]{} \frac{(2d-1)!}{4^{d-1}((d-1)!)^2} = \left(1,\;\frac{3}{2},\;\frac{15}{8},\;\frac{35}{16},\;\frac{315}{128}\right) \quad (d=1,2,3,4,5).
+\end{equation}
+\end{enumerate}
+\end{theorem}
+
+\section{Track~\texorpdfstring{\code{C-17A}}{C-17A}: Exact \texorpdfstring{$0$}{0}-Bit Speedup, Phase-0 Lock, Head-to-Head \& \texorpdfstring{$12/12$}{12/12} Grand Slam}\label{sec:c17a}
+
+Table~\ref{tab:c17a_compat} certifies that \code{c17_phase17_core.c} (compiled with {\footnotesize\ttfamily -O3 -march=native -Wall -Wextra -Werror} in both OpenMP and no-OpenMP builds with zero warnings) is $0$-bit identical to \code{LIB16_ORIG} on all $6/6$ legacy modes (\code{CSRG41}, \code{DYAD42}, \code{LF37}, \code{VCSRG44}, \code{VCSRG45}, \code{VCSRG46}), satisfies {\footnotesize\ttfamily VCSRG47(lam\_flr=0)==VCSRG45}, preserves $0$-bit silence at $N=512$ ($\vbar\le 64$), satisfies exact $140{\to}256$ checkpoint equivalence, and accelerates $N=4096{\to}4136$ by \textbf{$1.435\times$} (\code{S978}) and \textbf{$1.534\times$} (\code{U2}) with zero floating-point drift (with even larger savings across $N=6000\text{--}8192$).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Track \code{C-17A} Block~A1:} Exact $0$-bit compatibility ($6/6$ legacy modes vs.\ \code{LIB16_ORIG}), exact Dual-Complement Bilinear Collapse speedups ($2$-thread OpenMP), and Phase-0 Obstruction~\#16 stress-discharge lock from Paper~17's \code{C16_S978_4096.ckpt} ($\llf^{\mathrm{start}}=1.02266$, $4096{\to}4352$).}
+\label{tab:c17a_compat}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{0.96}
+\begin{tabular}{@{}lcccc@{\hspace{6pt}}|@{\hspace{6pt}}lccccc@{}}
+\toprule
+\textbf{Exact $0$-Bit Benchmark} & \textbf{0-Bit} & \textbf{LIB16} & \textbf{LIB17} & \textbf{Speedup} & \textbf{Phase-0 Stress} & $\lflr$ & $\llf^{\mathrm{end}}$ & $\Delta\llf$ & $[\min,\max]$ \\
+\midrule
+$6/6$ Legacy ($N=512$) & PASS & $1.38$--$2.82\mathrm{s}$ & $1.50$--$2.38\mathrm{s}$ & $0.92$--$1.18\times$ & \code{VCSRG47} & $0.35$ & $1.2228$ & $+0.2002$ & $[0.874,1.223]$ \\
+\code{N1024_VCSRG46} & PASS & $9.814\mathrm{s}$ & $8.301\mathrm{s}$ & $\mathbf{1.182\times}$ & \textbf{\code{VCSRG47}*} & $\mathbf{0.45}$ & $\mathbf{1.0797}$ & $\mathbf{+0.0570}$ & $\mathbf{[0.875,1.177]}$ \\
+\code{S978_4096->4136} & PASS & $19.302\mathrm{s}$ & $13.448\mathrm{s}$ & $\mathbf{1.435\times}$ & \code{VCSRG47} & $0.55$ & $1.1266$ & $+0.1039$ & $[0.948,1.243]$ \\
+\code{U2_4096->4136} & PASS & $20.981\mathrm{s}$ & $13.681\mathrm{s}$ & $\mathbf{1.534\times}$ & \code{RED47/Sil/Ckpt} & \multicolumn{4}{c}{All $3/3$ $0$-bit exact PASS} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Track \code{C-17A} Blocks~A2 \& A3:} Matched-seed $N=1024$ head-to-head ($4$~reps per arm) and $N=512$ zero-relaxation $12/12$ Dodeca-Grand-Slam + Mirrors~\#14--\#19 ($8$~reps, \code{seed_base=1332000}) under locked \code{VCSRG47-ASYM} ($\lflr=0.45$).}
+\label{tab:c17a_h2h}
+\scriptsize
+\setlength{\tabcolsep}{3.6pt}
+\renewcommand{\arraystretch}{0.96}
+\begin{tabular}{@{}llcccccccccc@{}}
+\toprule
+\textbf{Arm / Scale} & \textbf{Model} & $\dMM$ & $\llf^{\mathrm{end}}$ & $R_{\mathrm{C10}}$ & $\Hlc$ & $G_9$ & $\kappa_2$ & $G_{12}$ & $\lambda_2$ & $\kLLY$ & $\Wmid$ \\
+\midrule
+4D ($N=1024$) & \code{C14_VCSRG44} & $3.984$ & $0.692$ & $-0.244$ & $1.92$ & $0.75$ & $0.671$ & $0.75$ & $0.1854$ & $-0.1931$ & $1.569$ \\
+4D ($N=1024$) & \code{C15_VCSRG45_SGN} & $4.117$ & $0.441$ & $-0.316$ & $1.93$ & $0.75$ & $0.801$ & $0.75$ & $0.1490$ & $-0.1911$ & $1.594$ \\
+4D ($N=1024$) & \code{C16_VCSRG46_FLR} & $4.134$ & $0.444$ & $-0.326$ & $1.92$ & $0.75$ & $0.786$ & $0.75$ & $0.1452$ & $-0.1925$ & $1.605$ \\
+4D ($N=1024$) & \textbf{\code{C17_VCSRG47_ASYM}} & $4.117$ & $0.441$ & $-0.316$ & $1.93$ & $0.75$ & $0.801$ & $0.75$ & $0.1490$ & $-0.1911$ & $1.594$ \\
+\midrule
+UV ($N=1024$) & \code{C14_VCSRG44} & $3.627$ & $1.335$ & $-0.063$ & $1.86$ & $1.00$ & $0.581$ & $0.75$ & $0.1974$ & $-0.1913$ & $1.547$ \\
+UV ($N=1024$) & \code{C15_VCSRG45_SGN} & $3.583$ & $1.011$ & $-0.118$ & $1.90$ & $1.00$ & $0.615$ & $1.00$ & $0.1864$ & $-0.1981$ & $1.517$ \\
+UV ($N=1024$) & \code{C16_VCSRG46_FLR} & $3.595$ & $1.032$ & $-0.120$ & $1.89$ & $1.00$ & $0.615$ & $0.75$ & $0.1877$ & $-0.1867$ & $1.526$ \\
+UV ($N=1024$) & \textbf{\code{C17_VCSRG47_ASYM}} & $\mathbf{3.583}$ & $\mathbf{1.011}$ & $\mathbf{-0.118}$ & $\mathbf{1.90}$ & $\mathbf{1.00}$ & $\mathbf{0.615}$ & $\mathbf{1.00}$ & $\mathbf{0.1864}$ & $\mathbf{-0.1981}$ & $\mathbf{1.517}$ \\
+\midrule
+\textbf{4D ($N=512$)} & \textbf{\code{C17_VCSRG47_ASYM} ($12/12$)} & $\mathbf{4.002}$ & --- & $\mathbf{-0.324}$ & $\mathbf{1.60}$ & $\mathbf{1.00}$ & $\mathbf{0.703}$ & $\mathbf{1.00}$ & $\mathbf{0.1939}$ & $\mathbf{-0.2020}$ & $\mathbf{1.645}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Phase-0 Canonical Lock ($\lflr=0.45$).}
+Screening $\lflr\in\{0.35,0.45,0.55\}$ across matched $N=2048$ dual-arm runs and the Obstruction~\#16 stress-discharge benchmark (resuming from Paper~17's \code{C16_S978_4096.ckpt} at $\llf=1.02266$ for $+256$ steps) permanently locked \textbf{$\lflr=0.45$} prior to all production tracks: it achieved the tightest coupling pinning ($\Delta\llf=+0.0570$, $3.5\times$ tighter than $0.35$ and $1.8\times$ tighter than $0.55$) while clearing both $G_9$ and $G_{12}$ on \code{S978@2k} and \code{U2@2k}. In Table~\ref{tab:c17a_h2h}, \code{C17_VCSRG47_ASYM} preserves the full \textbf{$12/12$ Dodeca-Grand-Slam} at $N=512$ ($d_{512}=4.002$, $\kappa_2=0.703$, $G_1$--$G_{12}$ all \code{True}, Mirrors~\#14--\#19 exact, $\Wmid=1.6453$ close to flat $\mathbb{M}^4$ $1.6914$) and sweeps \textbf{$4/4$ $G_9$ and $4/4$ $G_{12}$} on the $N=1024$ UV arm, immediately improving upon \code{VCSRG46-FLR}'s $3/4$ $G_{12}$.
+
+\section{Track~\texorpdfstring{\code{C-17B}}{C-17B}: Mirror~\#19 Spectral Action \& Alexandrov Geodesic Deviation}\label{sec:c17b}
+
+Across $204$ realizations ($15$ GR spacetimes $\times 8$ reps at $N=512$, $15\times 4$ at $N=1024$, $14$ flat $\mathbb{M}^4$ scale-sweep realizations $N=256\text{--}2048$, and $10$ saved $N=4096/8192$ posets), Mirror~\#19 achieves literal \textbf{$0.0$} $\Tr(A_{\mathrm{norm}}^3)$ error, \textbf{$\le 1.82\times 10^{-12}$} $M_3$ identity error, \textbf{$\le 7.45\times 10^{-15}$} dense LAPACK \code{dsyev_} cross-check across all $192$ $N\le 1024$ posets, literal \textbf{$0.0$} Alexandrov layer-sum error, literal \textbf{$0.0$} $\fgeo$ bound violation, and literal \textbf{$0.0$} $\SSA>1$ violation (Table~\ref{tab:m19_gr} and Fig.~\ref{fig:m19_and_8k}).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Track \code{C-17B} (Mirror~\#19):} Exact normalized Hasse spectral action moments and time-symmetric Alexandrov geodesic-deviation profile across $15$ GR spacetimes at $N=1024$ ($4$~reps, all $60$ dense LAPACK \code{dsyev_} verified), $5$-octave flat $\mathbb{M}^4$ scale sweep ($N=256{\to}8192$), and key saved $N=8192$ posets.}
+\label{tab:m19_gr}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+\textbf{Spacetime / Scale / Saved $8\mathrm{k}$} & $\SSA$ & $S_{4,\mathrm{cyc4}}/\Tr_4$ & $\mathrm{Kurt}_4$ & $n_{\mathrm{diam}}$ & $\Wmid$ & $\ATR^{\mathrm{signed}}$ & $\fgeo$ & $d_{\mathrm{GD}}$ & $\max\epsilon_{\mathrm{dense}}$ \\
+\midrule
+\code{MINK_2D} ($1\mathrm{k}$, tgt $1.50$) & $0.0917$ & $0.254$ & $0.236$ & $256.0$ & $\mathbf{1.1493}$ & $-0.012$ & $0.377$ & $2.19$ & $7.4{\times}10^{-15}$ \\
+\code{MINK_3D} ($1\mathrm{k}$, tgt $1.88$) & $0.0334$ & $0.481$ & $0.129$ & $256.0$ & $\mathbf{1.3857}$ & $-0.007$ & $0.319$ & $3.35$ & $3.9{\times}10^{-15}$ \\
+\code{MINK_4D} ($1\mathrm{k}$, tgt $2.19$) & $0.0266$ & $0.557$ & $0.138$ & $215.2$ & $\mathbf{1.6666}$ & $+0.005$ & $0.254$ & $4.42$ & $1.9{\times}10^{-15}$ \\
+\code{MINK_5D} ($1\mathrm{k}$, tgt $2.46$) & $0.0288$ & $0.492$ & $0.164$ & $209.8$ & $\mathbf{1.9885}$ & $-0.023$ & $0.186$ & $5.01$ & $2.0{\times}10^{-15}$ \\
+\code{KR_3LYR} ($1\mathrm{k}$, height-$3$) & $\mathbf{0.0039}$ & $\mathbf{0.984}$ & $0.502$ & $\mathbf{0.0}$ & $0.0000$ & $+0.000$ & $0.000$ & $0.00$ & $2.4{\times}10^{-15}$ \\
+\midrule
+\code{ADS4_H085} ($R<0$ strong) & $\mathbf{0.0440}$ & $\mathbf{0.379}$ & $0.187$ & $148.2$ & $1.6732$ & $+0.044$ & $0.276$ & $4.27$ & $2.5{\times}10^{-15}$ \\
+\code{ADS4_H070} ($R<0$ mild) & $\mathbf{0.0326}$ & $\mathbf{0.486}$ & $0.150$ & $111.0$ & $1.7016$ & $-0.008$ & $0.278$ & $4.26$ & $2.1{\times}10^{-15}$ \\
+\code{DS4_L060} ($R>0$ mild) & $\mathbf{0.0252}$ & $\mathbf{0.596}$ & $0.133$ & $247.0$ & $1.6666$ & $-0.015$ & $0.263$ & $4.25$ & $1.7{\times}10^{-15}$ \\
+\code{DS4_L092} ($R>0$ strong) & $\mathbf{0.0201}$ & $\mathbf{0.668}$ & $0.125$ & $256.0$ & $1.6154$ & $-0.009$ & $0.258$ & $4.26$ & $1.6{\times}10^{-15}$ \\
+\code{FLRW} rad / mat ($1\mathrm{k}$) & $.028/.029$ & $.55/.55$ & $.14/.14$ & $181/170$ & $1.70/1.68$ & $-.012/-.002$ & $.267/.270$ & $4.35/4.29$ & $2.0{\times}10^{-15}$ \\
+\code{PPW4} $+$ / $\times$ ($1\mathrm{k}$) & $.027/.027$ & $.49/.52$ & $.16/.15$ & $251/256$ & $1.66/1.67$ & $-.007/-.011$ & $.276/.257$ & $4.30/4.28$ & $2.6{\times}10^{-15}$ \\
+\code{SCHW} $.15 / .30$ ($1\mathrm{k}$) & $.035/.044$ & $.38/.32$ & $.18/.22$ & $129/54$ & $1.69/1.74$ & $+.002/-.006$ & $.265/.282$ & $4.30/4.21$ & $2.6{\times}10^{-15}$ \\
+\midrule
+Flat $\mathbb{M}^4$ ($N{=}512$) & $0.0399$ & $0.512$ & $0.182$ & $106.8$ & $1.6914$ & $+0.019$ & $0.268$ & $4.16$ & $1.8{\times}10^{-15}$ \\
+Flat $\mathbb{M}^4$ ($N{=}2048$) & $0.0178$ & $0.591$ & $0.108$ & $256.0$ & $1.6659$ & $-0.009$ & $0.250$ & $4.36$ & --- \\
+\code{REF_MINK4D_8k} (flat) & $0.00782$ & $0.699$ & $0.055$ & $256$ & $1.5824$ & $+0.012$ & $0.189$ & $4.30$ & --- \\
+\code{C14_U2_8k} (Ob.\#15!) & $\mathbf{0.02499}$ & $0.550$ & $0.137$ & $256$ & $\mathbf{1.0289}$ & $-0.106$ & $0.221$ & $2.78$ & --- \\
+\code{C16_S978_8k} (Ob.\#16!) & $\mathbf{0.02032}$ & $0.555$ & $0.127$ & $256$ & $\mathbf{1.1305}$ & $-0.083$ & $0.204$ & $3.25$ & --- \\
+\code{C16_U2_8k} (P17 GS) & $0.00785$ & $0.675$ & $0.109$ & $256$ & $1.3556$ & $+0.010$ & $0.189$ & $3.94$ & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{minipage}[b]{0.49\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.76, every node/.style={font=\scriptsize}]
+  \draw[->,thick] (0,0) -- (7.7,0);
+  \draw[->,thick] (0,0) -- (0,4.55) node[above right,font=\scriptsize,xshift=-4pt] {$S_{4,\mathrm{cyc4}}/\Tr_4$ \; / \; $\Wmid/2.5$};
+  \node[font=\scriptsize\bfseries, text=qnsBlue] at (3.85,5.42) {(A) Mirror~\#19: Curvature Dipole \& $\Wmid$ Ladder ($1\mathrm{k}$)};
+  \foreach \y/\yl in {0.0/0.00, 1.0/0.25, 2.0/0.50, 3.0/0.75, 4.0/1.00} {
+    \draw[qnsGray!35,dashed] (0,\y) -- (7.5,\y);
+    \node[left,font=\tiny] at (0,\y) {\yl};
+  }
+  % 5-pt Curvature Dipole: c4f = 0.379, 0.486, 0.557, 0.596, 0.668 -> y = 4*val
+  \draw[qnsRed,very thick] (0.55,1.516) -- (1.30,1.944) -- (2.05,2.228) -- (2.80,2.384) -- (3.55,2.672);
+  \foreach \x/\y/\lb in {0.55/1.516/AdS85, 1.30/1.944/AdS70, 2.05/2.228/M4, 2.80/2.384/dS60, 3.55/2.672/dS92} {
+    \fill[qnsRed] (\x,\y) circle (2.4pt);
+    \node[below,rotate=28,anchor=east,font=\tiny] at (\x,-0.06) {\lb};
+  }
+  % KR_3LYR point
+  \fill[qnsPurple] (4.30,3.936) circle (2.6pt);
+  \node[below,rotate=28,anchor=east,font=\tiny] at (4.30,-0.06) {KR3};
+  \node[right,text=qnsPurple,font=\tiny] at (4.35,3.96) {$0.984$};
+  % 4-pt Dimension Ladder W_mid/2.5
+  \draw[qnsBlue,very thick] (5.10,1.839) -- (5.85,2.217) -- (6.60,2.667) -- (7.35,3.182);
+  \draw[qnsBlue!55,dashed,thick] (5.10,2.400) -- (5.85,3.000) -- (6.60,3.500) -- (7.35,3.937);
+  \foreach \x/\y/\lb in {5.10/1.839/2D, 5.85/2.217/3D, 6.60/2.667/4D, 7.35/3.182/5D} {
+    \fill[qnsBlue] (\x,\y) circle (2.4pt);
+    \node[below,font=\tiny] at (\x,-0.06) {\lb};
+  }
+  \node[qnsRed,anchor=west,font=\tiny] at (0.15,4.28) {$\bullet\; S_{4,\mathrm{cyc4}}/\Tr_4$ ($5$-pt strict)};
+  \node[qnsBlue,anchor=west,font=\tiny] at (0.15,3.82) {$\bullet\; \Wmid/2.5$ (vs.\ --- $\mathbb{M}^d$)};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.49\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.76, every node/.style={font=\scriptsize}]
+  \draw[->,thick] (0,0) -- (7.2,0) node[right,font=\tiny] {$\SSA{\times}10^2$};
+  \draw[->,thick] (0,0) -- (0,4.55) node[above,font=\scriptsize] {$\Wmid$};
+  \node[font=\scriptsize\bfseries, text=qnsBlue] at (3.55,5.42) {(B) $N=8192$ Phase Space: Ob.~\#15/\#16 vs.\ C-17 Cure};
+  % x in [0, 2.8] -> x_cm = x * 2.4; y in [0.9, 1.7] -> y_cm = (y - 0.9) * 5.2
+  \foreach \x/\xl in {1.2/0.5, 2.4/1.0, 3.6/1.5, 4.8/2.0, 6.0/2.5} {
+    \draw[qnsGray!35,dashed] (\x,0) -- (\x,4.35);
+    \node[below,font=\tiny] at (\x,-0.05) {\xl};
+  }
+  \foreach \y/\yl in {0.52/1.0, 1.56/1.2, 2.60/1.4, 3.64/1.6} {
+    \draw[qnsGray!35,dashed] (0,\y) -- (6.8,\y);
+    \node[left,font=\tiny] at (0,\y) {\yl};
+  }
+  \fill[qnsGreen!10] (1.25,2.20) rectangle (3.00,4.00);
+  \draw[qnsGreen,dashed] (1.25,2.20) rectangle (3.00,4.00);
+  \node[qnsGreen,font=\tiny\bfseries] at (2.12,4.16) {Healthy 4D Basin};
+  % REF_MINK4D: (0.782, 1.5824) -> (1.877, 3.548)
+  \fill[black] (1.877,3.548) circle (2.5pt);
+  \node[right,font=\tiny] at (1.94,3.60) {$\mathbb{M}^4$ ($8\mathrm{k}$)};
+  % C16_U2: (0.785, 1.3556) -> (1.884, 2.369)
+  \fill[qnsAmber] (1.884,2.369) circle (2.3pt);
+  \node[below,text=qnsAmber,font=\tiny] at (1.92,2.28) {C16\_U2};
+  % C17_U2: (0.713, 1.3983) -> (1.711, 2.591)
+  \fill[qnsGreen] (1.711,2.591) circle (2.8pt);
+  \node[left,text=qnsGreen,font=\tiny] at (1.64,2.68) {\textbf{C17\_U2}};
+  % C17_S978: (1.085, 1.3778) -> (2.604, 2.485)
+  \fill[qnsBlue] (2.604,2.485) circle (2.8pt);
+  \node[right,text=qnsBlue,font=\tiny] at (2.70,2.58) {\textbf{C17\_S978}};
+  % C16_S978 (Ob #16): (2.032, 1.1305) -> (4.877, 1.199)
+  \fill[qnsRed] (4.877,1.199) circle (2.8pt);
+  \node[below,text=qnsRed,font=\tiny] at (4.88,1.08) {C16\_S978 (Ob.\#16)};
+  % C14_U2 (Ob #15): (2.499, 1.0289) -> (5.998, 0.670)
+  \fill[qnsPurple] (5.998,0.670) circle (2.5pt);
+  \node[below,text=qnsPurple,font=\tiny] at (5.75,0.56) {C14\_U2 (Ob.\#15)};
+  \draw[->,qnsBlue,very thick,shorten >=4pt,shorten <=4pt] (4.877,1.199) to[bend right=14] node[midway,above right,font=\tiny\bfseries,text=qnsBlue] {C-17 Cure} (2.604,2.485);
+\end{tikzpicture}
+\end{minipage}
+\caption{\textbf{Mirror~\#19 Spectral Action \& Alexandrov Geodesic Deviation.} \textbf{(A)}~$5$-point curvature dipole $S_{4,\mathrm{cyc4}}/\Tr(A_{\mathrm{norm}}^4)$ across $\mathrm{AdS}_4<\mathbb{M}^4<\mathrm{dS}_4<\mathrm{KR}_3$ and $4$-point $\Wmid$ dimension ladder ($2\mathrm{D}<3\mathrm{D}<4\mathrm{D}<5\mathrm{D}$, dashed continuum rationals) at $N=1024$. \textbf{(B)}~$N=8192$ $(\SSA,\Wmid)$ phase plane: \code{VCSRG47-ASYM} pulls \code{S978@8k} directly out of Obstruction~\#16 ($\SSA=0.02032\to 0.01085$, $\Wmid=1.131\to 1.378$) back into the healthy 4D basin alongside \code{C17_U2} and flat $\mathbb{M}^4$.}
+\label{fig:m19_and_8k}
+\end{figure}
+
+Four crisp geometric signatures emerge in Table~\ref{tab:m19_gr} and Fig.~\ref{fig:m19_and_8k}:
+(i)~\emph{Exact Dimension Monotonicity:} $\Wmid$ rises strictly across $2\mathrm{D}<3\mathrm{D}<4\mathrm{D}<5\mathrm{D}$ at both $N=512$ ($1.169<1.418<1.710<1.942$) and $N=1024$ ($1.149<1.386<1.667<1.989$), with time-symmetric $\ATR^{\mathrm{signed}}\approx 0$ on all flat $\mathbb{M}^d$ and $d_{\mathrm{GD}}=(2.19,3.35,4.42,5.01)$;
+(ii)~\emph{Triple Curvature Dipole:} Negative curvature ($\mathrm{AdS}_4$, Schwarzschild) concentrates geodesic waist ($\Wmid\uparrow$, $\SSA\uparrow$, $S_{4,\mathrm{cyc4}}/\Tr_4\downarrow$), whereas positive curvature ($\mathrm{dS}_4$) dilutes waist and enhances $4$-cycles ($0.379<0.486<0.557<0.596<0.668$);
+(iii)~\emph{5-Octave Flat $\mathbb{M}^4$ Stability \& Exact \code{KR_3LYR} Extinction:} Across $N=256{\to}8192$, flat $\mathbb{M}^4$ holds $d_{\mathrm{GD}}\in[4.13,4.36]$ and $|\ATR^{\mathrm{signed}}|\le 0.019$ while $S_{4,\mathrm{cyc4}}/\Tr_4$ climbs cleanly $0.417\to 0.699$; height-$3$ bipartite \code{KR_3LYR} yields literal $0.0$ $\tau\ge 4$ diamonds and $98.4\%$ $4$-cycle spectral action; and
+(iv)~\emph{Fast Obstruction Diagnostics:} Mirror~\#19 cleanly separates Paper~17's Obstruction~\#16 collapse (\code{C16_S978@8k}: $\SSA=0.02032$, $\Wmid=1.131$, $d_{\mathrm{GD}}=3.25$) and Paper~15's Obstruction~\#15 (\code{C14_U2@8k}: $\SSA=0.02499$, $\Wmid=1.029$, $d_{\mathrm{GD}}=2.78$) from healthy $N=8192$ 4D geometry (\code{REF_MINK4D_N8192}: $\SSA=0.00782$, $\Wmid=1.582$, $d_{\mathrm{GD}}=4.30$) in $<3.5\,\mathrm{s}$.
+
+\section{Track~\texorpdfstring{\code{C-17C}}{C-17C}: \texorpdfstring{$N=2048$}{N=2048} Pure-Order Intrinsic Bulk Lensing, Mass Sweep \& Cooperative Dipole}\label{sec:c17c}
+
+Track~\code{C-17C} audits all three matter-backreaction frontiers under locked \code{VCSRG47-ASYM} with $100\%$ $0$-bit null controls, literal $0.0$ microcausality leakage, $<10^{-11}$ online--offline Johnston agreement, and exact $0$-bit coupled checkpoint continuity ($512{\to}580{\to}640 \equiv 512{\to}640$).
+
+\paragraph{Block~C1: $N=2048$ Pure-Order Intrinsic Bulk Hasse-Distance Lensing (Zero External Coordinates).}
+Growing vacuum \code{VCSRG47-ASYM} to $N_{\mathrm{inj}}=512$, we select spacelike source pairs $(x_1,x_2)$ strictly on the emergent maximal antichain $\Sigma_{512}=\max(C_{512})$ stratified by exact undirected Hasse BFS distance $d_H\in\{2,3,4,5\}$ (zero external coordinates!) and evolve $512{\to}2048$ ($+1536$ emergent bulk events, $2$~reps $\times 2$ paired orient $=4$ orient/bin) under attractive ($\kappa_2=-1.5$), vacuum ($0.0$), and repulsive ($\kappa_2=+1.0$) lenses ($m_1=0.0, m_2=0.5, A_1=1.0, A_2=8.0$). Table~\ref{tab:c17c_all} shows strong signed deflection on all $4/4$ bins ($z=+6.96,+32.92,+2.09,+10.66$), with clean monotone decay across $d_H=2{\to}3{\to}4$ ($\mathrm{span}=+0.6423\to +0.4754\to +0.2952$), followed by a finite-volume small-world rebound at $d_H=5$ ($+0.6024$) where active frontier pairs remain strongly coupled inside the $N=2048$ causal horizon. Under strict Standard-B candor, continuum $1/d_H$ ($R^2=-0.4889$) and Yukawa ($R^2=-3.7987$) are \textbf{honestly falsified} at $N=2048$ (free power-law $\alpha=0.307, R^2=0.129$).
+
+\paragraph{Block~C2a: $N=1024$ Mass-Dependent Screening Sweep ($m_2\in\{0.0,0.5,1.0\}$).}
+Injecting pairs on $\Sigma_{256}$ ($N=1024$, $4$ paired orient per $(m_2,d_H)$ across $d_H\in\{2,3,4\}$) reveals far-to-near ratios $\mathrm{span}(d_4)/\mathrm{span}(d_2)=1.118$ ($m_2=0.0$), $1.346$ ($m_2=0.5$), and $1.021$ ($m_2=1.0$), with heavier $m_2=1.0$ \emph{amplifying} deflection ($\mathrm{span}=+0.944,+0.789,+0.964$) rather than suppressing it. This honestly falsifies naive Euclidean Yukawa screening $e^{-m_2 r}/r$ inside Johnston's discrete sub-Nyquist retarded propagator at $N=1024$, where larger $m_2$ increases alternating-sign field gradient energy.
+
+\paragraph{Block~C2b: Three-Field Cooperative Binary-Dipole Steering (\code{matter_mode=4}).}
+Across all $8$ symmetric/dipole configurations at $N=512$ ($16$ paired orient) and $N=1024$ ($6$ paired orient), Table~\ref{tab:c17c_all} certifies literal \textbf{$0.000000$} L$\leftrightarrow$R parity error (\code{VACUUM} $=\text{\code{SYM_ATT}}=0.0000$, \code{DIP_LR} $=-\text{\code{DIP_RL}}$), literal $0.0$ triple-field leak, and \textbf{super-additive cooperative push--pull amplification}: $\pm 0.1056$ ($z=\pm 2.22$, \textbf{$5.50\times$} over \code{LEFT_ATT} $+0.0192$ and $1.71\times$ over linear sum $+0.0617$) at $N=512$, strengthening to $\pm 0.2425$ ($z=\pm 3.70$, \textbf{$10.02\times$} over \code{LEFT_ATT} $+0.0242$ and $1.26\times$ over linear sum $+0.1926$) at $N=1024$.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Track \code{C-17C}:} Left: $N=2048$ pure-order intrinsic bulk Hasse-distance lensing on $\Sigma_{512}$ (zero external coordinates, $4$ orient/bin) and $N=1024$ mass sweep ($m_2\in\{0.0,0.5,1.0\}$). Right: Three-field cooperative binary-dipole steering (\code{matter_mode=4}) under locked \code{VCSRG47-ASYM} ($0.000000$ parity error, $0.0$ triple leak).}
+\label{tab:c17c_all}
+\scriptsize
+\setlength{\tabcolsep}{2.3pt}
+\renewcommand{\arraystretch}{0.96}
+\begin{tabular}{@{}lccccc@{\hspace{5pt}}|@{\hspace{5pt}}lccc@{}}
+\toprule
+\textbf{C1 ($2\mathrm{k}$, $\Sigma_{512}$)} & $f_{\mathrm{att}}$ & $f_{\mathrm{vac}}$ & $f_{\mathrm{rep}}$ & $\mathrm{span}_{\mathrm{link}}$ ($z$) & $\mathrm{span}_c$ & \textbf{C2b ($\kappa_L,\kappa_R$)} & $N{=}512$ ($z$) & $N{=}1024$ ($z$) & Cone$_{\mathrm{1k}}$ \\
+\midrule
+$d_H=2$ (0-crd) & $.840$ & $.689$ & $.198$ & $+.642$ ($+6.96$) & $+.328$ & \code{VACUUM} $(0,0)$ & $+.000$ ($0.0$) & $+.000$ ($0.0$) & $+.000$ \\
+$d_H=3$ (0-crd) & $.725$ & $.504$ & $.250$ & $+.475$ ($+32.9$) & $+.359$ & \code{SYM_ATT} $(-1.5,-1.5)$ & $+.000$ ($0.0$) & $+.000$ ($0.0$) & $+.000$ \\
+$d_H=4$ (0-crd) & $.662$ & $.489$ & $.366$ & $+.295$ ($+2.09$) & $+.320$ & \code{LEFT_ATT} $(-1.5,0)$ & $+.019$ ($+1.0$) & $+.024$ ($+1.1$) & $+.073$ \\
+$d_H=5$ (SW) & $.810$ & $.538$ & $.207$ & $+.602$ ($+10.7$) & $+.236$ & \code{RIGHT_ATT} $(0,-1.5)$ & $-.019$ ($-1.0$) & $-.024$ ($-1.1$) & $-.073$ \\
+\midrule
+\textbf{C2a ($1\mathrm{k}$ Mass)} & $d_H{=}2$ & $d_H{=}3$ & $d_H{=}4$ & $d_4/d_2$ & Verdict & \code{LEFT_REP} $(+1,0)$ & $-.043$ ($-0.8$) & $-.168$ ($-2.9$) & $-.147$ \\
+$m_2=0.0$ & $+.725$ & $+.348$ & $+.811$ & $1.118$ & No dec. & \code{RIGHT_REP} $(0,+1)$ & $+.043$ ($+0.8$) & $+.168$ ($+2.9$) & $+.147$ \\
+$m_2=0.5$ & $+.631$ & $+.431$ & $+.850$ & $1.346$ & No dec. & \textbf{\code{DIP_LR}} $(-1.5,+1)$ & $\mathbf{+.106}$ ($+2.2$) & $\mathbf{+.243}$ ($+3.7$) & $+.147$ \\
+$m_2=1.0$ & $+.944$ & $+.789$ & $+.964$ & $1.021$ & Amplif. & \textbf{\code{DIP_RL}} $(+1,-1.5)$ & $\mathbf{-.106}$ ($-2.2$) & $\mathbf{-.243}$ ($-3.7$) & $-.147$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Track~\texorpdfstring{\code{C-17D}}{C-17D}: Complete Obstruction~\#16 Cure \& \texorpdfstring{$8/8$}{8/8} \texorpdfstring{$G_9+G_{12}$}{G9+G12} Across 19 Mirrors}\label{sec:c17d}
+
+Table~\ref{tab:c17d_all} summarizes all $8$ matched-seed large-$N$ trajectories under locked \code{VCSRG47-ASYM} ($\lflr=0.45$) audited across all $19$ mirrors ($100\%$ exact: $\max\epsilon_{\mathrm{SJ4}}=2.65\times 10^{-8}$, $\mathrm{M14}\le 8.45\times 10^{-14}$, $\mathrm{M15}_{\mathrm{BD}}\le 2.51\times 10^{-14}$, $\mathrm{M15}_J\le 2.48\times 10^{-12}$, $\mathrm{M16}_{\mathrm{dir}}\le 6.88\times 10^{-14}$, $\mathrm{M17}$ $\mathrm{tri}=\mathrm{tr}=0.0$, $\mathrm{M18}$ $\mathrm{gap}=0.0$, $\mathrm{M19}$ $\mathrm{tri}=\mathrm{ls}=0.0$).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Track \code{C-17D} ($19$-Mirror Audit):} All $8$ matched-seed \code{VCSRG47-ASYM} trajectories ($3\times 4\mathrm{k}$ 4D, $3\times 4\mathrm{k}$ UV, dual $N=8192$ \code{S978} \& \code{U2}) vs.\ Paper~17's Obstruction~\#16 baseline \code{C16_S978@8k}. All $8/8$ clear $G_9$ and $G_{12}$ with $\llf\in[0.628,1.008]$.}
+\label{tab:c17d_all}
+\scriptsize
+\setlength{\tabcolsep}{2.1pt}
+\renewcommand{\arraystretch}{0.96}
+\begin{tabular}{@{}lcccccccccccc@{}}
+\toprule
+\textbf{Trajectory} & $d_{32}{\to}d_N$ & $k_{\mathrm{late}}$ & $\llf^{\mathrm{end}}$ & $R_{\mathrm{C10}}$ & $\Hlc$ & $G_9$ & $\kappa_2$ & $G_{12}$ & $\mathrm{Sub}_{10/11}(n,\min z)$ & $\lambda_2$ & $\kLLY$ & $\Wmid/d_{\mathrm{GD}}$ \\
+\midrule
+\code{C17_S978@4k} (4D) & $4.59{\to}3.67$ & $80.3$ & $0.984$ & $-0.255$ & $1.73$ & \textbf{T} & $0.781$ & \textbf{T} & F/T ($2, 1109$) & $0.1771$ & $-0.2549$ & $1.44/4.29$ \\
+\code{C17_R1@4k} (4D, \textbf{GS}) & $3.52{\to}3.58$ & $95.2$ & $0.677$ & $-0.228$ & $1.83$ & \textbf{T} & $1.100$ & \textbf{T} & \textbf{T/T} ($2, 1272$) & $0.1947$ & $-0.2048$ & $1.47/4.66$ \\
+\code{C17_R2@4k} (4D) & $4.59{\to}3.72$ & $92.8$ & $0.628$ & $-0.164$ & $1.78$ & \textbf{T} & $1.016$ & \textbf{T} & F/T ($2, 1199$) & $0.1760$ & $-0.2225$ & $1.48/4.44$ \\
+\code{C17_U1@4k} (UV) & $2.37{\to}3.36$ & $82.2$ & $0.701$ & $-0.348$ & $1.92$ & \textbf{T} & $0.818$ & \textbf{T} & T/F ($4, 1118$) & $0.1848$ & $-0.2123$ & $1.46/4.22$ \\
+\code{C17_U2@4k} (UV) & $2.05{\to}3.29$ & $85.6$ & $0.685$ & $-0.278$ & $2.07$ & \textbf{T} & $0.814$ & \textbf{T} & T/F ($3, 1268$) & $0.1761$ & $-0.1909$ & $1.45/4.13$ \\
+\code{C17_U3@4k} (UV) & $2.01{\to}3.41$ & $81.5$ & $0.794$ & $-0.205$ & $2.08$ & \textbf{T} & $0.795$ & \textbf{T} & T/F ($3, 1244$) & $0.1956$ & $-0.2022$ & $1.41/4.17$ \\
+\midrule
+\code{C16_S978@8k} (Ob.\#16) & $4.59{\to}3.64$ & \textcolor{qnsRed}{$36.7$} & \textcolor{qnsRed}{$4.371$} & $-0.073$ & \textcolor{qnsRed}{$1.19$} & \textcolor{qnsRed}{F} & \textcolor{qnsRed}{$0.323$} & \textcolor{qnsRed}{F} & \textcolor{qnsRed}{F/F} ($4, 2190$) & \textcolor{qnsRed}{$0.0393$} & \textcolor{qnsRed}{$-0.3244$} & \textcolor{qnsRed}{$1.13/3.25$} \\
+\textbf{\code{C17_S978@8k} (Cure)} & $\mathbf{4.59{\to}3.61}$ & $\mathbf{89.3}$ & $\mathbf{1.008}$ & $\mathbf{-0.244}$ & $\mathbf{1.87}$ & \textbf{T} & $\mathbf{0.783}$ & \textbf{T} & \textbf{T}/F ($5, 2319$) & $\mathbf{0.1687}$ & $\mathbf{-0.2306}$ & $\mathbf{1.38/4.04}$ \\
+\textbf{\code{C17_U2@8k} (UV $8\mathrm{k}$)} & $\mathbf{2.05{\to}3.23}$ & $\mathbf{117.9}$ & $\mathbf{0.673}$ & $-0.449$ & $\mathbf{1.97}$ & \textbf{T} & $\mathbf{0.967}$ & \textbf{T} & \textbf{T}/F ($6, 3817$) & $\mathbf{0.1904}$ & $\mathbf{-0.2005}$ & $\mathbf{1.40/4.12}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{minipage}[b]{0.49\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.80, every node/.style={font=\scriptsize}]
+  \draw[->,thick] (0,0) -- (7.4,0);
+  \draw[->,thick] (0,0) -- (0,4.65) node[above,font=\scriptsize] {Normalized Value};
+  \node[font=\scriptsize\bfseries, text=qnsBlue] at (3.7,5.45) {(A) Obstruction~\#16 Cure on \code{S978@8k} ($256\times$)};
+  \foreach \y/\yl in {0.0/0, 1.0/1, 2.0/2, 3.0/3, 4.0/4} {
+    \draw[qnsGray!35,dashed] (0,\y) -- (7.2,\y);
+    \node[left,font=\tiny] at (0,\y) {\yl};
+  }
+  \foreach \x/\vA/\vB/\lb in {
+    0.75/4.371/1.008/{$\llf$},
+    2.10/0.646/1.566/{$2\kappa_2$},
+    3.45/0.393/1.687/{$10\lambda_2$},
+    4.80/1.131/1.378/{$\Wmid$},
+    6.15/1.190/1.870/{$\Hlc$}
+  } {
+    \fill[qnsRed!75] (\x-0.34,0) rectangle (\x-0.02,\vA);
+    \fill[qnsBlue!85] (\x+0.02,0) rectangle (\x+0.34,\vB);
+    \node[below,font=\scriptsize] at (\x,-0.06) {\lb};
+  }
+  \node[above,text=qnsRed,font=\tiny] at (0.57,4.35) {$4.37$};
+  \node[above,text=qnsBlue,font=\tiny] at (0.97,1.02) {$1.01$};
+  \node[above,text=qnsBlue,font=\tiny] at (2.28,1.58) {$0.78$};
+  \node[above,text=qnsBlue,font=\tiny,fill=white,inner sep=0.8pt] at (3.63,1.72) {$0.169$};
+  \node[above,text=qnsBlue,font=\tiny] at (4.98,1.40) {$1.38$};
+  \node[above,text=qnsBlue,font=\tiny,fill=white,inner sep=0.8pt] at (6.33,1.90) {$1.87$};
+  \fill[qnsRed!75] (2.55,4.18) rectangle (2.88,4.40); \node[right,font=\tiny] at (2.92,4.29) {P17 \code{C16_S978} (Ob.\#16)};
+  \fill[qnsBlue!85] (2.55,3.76) rectangle (2.88,3.98); \node[right,font=\tiny] at (2.92,3.87) {P18 \code{C17_S978} (Cured!)};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.49\textwidth}
+\centering
+\begin{tikzpicture}[scale=0.80, every node/.style={font=\scriptsize}]
+  \draw[->,thick] (0,0) -- (7.6,0);
+  \draw[->,thick] (0,0) -- (0,4.65) node[above right,font=\scriptsize,xshift=-4pt] {$\mathrm{span}_{\mathrm{link}}$ \; / \; $2\cdot\mathcal{A}_{\mathrm{dip}}$};
+  \node[font=\scriptsize\bfseries, text=qnsBlue] at (3.8,5.45) {(B) \code{C-17C}: $2\mathrm{k}$ Bulk Lensing \& $10.0\times$ Dipole};
+  \foreach \y/\yl in {0.0/0.0, 1.0/0.2, 2.0/0.4, 3.0/0.6, 4.0/0.8} {
+    \draw[qnsGray!35,dashed] (0,\y) -- (7.4,\y);
+    \node[left,font=\tiny] at (0,\y) {\yl};
+  }
+  % C1 N=2048 span_link: d2=0.6423, d3=0.4754, d4=0.2952, d5=0.6024 -> y = 5*val
+  \draw[qnsBlue,very thick] (0.65,3.212) -- (1.55,2.377) -- (2.45,1.476) -- (3.35,3.012);
+  \foreach \x/\y/\lb in {0.65/3.212/{$d_2$}, 1.55/2.377/{$d_3$}, 2.45/1.476/{$d_4$}, 3.35/3.012/{$d_5$}} {
+    \fill[qnsBlue] (\x,\y) circle (2.5pt);
+    \node[below,font=\scriptsize] at (\x,-0.06) {\lb};
+  }
+  \node[above,text=qnsBlue,font=\tiny] at (0.65,3.25) {$.642$};
+  \node[above,text=qnsBlue,font=\tiny] at (1.60,2.44) {$.475$};
+  \node[below,text=qnsBlue,font=\tiny] at (2.45,1.40) {$.295$};
+  \node[above,text=qnsBlue,font=\tiny] at (3.35,3.05) {$.602$};
+  \draw[qnsGray,dotted,thick] (4.00,0) -- (4.00,4.35);
+  % C2b N=1024 2*A_dip bars with wide clean x spacing
+  \fill[qnsAmber!80] (4.45,0) rectangle (5.05,0.242);
+  \fill[qnsPurple!75] (5.55,0) rectangle (6.15,1.684);
+  \fill[qnsGreen!85] (6.65,0) rectangle (7.25,2.425);
+  \node[below,font=\tiny] at (4.75,-0.06) {L-Att};
+  \node[below,font=\tiny] at (5.80,-0.06) {R-Rep};
+  \node[below,font=\tiny] at (6.98,-0.06) {\textbf{DipLR}};
+  \node[above,text=qnsAmber,font=\tiny] at (4.75,0.26) {$.024$};
+  \node[above,text=qnsPurple,font=\tiny] at (5.85,1.70) {$.168$};
+  \node[above,text=qnsGreen,font=\tiny] at (6.95,2.45) {$\mathbf{.243}$};
+  \node[text=qnsGreen,font=\tiny\bfseries] at (5.80,3.70) {$10.02\times$ gain ($z{=}3.70$)};
+  \node[text=qnsGreen,font=\tiny] at (5.80,3.28) {parity $=0.000000$};
+  \node[text=qnsBlue,font=\tiny] at (1.95,4.20) {$N{=}2048$ bulk $\Sigma_{512}$};
+\end{tikzpicture}
+\end{minipage}
+\caption{\textbf{Track \code{C-17D} Obstruction~\#16 Cure \& Track \code{C-17C} Bulk Lensing / Dipole.} \textbf{(A)}~On \code{S978@8k}, \code{VCSRG47-ASYM} eliminates Paper~17's $\llf\to 4.37$ ratchet ($\llf=1.01$), restoring $\kappa_2$ ($2.42\times$), $\lambda_2$ ($4.29\times$), $\Wmid$, and $\Hlc$. \textbf{(B)}~$N=2048$ pure-order Hasse lensing decays across $d_2{\to}d_4$ before rebounding at $d_5$ (small-world horizon), while $N=1024$ $3$-field dipole steering (bars plotted at $2\mathcal{A}_{\mathrm{dip}}$, annotated with exact $\mathcal{A}_{\mathrm{link}}$) amplifies deflection $10.02\times$ with $0.000000$ parity error.}
+\label{fig:cure_and_c17c}
+\end{figure}
+
+Table~\ref{tab:c17d_all} and Fig.~\ref{fig:cure_and_c17c}A establish two historic milestones alongside one sharply quantified trade-off:
+\begin{enumerate}[leftmargin=1.5em,itemsep=1.2pt]
+\item \textbf{First-Ever $8/8$ ($N=4096$ \& Dual $N=8192$) Simultaneous $G_9+G_{12}$ Sweep:} Every single matched-seed trajectory across $3\times 4\mathrm{k}$ 4D, $3\times 4\mathrm{k}$ UV, and dual $N=8192$ clears both $G_9$ and $G_{12}$ with $\llf\in[0.628,1.008]$ ($0$ ratchets, $0$ collapse), $d_{\mathrm{GD}}\in[4.04,4.66]$, and \code{C17_R1@4k} achieving a full zero-deficit 4D grand slam ($G_9+G_{12}+G_{10,\mathrm{sub}}+G_{11,\mathrm{sub}}=\mathrm{T/T/T/T}$, $\lambda_2=0.1947$, $\kLLY=-0.2048$, $\Wmid=1.474$).
+\item \textbf{Complete Cure of Structural Obstruction~\#16 on \code{C17_VCSRG47_N8192_S978}:} Restoring $100\%$ upward discharge above $2\lflr^{\mathrm{eff}}=0.90$ cuts $\llf$ by \textbf{$4.34\times$} ($4.371\to 1.008$), restoring late degree $k_{\mathrm{late}}=89.3$ ($2.43\times$ vs.\ $36.7$), poset height $H=33$ (vs.\ filamented $53$), $G_9=\mathrm{T}$ ($R_{\mathrm{C10}}=-0.244,\Hlc=1.87$), $G_{12}=\mathrm{T}$ ($\kappa_2=0.783$, $2.42\times$), $G_{10,\mathrm{sub}}=\mathrm{T}$ across $5$ interior sub-diamonds ($\min z=2319$), $G_{11,\mathrm{tail}}=\mathrm{T}$ ($d_{7936\text{--}8192}=3.765$), Fiedler gap $\lambda_2=0.1687$ ($4.29\times$), Ollivier--Ricci $\kLLY=-0.2306$, and Mirror~\#19 $\SSA=0.01085$, $\Wmid=1.378$, $d_{\mathrm{GD}}=4.04$.
+\item \textbf{Honest Discovery of Structural Trade-off~\#17:} On \code{C17_UV_COV44_VCSRG47_N8192_U2}, $G_9+G_{12}+G_{10,\mathrm{sub}}$ all pass ($6$ interior sub-diamonds $\min z=3817$, $\lambda_2=0.1904$, $\kLLY=-0.2005$, $\SSA=0.00713$, $\Wmid=1.398$, $d_{\mathrm{GD}}=4.12$). Yet stronger asymmetric discharge pulls \code{U2@8k} down from Paper~17's $\llf=0.951$ to $0.673$, pushing $R_{\mathrm{C10}}=-0.4486$ within $0.0014$ of $-0.45$ and leaving $G_{11,\mathrm{sub}}$ narrowly on the $3\mathrm{D}$ side on both $8\mathrm{k}$ arms (by just $0.029$ Euclidean distance on \code{S978@8k}: $0.603$ vs.\ $0.632$, while strictly maintaining $\min\mathrm{MI}>0$, $\min\mathrm{SSA}>0$, and $0.0$ cross-commutator).
+\end{enumerate}
+
+\section{Dual-Engine Zero-Trust Certification \& Strict QNS Standard-B Boundaries}\label{sec:audit}
+
+Both the standalone zero-dependency Python~3 verifier ({\footnotesize\ttfamily python3 -I -W error verify\_c17\_phase17\_v1\_20261229.py}) and the zero-import pure-\code{Init} Lean~4.37.1 kernel (\code{C17_Cosmogenesis_Phase17_Kernel_V1.lean}) pass with {\footnotesize\ttfamily EXIT~0} via \code{run_python_lean_c17_v1_20261229.py} (Table~\ref{tab:audit}). Independent clean-room unzip replay in \code{/tmp/c17_clean_replay} confirms $0$-warning C99 compilation both with and without \code{-fopenmp} ({\footnotesize\ttfamily -O3 -march=native -Wall -Wextra -Werror}) and $0$-bit identical SSOT SHA-256 reproduction. All $8/8$ active negative mutation killgates (Standard-B flag flip, Mirror~\#19 triangle/dense/layer-sum corruption, Track~\code{C-17C} parity/leak corruption, \code{S978@8k} ratchet regression, and \code{C-17A} compatibility regression) are caught.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Dual-Engine Zero-Trust Audit Summary \& QNS Standard-B Conservative Boundary Certification (Paper~18, {\footnotesize\ttfamily C-17~V1}):} Clean-room verified under {\footnotesize\ttfamily python3 -I -W error} and pure-\code{Init} Lean~4.37.1.}
+\label{tab:audit}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{0.96}
+\begin{tabular}{@{}ll>{\raggedright\arraybackslash}p{9.1cm}@{}}
+\toprule
+\textbf{Audit Layer / Conservative Flag} & \textbf{Certified Value} & \textbf{Scope \& Honest Boundary Qualification} \\
+\midrule
+Python~3 Zero-Trust ({\footnotesize\ttfamily -I -W error}) & \textbf{7/7 0-Diff PASS} & $8/8$ active negative mutation killgates caught; exact SHA-256 on all $4$ tracks. \\
+Lean~4.37.1 Pure-\code{Init} Kernel & \textbf{64/64 EXIT 0} & $0$ imports, $0$ Mathlib, $0$ warnings, $0$ \code{sorryAx}, $0$ \code{Lean.ofReduceBool}. \\
+Sealed SSOT / Report Digests & \textbf{Exact SHA-256} & SSOT {\scriptsize\ttfamily fc789ea8e88799b4...47ea3bd2}; Report {\scriptsize\ttfamily 7e84723439395a29...72d9daf9}. \\
+Global $19$-Mirror Invariants & \textbf{All PASS} & Leak $=0.0$, parity $=0.0$, M18 gap $=0.0$, M19 tri/ls/fg/sa2 $=0.0$, \\
+ & & M19 dense $\le 7.45{\times}10^{-15}$, M19 $M_3\le 1.82{\times}10^{-12}$, M14 $\le 8.45{\times}10^{-14}$, SJ4 $\le 2.37{\times}10^{-7}$. \\
+\midrule
+\code{three_plus_one_derived} & \textbf{\code{false}} & $N\le 8192$ remains $\sim 10^{240}$ below cosmology; finite-volume causal-set regime only. \\
+\code{einstein_equations_derived} & \textbf{\code{false}} & Mirror~\#19 ($\SSA,\Wmid$) \& \code{C-17C} lensing/dipole do \emph{not} derive $G_{\mu\nu}=8\pi G T_{\mu\nu}$ or $\Delta\theta=4GM/b$. \\
+\code{nonlinear_spin2_graviton_derived} & \textbf{\code{false}} & No dynamical spin-$2$ graviton; \code{C-17C} falsifies $1/d_H$ ($N=2048$) \& Yukawa ($N=1024$). \\
+\code{continuum_4d_qft_derived} & \textbf{\code{false}} & Discrete Johnston/SJ states on $N\le 8192$ posets are not continuum Wightman/AQFT. \\
+\code{hawking_unruh_derived} & \textbf{\code{false}} & Discrete modular/entropy proxies do not prove continuum Hawking--Unruh radiation. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Locked Canonical \code{VCSRG47-ASYM} ({\footnotesize\ttfamily mode=47}) Parameters (Zero New Parameters Beyond \code{C-16}), 19-Mirror Inventory, and 8 New Lean~4.37.1 Phase-17 Theorems (Theorems~57--64).}}
+\label{tab:params_mirrors}
+\scriptsize
+\setlength{\tabcolsep}{3.4pt}
+\renewcommand{\arraystretch}{0.96}
+\begin{tabular}{@{}llp{8.3cm}@{}}
+\toprule
+\textbf{Component / Lean Theorem} & \textbf{Locked Value / ID} & \textbf{Pure-Order Physical Role \& Zero-Scaffolding Status} \\
+\midrule
+\code{VCSRG47-ASYM} ({\footnotesize\ttfamily mode=47}) & $(a_{\mathrm{hi}},a_{\mathrm{lo}})=(1.35,0.50)$ & Upper/lower volume-covariant link-fraction band relative to $\fpred(V)$. \\
+Floor / Relaxation / Lower Wall & $(d_{0,\mathrm{rel}},c_{\mathrm{rel}},w_{\mathrm{lo}},\beta_{\mathrm{lo}})$ & $(0.05,0.17,0.25,0.60)$; decoupled lower wall survives $\llf\to 0$. \\
+Asymmetric Sag-Only Ramp & $(w_{\mathrm{GS}},v_0,\lflr)=(0.65,64.0,0.45)$ & Zero new parameters vs.\ \code{C-16}; $0$-bit silent for $\vbar\le 64$; full $-c_{\mathrm{rel}}$ for $\llf\ge 2\lflr^{\mathrm{eff}}$. \\
+Zero-Scaffolding Guarantee & $0$ $\BD_d$, $0$ dim-$4$, $0$ $n$, $0$ $\gamma$ & Zero extra checkpoint bytes; $6/6$ $0$-bit compatible with \code{C-16} legacy modes. \\
+\midrule
+Mirrors~\#1--\#13 (Papers~1--12) & Dim / GR / SJ / Rindler / $\kappa_2$ & $\dMM$, $\dBG$, Weyl, adaptive $\varepsilon$ BD4 Ricci \& $\Hlc$, 4D SJ, Rindler SSA, massive $\kappa_2$, $\Gamma_B^{\mathrm{cov}}$. \\
+Mirrors~\#14--\#18 (Papers~13--17) & Flux / Peierls / Spectral / OT & Green--Stokes flux, Peierls/Sachs, spectral flow, Fiedler $\lambda_2$, 4-cycle $\Faug$, exact \code{int64} OT $\kLLY$. \\
+\textbf{Mirror~\#19 (Paper~18)} & \textbf{$\SSA, S_{4,\mathrm{cyc4}}, \Wmid, \fgeo, \ATR$} & Triangle-free normalized Hasse spectral action moments + time-symmetric Alexandrov waist ($204$ runs). \\
+\midrule
+Lean Thm~57 & \code{c17_dual_complement_...} & Exact $0$-bit bilinear inclusion--exclusion identity for Branch~A $\mathrm{fixup}=A_1-A_2$ \& $T_{\mathrm{tot}}$ update. \\
+Lean Thms~58--59 & \code{vcsrg47_asym_...} & Strict discharge dominance over \code{VCSRG46-FLR}, global monotonicity, unique attracting $\llf^*=\lflr^{\mathrm{eff}}$. \\
+Lean Thms~60--63 & \code{mirror19_...} & $M_3-3M_2+2M_1\equiv 0$, $S_{4,\mathrm{cyc4}}\ge 0$, layer sum \& $\fgeo$ sandwich, rational $\Wmid(\mathbb{M}^d)$ ladder. \\
+Lean Thm~64 & \code{c17_standard_b_...} & $5$-flag Standard-B invariant \& exact $0.0$ dipole parity cancellation. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Honest Limitations, Structural Trade-off~\#17 \& Phase-18 Outlook}\label{sec:outlook}
+
+Paper~18 completely cures Structural Obstruction~\#16 on \code{S978@8k} ($\llf:4.371\to 1.008$, $k_{\mathrm{late}}:36.7\to 89.3$, $\kappa_2:0.323\to 0.783$, $\lambda_2:0.0393\to 0.1687$, $\Wmid:1.131\to 1.378$), achieves the programme's first-ever $8/8$ simultaneous $G_9+G_{12}$ sweep across $N=4096$ and dual $N=8192$ arms with zero new parameters, delivers exact $0$-bit $1.534\times$ Branch~A acceleration, validates Mirror~\#19 to $\le 7.45\times 10^{-15}$ against dense LAPACK across $204$ realizations, and demonstrates $10.02\times$ cooperative three-field dipole steering at $N=1024$. At the same time, strict QNS Standard-B candor isolates three concrete Phase-18 (\code{C-18}) targets:
+(1)~\textbf{Resolving Structural Trade-off~\#17 via a Bandwidth-Decoupled Plateau (\code{VCSRG48}):} Because linear ramp-up from $\lflr^{\mathrm{eff}}=0.45$ to full $-c_{\mathrm{rel}}$ at $2\lflr^{\mathrm{eff}}=0.90$ pulls \code{U2@8k}'s coupling down to $0.673$ (leaving $R_{\mathrm{C10}}=-0.4486$ within $0.0014$ of $-0.45$ and narrowing $G_{11,\mathrm{sub}}$ on both $8\mathrm{k}$ arms), Phase~18 should test a \emph{dead-band / soft-plateau} discharge profile that holds gentle relaxation near $\llf\in[0.85,1.25]$ (retaining \code{U2@8k}'s Paper-17 zero-deficit $G_9+G_{12}+G_{10,\mathrm{sub}}+G_{11,\mathrm{sub}}$ grand slam) while ramping steeply to $-c_{\mathrm{rel}}$ only above $\approx 1.6\text{--}1.8$ (blocking \code{S978@8k}'s Obstruction~\#16 ratchet)---targeting the first simultaneous \emph{dual-arm} ($4\mathrm{D}+\mathrm{UV}$) zero-deficit $N=8192$ grand slam;
+(2)~\textbf{Larger-Volume Intrinsic Bulk Lensing ($N=4096$) \& Continuum-Limit Horizon Analysis:} Since $N=2048$ still exhibits a small-world horizon rebound at $d_H=5$ (falsifying $1/d_H$) and sub-Nyquist mass amplification at $m_2=1.0$ (falsifying naive Euclidean Yukawa), extending pure-order $\Sigma_{N_{\mathrm{inj}}}$ lensing to $N=4096$ with $d_H\in\{2,\dots,7\}$ and lighter mass probes $m_2\in[0.05,0.25]$ will test whether the $d_H=2{\to}3{\to}4$ decay window widens past the finite-volume horizon; and
+(3)~\textbf{Mirror~\#20 (Discrete Causal-Set Regge / Synge World-Function \& Null-Geodesic Focusing Cross-Check)} while preserving all five QNS Standard-B conservative flags strictly {\footnotesize\ttfamily false} and never overstating finite $N\le 8192$ posets across the $\sim 10^{240}$ cosmological volume gap.
+
+\begin{thebibliography}{99}\footnotesize\setlength{\itemsep}{1.0pt}
+\bibitem{Bombelli1987} L.~Bombelli, J.~Lee, D.~Meyer, and R.~D.~Sorkin, \emph{Space-time as a causal set}, Phys.\ Rev.\ Lett.\ \textbf{59} (1987) 521--524.
+\bibitem{Myrheim1978} J.~Myrheim, \emph{Statistical geometry}, CERN preprint TH-2538 (1978).
+\bibitem{BrightwellGregory1991} G.~Brightwell and R.~Gregory, \emph{Structure of random discrete spacetime}, Phys.\ Rev.\ Lett.\ \textbf{66} (1991) 260--263.
+\bibitem{Connes1996} A.~Connes, \emph{Gravity coupled with matter and the foundation of non-commutative geometry}, Commun.\ Math.\ Phys.\ \textbf{182} (1996) 155--176.
+\bibitem{ChamseddineConnes1997} A.~H.~Chamseddine and A.~Connes, \emph{The spectral action principle}, Commun.\ Math.\ Phys.\ \textbf{186} (1997) 731--750.
+\bibitem{Johnston2009} S.~Johnston, \emph{Feynman propagator for a free scalar field on a causal set}, Phys.\ Rev.\ Lett.\ \textbf{103} (2009) 180401.
+\bibitem{Ollivier2009} Y.~Ollivier, \emph{Ricci curvature of Markov chains on metric spaces}, J.\ Funct.\ Anal.\ \textbf{256} (2009) 810--864.
+\bibitem{LinLuYau2011} Y.~Lin, L.~Lu, and S.-T.~Yau, \emph{Ricci curvature of graphs}, Tohoku Math.\ J.\ \textbf{63} (2011) 605--627.
+\bibitem{GlaserSurya2013} L.~Glaser and S.~Surya, \emph{Towards a definition of locality in a manifoldlike causal set}, Phys.\ Rev.\ D \textbf{88} (2013) 124026.
+\bibitem{Ma2026Covkk} N.~Ma, \emph{Covkk KR Entropy Suppression (Cosmogenesis Paper~1)}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25640568}{doi:10.5281/zenodo.25640568}.
+\bibitem{Ma2026TripleWall} N.~Ma, \emph{Triple-Wall Obstruction Atlas \& Sorkin Entanglement Mirror (Cosmogenesis Paper~2)}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25649604}{doi:10.5281/zenodo.25649604}.
+\bibitem{Ma2026RG4D} N.~Ma, \emph{RG-Running Smearing \& 6/6 Grand Slam at $N=256$ (Cosmogenesis Paper~3 v2)}, QNS Preprint (2026).
+\bibitem{Ma2026PureOrder4} N.~Ma, \emph{Dimension-Blind Pure-Order Emergence \& $N=512$ 6/6 (Cosmogenesis Paper~4 / {\footnotesize\ttfamily C-3~V1})}, QNS Preprint (2026).
+\bibitem{Ma2026C4Paper5} N.~Ma, \emph{Zero-Kernel 6/6 at $N=512$, $\Cov(4,4)$ UV Thaw \& Mirror~\#7 (Cosmogenesis Paper~5 / {\footnotesize\ttfamily C-4~V1})}, QNS Preprint (2026).
+\bibitem{Ma2026C5Paper6} N.~Ma, \emph{Doubly-Unscaffolded 7/7 Grand Slam \& Mirror~\#8 (Cosmogenesis Paper~6 / {\footnotesize\ttfamily C-5~V1})}, QNS Preprint (2026).
+\bibitem{Ma2026C6Paper7} N.~Ma, \emph{Doubly-Unscaffolded 8/8 Octa-Grand-Slam \& $N=2048$ (Cosmogenesis Paper~7 / {\footnotesize\ttfamily C-6~V1})}, QNS Preprint (2026).
+\bibitem{Ma2026C7Paper8} N.~Ma, \emph{Doubly-Unscaffolded 9/9 Nona-Grand-Slam \& GR Mirror~\#9 (Cosmogenesis Paper~8 / {\footnotesize\ttfamily C-7~V1})}, QNS Preprint (2026).
+\bibitem{Ma2026C8Paper9} N.~Ma, \emph{Doubly-Unscaffolded 10/10 Deca-Grand-Slam \& Physical 4D SJ Mirror~\#10 (Cosmogenesis Paper~9 / {\footnotesize\ttfamily C-8~V1})}, QNS Preprint (2026).
+\bibitem{Ma2026C9Paper10} N.~Ma, \emph{Doubly-Unscaffolded 11/11 Undeca-Grand-Slam, Rindler Mirror~\#11 \& $N=4096$ (Cosmogenesis Paper~10 / {\footnotesize\ttfamily C-9~V1})}, QNS Preprint (2026).
+\bibitem{Ma2026C10Paper11} N.~Ma, \emph{Adaptive Mirror~\#9, Gated UV Thaw, Johnston Mirror~\#12 \& $N=8192$ (Cosmogenesis Paper~11 / {\footnotesize\ttfamily C-10~V1})}, QNS Preprint (2026).
+\bibitem{Ma2026C11Paper12} N.~Ma, \emph{Local Sub-Diamond Gate, Interior QFT, Mirror~\#13 \& Retarded Matter Lensing (Cosmogenesis Paper~12 / {\footnotesize\ttfamily C-11~V1})}, QNS Preprint (2026).
+\bibitem{Ma2026C12Paper13} N.~Ma, \emph{Scale-Covariant Gate 12/12, Green--Stokes Mirror~\#14 \& Two-Source Interference (Cosmogenesis Paper~13 / {\footnotesize\ttfamily C-12~V1})}, QNS Preprint (2026).
+\bibitem{Ma2026C13Paper14} N.~Ma, \emph{Uncapped Hybrid Gate, Peierls/Sachs Mirror~\#15, Quadrupole Shear \& $N=8192$ UV Thaw (Cosmogenesis Paper~14 / {\footnotesize\ttfamily C-13~V1})}, QNS Preprint (2026).
+\bibitem{Ma2026C14Paper15} N.~Ma, \emph{Volume-Covariant Glaser--Surya CSRG, Spectral/Raychaudhuri Mirror~\#16 \& $N=8192$ Flatness (Cosmogenesis Paper~15 / {\footnotesize\ttfamily C-14~V1})}, QNS Preprint (2026).
+\bibitem{Ma2026C15Paper16} N.~Ma, \emph{Signed Monotone \code{VCSRG45-SGN}, Fiedler/Forman/Entropy Mirror~\#17, Impact/Binary Lensing \& Dual Cure Through $N=8192$ (Cosmogenesis Paper~16 / {\footnotesize\ttfamily C-15~V1})}, QNS Preprint (2026).
+\bibitem{Ma2026C16Paper17} N.~Ma, \emph{Self-Damped Equilibrium \code{VCSRG46-FLR}, Mirror~\#18 Exact Optimal-Transport Ollivier--Ricci Curvature, First-Ever Zero-Deficit $N=8192$ UV Grand Slam \& Structural Obstruction~\#16 (Cosmogenesis Paper~17 / {\footnotesize\ttfamily C-16~V1})}, QNS Preprint (2026).
+\end{thebibliography}
+
+\end{document}

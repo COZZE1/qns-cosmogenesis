@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-29",
+  "locked_vcsrg47_params": {
+    "a_hi": 1.35,
+    "a_lo": 0.5,
+    "alpha": 0.05,
+    "beta_lo": 0.6,
+    "c_rel": 0.17,
+    "d0": 3.5,
+    "d0_rel": 0.05,
+    "gate_mode": 5,
+    "gs_gmode": 0,
+    "gs_v0": 64.0,
+    "lam_flr": 0.45,
+    "mode": 47,
+    "mshyb_v0": 128.0,
+    "mshyb_vw": 128.0,
+    "scov_hi_cap": 0,
+    "scov_hi_frac": 1.0,
+    "scov_lo_cap": 0,
+    "scov_lo_frac": 0.25,
+    "w": 0.3,
+    "w_gs": 0.65,
+    "w_lo": 0.25
+  },
+  "paper": "Cosmogenesis Paper 18 (C-17 V1 \u2014 Phase 17)",
+  "standard_b_flags": {
+    "continuum_4d_qft_derived": false,
+    "einstein_equations_derived": false,
+    "hawking_unruh_derived": false,
+    "nonlinear_spin2_graviton_derived": false,
+    "three_plus_one_derived": false
+  },
+  "suite1_exact_mirrors": {
+    "continuum_W_mid_rationals": [
+      "1",
+      "3/2",
+      "15/8",
+      "35/16",
+      "315/128"
+    ],
+    "exact_int_ot_duality_gap": 0,
+    "lean_theorems_mirrored": 64,
+    "status": "PASS"
+  },
+  "suite2_global_invariants": {
+    "max_acausal": 0.0,
+    "max_m14_gs": 8.450056339128553e-14,
+    "max_m15_bdp": 2.5113264797897224e-14,
+    "max_m15_jp": 2.4802430417852702e-12,
+    "max_m16_dirich": 6.876662963374952e-14,
+    "max_m17_trace": 7.958078640513122e-13,
+    "max_m17_tri": 0.0,
+    "max_m18_gap": 0.0,
+    "max_m18_tri": 0.0,
+    "max_m19_dense": 7.446556051145039e-15,
+    "max_m19_fg": 0.0,
+    "max_m19_ls": 0.0,
+    "max_m19_m3": 1.8189894035458565e-12,
+    "max_m19_sa2": 0.0,
+    "max_m19_tri": 0.0,
+    "max_purity": 2.3656533148411529e-07
+  },
+  "suite2_track_sha256": {
+    "c17a": "ec29a06af946286e5246454a49c36e7039463520fca653d2d38a4871387cfee1",
+    "c17b": "23d300410131189126eea17a5f9694159e1188555c6c909f34ad1867f50a56c0",
+    "c17c": "2a23d6e219aecf5da7affa4e77a7e70a17ef5c464cad67d0b1ed2b39cdb42730",
+    "c17d": "eb9b68dc652214d2ad88437cf00f0b8844ee264c92308ba3a361efebe5638de9"
+  },
+  "suite3_c17a_summary": {
+    "ckpt_140_256": true,
+    "compat_6of6": true,
+    "n1024_4d_vcsrg47": {
+      "G12_pass_rate": 0.75,
+      "G9_pass_rate": 0.75,
+      "H_LC_mean": 1.9323,
+      "M16_dS_mid_mean": 5.9088,
+      "M17_lam2_mean": 0.14905,
+      "M18_kLLY_mean": -0.1911,
+      "M19_S_SA2_mean": 0.03146,
+      "M19_W_mid_mean": 1.5937,
+      "M19_c4f_mean": 0.6082,
+      "M19_f_geo_mean": 0.2504,
+      "R_C10_mean": -0.3163,
+      "d_MM_mean": 4.1175,
+      "k2_mean": 0.8015,
+      "lam_end_mean": 0.441,
+      "reps": 4
+    },
+    "n1024_uv_vcsrg47": {
+      "G12_pass_rate": 1.0,
+      "G9_pass_rate": 1.0,
+      "H_LC_mean": 1.8965,
+      "M16_dS_mid_mean": 6.3779,
+      "M17_lam2_mean": 0.18639,
+      "M18_kLLY_mean": -0.1981,
+      "M19_S_SA2_mean": 0.02751,
+      "M19_W_mid_mean": 1.5172,
+      "M19_c4f_mean": 0.6561,
+      "M19_f_geo_mean": 0.2637,
+      "R_C10_mean": -0.1185,
+      "d_MM_mean": 3.5825,
+      "k2_mean": 0.6154,
+      "lam_end_mean": 1.0106,
+      "reps": 4
+    },
+    "n512_12gate_score": 12,
+    "n512_d_512": 4.0019,
+    "n512_k2": 0.7028,
+    "red47_0bit": true,
+    "silent_512": true,
+    "speedups": {
+      "N1024_full_VCSRG46": {
+        "exact_0bit": true,
+        "lib16_s": 9.814,
+        "lib17_s": 8.301,
+        "speedup": 1.182
+      },
+      "S978_4096_to_4136": {
+        "exact_0bit": true,
+        "lib16_s": 19.302,
+        "lib17_s": 13.448,
+        "speedup": 1.435
+      },
+      "U2_4096_to_4136": {
+        "exact_0bit": true,
+        "lib16_s": 20.981,
+        "lib17_s": 13.681,
+        "speedup": 1.534
+      }
+    }
+  },
+  "suite4_c17b_summary": {
+    "curvature_ordering_S_SA2_n1024_5pt_ds_to_ads": true,
+    "curvature_ordering_c4f_n1024_5pt_ads_to_ds": true,
+    "curvature_ordering_c4f_n512_5pt_ads_to_ds": true,
+    "dim_ordering_W_mid_n1024_2d_to_5d": true,
+    "dim_ordering_W_mid_n512_2d_to_5d": true,
+    "global_max_f_geo_bound_viol": 0.0,
+    "global_max_layer_sum_err": 0.0,
+    "global_max_m3_identity_err": 1.8189894035458565e-12,
+    "global_max_sa2_bound_viol": 0.0,
+    "global_max_spec_dense_err": 7.446556051145039e-15,
+    "global_max_tri_cube_zero_err": 0.0,
+    "kr3_exact_zero_tau4_diams_n1024": true,
+    "kr3_exact_zero_tau4_diams_n512": true,
+    "n_dense_lapack_verified": 192,
+    "n_flat_sweep": 14,
+    "n_realizations_b1": 180,
+    "n_realizations_total": 204,
+    "n_saved_large": 10
+  },
+  "suite5_c17c_summary": {
+    "all_null_controls_0bit_exact": true,
+    "c1_n2048_best_fit_model": "power_law",
+    "c1_n2048_inv_dH_R2": -0.4889,
+    "c1_n2048_power_law_alpha": 0.307,
+    "c1_n2048_span_d2": 0.6423,
+    "c1_n2048_span_d3": 0.4754,
+    "c1_n2048_span_d4": 0.2952,
+    "c1_n2048_span_d5": 0.6024,
+    "c1_n2048_strict_monotone_decay": false,
+    "c1_zero_external_coords": true,
+    "c2a_mass_d4_d2_m00": 1.1184,
+    "c2a_mass_d4_d2_m05": 1.3464,
+    "c2a_mass_d4_d2_m10": 1.0209,
+    "c2b_n1024_dip_gain": 10.0161,
+    "c2b_n1024_parity_err": 0.0,
+    "c2b_n512_dip_gain": 5.5013,
+    "c2b_n512_parity_err": 0.0,
+    "global_max_leak": 0.0
+  },
+  "suite6_c17d_summary": {
+    "N8192_S978": {
+      "G12_pass": true,
+      "G9_pass": true,
+      "H_LC": 1.86624,
+      "M17_lam2": 0.16870777635819725,
+      "M18_gap": 0.0,
+      "M18_kLLY": -0.2306077823011229,
+      "M19_S_SA2": 0.01085,
+      "M19_W_mid": 1.37778,
+      "M19_c4f": 0.67159,
+      "M19_f_geo": 0.19764,
+      "M19_ls_err": 0.0,
+      "M19_tri_err": 0.0,
+      "R_C10": -0.24407,
+      "Sub_G10": true,
+      "Sub_G11": false,
+      "d_BG_4096": 2.0407,
+      "d_MM": 3.6139,
+      "gate_end": 0.3216,
+      "k2": 0.78288,
+      "lam_lf_end": 1.0082,
+      "min_sub_z": 0.0,
+      "n_sub": 5,
+      "zero_deficit_grand_slam": false
+    },
+    "N8192_U2": {
+      "G12_pass": true,
+      "G9_pass": true,
+      "H_LC": 1.97268,
+      "M17_lam2": 0.1904135293414557,
+      "M18_gap": 0.0,
+      "M18_kLLY": -0.20045468504909308,
+      "M19_S_SA2": 0.007128,
+      "M19_W_mid": 1.39834,
+      "M19_c4f": 0.79083,
+      "M19_f_geo": 0.16545,
+      "M19_ls_err": 0.0,
+      "M19_tri_err": 0.0,
+      "R_C10": -0.44855,
+      "Sub_G10": true,
+      "Sub_G11": false,
+      "d_BG_4096": 2.1205,
+      "d_MM": 3.2258,
+      "gate_end": 0.277,
+      "k2": 0.96651,
+      "lam_lf_end": 0.6729,
+      "min_sub_z": 0.0,
+      "n_sub": 6,
+      "zero_deficit_grand_slam": false
+    },
+    "arm_4D_N4096_3rep": {
+      "G12_pass_count": 3,
+      "G9_pass_count": 3,
+      "Sub_G10_pass_count": 1,
+      "Sub_G11_pass_count": 3,
+      "mean_M17_lam2": 0.18261,
+      "mean_M18_kLLY": -0.2274,
+      "mean_M19_W_mid": 1.4653,
+      "mean_M19_c4f": 0.6721,
+      "mean_R_C10": -0.2155,
+      "mean_d_MM": 3.658,
+      "mean_k2": 0.9656,
+      "mean_lam_end": 0.7629,
+      "n_reps": 3
+    },
+    "arm_UV_N4096_3rep": {
+      "G12_pass_count": 3,
+      "G9_pass_count": 3,
+      "Sub_G10_pass_count": 3,
+      "Sub_G11_pass_count": 0,
+      "mean_M17_lam2": 0.18547,
+      "mean_M18_kLLY": -0.2018,
+      "mean_M19_W_mid": 1.4431,
+      "mean_M19_c4f": 0.7032,
+      "mean_R_C10": -0.2768,
+      "mean_d_MM": 3.3564,
+      "mean_k2": 0.8087,
+      "mean_lam_end": 0.7266,
+      "n_reps": 3
+    },
+    "dual_arm_zero_deficit_n8192_achieved": false,
+    "global_max_m18_duality_gap": 0.0,
+    "global_max_m19_layer_sum_err": 0.0,
+    "global_max_m19_tri_err": 0.0,
+    "global_max_sj4_purity": 2.6458000442810062e-08
+  },
+  "suite7_killgates": {
+    "details": [
+      {
+        "caught": true,
+        "killgate": "KG1_stdB_flag_flip",
+        "reason": "Standard-B flag violation: {'three_plus_one_derived': False, 'einstein_equations_derived': True, 'nonlinear_spin2_graviton_derived': False, 'continuum_4d_qft_derived': False, 'hawking_unruh_derived': False}"
+      },
+      {
+        "caught": true,
+        "killgate": "KG2_m19_tri_cube_breach",
+        "reason": "M19 Tr(A^3) breach: 1e-05"
+      },
+      {
+        "caught": true,
+        "killgate": "KG3_m19_dense_lapack_breach",
+        "reason": "M19 dense LAPACK breach: 1e-06"
+      },
+      {
+        "caught": true,
+        "killgate": "KG4_m19_layer_sum_breach",
+        "reason": "M19 layer-sum breach: 1.0"
+      },
+      {
+        "caught": true,
+        "killgate": "KG5_c17c_dipole_parity_breach",
+        "reason": ""
+      },
+      {
+        "caught": true,
+        "killgate": "KG6_c17c_triple_leak_breach",
+        "reason": "Acausal leakage breach: 1e-06"
+      },
+      {
+        "caught": true,
+        "killgate": "KG7_c17d_s978_8k_ratchet_breach",
+        "reason": ""
+      },
+      {
+        "caught": true,
+        "killgate": "KG8_c17a_compat_breach",
+        "reason": ""
+      }
+    ],
+    "passed": 8,
+    "total": 8
+  }
+}

@@ -1272,5 +1272,196 @@
         "sha256": "282ad172ac41b5b22cbbe9bf123f7a1d5fa14d9949545e802f45418047a654ef"
       }
     ]
+  },
+
+  "C16": {
+    "doi": "10.5281/zenodo.25745831",
+    "files": [
+      {
+        "file": "C16_Cosmogenesis_Phase16_Kernel_V1.lean",
+        "bytes": 63940,
+        "sha256": "09cf2b7dce828550a1b27e3973e2a3cc788c7ce38f0148404faf86363e9eb319"
+      },
+      {
+        "file": "C16_DualEngine_Verification_Report_20261228.json",
+        "bytes": 3599,
+        "sha256": "19153f32bc2db5a436cc411eaa06eefd0861625ac217e4f21668f7ed378e9bd6"
+      },
+      {
+        "file": "C16_Phase16_V1_SSOT_20261228.json",
+        "bytes": 9097,
+        "sha256": "3537dc4ef07e099f900e6bf55d794b678000a461dd5a3e467bc18ec1cd9dfe53"
+      },
+      {
+        "file": "C16_Phase16_VCSRG46FLR_Mirror18_Ollivier_MultiLens_N8192_v1_20261228.tex",
+        "bytes": 66811,
+        "sha256": "32afa76edf196a89eba545b8c826190f329120b095691073360655ebab1fa1f5"
+      },
+      {
+        "file": "README.txt",
+        "bytes": 5022,
+        "sha256": "ff5fe7357f50c1d0c0225ed1361b354198a968c8600e3a81a9e1dd5ff77a2b12"
+      },
+      {
+        "file": "c16_common_20261228.py",
+        "bytes": 21626,
+        "sha256": "c2ca04049ab47a61af2aa14244055a0a65481bd6286ece2cde6d94ad47a1fc3c"
+      },
+      {
+        "file": "c16_phase16_core.c",
+        "bytes": 466183,
+        "sha256": "a528eaf44bb5a500f95a76d51e99827ef453d90094b0acf229bbe7788a78a92c"
+      },
+      {
+        "file": "c16a_vcsrg46_study_20261228.json",
+        "bytes": 74675,
+        "sha256": "3b0a4062ea71166ff8b1eef2307db20159aaa53ae9a484c41e7146055dfbbce3"
+      },
+      {
+        "file": "c16b_mirror18_ollivier_ricci_20261228.json",
+        "bytes": 47506,
+        "sha256": "f1474ff4f8afb1553a2fea8e35575cc4413644144a9d3417ddcdf768ec42e1a5"
+      },
+      {
+        "file": "c16c_multilens_dipole_scaling_20261228.json",
+        "bytes": 58347,
+        "sha256": "6fd84a29dc8cf3f414f5fc680f8c8ceac74a9d43db5cc31e3532ec772959dea3"
+      },
+      {
+        "file": "c16d_n8192_flr_ollivier_20261228.json",
+        "bytes": 337167,
+        "sha256": "995213a02d2efe257113461dad9cc5f78671db885e4611987ea04b1ba1086f89"
+      },
+      {
+        "file": "run_c16a_vcsrg46_study_20261228.py",
+        "bytes": 19258,
+        "sha256": "0834938634c06a9baed54eb84dfe4dc3ccd7d0e22f8a8c407dee527e368b4364"
+      },
+      {
+        "file": "run_c16b_mirror18_ollivier_ricci_20261228.py",
+        "bytes": 11672,
+        "sha256": "26e786a4fc7daa87c9af0b52013c548279dafc4a3f89c0b172da252aff8aa6f6"
+      },
+      {
+        "file": "run_c16c_multilens_dipole_scaling_20261228.py",
+        "bytes": 36250,
+        "sha256": "76704dfe6e6f7b70cfd4ecc1ef3e841c14c37b3c7573ac21790f2d0b8a371669"
+      },
+      {
+        "file": "run_c16d_n8192_flr_ollivier_20261228.py",
+        "bytes": 13202,
+        "sha256": "0c42c88e44546c8cd117105ec33e352dd14ae9b2853b7ea5a41d2348f40dffce"
+      },
+      {
+        "file": "run_python_lean_c16_v1_20261228.py",
+        "bytes": 4760,
+        "sha256": "7cf3133cb361c0bfacb0f1eb5ef583127d4a72e10a6ed5ff54d3134c4df18158"
+      },
+      {
+        "file": "screen_c16_phase0_20261228.py",
+        "bytes": 11463,
+        "sha256": "c8df36e467fae8e267d973ddad0962b8aea022f4e4f84a0b101e998eec639169"
+      },
+      {
+        "file": "verify_c16_phase16_v1_20261228.py",
+        "bytes": 34695,
+        "sha256": "6a74bf1b4ae33b6a33b7e2dba4cca39444afe553d745b02aac05181ec011bdff"
+      }
+    ]
+  },
+  "C17": {
+    "doi": "10.5281/zenodo.25746071",
+    "files": [
+      {
+        "file": "C17_Cosmogenesis_Phase17_Kernel_V1.lean",
+        "bytes": 77359,
+        "sha256": "031d4239620316fb7b6a8507f1dfb1b07a9fba95947e0b2427d71fe9729597f0"
+      },
+      {
+        "file": "C17_DualEngine_Verification_Report_20261229.json",
+        "bytes": 4065,
+        "sha256": "7e84723439395a294dca6495a099e97ce3c9bec87727e0f94e981e0472d9daf9"
+      },
+      {
+        "file": "C17_Phase17_AsymVCSRG47_Mirror19_GeoDev_BulkLensing_N8192_v1_20261229.tex",
+        "bytes": 66903,
+        "sha256": "11332dc725a53fabf7300525d163671191feae55412026937a0be85d3a63ea77"
+      },
+      {
+        "file": "C17_Phase17_V1_SSOT_20261229.json",
+        "bytes": 8592,
+        "sha256": "fc789ea8e88799b46e2851f0429184be2be328099676fae2e7b19f1c47ea3bd2"
+      },
+      {
+        "file": "README.txt",
+        "bytes": 5291,
+        "sha256": "6d05769d9ad3cdfc3a61bda6088c8759d052587962af58fc49d2639f55654ac5"
+      },
+      {
+        "file": "c17_common_20261229.py",
+        "bytes": 15417,
+        "sha256": "1ca6c1fe54a3dc026c266758517552c5ccc69e80a03faec3f1c6a6a640216ff9"
+      },
+      {
+        "file": "c17_phase17_core.c",
+        "bytes": 497379,
+        "sha256": "e49c96091e72003b71ea89ca7d9df2022f8fa9209ccea85dfd36e9ff927927bd"
+      },
+      {
+        "file": "c17a_vcsrg47_study_20261229.json",
+        "bytes": 27042,
+        "sha256": "ec29a06af946286e5246454a49c36e7039463520fca653d2d38a4871387cfee1"
+      },
+      {
+        "file": "c17b_mirror19_geodev_spectral_20261229.json",
+        "bytes": 34917,
+        "sha256": "23d300410131189126eea17a5f9694159e1188555c6c909f34ad1867f50a56c0"
+      },
+      {
+        "file": "c17c_n2048_bulklensing_dipole_20261229.json",
+        "bytes": 24533,
+        "sha256": "2a23d6e219aecf5da7affa4e77a7e70a17ef5c464cad67d0b1ed2b39cdb42730"
+      },
+      {
+        "file": "c17d_n8192_asym_geodev_20261229.json",
+        "bytes": 372793,
+        "sha256": "eb9b68dc652214d2ad88437cf00f0b8844ee264c92308ba3a361efebe5638de9"
+      },
+      {
+        "file": "run_c17a_vcsrg47_study_20261229.py",
+        "bytes": 13919,
+        "sha256": "e56b4ca5d95179dae15ec71a2cb3070f67e5323552e0a802e06a93fa6c04d161"
+      },
+      {
+        "file": "run_c17b_mirror19_geodev_spectral_20261229.py",
+        "bytes": 12405,
+        "sha256": "c78a2f1dd1bca750bd7e0f487656b7532839230eb1eadd35222045a04417df75"
+      },
+      {
+        "file": "run_c17c_n2048_bulklensing_dipole_20261229.py",
+        "bytes": 30031,
+        "sha256": "d341d29f9fda2759d713db4ed9610162445a5ffc56b50bfc360efd53257c254b"
+      },
+      {
+        "file": "run_c17d_n8192_asym_geodev_20261229.py",
+        "bytes": 16150,
+        "sha256": "d5b352a5a81e8868c363c23c86b39dda9589251fdaec917c7c97462d57849daf"
+      },
+      {
+        "file": "run_python_lean_c17_v1_20261229.py",
+        "bytes": 4754,
+        "sha256": "e4898663c7ab68cfc7efcf8828b8bbad78b678a1892d5dde825c6fb0a932a651"
+      },
+      {
+        "file": "screen_c17_phase0_20261229.py",
+        "bytes": 7285,
+        "sha256": "737c0513d1a48e76239cd66f3549938893e0b7b1f17fed850fccc0fd183cd117"
+      },
+      {
+        "file": "verify_c17_phase17_v1_20261229.py",
+        "bytes": 22010,
+        "sha256": "cf3b7f225ba6e89f2892c90788b0cfec48dbcb85fb4b9c49e91d955cfe206043"
+      }
+    ]
   }
 }
