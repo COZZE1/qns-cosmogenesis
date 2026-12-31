@@ -1,7 +1,7 @@
 # QNS Cosmogenesis
 
 Reproduction supplements for the Quantum Narrative School (QNS) cosmogenesis
-papers C3–C17 and C23, Matter-Origin Papers 1–9 (M-1–M-9), the CP25 programme charter, and CP167 by Nanjie Ma (ORCID 0009-0002-4415-1209).
+papers C3–C17 and C23, Matter-Origin Papers 1–10 (M-1–M-10), the CP25 programme charter, and CP167 by Nanjie Ma (ORCID 0009-0002-4415-1209).
 
 Each paper is published on Zenodo (preprint, open access, CC BY 4.0).
 This repository mirrors the published supplement packages — C core,
@@ -42,6 +42,7 @@ published packages (see `MANIFEST.json` for SHA-256 hashes).
 | M-7 | `papers/M7-matter/` | [10.5281/zenodo.25827757](https://zenodo.org/records/25827757) |
 | M-8 | `papers/M8-matter/` | [10.5281/zenodo.25827913](https://zenodo.org/records/25827913) |
 | M-9 | `papers/M9-matter/` | [10.5281/zenodo.25831445](https://zenodo.org/records/25831445) |
+| M-10 | `papers/M10-matter/` | [10.5281/zenodo.25834343](https://zenodo.org/records/25834343) |
 | C23 | `papers/C23/` | [10.5281/zenodo.25806147](https://zenodo.org/records/25806147) |
 
 Earlier programme papers (Covkk, Triple Wall, RG Running) are on
@@ -81,7 +82,10 @@ the emergence claims. As of C17:
   preregistered prediction remain open. M-8 is a conditional
   Einstein-equation closure, not an unconditional derivation. M-9
   (Page curves/Kerr/frame-dragging/dark energy/falsification matrix)
-  has 27/27 derived flags false; conditional/benchmark checks only.
+  has 27/27 derived flags false; conditional/benchmark checks only. M-10
+  (Boltzmann ISW/S8, Kerr echoes, live 8192 attractor, flavored
+  leptogenesis, SGWB/UV fixed point, ten-sector falsification) has
+  19/19 derived flags false; scaling closure not claimed.
 
 Some published supplement files contain historical package-governance
 status strings (e.g. in README/SSOT files). They predate publication

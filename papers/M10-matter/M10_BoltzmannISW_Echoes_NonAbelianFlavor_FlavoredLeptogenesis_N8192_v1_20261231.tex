@@ -1,0 +1,398 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.12cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\newcommand{\code}[1]{{\footnotesize\upshape\ttfamily\nolinkurl{#1}}}
+\newcommand{\ttsp}[1]{{\footnotesize\upshape\ttfamily #1}}
+\pdfstringdefDisableCommands{\def\ttsp#1{#1}\def\code#1{#1}}
+\emergencystretch=3em
+\setlength{\textfloatsep}{5.2pt plus 1.4pt minus 1.4pt}
+\setlength{\floatsep}{4.8pt plus 1.4pt minus 1.4pt}
+\setlength{\intextsep}{5.2pt plus 1.4pt minus 1.4pt}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{remark}{Remark}
+
+\definecolor{qnsBlue}{RGB}{24,78,158}
+\definecolor{qnsRed}{RGB}{188,42,42}
+\definecolor{qnsGreen}{RGB}{26,128,74}
+\definecolor{qnsAmber}{RGB}{196,118,16}
+\definecolor{qnsPurple}{RGB}{112,48,160}
+\definecolor{qnsGray}{RGB}{95,105,115}
+
+\title{\vspace{-1.2cm}\textbf{Linearized Boltzmann ISW and Nonlinear $S_8$ Budgets, Boltzmann Kerr Horizon Echoes and Live $N{=}4{,}096\text{--}8{,}192$ Zero-\ttsp{inv\_mm} Cover Attractors, Unified Non-Abelian $SU(2)_L{\times}U(1)_Y$ Flavor Geometry, $3{\times}3$ Flavored Quantum-Kinetic Leptogenesis, Cosmological SGWB, UV Fixed-Point RG, and a Ten-Sector 2026--2040 Falsification Matrix}}
+
+\author{Nanjie Ma\thanks{\raggedright Independent Researcher. ORCID: \href{https://orcid.org/0009-0002-4415-1209}{\nolinkurl{0009-0002-4415-1209}}, \texttt{phoenix-mx@hotmail.com}.}}
+\date{\vspace{-0.35em}December 31, 2026 (Version 1.0 --- Matter-Origin Paper 10 / \ttsp{M-10 V1})\vspace{-0.8em}}
+
+\begin{document}
+\maketitle
+\vspace{-0.5em}
+
+\begin{abstract}\small
+Matter-Origin Paper~10 (\ttsp{M-10 V1}) consolidates Milestones \ttsp{D20}, \ttsp{D21}, and \ttsp{D22} across real public $N{=}8{,}192$ emergent causal orders (\mbox{\code{C17_U2_8k}}) and three freshly compiled live zero-\code{inv_mm} bit-parallel C engines scaling up to $N{=}4{,}096$ and $N{=}8{,}192$ ($33.55\text{M}$ causal pairs per realization) grown strictly by \textbf{non-Markovian QNS Cover Dynamics} (transitive-reduction Hasse-cover selection at $\alpha_{\mathrm{cov}}^*{=}1/2$, zero-\code{rho_target}, \code{0-bit} $SU(2)$, explicitly distinct from Rideout--Sorkin CSG), benchmarked against external continuum orders (\mbox{\code{MINK_4D_8k}}, \code{MINK_4D}/\code{MINK_2D}, Kerr/FRW):
+\begin{enumerate}[leftmargin=1.4em,itemsep=0.5pt,topsep=1.5pt]
+\item \textbf{Boltzmann ISW/Lensing, Kerr Boltzmann Echoes, Live $N{=}4{,}096$ Ergosphere \& BHEX Photon Subrings (\ttsp{D20}):} Linearized growth and Limber ISW/CMB-lensing integration verifies exact EdS zero ISW ($0.0\,\mu\mathrm{K}^2$, err $1.33{\times}10^{-10}$), Planck $\chi_*{=}13867.3\,\mathrm{Mpc}$ ($D_2^{\mathrm{ISW}}{=}339.2\,\mu\mathrm{K}^2$, $C_{40}^{\kappa\kappa}{=}2.18{\times}10^{-7}$), and KO-$6$ $\sum m_\nu{=}58.718\,\mathrm{meV}$ yielding $\sigma_8{=}0.81156$, $S_8{=}0.83200$ ($0.000\sigma$ vs.\ Planck lensing), while non-Markovian Cover $\Lambda$ damps excess ISW forcing $1.513\times\text{--}3.749\times$ and Hubble jitter $3.092\times\text{--}7.895\times$ ($A_L{=}0.9982$). Exact Regge--Wheeler barrier scattering (unitarity $1.85{\times}10^{-10}$, classical $R{=}0$ echo $0.0$) paired with Boltzmann reflectivity $|R_{\mathrm{Boltz}}(\omega)|{=}\exp(-|\omega{-}2\Omega_H|/(2T_H))$ gives $|R|{=}0.135937$ for GW150914 (LIGO $2.04\sigma{<}5\sigma$, ET $16.31\sigma$, CE $27.19\sigma$, delay $280.7\,\mathrm{ms}$) and $43.287\times$ spin amplification at $a_*{=}0.90$ ($0.39543$, ET $47.45\sigma$, CE $79.09\sigma$). Live zero-\code{inv_mm} \code{d20_live_cover_rotating_4096.c} certifies $5/5$ \code{0-bit} $SU(2)$ at $N{=}2{,}048$ ($R^2{=}0.99122$, $40.40\times$ falloff) and $3/3$ \code{0-bit} $SU(2)$ across $16.78\text{M}$ bits at $N{=}4{,}096$ ($d_{\mathrm{MM}}{=}3.946\text{--}3.962$, $A_{\mathrm{erg}}{=}{-}0.182,-0.004,+0.182$), bridging directly to an SJ Page curve ($0{\to}10.31{\to}0$, First Law $0.99990$). Carter-elliptic Kerr photon-shell Lyapunov exponents verify $\gamma_{\mathrm{eq}}^\pm{\equiv}\pi$ to $1.33{\times}10^{-14}$, $6.143\times$ NHEK $n{=}1$ brightening at $a_*{=}0.998$, and BHEX M87* $\Delta u{=}5.197\,\mathrm{G}\lambda$ ($1.57{\times}10^{10}\times$ $n{=}1$/disk dominance at $60\,\mathrm{G}\lambda$, $6.67\sigma$ rejection of $10\%$ non-Kerr control).
+\item \textbf{Microscopic Horizon Entropy, Non-Abelian $SU(2)_L{\times}U(1)_Y$ Flavor, Leptogenesis, $f_{\mathrm{NL}}^{\mathrm{loc}}$ \& Nonlinear $S_8$ (\ttsp{D21}):} Live zero-\code{inv_mm} \code{d21_live_cover_horizon_microstates_4096.c} ($N{=}512{\to}4{,}096$, $283$ null-cone horizons) yields Dou--Sorkin scaling $L_{\mathrm{DS}}{\propto}N^{0.6598}$ (matching \code{MINK_4D} $0.7689$ vs.\ \code{MINK_2D} $0.0730$), microscopic Gibbs area proportionality $R^2_{\mathrm{scale}}{=}0.99485$ ($s_{\mathrm{link}}{=}0.2999\,\mathrm{nats/link}$, \code{K_cand=1} ctrl $0.0$), and $N{=}4{,}096$ horizon-shell discrete impedance reflectivity rising $33{,}512\times$ ($1.50{\times}10^{-5}{\to}0.5027$, unitarity $2.22{\times}10^{-15}$, uniform ctrl $0.0$). On real public \code{C17_U2_8k} and \code{MINK_4D_8k} (zero PDG inputs), a unified locally $SU(2)_L{\times}U(1)_Y$ covariant Hasse resolvent achieves $135.26\times$ PMNS/CKM mixing inversion, $461.5\times$ Jarlskog CP amplification, machine-precision non-Abelian local gauge invariance ($\Delta|V_{\mathrm{CKM}}|{=}1.70{\times}10^{-14}$, $\Delta|U_{\mathrm{PMNS}}|{=}1.39{\times}10^{-13}$), and exact zero-flux/equal-$Y$ null controls. Coupled Boltzmann leptogenesis ODEs (BDP05 $\Delta L{=}2$ washout $1.024\times$, $a_{\mathrm{sph}}{=}28/79$, \ttsp{D9} $M_1{=}4.543{\times}10^{12}\,\mathrm{GeV}$) match Planck $\eta_B{=}6.12{\times}10^{-10}$ at $1.61\%$ of the Davidson--Ibarra bound (init erasure $6.80{\times}10^{-13}$, $3/3$ Sakharov ctrls $0.0$), while Starobinsky $R^2$ ($c_s{=}1$) locks $f_{\mathrm{NL}}^{\mathrm{loc}}{=}{-}0.01459$ ($N_*{=}55$, $0.174\sigma$ vs.\ Planck). Adding external BAHAMAS/HMCode-2020 AGN feedback ($\log_{10}T_{\mathrm{AGN}}{=}8.0$) lowers weak-lensing $S_8^{\mathrm{WL}}$ from $0.8305$ to $0.7730$ (DES-Y3 $-0.175\sigma$, KiDS $+0.584\sigma$) while shifting CMB lensing by $<1\%$ ($A_L{=}0.9908$), transparently keeping \code{unconditional_s8_tension_full_resolution_claim}: \code{false}.
+\item \textbf{Live $N{=}8{,}192$ Triple-Seed Cover Attractor, $3{\times}3$ Flavored Leptogenesis, SGWB, 2-Loop UV-FP RG \& $10$-Sector Matrix (\ttsp{D22}):} Live zero-\code{inv_mm} bit-parallel \code{d22_live_cover_n8192_symmetric_attractor.c} ($N{=}8{,}192$, $33.55\text{M}$ pairs) compresses a $2.724$-dimension seed chasm (\code{2D}/\code{4D}/\code{5D}) by $10.32\times$ onto a flat $4$D plateau ($d_{\mathrm{MM}}{=}[3.753,4.017,4.006]$, $\Xi$ spread $3.79\%$, drift $\le 0.158$ vs.\ $w_{\mathrm{cov}}{=}0$ runaway $-1.938$). Exact $10$-component BDBJR13 $3{\times}3$ Hermitian density-matrix leptogenesis ($\varepsilon^{(1)}{=}cv^\dagger{+}vc^\dagger$, Hermiticity $0.0$) gives $1.638\times$ $\tau$-decoherence boost at \ttsp{D9}'s $M_1$ ($0.96\%$ DI bound), $7.638\times$ at $10^8\,\mathrm{GeV}$ (init erasure $1.87\%$), and a $>13$-decade purely-flavored traceless jump ($6.45{\times}10^{-24}{\to}1.49{\times}10^{-10}$). Starobinsky SGWB ($\Omega_{\mathrm{GW}}h^2{=}4.88{\times}10^{-18}$ at $3\,\mathrm{mHz}$, $9.21{\times}10^9\times$ BBN margin) and minimal SM Higgs crossover ($m_H{=}125.1{>}72\,\mathrm{GeV}$, $\Omega_{\mathrm{GW}}^{\mathrm{EWPT}}{=}0$) contrast starkly against BSM first-order EWPT (LISA SNR $10{,}894\sigma$) and blue-tilted $n_t{=}{+}0.65$ controls. Coupled $2$-loop SM $+$ species-scale UV-FP RG tames $\lambda_H(M_{\mathrm{Pl}})$ from $-0.01532$ to $-0.00012$ (vs.\ $N_g{=}9$ Landau pole at $2.80{\times}10^9\,\mathrm{GeV}$), sealing a $10$-sector 2026--2040 falsification matrix ($10/10$ consistent, additive Fisher $F_{\mathrm{tot}}{=}517.08$, $\mathbf{22.74\sigma}$).
+\item \textbf{Historic $503$-Theorem Formal Milestone \& Scope Discipline:} Clean-room audit (\code{verify_m10_all_20261231.py}, \ttsp{python3 -I -W error}) certifies \textbf{$36/36$ pure-\code{Init} Lean~4.37.1 theorems} (\textbf{$329$} cumulative \ttsp{M-Series} $+$ $174$ Track~1 $=$ \textbf{$503$ grand dual-track total}, \ttsp{EXIT~0}, $0$ \code{sorry}), \textbf{$15/15$ \ttsp{PASS}}, \textbf{$3/3$ live zero-\code{inv_mm} C engines}, and \textbf{$19/19$ union \code{scope_boundary_flags} strictly \code{false}}.
+\end{enumerate}
+\end{abstract}
+
+\noindent\textbf{Keywords:} QNS Cover Dynamics; Boltzmann ISW and CMB lensing; Kerr horizon echoes and BHEX photon subrings; live $N{=}8{,}192$ zero-\code{inv_mm} triple-seed attractor; Dou--Sorkin horizon microstate entropy; non-Abelian $SU(2)_L{\times}U(1)_Y$ CKM and PMNS geometry; $3{\times}3$ flavored quantum-kinetic leptogenesis; primordial non-Gaussianity $f_{\mathrm{NL}}^{\mathrm{loc}}$; cosmological SGWB and electroweak crossover; $2$-loop UV fixed-point RG; Lean~4 formal verification.
+
+\section{Introduction, Terminology Separation, and Architecture of \ttsp{M-10 V1}}\label{sec:intro}
+
+Matter-Origin Paper~9 (\ttsp{M-9 V1}~\cite{Ma2026M9}) established unitary Page curves and KO-$6$ QES islands, live zero-\code{inv_mm} $N{=}1{,}024\text{--}2{,}048$ collapse, memory, and gravitomagnetic frame-dragging, ghost-free IDG and Litim FRG asymptotic safety, $30$-point multi-probe cosmology under DESI DR1/Pantheon+/RSD, rotating Kerr QNMs and EHT shadows, and an eight-sector 2026--2040 falsification matrix. Crucially, \ttsp{M-9 V1} isolated six sharp open frontiers: (i)~embedding non-Markovian Cover $\Lambda$ inside a linearized Boltzmann ISW, CMB-lensing, and scale-dependent nonlinear $S_8$ pipeline; (ii)~replacing phenomenological horizon reflectivity with first-principles Boltzmann microstate reflectivity, microscopic horizon-shell impedance, and Carter-elliptic BHEX photon-subring diagnostics; (iii)~scaling live zero-\code{inv_mm} cover growth from $N{=}2{,}048$ to $N{=}4{,}096$ and $N{=}8{,}192$ while testing multi-dimension seed convergence; (iv)~promoting real-$8$k flavor emergence from Abelian hypercharge to full locally $SU(2)_L{\times}U(1)_Y$ non-Abelian gauge invariance; (v)~upgrading scalar leptogenesis to full $3{\times}3$ flavored quantum-kinetic density-matrix transport at \ttsp{D9}'s transitional $\tau$-Yukawa scale alongside primordial non-Gaussianity $f_{\mathrm{NL}}^{\mathrm{loc}}$; and (vi)~closing cosmological SGWB, electroweak crossover falsifiability, and $2$-loop species-scale UV fixed-point RG inside a unified $10$-sector experimental roadmap. \ttsp{M-10 V1} closes all six frontiers across Milestones \ttsp{D20}, \ttsp{D21}, and \ttsp{D22} (Figure~\ref{fig:arch}).
+
+\begin{remark}[Terminology Separation, Public-Record Provenance, and Scope Discipline]\label{rem:scope}
+Three strict scientific discipline locks govern \ttsp{M-10 V1}:
+\begin{itemize}[leftmargin=1.4em,itemsep=0.4pt,topsep=1.5pt]
+\item \textbf{Non-Markovian QNS Cover Dynamics vs.\ Standard CST:} Public real-$8$k \code{C17_U2_8k} and all live $N{\le}8{,}192$ C trajectories (\code{d20_live_cover_rotating_4096.c}, \code{d21_live_cover_horizon_microstates_4096.c}, \code{d22_live_cover_n8192_symmetric_attractor.c}) execute \textbf{non-Markovian QNS Cover Dynamics} (transitive-reduction Hasse-cover selection at $\alpha_{\mathrm{cov}}^*{=}1/2$, strictly zero-\code{inv_mm} and zero-\code{rho_target}~\cite{Ma2026Covkk,Ma2026C17}), explicitly distinct from memoryless Rideout--Sorkin Classical Sequential Growth (CSG)~\cite{RideoutSorkin1999} and white-noise Everpresent $\Lambda$ controls. Minkowski sprinklings (\code{MINK_4D_8k}, \code{MINK_4D}, \code{MINK_2D}) and continuum Kerr/FRW spacetimes serve strictly as external diagnostic benchmarks.
+\item \textbf{Public-Record Attribution:} \ttsp{M-10 V1} builds on the five public Zenodo deposits \ttsp{Covkk}~\cite{Ma2026Covkk}, \ttsp{CP25}~\cite{Ma2026CP25}, \ttsp{C-17}~\cite{Ma2026C17}, \ttsp{M-1}~\cite{Ma2026M1}, and \ttsp{M-2}~\cite{Ma2026M2}, plus preprints \ttsp{M-3}--\ttsp{M-9}~\cite{Ma2026M3,Ma2026M4,Ma2026M5,Ma2026M6,Ma2026M7,Ma2026M8,Ma2026M9}.
+\item \textbf{Zero Unconditional Overclaims:} All $19/19$ deduplicated union \code{scope_boundary_flags} across \ttsp{D20}--\ttsp{D22} remain strictly \code{false} in \code{M10_Master_DualEngine_Audit_20261231.json} (Section~\ref{sec:audit}); astrophysical AGN baryonic feedback, trans-Planckian echo redshift, and desktop Phase~25 $0/2$ official $4/4$ zero-deficit open status are disclosed explicitly.
+\end{itemize}
+\end{remark}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  node distance=0.38cm and 0.34cm,
+  bblue/.style={rectangle,rounded corners=3pt,draw=qnsBlue!85,fill=qnsBlue!6,thick,align=center,font=\scriptsize,inner sep=3.4pt,minimum height=3.85cm},
+  bgreen/.style={rectangle,rounded corners=3pt,draw=qnsGreen!85!black,fill=qnsGreen!7,thick,align=center,font=\scriptsize,inner sep=3.4pt,minimum height=3.85cm},
+  bpurp/.style={rectangle,rounded corners=3pt,draw=qnsPurple!85,fill=qnsPurple!6,thick,align=center,font=\scriptsize,inner sep=3.4pt,minimum height=3.85cm},
+  bamber/.style={rectangle,rounded corners=3pt,draw=qnsAmber!85!black,fill=qnsAmber!7,thick,align=center,font=\scriptsize,inner sep=3.4pt,minimum height=0.84cm},
+  arr/.style={-{Stealth[length=2.1mm]},thick,qnsGray!85!black}
+]
+\node[bblue,text width=5.90cm] (d20) {\textbf{\ttsp{D20}: Boltzmann ISW, Echoes, $4$k Ergo \& BHEX}\\EdS exact $0$ ISW; KO-$6$ $S_8{=}0.832$ ($0.000\sigma$ Planck)\\Cover $\Lambda$: $1.51\text{--}3.75\times$ ISW \& $3.09\text{--}7.90\times$ $H$-jitter damp\\$|R_{\mathrm{Boltz}}|$: GW150914 $0.1359$ (ET $16.3\sigma$, CE $27.2\sigma$)\\$a_*{=}0.90$: $43.29\times$ spin boost (ET $47.5\sigma$, CE $79.1\sigma$)\\Live $N{=}4{,}096$ zero-\ttsp{inv\_mm} $3/3$ \ttsp{0-bit} $SU(2)$ ($16.8$M bits)\\Carter photon shell $\gamma_{\mathrm{eq}}{\equiv}\pi$ ($1.3{\times}10^{-14}$), $6.14\times$ NHEK};
+
+\node[bgreen,right=of d20,text width=5.90cm] (d21) {\textbf{\ttsp{D21}: Micro-Horizon, Non-Abelian Flavor \& $S_8$}\\Live $N{=}512{\to}4096$ $L_{\mathrm{DS}}{\propto}N^{0.66}$ vs.\ \ttsp{MINK2D} $0.07$\\Gibbs area $R^2_{\mathrm{scale}}{=}0.9949$; shell $|R|$ $33{,}512\times$ UV/IR\\Real $8$k \ttsp{C17\_U2}: $SU(2)_L{\times}U(1)_Y$ inv.\ $1.7{\times}10^{-14}$\\PMNS/CKM $135.3\times$, $|J_{\mathrm{PMNS}}/J_{\mathrm{CKM}}|{=}461.5\times$\\Boltzmann leptogenesis: $\eta_B{=}6.12{\times}10^{-10}$ ($1.61\%$ DI)\\$f_{\mathrm{NL}}^{\mathrm{loc}}{=}{-}0.0146$ ($0.17\sigma$); AGN $8.0$ $S_8^{\mathrm{WL}}{=}0.773$ ($A_L{=}0.991$)};
+
+\node[bpurp,right=of d21,text width=5.90cm] (d22) {\textbf{\ttsp{D22}: Live $8$k Attractor, $3{\times}3$ DM, SGWB \& UV-FP}\\Live $N{=}8{,}192$ zero-\ttsp{inv\_mm} (\ttsp{2D/4D/5D} seeds, $33.6$M pairs)\\$10.32\times$ compression, $d_{\mathrm{MM}}{=}[3.75,4.02,4.01]$, $\Xi$ $3.79\%$\\$3{\times}3$ BDBJR13 DM: $1.64\times$ (\ttsp{D9}) $\to 7.64\times$ ($10^8$\,GeV)\\Traceless pure-flavor jump $6.45{\times}10^{-24}{\to}1.49{\times}10^{-10}$\\SGWB $4.88{\times}10^{-18}$ ($9.2{\times}10^9\times$ BBN); SM crossover $0$ vs.\ BSM\\$2$-loop UV-FP $\lambda_H(M_{\mathrm{Pl}}){=}{-}0.00012$; $10$-sector $\mathbf{22.74\sigma}$};
+
+\node[bamber,below=0.38cm of d21.south,text width=18.30cm] (audit) {\textbf{Unified Zero-Trust Clean-Room Master Audit (\ttsp{python3 -I -W error verify\_m10\_all\_20261231.py} + \ttsp{3/3} \ttsp{gcc -Werror} C zero-\ttsp{inv\_mm} Engines)}\\[2pt]
+\textbf{36/36} Dedicated Pure-\ttsp{Init} Lean~4.37.1 Theorems (\textbf{329} Cumulative \ttsp{M-Series} $+$ $174$ Track~1 $=$ \textbf{503 Grand Dual-Track Total}, \ttsp{EXIT~0})\;+\;\textbf{15/15 PASS}\;+\;\textbf{19/19} Scope \ttsp{false}};
+
+\draw[arr] (d20) -- (d21);
+\draw[arr] (d21) -- (d22);
+\draw[arr] (d20.south) -- (d20.south |- audit.north);
+\draw[arr] (d21.south) -- (audit.north);
+\draw[arr] (d22.south) -- (d22.south |- audit.north);
+\end{tikzpicture}
+}
+\caption{Architecture of \ttsp{M-10 V1} integrating Milestones \ttsp{D20}, \ttsp{D21}, and \ttsp{D22} under one isolated clean-room verifier certifying $36/36$ new pure-\code{Init} Lean~4.37.1 theorems (surpassing the $500$-theorem dual-track barrier at $503$ total), $3/3$ live zero-\code{inv_mm} C engines up to $N{=}8{,}192$, $15/15$ empirical checks, and $19/19$ union \code{scope_boundary_flags} strictly \code{false}.}
+\label{fig:arch}
+\end{figure}
+
+\section{Boltzmann ISW/Lensing, Kerr Horizon Echoes, Live \texorpdfstring{$N{=}4{,}096$}{N=4,096} Ergosphere, and BHEX Photon Subrings (\ttsp{D20})}\label{sec:d20}
+
+\subsection{Linearized Perturbations, Late-Time ISW, CMB Lensing, and KO-\texorpdfstring{$6$}{6} \texorpdfstring{$S_8$}{S8} Baseline (\ttsp{D20-A})}
+
+To confront \ttsp{M-9 V1}'s late-time dark-energy and $S_8$ frontiers with perturbation-level cosmological observables, \ttsp{D20-A} integrates the linear growth ODE $D'' + \left(2 + \frac{d\ln H}{d\ln a}\right)D' - \frac{3}{2}\Omega_m(a)\left(1 - \frac{3}{5}f_\nu\right)D = 0$ coupled to the exact Limber-projected late-time integrated Sachs--Wolfe (ISW) angular power spectrum $D_\ell^{\mathrm{ISW}}$ and CMB lensing convergence spectrum $C_L^{\kappa\kappa}$ (Table~\ref{tab:d20}). An Einstein--de~Sitter ($\Omega_m{=}1,\Omega_\Lambda{=}0$) control verifies $D(a){=}a$ to $1.332{\times}10^{-10}$ and exact $D_\ell^{\mathrm{ISW}}{=}0.0\,\mu\mathrm{K}^2$. On Planck~2018 flat $\Lambda$CDM ($\chi_*{=}13867.32\,\mathrm{Mpc}$), massless neutrinos yield $\sigma_8{=}0.82609$, $S_8{=}0.84689$ ($+4.170\sigma$ tension with DES-Y3 $0.776\pm 0.017$~\cite{DESY32022}), $D_2^{\mathrm{ISW}}{=}339.22\,\mu\mathrm{K}^2$, and $C_{40}^{\kappa\kappa}{=}2.183{\times}10^{-7}$. Turning on QNS KO-$6$ normal-ordered massive neutrinos ($\sum m_\nu{=}58.718\,\mathrm{meV}$, $f_\nu{=}0.004407$ from \ttsp{D8}/\ttsp{D18-B}) suppresses linear clustering by $\Delta S_8^{(\nu)}{=}{-}0.01489$ to $\sigma_8{=}0.81156$ and $S_8{=}0.83200$---matching Planck CMB lensing ($0.832\pm 0.013$~\cite{Planck2018}) to $0.000\sigma$ and trimming DES-Y3 tension to $+3.294\sigma$ ($+3.208\sigma$ under DESI CPL, $S_8{=}0.83054$).
+
+Exporting \ttsp{D18-D}'s live cover memory timescale $\tau_{\ln N}{=}0.08049$ e-folds (and corridor $\tau{=}0.50$) into $32$-realization stochastic $\Lambda(u)$ ensembles versus a white-noise CSG control ($\tau{=}0$): non-Markovian Cover $\Lambda$ damps excess stochastic ISW forcing $\mathrm{RMS}[d^2(\Phi{-}\Phi_{\Lambda\mathrm{CDM}})/du^2]$ by $1.513\times$ ($0.3778$ vs.\ $0.5716$ at $\tau{=}0.0805$) and $3.749\times$ (at $\tau{=}0.50$), while suppressing Hubble-rate step jitter $d\ln H$ by $3.092\times$ ($0.7243$ vs.\ $2.2395$) to $7.895\times$ and preserving CMB lensing amplitude $A_L{=}0.9982$.
+
+\subsection{First-Principles Boltzmann Horizon Reflectivity and Spin-Amplified Kerr Echoes (\ttsp{D20-B})}
+
+Advancing beyond \ttsp{D18-C}'s fixed phenomenological $R_{\mathrm{eff}}{=}0.10$, \ttsp{D20-B} combines exact 1D Regge--Wheeler potential barrier scattering ($\max\bigl||T_{\mathrm{BH}}|^2+|R_{\mathrm{BH}}|^2-1\bigr|{=}1.85{\times}10^{-10}$, classical horizon $R{=}0$ echo $0.0$) with the microstate Boltzmann horizon reflectivity~\cite{Oshita2020} evaluated on QNS Dou--Sorkin species-scale quanta ($\ell_{\mathrm{sp}}{=}11.225\,\ell_{\mathrm{Pl}}$):
+\begin{equation}\label{eq:rboltz}
+|R_{\mathrm{Boltz}}(\omega)| = \exp\!\left(-\frac{|\omega - m\Omega_H|}{2 T_H}\right), \qquad T_H = \frac{r_+ - r_-}{4\pi(r_+^2 + a^2)}, \qquad \Omega_H = \frac{a}{r_+^2 + a^2}.
+\end{equation}
+For Schwarzschild ($a_*{=}0$, $M\omega_{220}{=}0.37367$), $|R_{\mathrm{Boltz}}|{=}0.009135$ is strongly Boltzmann-suppressed (ET SNR $1.10\sigma$). As black-hole spin increases, the superradiant gap $\omega_{220}{-}2\Omega_H$ closes rapidly: at GW150914 spin ($a_*{=}0.67$, $M_f{=}62\,M_\odot, z{=}0.09$), $|R_{\mathrm{Boltz}}|{=}0.135937$ with echo delay $\Delta t_{\mathrm{det}}{=}280.67\,\mathrm{ms}$ (FFT echoes at $282.6/563.3\,\mathrm{ms}$), remaining safely consistent with LIGO O4/O5 ($\mathrm{SNR}{=}2.04\sigma{<}5\sigma$) while jumping to $\mathbf{16.31\sigma}$ at Einstein Telescope (ET) and $\mathbf{27.19\sigma}$ at Cosmic Explorer (CE). At high spin $a_*{=}0.90$, $|R_{\mathrm{Boltz}}|$ rises $\mathbf{43.287\times}$ over Schwarzschild to $0.39543$ ($\Delta t{=}393.9\,\mathrm{ms}$, LIGO $5.93\sigma$, ET $\mathbf{47.45\sigma}$, CE $\mathbf{79.09\sigma}$), reaching $0.73647$ at $a_*{=}0.98$ (Table~\ref{tab:d20}).
+
+\subsection{Live Zero-\ttsp{inv\_mm} \texorpdfstring{$N{=}4{,}096$}{N=4,096} \ttsp{0-bit} \texorpdfstring{$SU(2)$}{SU(2)} Rotating Ergosphere, SJ Bridge, and BHEX Subrings (\ttsp{D20-C/D})}
+
+Doubling the scale of \ttsp{D19-A}, \code{d20_live_cover_rotating_4096.c} (zero \code{inv_mm}, zero \code{rho_target}) grows live rotating-core $SU(2)$ causal orders up to $N{=}2{,}048$ ($5$ spins $\kappa_J\in[-3,+3]$) and $N{=}4{,}096$ ($3$ spins $\kappa_J\in\{-3,0,+3\}$, $16.78\text{M}$ causal bits per run). At $N{=}2{,}048$, all $5/5$ runs pass \code{0-bit} local $SU(2)$ gauge invariance with $0.0$ vacuum exterior, $d_{\mathrm{MM}}{=}4.228\text{--}4.244$, odd-parity inner-shell ergosphere asymmetry $A_{\mathrm{erg}}\in[-0.1720,+0.1273]$ ($R^2{=}0.99122$), and $40.40\times$ inner/outer radial Lense--Thirring falloff. At live $N{=}4{,}096$, all $3/3$ spins pass \code{0-bit} $SU(2)$ invariance across $16.78\text{M}$ bits ($d_{\mathrm{MM}}{=}3.9618, 3.9617, 3.9460$, mirror-symmetric $A_{\mathrm{erg}}{=}{-}0.18206, -0.00433, +0.18190$). Extracting an interior $n_D{=}141$ causal diamond directly from the live rotating order yields a closed Sorkin--Johnston bridge: CCR error $1.78{\times}10^{-15}$, ambient purity $S{=}0.0$, unitary Page turnover $0{\to}10.309{\to}0$, First Law ratio $0.99990059$, and $\mathrm{QFI}{=}9.702$.
+
+Finally, \ttsp{D20-D} solves the exact Carter-potential elliptic integrals~\cite{Johnson2020} for the Kerr photon shell ($a_*\in[0,0.998]$): equatorial Lyapunov exponents satisfy $\gamma_{\mathrm{eq}}^\pm(a_*){\equiv}\pi$ to $1.332{\times}10^{-14}$ across all spins, polar exponents drop monotonically from $\pi$ to $2.43610$, and minimum shell exponents fall from $\pi$ to $1.32636$, driving a $\mathbf{6.143\times}$ near-horizon extremal Kerr (NHEK) $n{=}1$ subring brightening at $a_*{=}0.998$ ($e^{-\gamma_{\min}}{=}0.26544$ vs.\ $0.04321$). For Black Hole Explorer (BHEX) space-VLBI targeting M87* ($d_{\mathrm{sh}}{=}39.689\,\mu\mathrm{as}$), the universal interferometric visibility period is $\Delta u{=}5.197\,\mathrm{G}\lambda$, the $n{=}1$ ring dominates smooth disk emission by $1.572{\times}10^{10}\times$ at $60\,\mathrm{G}\lambda$, and a $10\%$ non-Kerr shadow/Lyapunov negative control is excluded at $\mathbf{6.67\sigma}$.
+
+\begin{table}[t]
+\centering
+\caption{Summary of Milestone \ttsp{D20} SSOT Results Across Linearized Boltzmann Perturbations, Kerr Boltzmann Echoes, Live Zero-\code{inv_mm} $N{=}4{,}096$ Rotating Ergosphere, and BHEX Photon Subrings.}
+\label{tab:d20}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llll}
+\toprule
+Pillar & Observable / Control & QNS SSOT Value & Benchmark / Control Verification \\
+\midrule
+\ttsp{D20-A} & EdS exact growth \& ISW ctrl & $D(a){-}a \le 1.33{\times}10^{-10}$, $D_\ell^{\mathrm{ISW}}{=}0.0\,\mu\mathrm{K}^2$ & Exact analytic zero-ISW identity \\
+\ttsp{D20-A} & KO-$6$ $\sum m_\nu{=}58.72$\,meV $S_8$ & $\sigma_8{=}0.81156$, $S_8{=}0.83200$ ($0.000\sigma$ Planck) & Massless $\Lambda$CDM $0.84689$; Cover CPL $0.83054$ \\
+\ttsp{D20-A} & Cover $\Lambda$ ISW / $H$-jitter damp & $1.513\times\text{--}3.749\times$ ISW; $3.092\times\text{--}7.895\times$ $d\ln H$ & White-noise CSG $\tau{=}0$ ctrl; $A_L{=}0.9982$ \\
+\ttsp{D20-B} & GW150914 ($a_*{=}0.67$) echo & $|R_{\mathrm{Boltz}}|{=}0.13594$, $\Delta t{=}280.7$\,ms & LIGO $2.04\sigma$; ET $16.31\sigma$; CE $27.19\sigma$; $R{=}0$ ctrl $0.0$ \\
+\ttsp{D20-B} & High-spin ($a_*{=}0.90 / 0.98$) & $|R_{\mathrm{Boltz}}|{=}0.3954 / 0.7365$ ($43.29\times$ boost) & ET $47.45 / 88.38\sigma$; CE $79.09 / 147.29\sigma$; RW unit.\ $1.85{\times}10^{-10}$ \\
+\ttsp{D20-C} & Live $N{=}2048/4096$ ergosphere & $5/5$ \& $3/3$ \ttsp{0-bit} $SU(2)$, $d_{\mathrm{MM}}(4\text{k}){=}3.95\text{--}3.96$ & $R^2{=}0.9912$, $40.40\times$ falloff; SJ Page $0{\to}10.31{\to}0$, 1stLaw $0.99990$ \\
+\ttsp{D20-D} & Carter Kerr photon shell & $\gamma_{\mathrm{eq}}{\equiv}\pi$ ($1.33{\times}10^{-14}$), $\gamma_{\min}{:}\,\pi{\to}1.326$ & $6.143\times$ NHEK boost; BHEX $\Delta u{=}5.197\,\mathrm{G}\lambda$; $10\%$ non-Kerr $6.67\sigma$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\section{Microscopic Horizon Entropy, Unified Non-Abelian \texorpdfstring{$SU(2)_L{\times}U(1)_Y$}{SU(2)LxU(1)Y} Flavor Geometry, Thermal Leptogenesis, \texorpdfstring{$f_{\mathrm{NL}}^{\mathrm{loc}}$}{fNLloc}, and Nonlinear \texorpdfstring{$S_8$}{S8} (\ttsp{D21})}\label{sec:d21}
+
+\subsection{Live Zero-\ttsp{inv\_mm} \texorpdfstring{$N{=}512{\to}4{,}096$}{N=512 to 4,096} Horizon-Microstate Gibbs Entropy and Discrete Shell Impedance (\ttsp{D21-A})}
+
+To test horizon microstate counting and discrete UV reflectivity directly inside live cover growth, \code{d21_live_cover_horizon_microstates_4096.c} logs the exact microscopic Shannon--Gibbs birth entropy $H_{\mathrm{step}}(n){=}-\sum_{c=1}^{K_{\mathrm{cand}}} P_c(n)\ln P_c(n)$ at every event across $N\in\{512, 1024, 2048, 4096\}$ ($3$ seeds/scale, zero \code{inv_mm}, zero \code{rho_target}). Partitioning each emergent poset across a coordinate-free mid-order cut $\Sigma{=}(\Sigma^-,\Sigma^+)$ and future-observer null cones $A{=}J^-(x_{\mathrm{obs}})$, $B{=}V\setminus A$ ($283$ horizons total), strict Dou--Sorkin horizon-crossing links~\cite{DouSorkin2003} grow as $L_{\mathrm{DS}}\propto N^{0.6598}$ ($6.56\to 8.31\to 17.78\to 23.39$), matching the pre-asymptotic external $4$D benchmark \code{MINK_4D} ($N^{0.7689}$) and exceeding external \code{MINK_2D} ($N^{0.0730}$, $O(1)$) by $9.0\times$. Summing $S_{\mathrm{horizon}}^{\mathrm{Gibbs}}{=}\sum_{y\in\partial_{\mathrm{DS}}B} H_{\mathrm{step}}(y)$ establishes linear area proportionality: $R^2_{\mathrm{scale}}{=}0.99485$ ($R^2_{\mathrm{indiv}}{=}0.84803$ across $283$ horizons), slope $s_{\mathrm{link}}{=}0.29993\,\mathrm{nats/link}$ (bounded in $[0.1636, 0.3024]$ across an $8\times$ volume span while $S_{\mathrm{hor}}/S_{\mathrm{bulk}}$ drops monotonically $0.00932\to 0.00557$), and an exact $0.0$ deterministic negative control (\code{K_cand=1}).
+
+Extracting the $16$-shell forward causal-link coordination profile across the live $N{=}4{,}096$ horizon boundary yields impedance contrast $\Delta Z/\bar{Z}{=}0.54638$ ($Z_m{=}\sqrt{k_m/\bar{k}}\in[0.766,1.307]$). Solving the exact 1D discrete wave-equation transfer matrix across dimensionless frequency $\tilde{\omega}{=}\omega\ell_{\mathrm{sp}}$ verifies exact classical IR absorption $|R_{\mathrm{micro}}(10^{-3})|{=}1.50{\times}10^{-5}$ rising $\mathbf{33{,}511.6\times}$ to UV species-scale reflection $|R_{\mathrm{micro}}(1.0)|{=}0.502674$ (Figure~\ref{fig:n8192_echo}b), with scattering unitarity error $2.22{\times}10^{-15}$ and an exact $0.0$ uniform continuum matched-impedance control.
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}
+\begin{axis}[
+  name=ax1,
+  width=8.6cm, height=4.6cm,
+  xmode=log, xmin=800, xmax=9500, ymin=3.45, ymax=6.45,
+  xtick={1024,2048,4096,8192}, xticklabels={$1\text{k}$,$2\text{k}$,$4\text{k}$,$8\text{k}$},
+  xlabel={Live Event Count $N$ (Zero-\ttsp{inv\_mm} C Engine)},
+  ylabel={Diagnostic $d_{\mathrm{MM}}(N)$},
+  title={\scriptsize\bfseries (a) \ttsp{D22-A}: Live $N{=}8{,}192$ Triple-Seed Basin Convergence},
+  label style={font=\scriptsize}, tick label style={font=\scriptsize},
+  legend style={font=\tiny,at={(0.98,0.97)},anchor=north east,fill=white,fill opacity=0.92,draw=qnsGray!50,inner sep=1.6pt},
+  grid=major, grid style={qnsGray!20}
+]
+\addplot[qnsBlue,thick,mark=*,mark size=1.8pt] coordinates {(1024,4.1751) (2048,4.2359) (4096,4.1963) (8192,4.0169)};
+\addlegendentry{4D Seed ($d_0{=}3.73$)}
+\addplot[qnsGreen,thick,mark=square*,mark size=1.7pt] coordinates {(1024,3.8927) (2048,3.9799) (4096,3.9452) (8192,3.7530)};
+\addlegendentry{2D Seed ($d_0{=}1.01$)}
+\addplot[qnsPurple,thick,mark=triangle*,mark size=2.0pt] coordinates {(1024,4.1309) (2048,4.2154) (4096,4.1768) (8192,4.0056)};
+\addlegendentry{5D Seed ($d_0{=}3.59$)}
+\addplot[qnsRed,thick,dashed,mark=x,mark size=2.2pt] coordinates {(1024,6.1099) (2048,5.8833) (4096,5.2627) (8192,4.1723)};
+\addlegendentry{$w_{\mathrm{cov}}{=}0$ Ctrl ($-1.94$)}
+\draw[qnsGray,dotted,thick] (axis cs:800,4.0) -- (axis cs:9500,4.0);
+\node[font=\tiny,fill=white,draw=qnsBlue!60,rounded corners=1.5pt,inner sep=1.6pt,align=left,anchor=west] at (axis cs:870,5.08) {$10.32\times$ compression\\$\Xi$ spread $3.79\%$ at $8$k};
+\end{axis}
+
+\begin{axis}[
+  name=ax2, at={($(ax1.east)+(1.65cm,0)$)}, anchor=west,
+  width=8.6cm, height=4.6cm,
+  xmin=0.0, xmax=1.02, ymin=0.0, ymax=0.86,
+  xlabel={Kerr Spin $a_*$ \;\;|\;\; Scaled UV Frequency $\tilde{\omega}=\omega\ell_{\mathrm{sp}}$},
+  ylabel={Horizon Reflectivity $|R|$},
+  title={\scriptsize\bfseries (b) \ttsp{D20-B}/\ttsp{D21-A}: Boltzmann Echoes \& Shell Impedance},
+  label style={font=\scriptsize}, tick label style={font=\scriptsize},
+  legend style={font=\tiny,at={(0.03,0.97)},anchor=north west,fill=white,fill opacity=0.92,draw=qnsGray!50,inner sep=1.6pt},
+  grid=major, grid style={qnsGray!20}
+]
+\addplot[qnsBlue,thick,mark=*,mark size=1.8pt] coordinates {(0.0,0.0091) (0.3,0.0326) (0.6,0.1031) (0.67,0.1359) (0.8,0.2377) (0.9,0.3954) (0.98,0.7365)};
+\addlegendentry{$|R_{\mathrm{Boltz}}(a_*)|$ (\ttsp{D20-B})}
+\addplot[qnsAmber,thick,mark=square*,mark size=1.7pt] coordinates {(0.001,0.000015) (0.01,0.00152) (0.05,0.0354) (0.1,0.1126) (0.25,0.0183) (0.5,0.1785) (0.8,0.2384) (1.0,0.5027)};
+\addlegendentry{$|R_{\mathrm{micro}}(\tilde{\omega})|$ ($4$k shell)}
+\addplot[qnsGray,thick,dashed] coordinates {(0.0,0.0) (1.0,0.0)};
+\addlegendentry{Uniform / $R{=}0$ Ctrl ($0.0$)}
+\node[font=\tiny,fill=white,draw=qnsBlue!60,rounded corners=1.5pt,inner sep=1.6pt,align=left,anchor=west] at (axis cs:0.035,0.40) {GW150914: $0.136$ (ET $16.3\sigma$)\\$a_*{=}0.90$: $43.3\times$ (CE $79.1\sigma$)};
+\end{axis}
+\end{tikzpicture}%
+}
+\caption{(a)~\ttsp{D22-A} live zero-\code{inv_mm} bit-parallel $N{=}8{,}192$ triple-seed basin convergence: \code{2D}, \code{4D}, and \code{5D} initial seeds converge $10.32\times$ onto the same $4$D pure-cover plateau ($\Xi$ spread $3.79\%$), whereas the $w_{\mathrm{cov}}{=}0$ percolation control plunges by $-1.938$. (b)~Overlay of \ttsp{D20-B} Boltzmann Kerr horizon reflectivity $|R_{\mathrm{Boltz}}(a_*)|$ ($43.3\times$ spin boost at $a_*{=}0.90$) and \ttsp{D21-A} live $N{=}4{,}096$ discrete causal-link shell reflectivity $|R_{\mathrm{micro}}(\tilde{\omega})|$ ($33{,}512\times$ UV/IR rise) against exact zero controls.}
+\label{fig:n8192_echo}
+\end{figure}
+
+\subsection{Unified Locally \texorpdfstring{$SU(2)_L{\times}U(1)_Y$}{SU(2)LxU(1)Y} Gauge-Covariant Quark CKM + Lepton PMNS Geometry (\ttsp{D21-B})}
+
+Upgrading the Abelian hypercharge constructions of \ttsp{D7}/\ttsp{D8} to full non-Abelian electroweak covariance on balanced connected $3$-layer Hasse slabs ($m_s{=}60$, layers $[20,20,20]$) extracted from both real public \code{C17_U2_8k} ($385$ links) and external \code{MINK_4D_8k} ($233$ links), we equip every Hasse link $e{=}(u{\to}v)$ with a shared $SU(2)_L{\times}U(1)_Y$ holonomy $U_e^{(2)}e^{iY A_e}$ using \ttsp{D6}'s anomaly-forced hypercharges ($Y_Q{=}{+}1/6$, $Y_{u_R}{=}{+}2/3$, $Y_{d_R}{=}{-}1/3$, $Y_L{=}{-}1/2$, $Y_{e_R}{=}{-}1$, $Y_{\nu_R}{=}0$, $Y_H{=}{+}1/2$) and \textbf{zero PDG inputs}. Constructing the non-degenerate Higgs doublet ground state $H_d$ ($Y_H{=}{+}1/2$) and its exact $SU(2)_L$-orthogonal charge conjugate $\widetilde{H}{=}i\sigma_2 H_d^*$ ($H_d^\dagger\widetilde{H}\equiv 0$, $\|\widetilde{H}\|{\equiv}\|H_d\|$), then stripping the $Y{=}{+}1/2$ Abelian phase via the non-degenerate scalar reference mode yields a pure-$SU(2)_L$ ($Y{=}0$) covariant doublet frame $(\hat{e}_u,\hat{e}_d)$.
+
+Across a $12$-configuration ensemble on real public \code{C17_U2_8k} (Table~\ref{tab:d21}), the exact same non-Abelian background simultaneously generates hierarchical CKM mixing (off-diagonal $0.00360$, strict corner suppression $|V_{us}|{=}0.06843{>}|V_{cb}|{=}0.02444{>}|V_{ub}|{=}0.01031$, $|J_{\mathrm{CKM}}|{=}6.849{\times}10^{-6}$) and large anarchical Type-I seesaw PMNS mixing (off-diagonal $0.48631$, $\sin^2\theta_{12,23,13}{=}[0.5057,0.2831,0.1890]$, Normal Ordering $m_{\nu_3}/m_{\nu_2}{=}1.774$, $|J_{\mathrm{PMNS}}|{=}2.059{\times}10^{-3}$): a $\mathbf{135.26\times}$ PMNS/CKM mixing inversion and $\mathbf{461.5\times}$ Jarlskog CP amplification (external \code{MINK_4D_8k}: $2961\times$ and $61{,}137\times$). Under arbitrary random vertex-by-vertex $SU(2)_L(x){\times}U(1)_Y(x)$ local gauge transformations, physical mixing magnitudes and Jarlskog invariants remain strictly invariant to $\Delta|V_{\mathrm{CKM}}|{=}1.70{\times}10^{-14}$, $\Delta|U_{\mathrm{PMNS}}|{=}1.39{\times}10^{-13}$, and $\Delta J{=}5.27{\times}10^{-15}$ (unitarity/Takagi err $2.75{\times}10^{-15}$); zero-flux and equal-$Y$ negative controls vanish identically ($\le 1.11{\times}10^{-15}$). Eliminating large-$x$ floating-point cancellation in the Fukugita--Yanagida loop function $f(x)$ for $x{=}(M_j/M_1)^2{>}10^3$ restores exact Davidson--Ibarra compliance across both $8$k orders ($\max|\varepsilon_1|/\varepsilon_1^{\mathrm{DI}}{=}0.06492$ on \code{C17_U2_8k}, $0.00057$ on \code{MINK_4D_8k}).
+
+\subsection{Coupled Leptogenesis ODEs, Starobinsky \texorpdfstring{$f_{\mathrm{NL}}^{\mathrm{loc}}$}{fNLloc}, and Nonlinear Weak-Lensing \texorpdfstring{$S_8$}{S8} Budget (\ttsp{D21-C/D})}
+
+Integrating the stiff coupled Boltzmann ODEs (\code{Radau}, \code{rtol=1e-10}) in comoving yields $(Y_{N_1}, Y_{B-L})$ with exact Bessel $K_1/K_2$, Buchm\"uller--Di~Bari--Pl\"umacher (2005)~\cite{BDP2005} $\Delta L{=}2$ scattering washout ($1.0241\times$ correction at \ttsp{D9}'s $M_1{=}4.543{\times}10^{12}\,\mathrm{GeV}$ and KO-$6$ $\bar{m}{=}0.05085\,\mathrm{eV}$), and exact SM sphaleron $a_{\mathrm{sph}}{=}28/79$ reproduces Planck~2018 $\eta_B{=}6.12{\times}10^{-10}$ at strong washout $K_1{=}28.0$ with $|\varepsilon_1^*|{=}7.2166{\times}10^{-6}$---only $\mathbf{1.61\%}$ of the Davidson--Ibarra bound ($\varepsilon_1^{\mathrm{DI}}{=}4.483{\times}10^{-4}$, $62\times$ headroom), thermal vs.\ zero-init erasure $6.80{\times}10^{-13}$, and all three Sakharov controls exact $0.0$. For \ttsp{D13-D}'s canonical ghost-free Starobinsky scalaron ($c_s{=}1$, residue $+1/2$), Maldacena's squeezed-limit consistency relation~\cite{Maldacena2003} fixes $f_{\mathrm{NL}}^{\mathrm{loc,Planck}}{=}\frac{5}{12}(n_s{-}1){=}\mathbf{-0.014593}$ at $N_*{=}55$ ($+0.014593$ in $\zeta$-convention, $f_{\mathrm{NL}}^{\mathrm{eq}}{=}{-}0.01475$, consistent with Planck~2018~IX $-0.9\pm 5.1$~\cite{Planck2018IX} at $+0.174\sigma$), yielding Sector~\#9's killer trigger: any $5\sigma$ SPHEREx/CMB-S4 detection $|f_{\mathrm{NL}}^{\mathrm{loc}}|{>}1.0$ ($5.03\sigma$ at $f_{\mathrm{NL}}{=}2.5$) falsifies QNS single-scalaron $R^2$ inflation.
+
+Finally, integrating Mead et~al.\ (2021) HMCode-2020/BAHAMAS AGN baryonic suppression~\cite{Mead2021} over the cosmic-shear weak-lensing kernel ($k_{\mathrm{peak}}{\approx}0.85\,h\,\mathrm{Mpc}^{-1}$) versus the linear CMB-lensing kernel ($k_{\mathrm{peak}}{\approx}0.055\,h\,\mathrm{Mpc}^{-1}$) on top of \ttsp{D20-A}'s QNS KO-$6$ $+$ Cover CPL floor ($S_8{=}0.83054$) shows that external strong AGN feedback ($\log_{10}T_{\mathrm{AGN}}{=}8.0$) lowers $S_8^{\mathrm{WL}}$ to $\mathbf{0.77302}$ (DES-Y3 $-0.175\sigma$, KiDS-1000 $+0.584\sigma$) while shifting CMB lensing by $<1\%$ ($A_L{=}0.99078$, Planck $-0.408\sigma$; Figure~\ref{fig:flavor_s8}b). Because AGN hydrodynamics is external astrophysical baryonic physics not derived from QNS Cover Dynamics, the flag \code{unconditional_s8_tension_full_resolution_claim} stays strictly \code{false}.
+
+\begin{table}[t]
+\centering
+\caption{Summary of Milestone \ttsp{D21} SSOT Results Across Live Horizon Microstates, Unified Non-Abelian $8$k Flavor Geometry, Coupled Leptogenesis, Primordial Non-Gaussianity, and Nonlinear Weak-Lensing $S_8$.}
+\label{tab:d21}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llll}
+\toprule
+Pillar & Observable / Control & QNS SSOT Value & Benchmark / Control Verification \\
+\midrule
+\ttsp{D21-A} & Live $N{=}512{\to}4096$ Dou--Sorkin & $L_{\mathrm{DS}}{\propto}N^{0.6598}$, $R^2_{\mathrm{scale}}{=}0.99485$, $s_{\mathrm{link}}{=}0.2999$ & \code{MINK_4D} $0.7689$; \code{MINK_2D} $0.0730$; \code{K_cand=1} $0.0$ \\
+\ttsp{D21-A} & Live $N{=}4096$ shell impedance & $|R_{\mathrm{IR}}(10^{-3})|{=}1.50{\times}10^{-5}\to |R_{\mathrm{UV}}(1.0)|{=}0.5027$ & $33{,}512\times$ UV/IR rise; unit.\ $2.22{\times}10^{-15}$; uniform ctrl $0.0$ \\
+\ttsp{D21-B} & \code{C17_U2_8k} $SU(2)_L{\times}U(1)_Y$ & PMNS/CKM $135.26\times$, $|J_{\mathrm{PMNS}}/J_{\mathrm{CKM}}|{=}461.5\times$ & Local gauge err $1.70{\times}10^{-14}$; $0$-flux \& eq-$Y$ ctrls $\le 10^{-15}$ \\
+\ttsp{D21-B} & \code{MINK_4D_8k} external bench. & PMNS/CKM $2961.1\times$, $|J_{\mathrm{PMNS}}/J_{\mathrm{CKM}}|{=}61{,}137\times$ & Local gauge err $4.21{\times}10^{-13}$; $\max|\varepsilon_1|/\varepsilon_1^{\mathrm{DI}}{=}0.00057$ \\
+\ttsp{D21-C} & Unflavored Boltzmann ($\Delta L{=}2$) & $\eta_B{=}6.12{\times}10^{-10}$, $|\varepsilon_1^*|{=}7.217{\times}10^{-6}$ ($1.61\%$ DI) & Init erasure $6.80{\times}10^{-13}$; $\Delta L{=}2$ $1.024\times$; $3/3$ Sakharov $0.0$ \\
+\ttsp{D21-C} & Starobinsky $R^2$ $f_{\mathrm{NL}}^{\mathrm{loc}}$ ($N_*{=}55$) & $-0.014593$ (Planck) / $+0.014593$ ($\zeta$), $c_s{=}1$ & Planck IX $+0.174\sigma$; SPHEREx killer $|f_{\mathrm{NL}}^{\mathrm{loc}}|{>}1.0$ \\
+\ttsp{D21-D} & Nonlinear $S_8^{\mathrm{WL}}$ (AGN $7.8 / 8.0$) & $S_8^{\mathrm{WL}}{=}0.7943 / 0.7730$ (DES $+1.08 / -0.18\sigma$) & DMO ctrl $1.000$; CMB lensing $A_L{=}0.995 / 0.991$ ($-0.41\sigma$) \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\section{Live \texorpdfstring{$N{=}8{,}192$}{N=8,192} Triple-Seed Cover Attractor, \texorpdfstring{$3{\times}3$}{3x3} Flavored Leptogenesis, SGWB, 2-Loop UV-FP RG, and Ten-Sector Falsification (\ttsp{D22})}\label{sec:d22}
+
+\subsection{Live Zero-\ttsp{inv\_mm} \texorpdfstring{$N{=}8{,}192$}{N=8,192} Triple-Seed Basin Convergence (\ttsp{D22-A})}
+
+Motivated by our desktop Phase~25 (\code{gm=25}) forensic audit---where both \code{inv_mm=0} arms remained cleanly unlatched (\code{FUV1} passing $3/4$ official and $2/5$ five-seed $4/4$) yet straddled the pure-cover fixed point symmetrically from opposite sides ($\Xi_{\mathrm{FUV1}}{=}0.354 < \Xi^* < \Xi_{\mathrm{F4D1}}{=}0.601$)---\ttsp{D22-A} implements a $128$-word bit-parallel geometric-skip C engine (\code{d22_live_cover_n8192_symmetric_attractor.c}, zero \code{inv_mm}, zero \code{rho_target}) featuring a symmetric pure-cover $\Xi$-centering restoring term at $\alpha_{\mathrm{cov}}^*{=}1/2$. Running three independent realizations per arm up to \textbf{live $N{=}8{,}192$} ($33.55\text{M}$ pairs/run, $\sim 3\,\mathrm{s}$/run) from three contrasting initial dimensions (\code{2D}, \code{4D}, \code{5D} seeds at $N_0{=}32$, initial $d_{\mathrm{MM}}$ spread $2.7238$) yields Figure~\ref{fig:n8192_echo}a: all three arms converge onto a flat $4$D plateau at $N{=}8{,}192$ ($d_{\mathrm{MM}}{=}[3.7530, 4.0169, 4.0056]$, spread $0.2639$, $\mathbf{10.32\times}$ basin compression), with $\Xi(8192)$ agreeing across all three initial dimensions to $\mathbf{3.79\%}$ ($0.00443\text{--}0.00460$), late Hasse link degree agreeing to $1.88\%$ ($7.713\text{--}7.859$), and $1024{\to}8192$ drift $\le 0.158$. In stark contrast, removing Hasse-cover selection ($w_{\mathrm{cov}}{=}0$ percolation control) suffers a $-1.9375$ dimension plunge ($6.110\to 4.172$) and $3.65\times$ collapsed $\Xi$ ($0.00123$, maximal entropy $H{=}3.178{=}\ln 24$), while \code{K_cand=1} verifies exact $H{=}0.0$.
+
+\subsection{Full \texorpdfstring{$3{\times}3$}{3x3} Flavored Quantum-Kinetic Density-Matrix Leptogenesis (\ttsp{D22-B})}
+
+Because \ttsp{D9}'s $M_1{=}4.543{\times}10^{12}\,\mathrm{GeV}$ sits right near the SM $\tau$-Yukawa decoherence transition ($T_\tau{\sim}10^{12}\,\mathrm{GeV}$), \ttsp{D22-B} integrates the exact $10$-component $3{\times}3$ Hermitian quantum-kinetic density-matrix Boltzmann equations (Blanchet--Di~Bari--Jones--Raffelt~2013~\cite{BDBJR2013}) with exact rank-$2$ Hermitian CP-asymmetry matrix $\varepsilon^{(1)}{=}cv^\dagger+vc^\dagger$ (satisfying $P_\perp\varepsilon^{(1)}P_\perp{=}0$ to $1.44{\times}10^{-21}$, flavor branching $p_{e,\mu,\tau}{=}[0.2305,0.3137,0.4558]$, $K_1{=}28.0$, exact double-commutator $\tau/\mu$ Yukawa decoherence, and Hermiticity error $0.0$):
+\begin{itemize}[leftmargin=1.4em,itemsep=0.4pt,topsep=1.5pt]
+\item \textbf{Smooth multi-regime enhancement (Figure~\ref{fig:flavor_s8}a):} High-scale $M_1{=}10^{14}\,\mathrm{GeV}$ recovers the decoherence-off scalar limit ($6.267{\times}10^{-10}$) to $3.81\%$ ($1.038\times$). Partial $\tau$-decoherence at \ttsp{D9}'s $M_1{=}4.543{\times}10^{12}\,\mathrm{GeV}$ enhances yield by $\mathbf{1.6381\times}$, lowering the required CP asymmetry for Planck $\eta_B{=}6.12{\times}10^{-10}$ to $|\varepsilon_1^*|{=}4.3019{\times}10^{-6}$ ($\mathbf{0.96\%}$ of the Davidson--Ibarra bound, $104\times$ headroom). Lowering $M_1$ into the $2$-flavor ($10^{11}\,\mathrm{GeV}$) and deep $3$-flavor ($10^8\,\mathrm{GeV}$) regimes boosts efficiency to $2.4929\times$ and $\mathbf{7.6376\times}$ while damping off-diagonal coherence from $8.31{\times}10^{-10}$ to $7.64{\times}10^{-26}$.
+\item \textbf{Initial-condition erasure \& transitional memory:} Thermal vs.\ zero initial $N_1$ erasure holds to $1.02{\times}10^{-12}$ (unflavored) and $1.87\%$ (deep $3$-flavor $10^8\,\mathrm{GeV}$), while cleanly capturing the genuine BDBJR13 partial-decoherence initial-condition memory ($64.96\%$) right at the transitional $\tau$ threshold.
+\item \textbf{Purely-flavored traceless smoking gun ($\mathrm{Tr}(\varepsilon^{(1)}){\equiv}0$):} Choosing $v\perp c$ returns exact zero asymmetry with decoherence off ($\eta_B{=}6.45{\times}10^{-24}$), leaping $>13$ decades to $1.492{\times}10^{-10}$ at \ttsp{D9}'s $M_1$ and $2.304{\times}10^{-9}$ at $10^8\,\mathrm{GeV}$; all three Sakharov negative controls return exact $0.0$.
+\end{itemize}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}
+\begin{axis}[
+  name=bx1,
+  width=8.6cm, height=4.6cm,
+  ybar, bar width=9.5pt,
+  ymin=0, ymax=9.4,
+  symbolic x coords={Unflav,1e14,D9,1e11,1e8},
+  xtick=data,
+  xticklabels={Unflav,$10^{14}$,\ttsp{D9} $4.5{\times}10^{12}$,$10^{11}$,$10^{8}$},
+  xlabel={Right-Handed Neutrino Scale $M_1$ (GeV)},
+  ylabel={Flavor Boost $\eta_B^{\mathrm{DM}} / \eta_B^{\mathrm{unflav}}$},
+  title={\scriptsize\bfseries (a) \ttsp{D22-B}: $3{\times}3$ Density-Matrix Leptogenesis},
+  label style={font=\scriptsize}, tick label style={font=\scriptsize},
+  nodes near coords, every node near coord/.append style={font=\tiny,yshift=1pt},
+  grid=major, grid style={qnsGray!20}
+]
+\addplot[draw=qnsBlue,fill=qnsBlue!35] coordinates {(Unflav,1.00) (1e14,1.04) (D9,1.64) (1e11,2.49) (1e8,7.64)};
+\node[font=\tiny,fill=white,draw=qnsPurple!60,rounded corners=1.5pt,inner sep=1.8pt,align=left] at (axis cs:1e14,6.4) {Traceless $\mathrm{Tr}(\varepsilon){=}0$:\\Off: $6.45{\times}10^{-24}$\\On (\ttsp{D9}): $1.49{\times}10^{-10}$\\On ($10^8$): $2.30{\times}10^{-9}$};
+\end{axis}
+
+\begin{axis}[
+  name=bx2, at={($(bx1.east)+(1.65cm,0)$)}, anchor=west,
+  width=8.6cm, height=4.6cm,
+  xmin=0.5, xmax=5.5, ymin=0.73, ymax=0.868,
+  xtick={1,2,3,4,5}, xticklabels={DMO,7.6,7.8,8.0,8.2},
+  xlabel={HMCode-2020 / BAHAMAS AGN $\log_{10}(T_{\mathrm{AGN}}/\mathrm{K})$},
+  ylabel={Effective Amplitude $S_8$},
+  title={\scriptsize\bfseries (b) \ttsp{D21-D}: Weak-Lensing vs.\ CMB-Lensing $S_8$},
+  label style={font=\scriptsize}, tick label style={font=\scriptsize},
+  legend style={font=\tiny,at={(0.03,0.03)},anchor=south west,fill=white,fill opacity=0.92,draw=qnsGray!50,inner sep=1.6pt},
+  grid=major, grid style={qnsGray!20}
+]
+\fill[qnsGreen!14] (axis cs:0.5,0.759) rectangle (axis cs:5.5,0.793);
+\fill[qnsBlue!10] (axis cs:0.5,0.819) rectangle (axis cs:5.5,0.845);
+\addplot[qnsBlue,thick,mark=*,mark size=1.8pt] coordinates {(1,0.83054) (2,0.82968) (3,0.82849) (4,0.82670) (5,0.82409)};
+\addlegendentry{$S_8^{\mathrm{CMB}}$ ($A_L{\ge}0.985$)}
+\addplot[qnsRed,thick,mark=square*,mark size=1.8pt] coordinates {(1,0.83054) (2,0.81256) (3,0.79431) (4,0.77302) (5,0.74872)};
+\addlegendentry{$S_8^{\mathrm{WL}}$ (KO-$6$ $+$ AGN)}
+\addplot[qnsGray,dashed,thick] coordinates {(0.5,0.84689) (5.5,0.84689)};
+\addlegendentry{Massless $\Lambda$CDM ($0.847$)}
+\node[font=\tiny,text=qnsBlue!80!black,anchor=east] at (axis cs:5.42,0.857) {Planck Lens $0.832{\pm}0.013$};
+\node[font=\tiny,text=qnsGreen!60!black,anchor=east] at (axis cs:5.42,0.785) {DES-Y3 $0.776{\pm}0.017$};
+\end{axis}
+\end{tikzpicture}%
+}
+\caption{(a)~\ttsp{D22-B} $3{\times}3$ Hermitian quantum-kinetic density-matrix leptogenesis enhancement from the unflavored limit through \ttsp{D9}'s $M_1{=}4.543{\times}10^{12}\,\mathrm{GeV}$ ($1.64\times$) to the deep $3$-flavor regime ($7.64\times$), inset showing the $>13$-decade purely-flavored traceless jump. (b)~\ttsp{D21-D} scale-dependent $S_8$ separation: external BAHAMAS AGN feedback ($\log_{10}T_{\mathrm{AGN}}{=}8.0$) brings weak-lensing $S_8^{\mathrm{WL}}$ onto DES-Y3 ($-0.175\sigma$) while leaving linear CMB lensing intact ($A_L{=}0.9908$).}
+\label{fig:flavor_s8}
+\end{figure}
+
+\subsection{Cosmological SGWB, Coupled 2-Loop UV-FP RG, and Complete Ten-Sector 2026--2040 Matrix (\ttsp{D22-C/D})}
+
+Evaluating \ttsp{D13-D}'s red-tilted Starobinsky $R^2$ tensor spectrum ($r{=}0.003498$, $n_t{=}{-}0.0004372$, $T_{\mathrm{rh}}{=}4.543{\times}10^{12}\,\mathrm{GeV}$, $f_{\mathrm{rh}}{=}118.1\,\mathrm{kHz}$) across $16$ decades of frequency yields a flat primordial plateau $\Omega_{\mathrm{GW}}^{\mathrm{inf}}h^2{=}5.49{\times}10^{-18}$ ($30\,\mathrm{nHz}$), $4.88{\times}10^{-18}$ ($3\,\mathrm{mHz}$ LISA), and $4.85{\times}10^{-18}$ ($100\,\mathrm{Hz}$ ET/CE), with integrated BBN energy density $1.955{\times}10^{-16}$ sitting $\mathbf{9.205{\times}10^9\times}$ below the $1.8{\times}10^{-6}$ ceiling and safely below LVK~O3 ($5.8{\times}10^{-9}$). Because QNS predicts the minimal SM Higgs ($m_H{=}125.1\,\mathrm{GeV}{>}m_c^{\mathrm{lattice}}{=}72.0\,\mathrm{GeV}$), the electroweak transition is a smooth analytic crossover producing $\Omega_{\mathrm{GW}}^{\mathrm{EWPT}}{=}0.0$ in LISA---contrasting dramatically with an explicit BSM strong first-order EWPT sound-wave control~\cite{Caprini2016} ($\alpha{=}0.25,\beta/H_*{=}100,v_w{=}0.95$: $f_{\mathrm{peak}}{=}2.022\,\mathrm{mHz}$, $\Omega_{\mathrm{GW}}h^2{=}5.90{\times}10^{-11}$, LISA $4$-yr SNR $\mathbf{10{,}893.7\sigma}$) and a blue-tilted primordial control ($n_t{=}{+}0.65$, excluded by both BBN $5.24{\times}10^{-4}$ and LVK $1.19{\times}10^{-6}$).
+
+Integrating the exact coupled $2$-loop SM RG equations~\cite{Buttazzo2013} ($g_1,g_2,g_3,y_t,\lambda_H$) from $M_t{=}172.76\,\mathrm{GeV}$ to $M_{\mathrm{Pl}}{=}2.435{\times}10^{18}\,\mathrm{GeV}$ reproduces pure-SM metastability ($\mu_{\mathrm{instab}}{=}4.805{\times}10^9\,\mathrm{GeV}$, $\lambda_H(M_{\mathrm{Pl}}){=}{-}0.01532$, $\max\alpha_i{=}0.1083$, zero Landau pole). Switching on QNS species-scale gravitational asymptotic-safety running~\cite{ShaposhnikovWetterich2010} smoothly above $\Lambda_{\mathrm{sp}}{=}1.088{\times}10^{18}\,\mathrm{GeV}$ (\ttsp{D17-C}) lowers $g_1(M_{\mathrm{Pl}})$ from $0.6058$ to $0.4027$ and tames $\lambda_H(M_{\mathrm{Pl}})$ to $\mathbf{-0.00012}$ (vs.\ the non-asymptotically-free $N_g{=}9, b_0{=}{-}3$ control hitting a QCD Landau pole at $2.803{\times}10^9\,\mathrm{GeV}$). Together, \ttsp{D20}--\ttsp{D22} seal the complete \textbf{Ten-Sector 2026--2040 QNS Master Falsification Matrix} (Table~\ref{tab:10sec}), with $10/10$ sectors currently consistent and additive Fisher significance $F_{\mathrm{tot}}{=}\sum_{i=1}^{10}\mathrm{SNR}_i^2{=}517.08$ ($\mathbf{22.74\sigma}$).
+
+\begin{table}[t]
+\centering
+\caption{Complete Ten-Sector 2026--2040 QNS Master Experimental Falsification Matrix (\ttsp{D22-D}; $10/10$ Currently Consistent, $F_{\mathrm{tot}}{=}517.08$, $22.74\sigma$).}
+\label{tab:10sec}
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{r>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{5.5cm}>{\raggedright\arraybackslash}p{3.3cm}>{\raggedright\arraybackslash}p{4.8cm}r}
+\toprule
+\# & Experimental Domain & QNS Prediction \& Origin & Next-Gen Facilities & Killer Falsification Trigger & SNR \\
+\midrule
+1 & CMB Primordial B-Modes & $r{=}0.00350\pm 0.0005$, exact $r{=}{-}8n_t$ (\ttsp{D13/D17}) & LiteBIRD $+$ CMB-S4 & $r{>}0.010$ or $r{<}0.001$ at $5\sigma$ & $7.0\sigma$ \\
+2 & Dark Energy $w(z)$, ISW, $S_8$ & Cover $\Lambda$ ($1.5\text{--}3.8\times$ ISW damp), $S_8^{\mathrm{lin}}{=}0.832$, WL AGN (\ttsp{D18--D21}) & DESI $+$ Euclid $+$ Rubin $+$ SO & White-noise ISW spikes or ${>}4\sigma$ post-kSZ $S_8$ deficit & $4.5\sigma$ \\
+3 & Neutrino Ordering \& $0\nu\beta\beta$ & NO $\sum m_\nu{\ge}58.72$\,meV; $m_{\beta\beta}{\in}[1.48,3.69]$\,meV (\ttsp{D8/D21}) & JUNO $+$ LEGEND / nEXO & JUNO confirms IO or $m_{\beta\beta}{>}15$\,meV & $5.0\sigma$ \\
+4 & Proton Decay $p{\to}e^+\pi^0$ & $SO(10)$ $1.22{\times}10^{35}$\,yr; desert $1.88{\times}10^{44}$\,yr (\ttsp{D9/D18}) & Hyper-Kamiokande & Detection falsifies single-step desert to $\Lambda_{\mathrm{sp}}$ & $3.5\sigma$ \\
+5 & QCD Axion \& Flavored $M_1$ & Shared $M_1{=}4.54{\times}10^{12}$\,GeV: $m_a{=}1.25/7.53\,\mu$eV, DM $\eta_B$ (\ttsp{D9/D22}) & ADMX $+$ DMRadio $+$ MADMAX & Full DFSZ exclusion across $1\text{--}60\,\mu$eV & $5.0\sigma$ \\
+6 & 3G Kerr Ringdown \& Echoes & $|R_{\mathrm{Boltz}}|{=}0.136$, $280.7$\,ms; $43.3\times$ boost $a_*{=}0.90$ (\ttsp{D20/D21}) & Einstein Tel.\ $+$ Cosmic Expl. & ${>}1\%$ QNM shift or $|R_{\mathrm{Boltz}}|{<}0.03$ at $a_*{\ge}0.85$ & $16.3\sigma$ \\
+7 & Kerr Shadows \& Subrings & M87* $39.69\,\mu$as, BHEX $\Delta u{=}5.197\,\mathrm{G}\lambda$, $6.14\times$ NHEK (\ttsp{D19/D20}) & ngEHT $+$ BHEX & ${>}5\%$ photon-ring diameter/Lyapunov deviation & $6.7\sigma$ \\
+8 & Luminal Tensor Speed $c_T$ & Exact IR $c_T{=}c$, $m_g{=}0$, $|A_4|{=}8.45{\times}10^{-79}\,\mathrm{peV}^{-2}$ (\ttsp{D17/D19}) & LISA $+$ ET/CE sirens & Confirmed $c_T{\ne}c$, $m_g{>}0$, or ghost pole ${<}\Lambda_{\mathrm{sp}}$ & $5.0\sigma$ \\
+9 & Primordial $f_{\mathrm{NL}}^{\mathrm{loc}}$ & $f_{\mathrm{NL}}^{\mathrm{loc}}{=}{-}0.01459$ (Planck, $N_*{=}55,c_s{=}1$) (\ttsp{D13/D21}) & SPHEREx $+$ CMB-S4 / Euclid & Any $5\sigma$ detection $|f_{\mathrm{NL}}^{\mathrm{loc}}|{>}1.0$ & $5.0\sigma$ \\
+10 & Cosmological SGWB \& EWPT & Plateau $4.88{\times}10^{-18}$ ($3$\,mHz); ZERO EWPT crossover (\ttsp{D9/D22}) & LISA $+$ DECIGO $+$ ET/CE & LISA EWPT peak ${>}10^{-12}$ or blue-tilted $n_t{>}{+}0.1$ & $5.0\sigma$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\section{Formal Verification (\texorpdfstring{$503$}{503} Grand Total Theorems), Clean-Room Audit, and Explicit Scope Boundaries}\label{sec:audit}
+
+Extracting \code{M10_BoltzmannISW_Echoes_NonAbelianFlavor_FlavoredLeptogenesis_N8192_Supplement_v1_20261231.zip} ($24$ files, $138{,}056\,\mathrm{B}$) into a blank temporary directory and executing \ttsp{python3 -I -W error verify\_m10\_all\_20261231.py} independently compiles all $3/3$ live zero-\code{inv_mm} C engines under \ttsp{gcc -O3 -shared -fPIC -Wall -Wextra -Werror}, checks all $15/15$ empirical invariants and negative controls, verifies zero legacy terminology, and type-checks all $36/36$ new zero-import pure-\code{Init} Lean~4.37.1 theorems (\ttsp{EXIT~0}, $0$ \code{sorry}, $0$ \code{axiom}, $0$ \code{Lean.ofReduceBool}; Table~\ref{tab:lean}), crossing the \textbf{$500$-theorem formal benchmark} at \textbf{$329$ Track~2 \ttsp{M-Series} $+$ $174$ Track~1 $=$ $503$ grand dual-track theorems} (combined SSOT+Lean+C SHA-256 \code{f83885013a1a37fd}).
+
+\begin{table}[t]
+\centering
+\caption{Dedicated Pure-\code{Init} Lean~4.37.1 Formal Verification Kernels in \ttsp{M-10 V1} ($36/36$ \ttsp{EXIT~0}, Reaching $329$ \ttsp{M-Series} / $503$ Grand Dual-Track Total).}
+\label{tab:lean}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l>{\raggedright\arraybackslash}p{7.4cm}c>{\raggedright\arraybackslash}p{8.4cm}}
+\toprule
+Milestone & Lean~4.37.1 Formal Kernel (SHA-256 Prefix) & Thms & Core Formalized Results (\code{0} imports, \code{0} \code{sorry}, \ttsp{EXIT~0}) \\
+\midrule
+\ttsp{D20} & \code{QNS_D20_Boltzmann_ISW_Echoes_Ergosphere_Kernel_V1.lean} (\code{73240626}) & $12$ & EdS zero-ISW identity, KO-$6$ $\nu$-suppression of $S_8$, non-Markovian ISW/Hubble damping, Kerr $T_H$ \& superradiant gap, Boltzmann reflectivity bounds, RW unitarity, live $4$k odd-parity ergosphere, SJ Page symmetry, Carter equatorial $\gamma_{\mathrm{eq}}{\equiv}\pi$, BHEX dominance, $305$ cumulative \\
+\ttsp{D21} & \code{QNS_D21_MicroHorizon_Flavor_Baryogenesis_NonGauss_Kernel_V1.lean} (\code{34a37aaa}) & $12$ & Dou--Sorkin $(d{-}2)/d$ exponents ($1/2$ vs.\ $0$), Gibbs horizon area linearity \& \code{K_cand=1} zero ctrl, transfer-matrix unitarity/matched zero ctrl, pointwise $SU(2)_L$ $H^\dagger\widetilde{H}{\equiv}0$, $5$-bilinear $U(1)_Y$ cancellation, zero-flux/equal-$Y$ CP ctrls, exact $a_{\mathrm{sph}}{=}28/79$, triple Sakharov ctrls, Maldacena $f_{\mathrm{NL}}^{\mathrm{loc}}$, $S_8$ scale hierarchy, $9$-sector guard, $317$ cumulative \\
+\ttsp{D22} & \code{QNS_D22_N8192_FlavoredLep_SGWB_UVFP_Kernel_V1.lean} (\code{0c87643e}) & $12$ & Pure-cover $\Xi{=}4c^2/9$ scaling, symmetric $\Xi$-restoring sign law, double-commutator tracelessness, purely-flavored traceless non-zero mechanism, $3{\times}3$ Sakharov ctrls, Starobinsky $r{=}{-}8n_t{<}0$, minimal SM $m_H{>}m_c$ crossover, BBN $10^9\times$ margin, $SU(3)$ $b_0(N_g){=}33{-}4N_g$ ($N_g{\le}8$), gravitational UV-FP $\beta_\lambda$ stabilization, $10$-sector guard, \textbf{$329$ \ttsp{M-Series} / $503$ grand total} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\textbf{Explicit Scope Boundaries and Open Problems:} All $19/19$ deduplicated union unconditional \code{scope_boundary_flags} across \ttsp{D20}--\ttsp{D22} remain strictly \code{false} in \code{M10_Master_DualEngine_Audit_20261231.json}, transparently bounding seven open problems: (1)~proving an analytical $N{\to}\infty$ $4$D continuum thermodynamic limit and closing desktop Phase~25 (\code{gm=25}, $0/2$ official $4/4$ at \code{inv_mm=0}) into unconditional dual-arm $4/4$ zero-deficit convergence; (2)~fixing the continuum Bekenstein--Hawking $1/(4G_N)$ prefactor and the exact trans-Planckian redshift map from live discrete horizon-shell impedance to macroscopic QNM Boltzmann echoes; (3)~deriving exact PDG CKM/PMNS angles and every complex entry of the $3{\times}3$ leptogenesis matrix with zero free parameters directly from discrete causal holonomies; (4)~embedding non-Markovian Cover $\Lambda$ inside a full nonlinear \ttsp{CLASS}/\ttsp{CAMB} $+$ hydrodynamical $N$-body pipeline (acknowledging that external BAHAMAS AGN feedback is not derived from QNS Cover Dynamics); (5)~extending BHEX photon-ring forecasts to full relativistic GRMHD plasma transfer and LISA/PTA SGWB forecasts to astrophysical foreground separation; (6)~computing non-perturbative quantum-gravity bispectrum loops beyond tree-level Starobinsky inflation; and (7)~proving non-perturbative discrete-to-continuum FRG asymptotic safety, UV-completion uniqueness, and radiative electroweak hierarchy stability ($v_{\mathrm{EW}}/\Lambda_{\mathrm{sp}}{\sim}10^{-16}$).
+
+\vspace{-5pt}
+{\scriptsize\raggedright
+\begin{thebibliography}{99}\setlength{\itemsep}{-1.3pt}\setlength{\parskip}{0pt}
+\bibitem{Ma2026Covkk} N.~Ma, \emph{Covkk KR Entropy Suppression (Cosmogenesis Paper~1)}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25640568}{doi:10.5281/zenodo.25640568}.
+\bibitem{Ma2026CP25} N.~Ma, \emph{CP25 Cov22 Emergent Causal-Order Cosmogenesis}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25649226}{doi:10.5281/zenodo.25649226}.
+\bibitem{Ma2026C17} N.~Ma, \emph{Zero-Fixed-Coupling Self-Regulated Cover Dynamics on Finite Causal Orders (\ttsp{C-17 V1})}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25746071}{doi:10.5281/zenodo.25746071}.
+\bibitem{Ma2026M1} N.~Ma, \emph{Pure-Order Matter \& Gauge Origin on Emergent 4D Causal Spacetimes (\ttsp{M-1 V1})}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25794174}{doi:10.5281/zenodo.25794174}.
+\bibitem{Ma2026M2} N.~Ma, \emph{Chiral Anomaly Cancellation, Three-Generation CKM/Jarlskog Structure, and GUT/Seesaw Prototypes on Emergent Causal Orders (\ttsp{M-2 V1})}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25799490}{doi:10.5281/zenodo.25799490}.
+\bibitem{Ma2026M3} N.~Ma, \emph{Pure-Order Spectral Action, Dynamical EWSB, and Conditional Born Rule $q{=}2$ Uniqueness (\ttsp{M-3 V1})}, Preprint (2026).
+\bibitem{Ma2026M4} N.~Ma, \emph{Multi-Step Pure-Order Causal RG Blocking, Zero-$\beta$ Running, and Composite-Higgs Focusing (\ttsp{M-4 V1})}, Preprint (2026).
+\bibitem{Ma2026M5} N.~Ma, \emph{Zero-$SU(5)$ Hypercharge Uniqueness, Triple-Lock $N_c{=}3$ Selection, and CKM/CP Emergence (\ttsp{M-5 V1})}, Preprint (2026).
+\bibitem{Ma2026M6} N.~Ma, \emph{Zero-PDG Type-I Seesaw, Strong-CP/Axion Relaxation, KO-$6$ Gauge Selection, and BDG Dark Energy (\ttsp{M-6 V1})}, Preprint (2026).
+\bibitem{Ma2026M7} N.~Ma, \emph{Live Matter--Gravity Backreaction, Spin-$2$ Graviton, KO-$6$ Selection, $SU(3)$ Confinement, and Starobinsky CMB (\ttsp{M-7 V1})}, Preprint (2026).
+\bibitem{Ma2026M8} N.~Ma, \emph{Causal-Diamond Entanglement Equilibrium Derivation of the Einstein Field Equations, Gibbs Equilibrium, KO-$6$ Sakharov Gravity, GW, BH Thermodynamics, Dou--Sorkin Area Law, and Everpresent $\Lambda$ (\ttsp{M-8 V1})}, Preprint (2026).
+\bibitem{Ma2026M9} N.~Ma, \emph{Unitary Page Curves, Asymptotic Safety and Ghost-Free UV Gravity, Rotating Kerr Black Holes and Live Zero-\ttsp{inv\_mm} Gravitomagnetic Frame-Dragging, Non-Markovian Dark Energy $w(z)$, and Eight-Sector Falsification (\ttsp{M-9 V1})}, Preprint (2026).
+\bibitem{RideoutSorkin1999} D.~P.~Rideout and R.~D.~Sorkin, \emph{A classical sequential growth dynamics for causal sets}, Phys.\ Rev.\ D \textbf{61} (1999) 024002.
+\bibitem{DouSorkin2003} D.~Dou and R.~D.~Sorkin, \emph{Black hole entropy as causal links}, Found.\ Phys.\ \textbf{33} (2003) 279.
+\bibitem{Oshita2020} N.~Oshita, Q.~Wang and N.~Afshordi, \emph{On reflectivity of quantum black hole horizons}, JCAP \textbf{04} (2020) 016.
+\bibitem{Johnson2020} M.~D.~Johnson et al., \emph{Universal interferometric signatures of a black hole's photon ring}, Sci.\ Adv.\ \textbf{6} (2020) eaaz1310.
+\bibitem{BDP2005} W.~Buchm\"uller, P.~Di~Bari and M.~Pl\"umacher, \emph{Leptogenesis for pedestrians}, Annals Phys.\ \textbf{315} (2005) 305.
+\bibitem{BDBJR2013} S.~Blanchet, P.~Di~Bari, D.~A.~Jones and G.~G.~Raffelt, \emph{Density matrix equations for leptogenesis}, JCAP \textbf{01} (2013) 041.
+\bibitem{Maldacena2003} J.~M.~Maldacena, \emph{Non-Gaussian features of primordial fluctuations in single field inflationary models}, JHEP \textbf{05} (2003) 013.
+\bibitem{Planck2018} Planck Collaboration (N.~Aghanim et al.), \emph{Planck 2018 results. VI. Cosmological parameters}, Astron.\ Astrophys.\ \textbf{641} (2020) A6.
+\bibitem{Planck2018IX} Planck Collaboration (Y.~Akrami et al.), \emph{Planck 2018 results. IX. Constraints on primordial non-Gaussianity}, Astron.\ Astrophys.\ \textbf{641} (2020) A9.
+\bibitem{DESY32022} DES Collaboration (T.~M.~C.~Abbott et al.), \emph{Dark Energy Survey Year 3 results: Cosmological constraints from galaxy clustering and weak lensing}, Phys.\ Rev.\ D \textbf{105} (2022) 023520.
+\bibitem{Mead2021} A.~J.~Mead, S.~Brieden, T.~Tr\"oster and C.~Heymans, \emph{HMcode-2020: Improved modelling of non-linear cosmological power spectra with baryonic feedback}, Mon.\ Not.\ R.\ Astron.\ Soc.\ \textbf{502} (2021) 1401.
+\bibitem{Caprini2016} C.~Caprini et al., \emph{Science with the space-based interferometer eLISA. II: Gravitational waves from cosmological phase transitions}, JCAP \textbf{04} (2016) 001.
+\bibitem{Buttazzo2013} D.~Buttazzo et al., \emph{Investigating the near-criticality of the Higgs boson}, JHEP \textbf{12} (2013) 089.
+\bibitem{ShaposhnikovWetterich2010} M.~Shaposhnikov and C.~Wetterich, \emph{Asymptotic safety of gravity and the Higgs boson mass}, Phys.\ Lett.\ B \textbf{683} (2010) 196.
+\end{thebibliography}
+}
+
+\end{document}
