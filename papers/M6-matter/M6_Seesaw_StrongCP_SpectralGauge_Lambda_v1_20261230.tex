@@ -1,0 +1,432 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.34cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\newcommand{\code}[1]{{\footnotesize\upshape\ttfamily\nolinkurl{#1}}}
+\newcommand{\ttsp}[1]{{\footnotesize\upshape\ttfamily #1}}
+\emergencystretch=3em
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{7pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{remark}{Remark}
+
+\definecolor{qnsBlue}{RGB}{24,78,158}
+\definecolor{qnsRed}{RGB}{188,42,42}
+\definecolor{qnsGreen}{RGB}{26,128,74}
+\definecolor{qnsAmber}{RGB}{196,118,16}
+\definecolor{qnsPurple}{RGB}{112,48,160}
+\definecolor{qnsGray}{RGB}{95,105,115}
+
+\title{\textbf{Zero-PDG Type-I Seesaw and Hasse-Layer Leptogenesis, Non-Perturbative Strong-CP/Axion Relaxation and Zero-$SU(5)$ Proton Stability, KO-Dimension-6 Spectral-Triple Gauge-Group Selection, and BDG Mesoscale Dark Energy on QNS Cover-Dynamical Causal Orders}}
+
+\author{Nanjie Ma\thanks{\raggedright Independent Researcher. ORCID: \href{https://orcid.org/0009-0002-4415-1209}{\nolinkurl{0009-0002-4415-1209}}, \texttt{phoenix-mx@hotmail.com}.}}
+\date{December 30, 2026 (Version 1.0 --- Matter-Origin Paper 6 / \ttsp{M-6 V1})}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Matter-Origin Paper~6 (\ttsp{M-6 V1}) consolidates Milestones \ttsp{D8}, \ttsp{D9}, and \ttsp{D10} across four real $N=8{,}192$ discrete causal orders grown by \textbf{non-Markovian QNS Cover Dynamics} (transitive-reduction Hasse-cover growth, explicitly distinguished from standard Causal Set Theory Rideout--Sorkin Classical Sequential Growth) together with an external continuum $\mathbb{M}^4$ benchmark (\mbox{\code{MINK_4D_8k}}), advancing the QNS Matter-Origin program from Standard Model flavor structure (\ttsp{M-5}) to neutrino mass and baryogenesis, non-perturbative Strong-CP/axion dark matter and proton/vacuum stability, finite spectral-triple gauge-group selection, mesoscale causal-set dark energy, and two-loop pole-mass closure of $M_H/m_t$:
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt,topsep=2pt]
+\item \textbf{Zero-PDG Type-I Seesaw, CKM-vs-PMNS Inversion, Hasse-Layer Leptogenesis \& $N_g$ Audit (\ttsp{D8}):} With zero PDG neutrino masses or PMNS angles and zero hardcoded Majorana textures, the exact $6\times 6$ Nambu--Gorkov Dirac--Majorana matrix converges to the Type-I Seesaw formula with slope $-1.000000$ (relative error $1.44{\times}10^{-8}\text{--}1.26{\times}10^{-7}$ at $M_{\mathrm{UV}}/v=10^5$) and exhibits machine-precision right-handed hierarchy cancellation across a $22{,}026\times$ dynamic sweep ($\Delta U_{\mathrm{PMNS}}\le 5.16{\times}10^{-15}$, $\Delta m_\nu/m_\nu\le 2.95{\times}10^{-15}$). At the \ttsp{D4} UV anchor ($10^{15}\,\mathrm{GeV}$), light neutrino masses emerge naturally at $m_{\nu 3}=0.0472\text{--}0.0629\,\mathrm{eV}$ ($|m_{\beta\beta}|=9.36\text{--}18.22\,\mathrm{meV}$). Side-by-side on $40/40$ realizations across $4/4$ real $8$k orders, the \ttsp{D6}-locked $\nu_R$ anchor produces PMNS $>$ CKM mixing inversion ($33.6\times\text{--}1{,}230.7\times$ boost; \code{C20_U2_8k} median CKM $0.00031$ vs.\ PMNS $0.3789$, $|J_{\mathrm{PMNS}}|=2.12{\times}10^{-3}$, $45$-octave Weinberg RG unitarity $8.61{\times}10^{-16}$). Intrinsic Hasse-layer Boltzmann transport yields $40/40$ Davidson--Ibarra-compliant thermal leptogenesis (\code{C20_U2_8k} median $|Y_B|=7.62{\times}10^{-11}$ vs.\ Planck $8.7{\times}10^{-11}$, initial-abundance independence $1.01{\times}10^{-12}$, $3/3$ Sakharov null controls $0.0\text{--}10^{-23}$). Universal scale-by-scale pure-order $SU(2)_L$ asymptotic freedom selects $N_g=3$ across $16/16$ blocks ($4/4$ orders) vs.\ $11/16$ ($0/4$) at $N_g=4$, candidly contrasted with continuum $6b_2=43-8N_g$ ($N_g\le 5$).
+\item \textbf{Non-Perturbative $SU(3)_c$ Strong-CP, Zero-$SU(5)$ Proton Stability, Vacuum Stability \& Majoron-Axion DM (\ttsp{D9}):} On $4/4$ real $8$k causal $2$-complexes ($220$ rooted $3$-diamond triads each), the full $8$-gluon $SU(3)_c$ topological charge satisfies exact local gauge invariance ($3.1{\times}10^{-15}\text{--}2.3{\times}10^{-14}$), pure-gauge null ($\le 2.5{\times}10^{-47}$), Cartan null ($0.0$), and exact $T$-oddness ($\le 1.33{\times}10^{-14}$); $\beta=6.0$ $SU(3)_c$ Monte Carlo yields integer topological susceptibility $\chi_{\mathrm{int}}=4.10\text{--}4.23$ and $4/4$ Vafa--Witten minima at $\bar\theta=0$, relaxing \ttsp{D7}'s $O(1)$ bare $\theta_Q$ to $|\theta_{\mathrm{eff}}|=0.0$. Exhaustive $\mathrm{SL}(2,\mathbb{C})\times\mathrm{SM}$ operator enumeration reproduces Weinberg--Wilczek--Zee identically ($0$ baryon-violating ops at $\dim\le 5$, unique SM $\dim\,5$ $LLHH$, exact $4$ $\dim\,6$ $\Delta B=+1$ ops with $4/4$ $\Delta(B-L)=0$), boosting zero-$SU(5)$ Planck proton lifetime $2.22{\times}10^{16}\times$ above minimal $SU(5)$, corroborated on $4/4$ real $8$k $7$-species Dirac operators ($[D_{\mathrm{QNS}},B]=0.0$ vs.\ $[D_{\mathrm{QNS}},L]\approx 0.08\text{--}0.10$ vs.\ $[D_{SU(5)},B]\approx 0.01$). Composite-Higgs running stays absolutely stable across all $45$ octaves ($\min\lambda_H\ge +0.436$, vs.\ $4/4$ elementary SM unstable), and reusing \ttsp{D8}'s $M_1$ with zero new scales reproduces Planck $\Omega_a h^2=0.120$ at natural $O(1)$ misalignment $\theta_i^*=0.451\text{--}1.220\,\mathrm{rad}$ (DFSZ $N_{\mathrm{DW}}=6$, $m_a=1.51\text{--}8.59\,\mu\mathrm{eV}$).
+\item \textbf{KO-Dim-6 Gauge Selection ($40\to 24\to 12$), BDG Mesoscale Dark Energy \& 2-Loop Pole $M_H/m_t$ (\ttsp{D10}):} On $\mathcal{H}_F=\mathbb{C}^{32}$, turning on \ttsp{D8}'s $M_R\neq 0$ cracks the $40$-dim KO-6 Pati--Salam pre-algebra uniquely to the $24$-dim SM algebra $\mathbb{C}\oplus\mathbb{H}_L\oplus M_3(\mathbb{C})$ (\code{0.0} error; $16/16$ complement directions broken, $\min\ge 0.1768$); unimodularity reduces $13\to 12$ gauge bosons, outputs all $6$ SM hypercharges (error $1.11{\times}10^{-16}$), restricts inner fluctuations to the $4$-DOF Higgs doublet ($0.0$ color leak), and passes direct $D_{\mathrm{ord}}\otimes I_{32}+\gamma_{\mathrm{ord}}\otimes D_F$ checks on $4/4$ real $8$k orders ($\operatorname{Tr}D_{\mathrm{tot}}^2$ err $\le 3.85{\times}10^{-16}$). Exact Benincasa--Dowker--Glaser mesoscale smearing ($\epsilon(N)=32/N$) eliminates bare UV link-shoulder drift across $4/4$ orders: $\langle S_{\mathrm{BDG}}/N\rangle$ decays cleanly as $N^{-1/2}$ (slopes $-0.4795$ to $-0.4958$, matching flat \code{MINK_4D_8k} codimension-$2$ joint scaling with plateau $\mathrm{CV}\le 0.0404$ and $11.4\times\text{--}24.2\times$ fluctuation damping), while real Alexandrov-diamond thinning ($V=1{,}403\text{--}2{,}172$) verifies Sorkin's $-1/2$ volume law ($1/\sqrt{N_H}=6.20{\times}10^{-123}$ vs.\ $1.2{\times}10^{-123}$). Two-loop Machacek--Vaughn RG + exact QCD pole conversion ($C_F(3)=4/3$) compresses $M_H/m_t: 2.000\to 0.7604\text{--}0.7691$ pure-order ($96.5\%\text{--}97.2\%$ closed) and $0.7414\text{--}0.7467$ with $\alpha_s(M_Z)=0.118$ ($98.3\%\text{--}98.7\%$ closed; $\min\lambda_H\ge +0.431$, UV spread $\le 0.0045$).
+\item \textbf{Unified Parameter Ledger, Formal Verification \& Scope Boundaries:} A unified \ttsp{D1}--\ttsp{D10} scorecard classifies $14$ zero-input derived locks, $6$ quantitatively constrained predictions, and $6$ open unconditional problems. Clean-room verification (\ttsp{python3 -I -W error verify\_m6\_all\_20261230.py}) certifies \textbf{$36/36$ dedicated pure-\code{Init} Lean~4.37.1 theorems} (\textbf{$185$} cumulative \ttsp{M-Series} total, \ttsp{EXIT~0}, $0$ imports, $0$ \code{sorryAx}) and \textbf{$15/15$ checks \ttsp{PASS}} with all $19/19$ union unconditional \code{scope_boundary_flags} strictly \code{false}.
+\end{enumerate}
+\end{abstract}
+
+\noindent\textbf{Keywords:} QNS Cover Dynamics; Type-I Seesaw; PMNS mixing inversion; Hasse-layer thermal leptogenesis; non-perturbative $SU(3)_c$ Strong-CP relaxation; Majoron-Axion dark matter; zero-$SU(5)$ accidental proton stability; KO-dimension-6 spectral triple; Benincasa--Dowker--Glaser mesoscale action; Sorkin Everpresent-$\Lambda$; two-loop composite-Higgs pole mass; Lean~4 formal verification.
+
+\section{Introduction, Terminology Separation, and Architecture of \ttsp{M-6 V1}}\label{sec:intro}
+
+Matter-Origin Papers~1--5 (\ttsp{M-1}--\ttsp{M-5}~\cite{Ma2026M1,Ma2026M2,Ma2026M3,Ma2026M4,Ma2026M5}) established pure-order spectral gauge actions, zero-$\mu^2$ Nambu--Jona-Lasinio (NJL) electroweak breaking, four-way conditional Born rule $q=2$ uniqueness, multi-step causal RG blocking across the $4$D $N^{1/4}$ spectral-range wall, zero-$SU(5)$ hypercharge uniqueness with blind non-perturbative overlap discovery, triple-lock $N_c=3$ selection, democratic rank-$1$ NJL condensation, and \ttsp{D6}-triggered quark CKM mixing and Jarlskog CP violation. Three fundamental frontiers remained open after \ttsp{M-5}:
+\begin{enumerate}[leftmargin=1.5em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Neutrino Mass, Large PMNS Mixing, and Cosmic Baryogenesis (\ttsp{D8}):} Can the same pure-order Hasse-cover resolvent that yields small quark CKM mixing simultaneously generate tiny Majorana neutrino masses, large lepton PMNS mixing, and Davidson--Ibarra-compliant thermal leptogenesis without PDG neutrino inputs or hardcoded Majorana textures?
+\item \textbf{Strong-CP Problem, Proton Stability, Electroweak Vacuum Stability, and Dark Matter (\ttsp{D9}):} Does \ttsp{D7}'s $O(1)$ CP-violating quark phase $\theta_Q$ create a fatal Strong-CP crisis, or does a non-perturbative $SU(3)_c$ Vafa--Witten potential plus \ttsp{D8}'s Majoron-Axion relax $|\theta_{\mathrm{eff}}|\to 0$ while simultaneously supplying Planck cold dark matter with zero new mass scales? Does eliminating $SU(5)$ leptoquarks protect the proton at $\dim\le 5$, and does composite-Higgs running eliminate the elementary Standard Model vacuum instability?
+\item \textbf{Gauge-Group Selection, Causal-Set Dark Energy, and Precision $M_H/m_t$ Closure (\ttsp{D10}):} Can \ttsp{D8}'s Majorana operator $M_R\neq 0$ inside a minimal KO-dimension-$6$ finite spectral triple algebraically crack Pati--Salam $40\to 24\to 12$ to select $(SU(3)_c\times SU(2)_L\times U(1)_Y)/\mathbb{Z}_6$ plus the doublet Higgs on real $8$k causal orders? Does exact Benincasa--Dowker--Glaser (BDG) mesoscale smearing suppress bare finite-$N$ curvature drift and match Sorkin's unimodular Everpresent-$\Lambda$ scaling? And how closely does two-loop Machacek--Vaughn running plus exact QCD pole conversion close the residual gap in $M_H/m_t$?
+\end{enumerate}
+
+\begin{remark}[Terminology, Provenance, and Explicit Scope Discipline]\label{rem:scope}
+Three strict scientific discipline locks govern \ttsp{M-6 V1}:
+\begin{itemize}[leftmargin=1.4em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{QNS Cover Dynamics vs.\ Standard CST:} All emergent causal orders analyzed here (\mbox{\code{C17_U2_8k}}, \mbox{\code{C20_U2_8k}}, \mbox{\code{C20_S978_8k}}) were grown by \textbf{non-Markovian QNS Cover Dynamics} (transitive-reduction Hasse-cover generative growth~\cite{Ma2026Covkk,Ma2026C17}), explicitly distinct from Rideout--Sorkin memoryless Classical Sequential Growth~\cite{RideoutSorkin1999}. Continuum $\mathbb{M}^4$ (\mbox{\code{MINK_4D_8k}}) serves strictly as an external diagnostic benchmark.
+\item \textbf{Public-Record Attribution:} \ttsp{M-6 V1} builds on the public Zenodo corpus \ttsp{Covkk}~\cite{Ma2026Covkk}, \ttsp{CP25}~\cite{Ma2026CP25}, \ttsp{C-17}~\cite{Ma2026C17}, \ttsp{M-1}~\cite{Ma2026M1}, and \ttsp{M-2}~\cite{Ma2026M2}, together with preprints \ttsp{M-3}--\ttsp{M-5}~\cite{Ma2026M3,Ma2026M4,Ma2026M5}. Internal diagnostic orders (\code{C20_U2_8k}, \code{C20_S978_8k}) are explicitly marked as unpublished diagnostic benchmarks alongside public \code{C17_U2_8k} and \code{MINK_4D_8k}.
+\item \textbf{Zero Hidden Inputs \& Explicit Scale Anchors:} All dimensionless mixing ratios, Seesaw cancellations, $SU(3)_c$ topological invariants, $\dim\le 6$ selection rules, KO-$6$ first-order cracks, BDG scaling exponents, and RG signs are $100\%$ scale-free. External anchors ($v_{\mathrm{EW}}=174\,\mathrm{GeV}$, $M_{\mathrm{UV}}=10^{15}\,\mathrm{GeV}$, $\Lambda_{\mathrm{QCD}}^\chi=75.5\,\mathrm{MeV}$, $M_{\mathrm{Pl}}=1.22{\times}10^{19}\,\mathrm{GeV}$, $N_H=2.6{\times}10^{244}$) are used strictly for unit conversions and explicitly flagged as un-derived in Section~\ref{sec:audit}.
+\end{itemize}
+\end{remark}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  node distance=0.42cm and 0.34cm,
+  bblue/.style={rectangle,rounded corners=3pt,draw=qnsBlue!85,fill=qnsBlue!6,thick,align=center,font=\scriptsize,inner sep=3.8pt,minimum height=2.90cm},
+  bgreen/.style={rectangle,rounded corners=3pt,draw=qnsGreen!85!black,fill=qnsGreen!7,thick,align=center,font=\scriptsize,inner sep=3.8pt,minimum height=2.90cm},
+  bpurp/.style={rectangle,rounded corners=3pt,draw=qnsPurple!85,fill=qnsPurple!6,thick,align=center,font=\scriptsize,inner sep=3.8pt,minimum height=2.90cm},
+  bamber/.style={rectangle,rounded corners=3pt,draw=qnsAmber!85!black,fill=qnsAmber!7,thick,align=center,font=\scriptsize,inner sep=3.8pt,minimum height=0.88cm},
+  arr/.style={-{Stealth[length=2.1mm]},thick,qnsGray!85!black}
+]
+\node[bblue,text width=5.88cm] (d8) {\textbf{\ttsp{D8}: Seesaw, PMNS, Leptogenesis \& $N_g$}\\Exact $6{\times}6$ Seesaw (slope $-1.0000$, err $10^{-8}$)\\$22{,}026\times$ RH cancellation ($\le 5.2{\times}10^{-15}$)\\$40/40$ PMNS $>$ CKM ($33.6\times\text{--}1231\times$ boost)\\Hasse Boltzmann: $|Y_B|=7.62{\times}10^{-11}$, $3/3$ nulls\\Discrete $16/16$ ($4/4$) $SU(2)_L$ AF lock at $N_g=3$};
+
+\node[bgreen,right=of d8,text width=5.88cm] (d9) {\textbf{\ttsp{D9}: Strong-CP, Proton, Vacuum \& Axion DM}\\$8$-gluon $SU(3)_c$ $Q_{\mathrm{CP}}$ (g-inv $10^{-14}$, $T$-odd $10^{-14}$)\\$\beta=6.0$ MC Vafa--Witten $\bar\theta=0$; $|\theta_{\mathrm{eff}}|=0.0$\\Weinberg--Wilczek--Zee $\dim\le 6$: $0$ B-viol ($\le 5$),\\$4/4$ $\Delta(B-L)=0$; $[D_{\mathrm{QNS}},B]=0.0$ on $4/4$ $8$k\\Composite $\min\lambda_H\ge +0.436$; DFSZ $\theta_i^*=0.45\text{--}1.22$};
+
+\node[bpurp,right=of d9,text width=5.88cm] (d10) {\textbf{\ttsp{D10}: KO-6 Gauge, BDG $\Lambda$, 2-Loop $M_H/m_t$}\\KO-6 ($a{=}2$, $32$-dim) + $M_R\neq 0$: $40\to 24\to 12$\\$16/16$ broken; $6$ hypercharges ($1.1{\times}10^{-16}$)\\$4$-DOF Higgs ($0.0$ leak); $4/4$ $8$k prod.\ ($\le 3.8{\times}10^{-16}$)\\BDG $\epsilon{=}32/N$: $N^{-1/2}$ plateau; Sorkin $6.2{\times}10^{-123}$\\2L+Pole $M_H/m_t$: $0.760\text{--}0.769$ ($96.5\text{--}98.7\%$); Ledger};
+
+\node[bamber,below=0.44cm of d9.south,text width=18.25cm] (audit) {\textbf{Unified Zero-Trust Clean-Room Master Audit (\ttsp{python3 -I -W error verify\_m6\_all\_20261230.py}, auto \ttsp{\textasciitilde/.elan/bin} PATH)}\\[2pt]
+\textbf{36/36} Dedicated Pure-\ttsp{Init} Lean~4.37.1 Theorems (\textbf{185} Cumulative \ttsp{M-Series}, \ttsp{EXIT~0}, $0$ \ttsp{sorryAx})\;+\;\textbf{15/15 PASS} Checks\;+\;\textbf{19/19} Unconditional Scope Flags \ttsp{false}};
+
+\draw[arr] (d8) -- (d9);
+\draw[arr] (d9) -- (d10);
+\draw[arr] (d8.south) -- (d8.south |- audit.north);
+\draw[arr] (d9.south) -- (audit.north);
+\draw[arr] (d10.south) -- (d10.south |- audit.north);
+\end{tikzpicture}
+}
+\caption{\textbf{Architecture of Matter-Origin Paper~6 (\ttsp{M-6 V1}).} End-to-end consolidation of Milestones \ttsp{D8} (zero-PDG Type-I Seesaw, PMNS mixing inversion, Hasse-layer leptogenesis, and scale-by-scale $N_g$ audit), \ttsp{D9} (non-perturbative $SU(3)_c$ Strong-CP relaxation, zero-$SU(5)$ accidental proton stability, electroweak vacuum stability, and zero-new-scale Majoron-Axion dark matter), and \ttsp{D10} (KO-dim-$6$ spectral-triple gauge-group selection $40\to 24\to 12$ on $4/4$ real $8$k orders, $4$D BDG mesoscale action \& Sorkin Everpresent-$\Lambda$, two-loop + QCD pole closure of $M_H/m_t$, and unified \ttsp{D1}--\ttsp{D10} parameter-reduction ledger).}
+\label{fig:arch_m6}
+\end{figure}
+
+\section{\texorpdfstring{Milestone \ttsp{D8}: Zero-PDG Type-I Seesaw, CKM-vs-PMNS Mixing Inversion, Hasse-Layer Leptogenesis, and Scale-by-Scale $N_g$ Audit}{Milestone D8: Zero-PDG Type-I Seesaw, CKM-vs-PMNS Mixing Inversion, Hasse-Layer Leptogenesis, and Scale-by-Scale Ng Audit}}\label{sec:d8}
+
+\subsection{\texorpdfstring{Exact $6\times 6$ Type-I Seesaw Convergence and Right-Handed Hierarchy Cancellation (\ttsp{D8-A})}{Exact 6x6 Type-I Seesaw Convergence and Right-Handed Hierarchy Cancellation (D8-A)}}
+
+In \ttsp{M-5} (\ttsp{D6-A}), anomaly cancellation combined with a right-handed Majorana operator $M_R\,\nu_R^c\nu_R^c$ uniquely locks $Y(\nu_R)=0$ and leaves the three lepton hypercharges $(Y_L, Y_{e_R}, Y_{\nu_R}) = (-1/2, -1, 0)$ completely fixed. On each real $N=8{,}192$ causal order, the exact Hasse-cover resolvent $R_{\mathrm{ord}}=(I - c_\mu A_{\mathrm{Hasse}})^{-1}$ from \ttsp{D7} constructs both the charged-lepton Yukawa $Y_e$, the Dirac neutrino Yukawa $Y_\nu$, and the symmetric Majorana matrix $M_R$ with zero PDG neutrino inputs and zero hardcoded Majorana textures. Pure-\code{Init} Lean~4.37.1 Theorems~1--6 of \ttsp{D8} prove exact $1$D and $2\times 2$ right-handed cancellation: when $Y_\nu = K_L\,S_R$ and $M_R = M_{\mathrm{UV}}\,S_R^T S_R$ share a common right-handed causal localization envelope $S_R$, the Type-I Seesaw matrix
+\begin{equation}\label{eq:d8_seesaw}
+m_\nu \;=\; -v_{\mathrm{EW}}^2\,Y_\nu M_R^{-1} Y_\nu^T \;=\; -\frac{v_{\mathrm{EW}}^2}{M_{\mathrm{UV}}}\,K_L \bigl(S_R (S_R^T S_R)^{-1} S_R^T\bigr) K_L^T \;=\; -\frac{v_{\mathrm{EW}}^2}{M_{\mathrm{UV}}}\,K_L K_L^T
+\end{equation}
+cancels $S_R$ \emph{identically}, wiping out the exponential right-handed hierarchy while leaving $m_\nu$ governed solely by the milder left-handed doublet overlap $K_L$.
+
+Across all four real $8$k orders (\code{C20_U2_8k}, \code{C20_S978_8k}, \code{C17_U2_8k}, \code{MINK_4D_8k}), full singular-value decomposition of the exact $6\times 6$ Nambu--Gorkov matrix across $M_{\mathrm{UV}}/v \in \{10^2, 10^3, 10^4, 10^5\}$ confirms the exact inverse scaling slope $-1.000000$ and relative error $1.44{\times}10^{-8}\text{--}1.26{\times}10^{-7}$ at $M_{\mathrm{UV}}/v=10^5$ (Table~\ref{tab:d8_master}). Sweeping the right-handed localization stiffness $\gamma_R \in \{0.0, 1.5, 3.0, 5.0\}$ over a $22{,}026.5\times$ dynamic range produces $\max\Delta U_{\mathrm{PMNS}} \le 5.16{\times}10^{-15}$ and $\max(\Delta m_\nu/m_\nu)\le 2.95{\times}10^{-15}$ (Takagi reconstruction errors $\le 3.02{\times}10^{-15}$). Converting via the external \ttsp{D4} anchor ($v_{\mathrm{EW}}=174\,\mathrm{GeV}$, $M_{\mathrm{UV}}=10^{15}\,\mathrm{GeV}$) naturally places $m_{\nu 3}=0.0472\text{--}0.0629\,\mathrm{eV}$ ($M_1 = 3.98{\times}10^{12}\text{--}2.27{\times}10^{13}\,\mathrm{GeV}$) and neutrinoless double-beta mass $|m_{\beta\beta}|=9.36\text{--}18.22\,\mathrm{meV}$ right inside the atmospheric oscillation and next-generation $0\nu\beta\beta$ window.
+
+\subsection{\texorpdfstring{Side-by-Side CKM-vs-PMNS Mixing Inversion and $45$-Octave Weinberg RG Survival (\ttsp{D8-B})}{Side-by-Side CKM-vs-PMNS Mixing Inversion and 45-Octave Weinberg RG Survival (D8-B)}}
+
+Because quarks have $Y(u_R)=+2/3\neq -1/3=Y(d_R)$ and purely Dirac mass matrices, their left-handed eigenvectors remain tightly aligned with the causal-depth hierarchy (\ttsp{D7}: small CKM mixing). By contrast, Eq.~\eqref{eq:d8_seesaw} eliminates the right-handed exponential hierarchy from $m_\nu$, dramatically flattening the light-neutrino spectrum ($m_{\nu 3}/m_{\nu 2}=1.66\text{--}3.81$ vs.\ $5.76\text{--}52.57$ in the uniform-$M_R$ counterfactual) and unlocking large off-diagonal PMNS mixing on the \emph{exact same} $U(1)_Y$ causal-diamond flux realizations ($10$ independent flux seeds per geometry, $40/40$ total; Table~\ref{tab:d8_master} and Fig.~\ref{fig:m6_d8_d9}(a)):
+\begin{itemize}[leftmargin=1.4em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{$40/40$ Universal Mixing Inversion:} Every single realization ($40/40$) satisfies $\|U_{\mathrm{PMNS}}^{\mathrm{off}}\| > \|V_{\mathrm{CKM}}^{\mathrm{off}}\|$ with median boosts of $33.6\times$ (\code{C20_S978_8k}) to $1{,}230.7\times$ (\code{C20_U2_8k}: CKM $0.00031$ vs.\ PMNS $0.3789$, $\sin^2\theta_{12}=0.1475$, $\sin^2\theta_{23}=0.4548$, $\sin^2\theta_{13}=0.0731$, $|J_{\mathrm{PMNS}}|=2.12{\times}10^{-3}$ vs.\ $|J_{\mathrm{CKM}}|=1.18{\times}10^{-6}$). Turning off the shared-anchor structure (uniform-$M_R$ counterfactual) suppresses PMNS mixing by $4.5\times\text{--}224.4\times$.
+\item \textbf{Exact Gauge Invariance, CP Oddness, and $45$-Octave RG Survival:} Local $U(1)_Y$ vertex gauge transformations leave $U_{\mathrm{PMNS}}$, $J_{\mathrm{PMNS}}$, $m_{\beta\beta}$, and $\varepsilon_1$ invariant to $\le 4.94{\times}10^{-14}$; flux conjugation satisfies $J(+A)+J(-A)=0.0$; zero-flux ($\le 7.7{\times}10^{-34}$) and pure-gauge ($\le 5.8{\times}10^{-16}$) nulls vanish cleanly. Integrating the dimension-$5$ Weinberg operator down $45$ octaves ($t_{\mathrm{EW}}=31.61$ on \code{C20_U2_8k}, $30.75$ on \code{MINK_4D_8k}) preserves large PMNS mixing ($0.3745\to 0.3735$), Jarlskog CP ($2.011{\times}10^{-3}\to 2.008{\times}10^{-3}$), and unitarity ($8.61{\times}10^{-16}$).
+\end{itemize}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{D8} Summary across All Four Real $N=8{,}192$ Causal Orders (\ttsp{D8-A/B/C/D}).} Zero PDG neutrino masses/angles and zero hardcoded Majorana textures. External anchors ($v_{\mathrm{EW}}=174\,\mathrm{GeV}$, $M_{\mathrm{UV}}=10^{15}\,\mathrm{GeV}$) convert dimensionless outputs to $\mathrm{eV}/\mathrm{GeV}$ solely for comparison.}
+\label{tab:d8_master}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Geometry & $6{\times}6$ Rel. Err & RH Cancel. & $m_{\nu 3}$ / $|m_{\beta\beta}|$ & Med.\ CKM & Med.\ PMNS & PMNS/CKM & Med.\ $|\varepsilon_1|$ & Med.\ $|Y_B|$ & $SU(2)_L$ AF \\
+($N=8{,}192$) & ($M_{\mathrm{UV}}/v{=}10^5$) & $\max\Delta U$ & ($\mathrm{meV}$) & Off-Diag & (Anchor) & Boost ($40/40$) & ($K_1$) & (Init-Indep) & $N_g{=}3$ / $N_g{=}4$ \\
+\midrule
+\code{C20_U2_8k} (Diag) & $4.74{\times}10^{-8}$ & $2.44{\times}10^{-15}$ & $62.9$ / $18.2$ & $0.00031$ & $0.3789$ & $\mathbf{1230.7\times}$ & $5.97{\times}10^{-6}$ ($27.9$) & $\mathbf{7.62{\times}10^{-11}}$ ($1.0{\times}10^{-12}$) & $5/5$ / $3/5$ \\
+\code{C20_S978_8k} (Diag) & $9.82{\times}10^{-8}$ & $5.16{\times}10^{-15}$ & $54.0$ / $13.7$ & $0.00624$ & $0.2097$ & $\mathbf{33.6\times}$ & $1.28{\times}10^{-5}$ ($24.7$) & $1.77{\times}10^{-10}$ ($3.3{\times}10^{-11}$) & $3/3$ / $2/3$ \\
+\code{C17_U2_8k} (Pub) & $1.26{\times}10^{-7}$ & $7.22{\times}10^{-16}$ & $47.2$ / $9.85$ & $0.00081$ & $0.1535$ & $\mathbf{188.7\times}$ & $5.02{\times}10^{-5}$ ($16.4$) & $1.15{\times}10^{-9}$ ($3.9{\times}10^{-7}$) & $3/3$ / $2/3$ \\
+\code{MINK_4D_8k} (Bench) & $1.44{\times}10^{-8}$ & $1.22{\times}10^{-15}$ & $48.7$ / $9.36$ & $0.00052$ & $0.1582$ & $\mathbf{304.4\times}$ & $1.23{\times}10^{-5}$ ($11.8$) & $4.52{\times}10^{-10}$ ($6.2{\times}10^{-5}$) & $5/5$ / $4/5$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{\texorpdfstring{Intrinsic Hasse-Layer Thermal Leptogenesis and Scale-by-Scale $N_g$ Audit (\ttsp{D8-C/D})}{Intrinsic Hasse-Layer Thermal Leptogenesis and Scale-by-Scale Ng Audit (D8-C/D)}}
+
+Using the complex Yukawa phases generated by the same $U(1)_Y$ causal-diamond fluxes, the $1$-loop vertex+self-energy CP asymmetry $\varepsilon_1$ of the lightest heavy Majorana state $N_1$ satisfies the Davidson--Ibarra bound~\cite{DavidsonIbarra2002} across $40/40$ realizations ($\max|\varepsilon_1|/\varepsilon_{\mathrm{DI}} = 0.0426\text{--}0.1435$). Integrating the coupled Boltzmann equations directly over the intrinsic Hasse causal layers ($h_{\max}=8\text{--}14$) in the strong-washout regime ($K_1=11.8\text{--}27.9$) yields thermal-vs-zero initial-abundance independence down to $1.01{\times}10^{-12}$ on \code{C20_U2_8k}, with median baryon asymmetry $|Y_B|=7.62{\times}10^{-11}$ (directly matching Planck $Y_B^{\mathrm{obs}}\approx 8.7{\times}10^{-11}$~\cite{FukugitaYanagida1986}; Table~\ref{tab:d8_master}), exact CP oddness $Y_B(+A)+Y_B(-A)=0.0$, and all three Sakharov null controls vanishing ($M_R=0$: $0.0$; zero flux: $0.0$; pure gauge: $\le 1.14{\times}10^{-23}$; thermal-equilibrium freeze: $0.0$).
+
+Auditing all $16$ blocked causal $2$-complexes from \ttsp{D4} scale-by-scale (Fig.~\ref{fig:m6_d8_d9}(b)) reveals that $N_g\in\{1,2,3\}$ maintain $SU(2)_L$ asymptotic freedom on $16/16$ blocks ($4/4$ orders), whereas $N_g=4$ drops to $11/16$ ($0/4$ orders universal), $N_g=5$ to $6/16$, and $N_g=6$ to $4/16$. Combined with intrinsic CP violation ($N_g\ge 3$), universal scale-by-scale $SU(2)_L$ asymptotic freedom uniquely selects $N_g=3$ on $4/4$ orders. However, in strict contrast to continuum $1$-loop $6b_2(N_g)=43-8N_g$ (Lean Theorem~11 of \ttsp{D8}, positive through $N_g=5$ and flipping at $N_g=6$), this lock is candidly identified as a \emph{discrete finite-order spectral effect}, not yet a continuum-limit derivation of $N_g=3$ (\code{three_generations_derived = false}).
+
+\section{\texorpdfstring{Milestone \ttsp{D9}: Non-Perturbative $SU(3)_c$ Strong-CP Relaxation, Zero-$SU(5)$ Proton Stability, Vacuum Stability, and Majoron-Axion Dark Matter}{Milestone D9: Non-Perturbative SU(3)c Strong-CP Relaxation, Zero-SU(5) Proton Stability, Vacuum Stability, and Majoron-Axion Dark Matter}}\label{sec:d9}
+
+\subsection{\texorpdfstring{Full $8$-Gluon $SU(3)_c$ Topological Charge, $\beta=6.0$ MC Vafa--Witten Minimum, and PQ Relaxation (\ttsp{D9-A})}{Full 8-Gluon SU(3)c Topological Charge, beta=6.0 MC Vafa-Witten Minimum, and PQ Relaxation (D9-A)}}
+
+Because \ttsp{D7}'s gauge-invariant quark CP phases induce an $O(1)$ bare QCD phase $\theta_Q = \arg\det(Y_u Y_d) \in [-3.12, +3.14]\,\mathrm{rad}$ on all $4/4$ real $8$k orders, testing the Strong-CP problem directly on emergent QNS orders is essential. On each order's causal $2$-complex ($n_V=20$, $n_P=80$, $220$ rooted $3$-diamond triads), we construct the full $8$-gluon $SU(3)_c$ topological charge $Q_{\mathrm{CP}}=\sum_{(p_1,p_2,p_3)}\operatorname{Im}\operatorname{Tr}(F_{p_1}F_{p_2}F_{p_3})$. Across $4/4$ orders (Table~\ref{tab:d9_master}), $Q_{\mathrm{CP}}$ achieves exact local $SU(3)_c$ gauge invariance ($3.11{\times}10^{-15}\text{--}2.31{\times}10^{-14}$), pure-gauge null ($\le 2.52{\times}10^{-47}$), Abelian Cartan null ($0.0$), and exact time-reversal oddness $Q_{\mathrm{CP}}(U)+Q_{\mathrm{CP}}(U^\dagger)\le 1.33{\times}10^{-14}$. Running $SU(3)_c$ Metropolis Monte Carlo at $\beta=6.0$ (acceptance $48.8\%\text{--}57.3\%$, mean plaquette $0.525\text{--}0.701$) produces integer topological susceptibility $\chi_{\mathrm{int}}=4.10\text{--}4.23$ and verifies the Vafa--Witten theorem~\cite{VafaWitten1984} ($V_{\mathrm{eff}}(\bar\theta)\ge V_{\mathrm{eff}}(0)$, exact $2\pi$-periodicity $0.0$, CP symmetry $\le 1.78{\times}10^{-15}$) on $4/4$ orders. Coupling the phase of \ttsp{D8}'s complex Majorana singlet (Peccei--Quinn Majoron-Axion~\cite{PecceiQuinn1977}) relaxes every $O(1)$ bare $\theta_Q$ identically to $|\theta_{\mathrm{eff}}|=0.0 < 10^{-10}$ (well below the neutron EDM bound).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{D9} Summary across All Four Real $N=8{,}192$ Causal Orders (\ttsp{D9-A/B/C/D}).} Full $8$-gluon $SU(3)_c$ Strong-CP MC, $7$-species $8$k commutators ($[D_{\mathrm{QNS}},B]=0.0$), electroweak vacuum stability contrast, and zero-new-scale DFSZ Majoron-Axion dark matter.}
+\label{tab:d9_master}
+\scriptsize
+\setlength{\tabcolsep}{3.1pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Geometry & $SU(3)_c$ $Q_{\mathrm{CP}}$ & $\beta{=}6.0$ MC & Bare $\theta_Q\to$ & $8$k $[D_{\mathrm{QNS}},B]$ & $[D_{\mathrm{QNS}},L]$ & Elem.\ SM & QNS Comp. & DFSZ ($N_{\mathrm{DW}}{=}6$) & Natural $\theta_i^*$ \\
+($N=8{,}192$) & Gauge Inv.\ Err & $\chi_{\mathrm{int}}$ (VW) & $|\theta_{\mathrm{eff}}|$ & ($[D_{SU(5)},B]$) & (via $M_R$) & $\min\lambda_H$ & $\min\lambda_H$ & $m_a$ ($\mu\mathrm{eV}$) & ($\Omega_a h^2{=}0.120$) \\
+\midrule
+\code{C20_U2_8k} & $2.13{\times}10^{-14}$ & $4.10$ (PASS) & $-3.004\to\mathbf{0.0}$ & $\mathbf{0.0}$ ($0.0098$) & $0.0827$ & $-0.1713$ & $\mathbf{+0.4462}$ & $7.53$ & $\mathbf{1.135\,\mathrm{rad}}$ \\
+\code{C20_S978_8k} & $3.11{\times}10^{-15}$ & $4.12$ (PASS) & $-0.038\to\mathbf{0.0}$ & $\mathbf{0.0}$ ($0.0094$) & $0.0793$ & $-0.1535$ & $\mathbf{+0.4485}$ & $8.59$ & $\mathbf{1.220\,\mathrm{rad}}$ \\
+\code{C17_U2_8k} & $1.24{\times}10^{-14}$ & $4.23$ (PASS) & $+3.041\to\mathbf{0.0}$ & $\mathbf{0.0}$ ($0.0117$) & $0.0981$ & $-0.1652$ & $\mathbf{+0.4358}$ & $1.51$ & $\mathbf{0.451\,\mathrm{rad}}$ \\
+\code{MINK_4D_8k} & $2.31{\times}10^{-14}$ & $4.11$ (PASS) & $+0.126\to\mathbf{0.0}$ & $\mathbf{0.0}$ ($0.0113$) & $0.0952$ & $-0.1290$ & $\mathbf{+0.4599}$ & $3.54$ & $\mathbf{0.742\,\mathrm{rad}}$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{\texorpdfstring{Zero-$SU(5)$ Accidental Proton Stability, Vacuum Stability, and Majoron-Axion DM (\ttsp{D9-B/C/D})}{Zero-SU(5) Accidental Proton Stability, Vacuum Stability, and Majoron-Axion DM (D9-B/C/D)}}
+
+\begin{enumerate}[leftmargin=1.5em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Exhaustive $\dim\le 6$ Operator Census \& Real $8$k Commutators (\ttsp{D9-B}):} Imposing exact $\mathrm{SL}(2,\mathbb{C})$ chirality parity, $SU(3)_c\times SU(2)_L\times U(1)_Y$ invariance, and single-Higgs Bose symmetry exhaustively enumerates all gauge-invariant operators up to dimension~$6$, reproducing the Weinberg--Wilczek--Zee theorem~\cite{Weinberg1979,WilczekZee1979} identically (Lean Theorems~4--9 of \ttsp{D9}): $0$ baryon-violating operators at $\dim\le 4$ and $\dim\,5$ (where the sole SM $\Delta L=2$ operator is $LLHH$); and exactly $4$ SM $\dim\,6$ $\Delta B=+1$ four-fermion operators ($QQQL$, $QQ\bar u^c\bar e^c$, $QL\bar u^c\bar d^c$, $\bar u^c\bar u^c\bar d^c\bar e^c$), with $4/4$ preserving $\Delta(B-L)=0$. Because QNS achieves $\sin^2\theta_W^{(0)}=3/8$ (\ttsp{D1}) and hypercharge quantization (\ttsp{D6}) \emph{without} $SU(5)$ $X,Y$ leptoquark bosons, dimension-$6$ proton decay is pushed from $M_{\mathrm{GUT}}\sim 10^{15}\,\mathrm{GeV}$ ($\tau_p\sim 10^{31}\,\mathrm{yr}$, excluded by Super-Kamiokande $>2.4{\times}10^{34}\,\mathrm{yr}$) up to $M_{\mathrm{Pl}}$ ($\tau_p\sim 2.22{\times}10^{47}\,\mathrm{yr}$, a $(M_{\mathrm{Pl}}/M_{\mathrm{UV}})^4=2.22{\times}10^{16}\times$ enhancement and $9.23{\times}10^{12}\times$ margin above Super-K). Directly on the $4/4$ real $8$k $7$-species causal Dirac operators ($\dim=168\text{--}224$), $\|[D_{\mathrm{QNS}},B]\|/\|D_{\mathrm{QNS}}\|=0.0$ identically, while $\|[D_{\mathrm{QNS}},L]\|/\|D_{\mathrm{QNS}}\|=0.079\text{--}0.098$ (lepton violation via $M_R$) and an injected $SU(5)$ leptoquark breaks baryon number at $0.0094\text{--}0.0117$.
+\item \textbf{Absolute Electroweak Vacuum Stability (\ttsp{D9-C}):} Evolving upward from PDG electroweak inputs drives the elementary Standard Model quartic coupling negative on $4/4$ orders ($\min\lambda_H=-0.1713$ to $-0.1290$ in pure-order running; $-0.0786$ in continuum-anchored running, stabilizing only via a \ttsp{D8} singlet portal $\Delta\lambda\ge 0.0886$). Conversely, QNS's composite Higgs ($\lambda_{\mathrm{UV}}=2y_t^2$) remains strictly positive across all $45$ octaves on $4/4$ orders ($\min\lambda_H=+0.4358$ to $+0.4599$, shifting $M_H/m_t$ by only $-0.00021$ under \ttsp{D8}'s $Y_\nu$; Fig.~\ref{fig:m6_d8_d9}(c)).
+\item \textbf{Zero-New-Scale Majoron-Axion Dark Matter (\ttsp{D9-D}):} Identifying the PQ decay constant directly with \ttsp{D8-A}'s lightest right-handed Majorana scale $f_a = M_1/N_{\mathrm{DW}}$ introduces zero new mass scales. Solving the nonlinear anharmonic misalignment equation on each order's Hasse causal layers ($F_{\mathrm{anh}}(\theta_i=0.1,1.5,2.8)=[1.0006, 1.1523, 2.0979]$, exact nulls $\Omega_a(\theta_i=0)=\Omega_a(\chi=0)=0.0$) matches Planck cold dark matter $\Omega_a h^2=0.120$ at natural $O(1)$ angles $\theta_i^*=0.451\text{--}1.220\,\mathrm{rad}$ on the DFSZ ($N_{\mathrm{DW}}=6$, $m_a=1.51\text{--}8.59\,\mu\mathrm{eV}$) branch and $0.156\text{--}0.437\,\mathrm{rad}$ on the KSVZ ($N_{\mathrm{DW}}=1$, $m_a=0.25\text{--}1.43\,\mu\mathrm{eV}$) branch across all $4/4$ orders (Table~\ref{tab:d9_master}).
+\end{enumerate}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}
+\begin{axis}[
+  name=q1,
+  width=0.35\textwidth, height=4.45cm,
+  ybar, bar width=4.6pt,
+  ymode=log, log origin=infty,
+  ymin=1e-4, ymax=4.5,
+  ylabel={Median Off-Diagonal Mixing},
+  title={\textbf{(a) CKM vs.\ PMNS Inversion (\ttsp{D8-B})}},
+  symbolic x coords={C20\_U2,C20\_S978,C17\_U2,MINK\_4D},
+  xtick=data,
+  xticklabels={\ttsp{C20\_U2},\ttsp{C20\_S9},\ttsp{C17\_U2},\ttsp{MINK\_4D}},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.50,0.97)}, anchor=north, font=\tiny, fill=white, fill opacity=0.95, draw=gray!50, legend columns=3}
+]
+\addplot[fill=qnsRed!70, draw=qnsRed] coordinates {(C20\_U2,0.000308) (C20\_S978,0.006238) (C17\_U2,0.000813) (MINK\_4D,0.000520)};
+\addlegendentry{CKM}
+\addplot[fill=qnsAmber!75, draw=qnsAmber!85!black] coordinates {(C20\_U2,0.00574) (C20\_S978,0.00093) (C17\_U2,0.00520) (MINK\_4D,0.03512)};
+\addlegendentry{Unif.\ $M_R$}
+\addplot[fill=qnsBlue!75, draw=qnsBlue] coordinates {(C20\_U2,0.3789) (C20\_S978,0.2097) (C17\_U2,0.15351) (MINK\_4D,0.15816)};
+\addlegendentry{PMNS}
+\end{axis}
+
+\begin{axis}[
+  name=q2, at={(q1.east)}, anchor=west, xshift=1.65cm,
+  width=0.33\textwidth, height=4.45cm,
+  xlabel={Generations $N_g$},
+  ylabel={$SU(2)_L$ AF Blocks Passed (/16)},
+  title={\textbf{(b) Scale-by-Scale $N_g$ Lock (\ttsp{D8-D})}},
+  xmin=0.4, xmax=6.6, ymin=0, ymax=27.5,
+  xtick={1,2,3,4,5,6},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.97,0.97)}, anchor=north east, font=\tiny, fill=white, fill opacity=0.95, draw=gray!50}
+]
+\addplot[ybar, bar width=9.5pt, fill=qnsBlue!65, draw=qnsBlue, nodes near coords, nodes near coords style={font=\tiny, text=black}] coordinates {(1,16) (2,16) (3,16) (4,11) (5,6) (6,4)};
+\addlegendentry{AF (/16)}
+\addplot[qnsRed, dashed, thick] coordinates {(2.5,0) (2.5,27.5)};
+\addlegendentry{CP ($N_g{\ge}3$)}
+\node[font=\tiny, text=qnsGreen!75!black, fill=white, inner sep=1pt] at (axis cs:1.45,23.5) {\textbf{Lock: $N_g{=}3$}};
+\end{axis}
+
+\begin{axis}[
+  name=q3, at={(q2.east)}, anchor=west, xshift=1.70cm,
+  width=0.33\textwidth, height=4.45cm,
+  ybar, bar width=7pt,
+  ylabel={Minimum Quartic $\min\lambda_H(t)$},
+  title={\textbf{(c) EW Vacuum Stability (\ttsp{D9-C})}},
+  symbolic x coords={C20\_U2,C20\_S978,C17\_U2,MINK\_4D},
+  xtick=data,
+  xticklabels={\ttsp{C20\_U2},\ttsp{C20\_S9},\ttsp{C17\_U2},\ttsp{MINK\_4D}},
+  ymin=-0.24, ymax=0.68,
+  extra y ticks={0}, extra y tick labels={}, extra y tick style={grid=major, grid style={black, solid, semithick}},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.50,0.97)}, anchor=north, font=\tiny, fill=white, fill opacity=0.95, draw=gray!50, legend columns=2}
+]
+\addplot[fill=qnsRed!70, draw=qnsRed] coordinates {(C20\_U2,-0.17127) (C20\_S978,-0.15354) (C17\_U2,-0.16521) (MINK\_4D,-0.12902)};
+\addlegendentry{Elem.\ SM}
+\addplot[fill=qnsGreen!75, draw=qnsGreen!85!black] coordinates {(C20\_U2,0.44618) (C20\_S978,0.44846) (C17\_U2,0.43582) (MINK\_4D,0.45994)};
+\addlegendentry{QNS Comp.}
+\end{axis}
+\end{tikzpicture}
+}
+\caption{\textbf{Milestones \ttsp{D8} and \ttsp{D9} Quantitative Signals across Four Real $N=8{,}192$ Causal Orders.} (a)~Side-by-side mixing inversion on $40/40$ realizations: \ttsp{D6}-anchored Seesaw boosts lepton PMNS mixing $33.6\times\text{--}1{,}230.7\times$ above quark CKM mixing and $4.5\times\text{--}224.4\times$ above the uniform-$M_R$ counterfactual (\ttsp{D8-B}). (b)~Universal scale-by-scale $SU(2)_L$ asymptotic freedom holds on $16/16$ blocked $2$-complexes through $N_g=3$ before failing at $N_g=4$ ($11/16$, $0/4$ orders universal); intersected with CP violation ($N_g\ge 3$) this gives a discrete $N_g=3$ lock (\ttsp{D8-D}). (c)~Elementary SM quartic $\lambda_H$ plunges negative on $4/4$ orders, whereas QNS's composite Higgs stays strictly positive ($\min\lambda_H\ge +0.436$) across all $45$ octaves (\ttsp{D9-C}).}
+\label{fig:m6_d8_d9}
+\end{figure}
+
+\section{\texorpdfstring{Milestone \ttsp{D10}: KO-Dimension-6 Gauge-Group Selection, BDG Mesoscale Dark Energy, Two-Loop Pole Closure of $M_H/m_t$, and Unified D1--D10 Ledger}{Milestone D10: KO-Dimension-6 Gauge-Group Selection, BDG Mesoscale Dark Energy, Two-Loop Pole Closure of MH/mt, and Unified D1-D10 Ledger}}\label{sec:d10}
+
+\subsection{\texorpdfstring{KO-Dim-6 Spectral-Triple Gauge-Group Selection ($40\to 24\to 12$) on $4/4$ Real $8$k Orders (\ttsp{D10-A})}{KO-Dim-6 Spectral-Triple Gauge-Group Selection (40 to 24 to 12) on 4/4 Real 8k Orders (D10-A)}}
+
+In \ttsp{M-1}--\ttsp{M-5}, the Standard Model gauge group $SU(3)_c\times SU(2)_L\times U(1)_Y$ remained a structural input. Milestone \ttsp{D10-A} implements the exact $32$-dimensional real KO-dimension-$6$ finite spectral triple $(\mathcal{A}_F, \mathcal{H}_F=\mathbb{C}^{32}, D_F, J_F, \gamma_F)$~\cite{ChamseddineConnes2008,ChamseddineConnes2012} (minimal chiral-non-degenerate integer $a=2$, $8a^2=32=16+16$; Lean Theorems~1--7 of \ttsp{D10}) and couples it directly to all four real $8$k causal K\"ahler--Dirac operators:
+\begin{itemize}[leftmargin=1.4em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Exact First-Order Cracking $40\to 24$ Driven by \ttsp{D8}'s Majorana Operator:} All four KO-$6$ sign checks ($J^2=+I$, $JD=DJ$, $J\gamma=-\gamma J$, $\{\gamma,D\}=0$) and the zero-order condition $[a, Jb^*J^{-1}]=0$ across all $40\times 40$ basis pairs of the Pati--Salam pre-algebra $\mathcal{A}_{\mathrm{PS}}=\mathbb{H}_L\oplus\mathbb{H}_R\oplus M_4(\mathbb{C})$ vanish to exact machine zero (\code{0.0e+00}). With $M_R=0$, all $40/40$ generators satisfy the first-order condition $[[D_F,a], Jb^*J^{-1}]=0$ (\code{0.0e+00}). Turning on \ttsp{D8}'s $M_R\neq 0$ uniquely cracks $40\to 24$: the Standard Model algebra $\mathcal{A}_F^{\mathrm{SM}}=\mathbb{C}\oplus\mathbb{H}_L\oplus M_3(\mathbb{C})$ satisfies first-order to \code{0.0e+00}, while \textbf{$16/16$ orthogonal complement directions strictly violate it} ($\min\text{break}=0.17678$, numerical maximality proof; Fig.~\ref{fig:m6_d10}(a)).
+\item \textbf{Unimodularity $13\to 12$, Automatic $6$ Hypercharges, and Doublet-Only Higgs:} Imposing $\det_{\mathcal{H}_F}(u)=1$ ($\text{err}=7.22{\times}10^{-16}$) on $U(1)\times SU(2)_L\times U(3)$ removes the overall $U(1)$, leaving exactly $12=8+3+1$ gauge generators of $(SU(3)_c\times SU(2)_L\times U(1)_Y)/\mathbb{Z}_6$, automatically outputting all six SM hypercharges $(+1/6, +2/3, -1/3, -1/2, -1, 0)$ matching \ttsp{D6} to $1.11{\times}10^{-16}$. Self-adjoint finite inner fluctuations $\sum_i a_i[D_F, b_i]$ generate strictly the $4$-real-DOF complex $SU(2)_L$ Higgs doublet with \code{0.0e+00} color-triplet / leptoquark scalar leakage.
+\item \textbf{Direct Tensor Product on $4/4$ Real $8$k Causal $2$-Complexes:} Forming $D_{\mathrm{tot}} = D_{\mathrm{ord}}\otimes I_{32} + \gamma_{\mathrm{ord}}\otimes D_F$ on \code{C20_U2_8k} ($n_{\mathrm{KD}}=101$), \code{C20_S978_8k} ($114$), \code{C17_U2_8k} ($109$), and \code{MINK_4D_8k} ($108$) verifies $\{D_{\mathrm{ord}},\gamma_{\mathrm{ord}}\}=0.0$, product zero-order $=0.0$, product first-order $=0.0$, and exact spectral-action factorization $\operatorname{Tr}(D_{\mathrm{tot}}^2)$ error $0.00, 1.46{\times}10^{-16}, 2.13{\times}10^{-16}, 3.85{\times}10^{-16}$.
+\end{itemize}
+
+\subsection{\texorpdfstring{4D BDG Mesoscale-Smeared Action, Real-Diamond Sorkin $\Lambda$, and Two-Loop Pole $M_H/m_t$ (\ttsp{D10-B/C/D})}{4D BDG Mesoscale-Smeared Action, Real-Diamond Sorkin Lambda, and Two-Loop Pole MH/mt (D10-B/C/D)}}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{D10} Quantitative Summary across All Four Real $N=8{,}192$ Causal Orders (\ttsp{D10-A/B/C}).} Exact $8$k product spectral triple, BDG mesoscale-smeared $4$D action ($\epsilon(N)=32/N$), real Alexandrov-diamond Sorkin thinning, and two-loop Machacek--Vaughn + QCD pole-mass closure of $M_H/m_t$ (PDG reference $0.7250$).}
+\label{tab:d10_master}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Geometry & $8$k Prod.\ & BDG $\langle S/N\rangle$ & $\langle S/\sqrt{N}\rangle$ & BDG $\sigma/N$ & Real Diam.\ $V$ & 2L $\overline{\mathrm{MS}}$ & 2L Pole (Ord.\ $\alpha_3$) & 2L Pole (PDG $\alpha_s$) & $\min\lambda_H$ \\
+($N=8{,}192$) & $\operatorname{Tr}D_{\mathrm{tot}}^2$ Err & Slope (Th:$-0.50$) & Plateau (CV) & Collapse & Thin.\ Slope & $M_H/m_t$ & (\% Gap Closed) & (\% Gap Closed) & (UV Spr.) \\
+\midrule
+\code{C20_U2_8k} & $0.00{\times}10^{0}$ & $\mathbf{-0.4795}$ & $2.83$ ($0.040$) & $\mathbf{11.4\times}$ & $2{,}172$ ($-0.519$) & $0.7956$ & $\mathbf{0.7691}$ ($96.54\%$) & $\mathbf{0.7467}$ ($98.30\%$) & $+0.438$ ($0.0044$) \\
+\code{C20_S978_8k} & $1.46{\times}10^{-16}$ & $\mathbf{-0.4924}$ & $4.45$ ($0.018$) & $\mathbf{12.9\times}$ & $1{,}403$ ($-0.510$) & $0.7927$ & $\mathbf{0.7651}$ ($96.86\%$) & $\mathbf{0.7440}$ ($98.51\%$) & $+0.440$ ($0.0042$) \\
+\code{C17_U2_8k} & $2.13{\times}10^{-16}$ & $\mathbf{-0.4958}$ & $2.46$ ($0.032$) & $\mathbf{12.5\times}$ & $2{,}066$ ($-0.497$) & $0.7920$ & $\mathbf{0.7653}$ ($96.84\%$) & $\mathbf{0.7433}$ ($98.57\%$) & $+0.431$ ($0.0037$) \\
+\code{MINK_4D_8k} & $3.85{\times}10^{-16}$ & $\mathbf{-0.4937}$ & $3.09$ ($0.006$) & $\mathbf{24.2\times}$ & $1{,}728$ ($-0.510$) & $0.7899$ & $\mathbf{0.7604}$ ($97.22\%$) & $\mathbf{0.7414}$ ($98.72\%$) & $+0.450$ ($0.0045$) \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{enumerate}[leftmargin=1.5em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Benincasa--Dowker--Glaser Mesoscale Action \& Sorkin Everpresent-$\Lambda$ (\ttsp{D10-B}):} Evaluating the raw un-smeared ($\epsilon=1$) $4$D BD action~\cite{BenincasaDowker2010} across $N\in\{128,256,512,1024\}$ ($64$ replicates/scale) reproduces the well-known UV fluctuation pathology ($\sigma\sim O(1)$) and finite-$N$ Hasse link-shoulder drift on emergent QNS orders ($\langle S_{\mathrm{raw}}/N\rangle: +0.36\to +4.83$). Applying exact Benincasa--Dowker--Glaser mesoscale smearing~\cite{DowkerGlaser2013} $S_{\mathrm{BDG}}^{(4)} = \sqrt{\epsilon}[N - \epsilon\sum_{x\prec y} f_4(k(x,y),\epsilon)]$ at fixed physical coarse-graining $4$-volume $\epsilon(N)=32/N$ (whose factorial-moment weights satisfy the $\epsilon$-independent cancellation $1-9+16-8=0$, Lean Theorem~8) completely removes the UV drift across all $4/4$ orders (Table~\ref{tab:d10_master}, Fig.~\ref{fig:m6_d10}(b)): $\langle S_{\mathrm{BDG}}/N\rangle$ decays cleanly with slope $-0.4795$ to $-0.4958$ (matching flat $4$D codimension-$2$ joint-boundary scaling $N^{-1/2}$, Lean Theorem~9), $\langle S_{\mathrm{BDG}}/\sqrt{N}\rangle$ holds a flat $N$-independent plateau ($\mathrm{CV}=0.0058\text{--}0.0404$, ruling out any $O(N)$ bulk bare-$\Lambda$ drift), and $\sigma(S_{\mathrm{BDG}}/N)$ drops $11.38\times\text{--}24.24\times$. Bernoulli thinning directly inside real interior Alexandrov diamonds ($V=1{,}403\text{--}2{,}172$) verifies Sorkin's exact Poisson volume exponent ($-0.4965$ to $-0.5190$ vs.\ $-0.5000$); extrapolating to Hubble $4$-volume $N_H=2.6{\times}10^{244}$ yields $1/\sqrt{N_H}=6.202{\times}10^{-123}$ vs.\ observed $\rho_\Lambda/M_{\mathrm{Pl}}^4\approx 1.2{\times}10^{-123}$ ($O(1)$ factor $5.168$~\cite{Sorkin1997,Sorkin2007}; null control $0.0$).
+\item \textbf{Two-Loop Machacek--Vaughn RG + Exact QCD Pole-Mass Closure (\ttsp{D10-C}):} Upgrading \ttsp{D5}/\ttsp{D9-C} to coupled two-loop Machacek--Vaughn running~\cite{MachacekVaughn1984} using \ttsp{D4}+\ttsp{D5}'s pure-order gauge slopes and $C_F(3)=4/3$, combined with exact two-loop QCD $\overline{\mathrm{MS}}$-to-pole top-mass conversion~\cite{Gray1990}, compresses bare $M_H/m_t=2.000$ to $0.7604\text{--}0.7691$ using pure-order $\alpha_3^{\mathrm{ord}}(M_{\mathrm{EW}})$ ($96.54\%\text{--}97.22\%$ of the gap to PDG $0.7250$ closed with zero PDG $\alpha_s$) and $0.7414\text{--}0.7467$ ($98.30\%\text{--}98.72\%$ closed; within $2.3\%\text{--}3.0\%$ of PDG) using $\alpha_s(M_Z)=0.118$ (Table~\ref{tab:d10_master}, Fig.~\ref{fig:m6_d10}(c)). All $4/4$ trajectories remain strictly perturbative ($\lambda_0\le 6.48 < \lambda_{\max}\in[7.81,9.06]$), absolutely stable ($\min\lambda_H\ge +0.431$), and UV-insensitive ($\Delta(M_H/m_t)\le 0.0045$ over $y_t^{\mathrm{UV}}\in\{1.3,1.5,1.8\}$).
+\item \textbf{Unified \ttsp{D1}--\ttsp{D10} Parameter-Reduction Scorecard (\ttsp{D10-D}):} Auditing the full Matter-Origin corpus (\ttsp{D1}--\ttsp{D10}) yields \textbf{$14$ zero-input derived/algebraically locked results} (bare $\sin^2\theta_W^{(0)}=3/8$, zero-$\mu^2$ EWSB/$\rho_{\mathrm{EW}}=1$, Born $q=2$, Casimir ladders $1:3/2:2$ \& $16/9$, zero-$\beta$ $(+,-,-)$ signs, zero-$SU(5)$ hypercharges \& $r_u=-4$ needle, triple-lock $N_c=3$, rank-$1$ top dominance \& Hasse hierarchy, CKM/Jarlskog CP, Seesaw RH cancellation \& $40/40$ PMNS$>$CKM inversion, $SU(3)_c$ Vafa--Witten $\bar\theta=0$, accidental $\dim\le 5$ baryon conservation, EW vacuum stability, and KO-$6$ $40\to 24\to 12$ selection), \textbf{$6$ quantitatively constrained predictions with explicit scale/residual bookkeeping} ($M_H/m_t$ $96.5\%\text{--}98.7\%$, $\sin^2\theta_W$ running with $\kappa_0=3.0$, $m_{\nu 3}$ \& $|Y_B|$ with $v_{\mathrm{EW}},M_{\mathrm{UV}}$, Majoron-Axion DM via $M_1$, discrete $16/16$ $N_g=3$, Sorkin $\Lambda\sim 1/\sqrt{N}$ \& BDG $N^{-1/2}$ plateau), and \textbf{$6$ genuinely open unconditional problems} itemized in Section~\ref{sec:audit}.
+\end{enumerate}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}
+\begin{axis}[
+  name=r1,
+  width=0.33\textwidth, height=4.45cm,
+  ybar, bar width=14pt,
+  ylabel={Real Algebra / DOF Dim.},
+  title={\textbf{(a) KO-6 Gauge Reduction (\ttsp{D10-A})}},
+  symbolic x coords={PS40,SM24,Lie12,Higgs4},
+  xtick=data,
+  xticklabels={Pati--Salam,SM Alg.,SM Gauge,Higgs},
+  ymin=0, ymax=49,
+  nodes near coords, nodes near coords style={font=\tiny},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize}
+]
+\addplot[fill=qnsPurple!65, draw=qnsPurple] coordinates {(PS40,40) (SM24,24) (Lie12,12) (Higgs4,4)};
+\node[font=\tiny, text=qnsRed, fill=white, inner sep=1pt] at (axis cs:Lie12,38) {$M_R{\neq}0$: 16/16 broken};
+\node[font=\tiny, text=qnsBlue, fill=white, inner sep=1pt] at (axis cs:Lie12,24) {$\det{=}1$: $8{+}3{+}1$};
+\end{axis}
+
+\begin{axis}[
+  name=r2, at={(r1.east)}, anchor=west, xshift=1.85cm,
+  width=0.34\textwidth, height=4.45cm,
+  xmode=log, ymode=log,
+  xlabel={Subsample Cardinality $N$ ($\epsilon=32/N$)},
+  ylabel={Smeared $\langle S_{\mathrm{BDG}}^{(4)}/N\rangle$},
+  title={\textbf{(b) BDG $N^{-1/2}$ Scaling (\ttsp{D10-B})}},
+  xmin=105, xmax=1250, ymin=0.06, ymax=0.62,
+  xtick={128,256,512,1024}, xticklabels={128,256,512,1024},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.97,0.97)}, anchor=north east, font=\tiny, fill=white, fill opacity=0.95, draw=gray!50, legend columns=1}
+]
+\addplot[qnsBlue, very thick, mark=*, mark size=1.3pt] coordinates {(128,0.23499) (256,0.18611) (512,0.12657) (1024,0.08826)};
+\addlegendentry{\ttsp{C20\_U2} ($-0.480$)}
+\addplot[qnsGreen, thick, mark=square*, mark size=1.2pt] coordinates {(128,0.38357) (256,0.28497) (512,0.19725) (1024,0.13900)};
+\addlegendentry{\ttsp{C20\_S9} ($-0.492$)}
+\addplot[qnsPurple, thick, mark=diamond*, mark size=1.3pt] coordinates {(128,0.22378) (256,0.14644) (512,0.10716) (1024,0.07898)};
+\addlegendentry{\ttsp{C17\_U2} ($-0.496$)}
+\addplot[qnsGray, dashed, very thick, mark=triangle*, mark size=1.3pt] coordinates {(128,0.27062) (256,0.19358) (512,0.13638) (1024,0.09721)};
+\addlegendentry{\ttsp{MINK\_4D} ($-0.494$)}
+\end{axis}
+
+\begin{axis}[
+  name=r3, at={(r2.east)}, anchor=west, xshift=1.70cm,
+  width=0.34\textwidth, height=4.45cm,
+  xlabel={Refinement Stage (Bare $\to$ 2L Pole)},
+  ylabel={Composite Ratio $M_H/m_t$},
+  title={\textbf{(c) $M_H/m_t$ Closure (\ttsp{D10-C})}},
+  xmin=0.6, xmax=5.4, ymin=0.64, ymax=2.12,
+  xtick={1,2,3,4,5},
+  xticklabels={Bare,1L,2L $\overline{\mathrm{MS}}$,2L Ord,2L PDG},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.97,0.97)}, anchor=north east, font=\tiny, fill=white, fill opacity=0.95, draw=gray!50}
+]
+\addplot[qnsBlue, very thick, mark=*] coordinates {(1,2.000) (2,0.80218) (3,0.79565) (4,0.76913) (5,0.74671)};
+\addlegendentry{\ttsp{C20\_U2}}
+\addplot[qnsGreen, thick, mark=square*] coordinates {(1,2.000) (2,0.79973) (3,0.79199) (4,0.76530) (5,0.74329)};
+\addlegendentry{\ttsp{C17\_U2}}
+\addplot[qnsGray, dashed, thick, mark=triangle*] coordinates {(1,2.000) (2,0.79729) (3,0.78994) (4,0.76043) (5,0.74136)};
+\addlegendentry{\ttsp{MINK\_4D}}
+\addplot[qnsRed, dotted, very thick] coordinates {(0.6,0.72499) (5.4,0.72499)};
+\addlegendentry{PDG $0.725$}
+\end{axis}
+\end{tikzpicture}
+}
+\caption{\textbf{Milestone \ttsp{D10} Quantitative Signals across Four Real $N=8{,}192$ Causal Orders.} (a)~KO-dimension-$6$ first-order cracking under \ttsp{D8}'s $M_R\neq 0$ reduces Pati--Salam $40\to 24$ ($16/16$ complement directions broken), unimodularity reduces $13\to 12$ SM gauge bosons, and inner fluctuations isolate the $4$-DOF Higgs doublet (\ttsp{D10-A}). (b)~Fixed-mesoscale BDG smearing ($\epsilon=32/N$) collapses all $4/4$ real $8$k orders onto exact $N^{-1/2}$ codimension-$2$ joint scaling (slopes $-0.480$ to $-0.496$), confirming zero $O(N)$ bulk bare-$\Lambda$ drift (\ttsp{D10-B}). (c)~Two-loop Machacek--Vaughn RG plus exact QCD pole conversion closes $96.5\%\text{--}97.2\%$ (pure-order $\alpha_3$) and $98.3\%\text{--}98.7\%$ (PDG $\alpha_s$) of the bare-to-PDG gap (\ttsp{D10-C}).}
+\label{fig:m6_d10}
+\end{figure}
+
+\section{Formal Verification Corpus, Clean-Room Audit, and Explicit Scope Boundaries}\label{sec:audit}
+
+Running the isolated zero-dependency master verifier (\ttsp{python3 -I -W error verify\_m6\_all\_20261230.py}, which auto-prepends \ttsp{\textasciitilde/.elan/bin} to \ttsp{PATH}) inside an unpacked copy of {\footnotesize\ttfamily M6\_Seesaw\_StrongCP\_\allowbreak SpectralGauge\_Lambda\_\allowbreak Supplement\_v1\_20261230.zip} (SHA-256 {\footnotesize\ttfamily 855f134a\allowbreak d3580c32...}, $21$ entries, $96{,}920\,\mathrm{B}$) independently type-checks all three pure-\code{Init} Lean~4.37.1 kernels (\textbf{$36/36$ dedicated theorems \ttsp{EXIT~0}}, advancing the cumulative Matter-Origin \ttsp{M-Series} total from $149$ to \textbf{$185$ theorems} across \ttsp{M-1}--\ttsp{M-6}, $0$ Mathlib imports, $0$ warnings, $0$ \code{sorryAx}; Table~\ref{tab:lean_m6}) and executes all \ttsp{D8} + \ttsp{D9} + \ttsp{D10} audits (\textbf{$15/15$ checks \ttsp{PASS}}), sealing combined SSOT+Lean SHA-256 {\footnotesize\ttfamily 2b85ab0f\allowbreak cb8f828d\allowbreak 291ffeea\allowbreak fffff698\allowbreak 5d1d66a3\allowbreak ffa441f9\allowbreak d397f9e6\allowbreak 54a9e59b}.
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Dedicated Pure-\code{Init} Lean~4.37.1 Formal Verification Corpus in \ttsp{M-6 V1} ($36/36$ Theorems \ttsp{EXIT~0}, $185$ Cumulative \ttsp{M-Series} Total, $0$ Imports, $0$ Warnings).}}
+\label{tab:lean_m6}
+\scriptsize
+\setlength{\tabcolsep}{3.6pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}clcl@{}}
+\toprule
+Milestone & Lean~4.37.1 Kernel (SHA-256 Prefix) & Thms & Core Formalized Theorems (Zero Imports, Zero \code{sorryAx}, Zero \code{ofReduceBool}) \\
+\midrule
+\ttsp{D8} & \code{QNS_D8_Seesaw_PMNS_Leptogenesis_Kernel_V1.lean} (\code{5615678a}) & $12$ & Majorana $Y{=}0$, $1$D/$2{\times}2$ RH cancellation, $1/M_{\mathrm{UV}}$ law, sphaleron $28/79$, Sakharov nulls, CP oddness, $6b_2$, $9{\times}$ $gg{\to}H$ \\
+\ttsp{D9} & \code{QNS_D9_StrongCP_Axion_Proton_Vacuum_Kernel_V1.lean} (\code{0b17c9e8}) & $12$ & $T$-odd $Q_{\mathrm{CP}}$, Vafa--Witten bound, PQ $\bar\theta{=}0$, $\dim\le 5$ $\Delta B{=}0$, $\dim\,6$ $\Delta(B{-}L){=}0$, $(M_{\mathrm{Pl}}/M_{\mathrm{UV}})^4$, $N_{\mathrm{DW}}{=}6$, $\theta_i{=}0$ null \\
+\ttsp{D10} & \code{QNS_D10_SpectralGauge_Lambda_2Loop_Kernel_V1.lean} (\code{5f41fef7}) & $12$ & KO-$6$ $8a^2{=}32$, $40{\to}24{\to}12$, unimodular $6$ hypercharges, $4$-DOF Higgs, BDG sum $0$, $N^{-1/2}$ joint, $10^{-122}$, pole bound, $185$ total \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\textbf{Explicit Scope Boundaries and Open Problems:} To maintain strict scientific transparency, all $19/19$ union unconditional derivation flags across \ttsp{D8}--\ttsp{D10} remain strictly \code{false}, bounding \ttsp{M-6 V1} by six explicit open problems: (1)~why the minimal KO-dim-$6$ finite pre-algebra selects $a=2$ ($32$-dim) over $a=1$ or $a=3$ (the gauge-group selection $40\to 24\to 12$ is rigorously conditional on $a=2$, $M_R\neq 0$, and unimodularity); (2)~a continuum-limit first-principles proof of $N_g=3$ beyond the discrete finite-order $16/16$ $SU(2)_L$ AF lock; (3)~first-principles derivation from pure poset counts of the absolute dimensionful hierarchies $v_{\mathrm{EW}}/M_{\mathrm{Pl}}\sim 10^{-17}$ and $M_{\mathrm{UV}}=10^{15}\,\mathrm{GeV}$ (and hence exact GeV/eV masses such as $M_H=125.25\,\mathrm{GeV}$, $m_t=172.76\,\mathrm{GeV}$); (4)~exact experimental PDG values of all $12$ fermion masses and $8$ CKM/PMNS angles and phases; (5)~first-principles origin of the global $U(1)_{\mathrm{PQ}}$ symmetry and full non-perturbative $4$D continuum QFT $+$ general relativity; and (6)~dynamical unimodular path-integral cancellation of bare QFT zero-point vacuum energy in the thermodynamic continuum limit beyond mesoscale BDG smearing and Sorkin's $1/\sqrt{N}$ fluctuation law.
+
+\vspace{-2pt}
+{\scriptsize\raggedright
+\begin{thebibliography}{99}\setlength{\itemsep}{0.1pt}\setlength{\parskip}{0pt}
+\bibitem{Ma2026Covkk} N.~Ma, \emph{Covkk KR Entropy Suppression (Cosmogenesis Paper~1)}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25640568}{doi:10.5281/zenodo.25640568}.
+\bibitem{Ma2026CP25} N.~Ma, \emph{CP25 Cov22 Emergent Causal-Order Cosmogenesis}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25649226}{doi:10.5281/zenodo.25649226}.
+\bibitem{Ma2026C17} N.~Ma, \emph{Zero-Fixed-Coupling Self-Regulated Cover Dynamics on Finite Causal Orders (\ttsp{C-17 V1})}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25746071}{doi:10.5281/zenodo.25746071}.
+\bibitem{Ma2026M1} N.~Ma, \emph{Pure-Order Matter \& Gauge Origin on Emergent 4D Causal Spacetimes (\ttsp{M-1 V1})}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25794174}{doi:10.5281/zenodo.25794174}.
+\bibitem{Ma2026M2} N.~Ma, \emph{Chiral Anomaly Cancellation, Three-Generation CKM/Jarlskog Structure, and GUT/Seesaw Prototypes on Emergent Causal Orders (\ttsp{M-2 V1})}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25799490}{doi:10.5281/zenodo.25799490}.
+\bibitem{Ma2026M3} N.~Ma, \emph{Pure-Order Spectral Action, Dynamical Electroweak Symmetry Breaking, and Four-Way Conditional Born Rule $q=2$ Uniqueness on QNS Cover-Dynamical Causal Orders (\ttsp{M-3 V1})}, Preprint (2026).
+\bibitem{Ma2026M4} N.~Ma, \emph{Multi-Step Pure-Order Causal RG Blocking, Zero-$\beta$ $SU(3)\times SU(2)\times U(1)_Y$ Running, and Composite-Higgs Yukawa--Quartic Focusing on QNS Cover-Dynamical Causal Orders (\ttsp{M-4 V1})}, Preprint (2026).
+\bibitem{Ma2026M5} N.~Ma, \emph{Zero-$SU(5)$ Hypercharge Uniqueness, Triple-Lock $N_c=3$ Color Selection, Collective Flavor-Democratic NJL Condensation, and Hasse-Cover CKM/Jarlskog CP Emergence on QNS Cover-Dynamical Causal Orders (\ttsp{M-5 V1})}, Preprint (2026).
+\bibitem{RideoutSorkin1999} D.~P.~Rideout and R.~D.~Sorkin, \emph{A classical sequential growth dynamics for causal sets}, Phys.\ Rev.\ D \textbf{61} (1999) 024002.
+\bibitem{FukugitaYanagida1986} M.~Fukugita and T.~Yanagida, \emph{Baryogenesis without grand unification}, Phys.\ Lett.\ B \textbf{174} (1986) 45.
+\bibitem{DavidsonIbarra2002} S.~Davidson and A.~Ibarra, \emph{A lower bound on the right-handed neutrino mass from leptogenesis}, Phys.\ Lett.\ B \textbf{535} (2002) 25.
+\bibitem{VafaWitten1984} C.~Vafa and E.~Witten, \emph{Parity conservation in QCD}, Phys.\ Rev.\ Lett.\ \textbf{53} (1984) 535.
+\bibitem{PecceiQuinn1977} R.~D.~Peccei and H.~R.~Quinn, \emph{CP conservation in the presence of pseudoparticles}, Phys.\ Rev.\ Lett.\ \textbf{38} (1977) 1440.
+\bibitem{Weinberg1979} S.~Weinberg, \emph{Baryon- and lepton-nonconserving processes}, Phys.\ Rev.\ Lett.\ \textbf{43} (1979) 1566.
+\bibitem{WilczekZee1979} F.~Wilczek and A.~Zee, \emph{Operator analysis of nucleon decay}, Phys.\ Rev.\ Lett.\ \textbf{43} (1979) 1571.
+\bibitem{ChamseddineConnes2008} A.~H.~Chamseddine and A.~Connes, \emph{Why the Standard Model}, J.\ Geom.\ Phys.\ \textbf{58} (2008) 38.
+\bibitem{ChamseddineConnes2012} A.~H.~Chamseddine and A.~Connes, \emph{Resilience of the spectral standard model}, JHEP \textbf{09} (2012) 104.
+\bibitem{BenincasaDowker2010} D.~M.~T.~Benincasa and F.~Dowker, \emph{Scalar curvature of a causal set}, Phys.\ Rev.\ Lett.\ \textbf{104} (2010) 181301.
+\bibitem{DowkerGlaser2013} F.~Dowker and L.~Glaser, \emph{Causal set d'Alembertians for various dimensions}, Class.\ Quant.\ Grav.\ \textbf{30} (2013) 195016.
+\bibitem{Sorkin1997} R.~D.~Sorkin, \emph{Forks in the road, on the way to quantum gravity}, Int.\ J.\ Theor.\ Phys.\ \textbf{36} (1997) 2759.
+\bibitem{Sorkin2007} R.~D.~Sorkin, \emph{Is the cosmological ``constant'' a nonlocal quantum residue of discreteness of the causal set type?}, AIP Conf.\ Proc.\ \textbf{957} (2007) 142.
+\bibitem{MachacekVaughn1984} M.~E.~Machacek and M.~T.~Vaughn, \emph{Two-loop renormalization group equations in a general quantum field theory. II \& III}, Nucl.\ Phys.\ B \textbf{236} (1984) 221; \textbf{249} (1985) 70.
+\bibitem{Gray1990} N.~Gray, D.~J.~Broadhurst, W.~Grafe, and K.~Schilcher, \emph{Three-loop relation of quark $\overline{\mathrm{MS}}$ and pole masses}, Z.\ Phys.\ C \textbf{48} (1990) 673.
+\end{thebibliography}
+}
+
+\end{document}

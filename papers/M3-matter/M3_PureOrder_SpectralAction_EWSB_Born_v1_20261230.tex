@@ -1,0 +1,448 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.46cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\newcommand{\code}[1]{{\footnotesize\upshape\ttfamily\nolinkurl{#1}}}
+\newcommand{\ttsp}[1]{{\footnotesize\upshape\ttfamily #1}}
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{finding}{Empirical Finding}
+\newtheorem{remark}{Remark}
+
+\newcommand{\Tr}{\mathrm{Tr}}
+\newcommand{\KD}{\mathrm{KD}}
+\newcommand{\EW}{\mathrm{EW}}
+\newcommand{\YM}{\mathrm{YM}}
+\newcommand{\SM}{\mathrm{SM}}
+\newcommand{\SJ}{\mathrm{SJ}}
+\newcommand{\dMM}{d_{\mathrm{MM}}}
+
+\definecolor{qnsBlue}{RGB}{24,78,158}
+\definecolor{qnsRed}{RGB}{188,42,42}
+\definecolor{qnsGreen}{RGB}{26,128,74}
+\definecolor{qnsAmber}{RGB}{196,118,16}
+\definecolor{qnsPurple}{RGB}{112,48,160}
+\definecolor{qnsGray}{RGB}{95,105,115}
+
+\title{\textbf{Zero-Input Pure-Order Spectral Action, Dynamical Electroweak Symmetry Breaking, and Four-Way Conditional Born Rule $q=2$ Uniqueness on QNS Cover-Dynamical Causal Orders}}
+
+\author{Nanjie Ma\thanks{\raggedright Independent Researcher, Quantum Narrative School (QNS). ORCID: \href{https://orcid.org/0009-0002-4415-1209}{\nolinkurl{0009-0002-4415-1209}}, \texttt{phoenix-mx@hotmail.com}.}}
+\date{December 30, 2026 (Version 1.0 --- Matter-Origin Paper 3 / \ttsp{M-3 V1})}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Matter-Origin Paper~3 (\ttsp{M-3 V1}) advances the Quantum Narrative School (QNS) pure-order matter programme from the input-embedded prototypes of \ttsp{M-1 V1} (\ttsp{B5}--\ttsp{B9}) and \ttsp{M-2 V1} (\ttsp{B10}--\ttsp{B14}) into a \emph{zero-input derivation frontier} (\ttsp{D1}--\ttsp{D3}). Rather than adopting standard Causal Set Theory (CST) Rideout--Sorkin Classical Sequential Growth or sprinkling points into a fixed spacetime manifold, QNS generates finite discrete causal orders $(C,\prec)$ through non-Markovian \textbf{Hasse-cover generative dynamics (Cover Dynamics)}; continuum Minkowski Alexandrov diamonds $\mathbb{M}^d$, Myrheim--Meyer dimension $\dMM$, and Sorkin--Johnston vacua serve exclusively as external diagnostic benchmarks. Across emergent QNS cover-dynamical causal orders ($N\in\{4096,8192\}$, including the canonical UV $\mathrm{Cov}(4,4)$ trajectory \code{EMERG_UV_U2_8k}) and $\mathbb{M}^{2,3,4,5}$ dimensional controls, we establish three verified zero-input pillars together with explicit quantitative obstructions:
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt,topsep=2pt]
+\item \textbf{Zero-Input Pure-Order Spectral Action, Bare $\sin^2\theta_W=3/8$, Zero-Tadpole Antiscreening, \& 2D--5D Selectivity (\ttsp{D1}):} Because the Hasse cover graph of \emph{every} strict partial order is strictly triangle-free ($0$ triangles across $8/8$ geometries; zero-axiom Lean theorem \code{hasse_link_graph_triangle_free}), the covariant vertex Laplacian $\Delta_0(U)$ is gauge-blind through order $k=3$ ($\le 10^{-11}$) and its first non-trivial gauge invariant appears non-perturbatively at $k=4$ as $\Delta\Tr(\Delta_0^4)=-8\sum_{\square}\mathrm{Re}\Tr(I-W_\square)$ (rel.\ err.\ $2.4\times 10^{-14}\text{--}1.7\times 10^{-12}$), while full $2$-complex K\"ahler--Dirac curvature obeys $\Tr((d_1 d_0)^\dagger d_1 d_0)=2\sum_{\diamond}\mathrm{Re}\Tr(I-W_\diamond)$ ($7.7\times 10^{-16}\text{--}2.2\times 10^{-14}$). Without supplying $g_1,g_2,g_3,\theta_W$ or embedding $SU(5)$, the pure-order spectral action $S_{\mathrm{spec}}(t;U)=\Tr\,f(tD^2)$ over three independent cutoff kernels recovers $\sin^2\theta_W^{\mathrm{bare}}=3/8$ ($0.375003\text{--}0.375007$) and uniquely selects $N_c=3$ from bare strong--weak equality $\kappa_3=\kappa_2$ (falsified immediately by dropping $e_R^c \to 6/13=0.46154$ or taking $N_c=2 \to 1/3$). A zero-tadpole quadratic diamond action ($U(1)_Y$ self-interaction $\equiv 0$) yields strict $1$-loop $SU(2)$ antiscreening ($<0$ across $6/6$ geometries and $4/4$ scales) against $2$-complex fermion/scalar screening ($>0$), driving $\sin^2\theta_W^{\mathrm{eff}}$ strictly downward without continuum $\beta$-function inputs. Across $\mathbb{M}^2\text{--}\mathbb{M}^5$, electric-diamond to magnetic-crown $E/B$ collapses $14\times$ while link scaling $\beta_{\mathrm{link}}$ rises monotonically; we also record an honest bare Hasse spectral-dimension boundary ($d_{S,\max}$ falls $3.90\to 1.21$ with $d$).
+\item \textbf{Zero-$\mu^2$ Pure-Order Dynamical EWSB, Exact Fermion-Determinant Gauge Masses, Veltman $\Delta\rho>0$, \& 4D $N^{1/4}$ Obstruction (\ttsp{D2}):} Replacing tachyonic $-\mu^2|\Phi|^2$ inputs with a strictly positive bare stiffness $+1/G>0$ on the $2$-complex K\"ahler--Dirac sea triggers spontaneous electroweak condensation ($V''(0)<0$ for $G>G_{\mathrm{crit}}^{\mathrm{ord}}$, strictly unbroken $\sigma^*=0$ for $G=0.7G_{\mathrm{crit}}^{\mathrm{ord}}$) across $8/8$ geometries with exact bare Nambu ratio $M_H/m_f\equiv 2.000000$ ($\le 2.22\times 10^{-16}$, honestly contrasted against experimental $0.725$). The exact analytic second derivative of the chiral $\gamma_5$-graded $1$-loop fermion determinant along pure-gauge ($F_{\mu\nu}\equiv 0$) link variations normalized by \ttsp{D1}'s spectral kinetic matrix automatically produces: massless bosons in the unbroken phase ($\le 7.7\times 10^{-10}$), an exact massless photon $|M_\gamma^2|/M_Z^2\le 3.99\times 10^{-16}$ ($1.64\times 10^{-16}$ on \code{U2@8k}), degenerate $W^\pm$, bare $M_W^2/M_Z^2=5/8=0.62500$, exact custodial $\rho_{\EW}\equiv 1.000000$ ($0.0$ err.), and a \emph{strictly positive} Veltman top-only shift $\rho_{\mathrm{top}}\in[1.1472,1.3197]>1$ ($1.3035$ on \code{U2@8k}). Multi-size zero-$\beta$ running ($n_V\in\{18,22,26,32\}$) drives $\sin^2\theta_W^{\mathrm{eff}}$ downward ($0.37260\to 0.35863$ on \code{U2@8k}) and $M_W^2/M_Z^2$ upward ($0.62740\to 0.64137$), while an exact $4$D finite-volume theorem proves why direct single-shot causal orders ($N\le 8192$) access at most $\frac{1}{4}\ln N\le 2.25$ e-folds versus $N\sim 10^{52}$ required without multi-step RG blocking.
+\item \textbf{Four-Way Conditional Born Rule $q=2$ Uniqueness Across Real $N=8192$ Cover-Dynamical Orders (\ttsp{D3}):} Moving beyond tautological $I_3$ evaluations, we test generalized probability exponents $q\in\{1,1.5,2,2.5,3,4\}$ across $8$ real pure-order causal orders (including $N=8192$ \code{C17_S978_8k}, \code{C17_U2_8k}, \code{C20_U2_8k}; zero acausal leak) and exact QFT Sorkin--Johnston vacua on $\mathbb{M}^{2\text{--}5}$. Even after forcing $L^q$ renormalization by hand, local unitary rotations on a strictly spacelike antichain ($0$ causal links between $A$ and $B$) generate operational superluminal signaling for every $q\neq 2$ ($11.34\%$ at $q=1$, $19.61\%$ at $q=4$ on \code{C20_U2_8k}) while vanishing to $1.11\times 10^{-16}$ uniquely at $q=2$ (falsified by separable product states $\le 1.11\times 10^{-16}$ for all $q$). Combined with unitary norm rigidity, envariant sub-mode splitting, and $4$-phase Sorkin $I_3(q)$ (uncovering an exact $Z_3$ quartic blind spot $2\cos(2\pi/3)+1=0$), the unified operational cost achieves a $14.18$-order-of-magnitude worst-case separation ($\max\mathcal{U}_{\mathrm{Born}}(2)=2.39\times 10^{-15}$ vs.\ $\min_{q\neq 2}\mathcal{U}_{\mathrm{Born}}=0.3643$), while candidly documenting dimension-universality across $2\text{D--}5\text{D}$ and conditional dependence on linear amplitude unitarity.
+\item \textbf{Dual-Engine Formal Verification \& Strict QNS Standard-B Discipline:} Clean-room isolated verification (\ttsp{python3 -I -W error verify\_m3\_all\_20261230.py}) certifies \textbf{$29/29$ dedicated pure-\code{Init} Lean~4.37.1 theorems} in \ttsp{M-3 V1} (\ttsp{EXIT~0}, $0$ imports, $0$ warnings, $0$ \code{sorryAx}; \textbf{$107$ total dedicated Matter-Origin \ttsp{M-Series} theorems} across \ttsp{M-1}+\ttsp{M-2}+\ttsp{M-3}) and \textbf{$15/15$ isolated checks \ttsp{PASS}} (combined SSOT+Lean SHA-256 {\footnotesize\ttfamily 02641e1d\allowbreak 2962861c...}). All \textbf{$14$ union Standard-B unconditional derivation flags} remain strictly \code{false}.
+\end{enumerate}
+\end{abstract}
+
+\noindent\textbf{Keywords:} QNS Cover Dynamics; discrete causal order; non-Markovian Hasse-cover growth; pure-order spectral action; triangle-free Hasse graph; bare Weinberg angle $\sin^2\theta_W=3/8$; zero-tadpole non-Abelian antiscreening; dynamical Nambu--Jona-Lasinio electroweak symmetry breaking; custodial $\rho=1$ and Veltman $\Delta\rho>0$; four-way Born rule $q=2$ uniqueness; spacelike-antichain no-signaling; Sorkin $I_3$ and $Z_3$ quartic cancellation; Lean~4 formal verification.
+
+\section{Introduction, QNS Cover-Dynamics Positioning, and Standard-B Scope}\label{sec:intro}
+
+In Matter-Origin Papers~1 and~2 (\ttsp{M-1 V1}~\cite{Ma2026M1}, \ttsp{M-2 V1}~\cite{Ma2026M2}), the Quantum Narrative School (QNS) established an independent coordinate-free matter and gauge-field track (\ttsp{M-Series}) running on discrete causal orders generated without background coordinates, metric tensors, or regular hypercubic lattices. While \ttsp{B5}--\ttsp{B14} demonstrated rich non-perturbative gauge, chiral overlap Berry cancellation, geometric CP violation, GQW spectral universality, and $N=512$ dynamical backreaction signals, independent red-team scrutiny properly identified a structural limitation of the \ttsp{B}-series: Wilson gauge couplings, tachyonic Higgs potentials ($-\mu^2|\Phi|^2$), Weinberg angles, $SU(5)$ embeddings, continuum $\beta$-functions, and the quadratic Born rule $q=2$ were supplied as \emph{external inputs} rather than derived from pure order-theoretic principles.
+
+Matter-Origin Paper~3 (\ttsp{M-3 V1}) opens the \textbf{Zero-Input Derivation Frontier} across three unified, dual-engine-verified milestones (\ttsp{D1}--\ttsp{D3}; Figure~\ref{fig:arch_m3}), systematically stripping away external couplings, negative Higgs mass-squared parameters, continuum $\beta$-function coefficients, and assumed Born exponents while proving exact algebraic obstructions wherever a full first-principles derivation remains open.
+
+\begin{remark}[Distinction Between QNS Cover Dynamics and Standard Causal Set Theory (CST)]\label{rem:cover_vs_cst}
+To prevent conceptual conflation with standard Causal Set Theory (CST), we state the exact relationship explicitly:
+\begin{itemize}[leftmargin=1.4em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{QNS Microscopic Mechanism (Cover Dynamics / Hasse-Cover Growth):} QNS does \emph{not} use Rideout--Sorkin Classical Sequential Growth (CSG)~\cite{RideoutSorkin1999} (whose memoryless single-event percolation weights $t_n$ generically collapse into layered Kleitman--Rothschild orders) and does \emph{not} construct spacetime by Poisson sprinkling into a pre-existing continuum manifold. Instead, QNS generates finite discrete causal orders $(C,\prec)$ via \textbf{non-Markovian Hasse-cover generative dynamics (Cover Dynamics)}~\cite{Ma2026Covkk,Ma2026C17}, in which event attachment self-regulates directly through transitive-reduction covering links (the Hasse diagram $E_{\mathrm{link}}$), causal intervals, and scale-covariant cover invariants with zero fixed continuum couplings and zero background metric.
+\item \textbf{Role of CST Tools and Continuum Benchmarks:} Because any QNS cover-dynamical history is mathematically a finite locally finite partial order (poset), classical CST constructions---specifically Poisson-sprinkled Minkowski Alexandrov diamonds $\mathbb{M}^d$, Myrheim--Meyer dimension $\dMM$, Benincasa--Dowker curvature, Sorkin $I_3$, and the Sorkin--Johnston (SJ) vacuum $W_{\SJ}$~\cite{Sorkin1994,Johnston2009}---provide invaluable \emph{external diagnostic observables and continuum benchmark controls}. Using these benchmarks does not imply that QNS is standard CST; in particular, the emergent \code{EMERG_4D_S978_4k}, \code{EMERG_UV_U1_4k}, \code{EMERG_UV_U2_8k}, \code{C17_S978_8k}, \code{C17_U2_8k}, and \code{C20_U2_8k} orders audited here were grown dynamically from $32$-node seeds by QNS Cover Dynamics~\cite{Ma2026C17}.
+\end{itemize}
+\end{remark}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  node distance=0.52cm and 0.48cm,
+  bblue/.style={rectangle,rounded corners=3pt,draw=qnsBlue!85,fill=qnsBlue!6,thick,align=center,font=\scriptsize,inner sep=4pt,minimum height=1.80cm},
+  bgreen/.style={rectangle,rounded corners=3pt,draw=qnsGreen!85!black,fill=qnsGreen!7,thick,align=center,font=\scriptsize,inner sep=4pt,minimum height=1.80cm},
+  bpurp/.style={rectangle,rounded corners=3pt,draw=qnsPurple!85,fill=qnsPurple!6,thick,align=center,font=\scriptsize,inner sep=4pt,minimum height=1.80cm},
+  bamber/.style={rectangle,rounded corners=3pt,draw=qnsAmber!85!black,fill=qnsAmber!7,thick,align=center,font=\scriptsize,inner sep=4pt,minimum height=0.88cm},
+  arr/.style={-{Stealth[length=2.2mm]},thick,qnsGray!85!black}
+]
+\node[bblue,text width=5.15cm] (d1) {\textbf{\ttsp{D1}: Zero-Input Spectral Action \& $4$D Marginality}\\
+Hasse triangle-free $\Rightarrow \Delta\Tr(\Delta_0^4)=-8S_{\YM}$ ($8/8$)\\
+$3$ cutoffs $\Rightarrow \sin^2\theta_W^{\mathrm{bare}}=3/8$ \& $N_c=3$ (no $SU(5)$)\\
+Zero-tadpole $1$-loop $SU(2)<0$ vs.\ $2$-cx $F/S>0$ ($6/6$)\\
+$\mathbb{M}^2\text{--}\mathbb{M}^5$: $E/B$ $14\times$ drop; $9/9$ Lean \ttsp{EXIT~0}};
+
+\node[bgreen,right=of d1,text width=5.25cm] (d2) {\textbf{\ttsp{D2}: Zero-$\mu^2$ Dynamical EWSB \& Zero-$\beta$ Running}\\
+Positive $1/G>0$ NJL condensation ($8/8$); $M_H/m_f\equiv 2$\\
+Analytic chiral $\det(\mathcal{D}_{\EW}^2)$: $|M_\gamma^2|/M_Z^2\le 4\times 10^{-16}$\\
+Bare $M_W^2/M_Z^2=5/8$, $\rho_{\EW}\equiv 1$, Veltman $\rho_{\mathrm{top}}\in[1.15,1.32]$\\
+Multi-size $n_V{=}18\to 32$ flow + $4$D $N^{1/4}$ wall; $10/10$ Lean};
+
+\node[bpurp,right=of d2,text width=5.25cm] (d3) {\textbf{\ttsp{D3}: 4-Way Conditional Born $q=2$ Uniqueness}\\
+$8/8$ real orders ($N{=}8192$ \code{C20_U2_8k}) + SJ QFT check\\
+Renorm.\ antichain no-signaling kills $q\neq 2$ ($11\text{--}20\%$)\\
+Norm rigidity + Envariant split + $4$-phase Sorkin $I_3$\\
+$14.18$-decade gap + $Z_3$ quartic blind spot; $10/10$ Lean};
+
+\node[bamber,below=0.55cm of d2,text width=16.5cm] (audit) {\textbf{Unified Zero-Trust Clean-Room Master Audit (\ttsp{verify\_m3\_all\_20261230.py})}\\[2pt]
+\textbf{29/29} Dedicated Pure-\code{Init} Lean~4.37.1 Theorems (\ttsp{EXIT~0}, $0$ Imports, $0$ \code{sorryAx}; \textbf{107} \ttsp{M-Series} Total)\;+\;\textbf{15/15 PASS} Isolated Checks\;+\;\textbf{14/14} Union Standard-B Flags Strictly \code{false}};
+
+\draw[arr] (d1) -- (d2);
+\draw[arr] (d2) -- (d3);
+\draw[arr] (d1.south) -- (d1.south |- audit.north);
+\draw[arr] (d2.south) -- (audit.north);
+\draw[arr] (d3.south) -- (d3.south |- audit.north);
+\end{tikzpicture}
+}
+\caption{\textbf{Architecture of Matter-Origin Paper~3 (\ttsp{M-3 V1}).} Three zero-input derivation-frontier milestones (\ttsp{D1}--\ttsp{D3}) evaluated across emergent QNS cover-dynamical causal orders ($N\in\{4096,8192\}$) and continuum $\mathbb{M}^{2\text{--}5}$ dimensional controls, certified by $29$ dedicated pure-\code{Init} Lean~4.37.1 theorems ($107$ cumulative across \ttsp{M-1}--\ttsp{M-3}) and $15/15$ isolated zero-warning checks.}
+\label{fig:arch_m3}
+\end{figure}
+
+\section{\texorpdfstring{\ttsp{D1}: Zero-Input Pure-Order Spectral Action, Bare $\sin^2\theta_W=3/8$, Zero-Tadpole Antiscreening, and 2D--5D Selectivity}{D1: Zero-Input Pure-Order Spectral Action, Bare Weinberg Angle, Zero-Tadpole Antiscreening, and 2D-5D Selectivity}}\label{sec:d1}
+
+\subsection{\texorpdfstring{Hasse Triangle-Free Yang--Mills Emergence and Parameter-Free $\sin^2\theta_W^{\mathrm{bare}}=3/8$ (\ttsp{D1-A})}{Hasse Triangle-Free Yang-Mills Emergence and Parameter-Free Bare Weinberg Angle (D1-A)}}
+
+In conventional discrete gauge theory, the Wilson plaquette action is postulated by hand. On a discrete causal order $(C,\prec)$ with Hasse cover graph $G_H=(C,E_{\mathrm{link}})$, we establish a purely order-theoretic origin via the Chamseddine--Connes spectral action principle~\cite{ChamseddineConnes1997} (Lean~4 zero-axiom theorem \code{hasse_link_graph_triangle_free}): \emph{the Hasse cover graph of any strict partial order $(C,\prec)$ contains zero triangles}, because if $x\prec_{\mathrm{link}} y$ and $y\prec_{\mathrm{link}} z$ then transitivity forces $x\prec z$ with mediator $y$, forbidding $(x,z)$ from being a covering link. Consequently, for any covariant $0$-form Laplacian $\Delta_0(U)$ carrying link holonomies $U_e$, traces $\Tr(\Delta_0(U)^k)$ are identically gauge-blind for $k=1,2,3$, and the \emph{leading non-trivial gauge invariant appears non-perturbatively at $k=4$} as the exact sum over all Hasse $4$-cycles (causal $4$-diamonds plus spacelike $2$-crowns):
+\begin{equation}\label{eq:d1_tr4}
+\Delta\Tr\bigl(\Delta_0(U)^4\bigr) \;=\; -8\sum_{\square\in\mathcal{C}_4(G_H)}\mathrm{Re}\,\Tr\bigl(I-W_\square(U)\bigr).
+\end{equation}
+Extending to the full $2$-complex K\"ahler--Dirac operator $D_{\KD}^{(0,1,2)}=d_0+d_1+d_0^\dagger+d_1^\dagger$ built over causal $4$-diamonds $\mathcal{P}$, the curvature composition $d_1 d_0(U)$ vanishes identically on flat/pure-gauge backgrounds ($\|d_1 d_0\|=0$) and obeys the non-perturbative causal-diamond Yang--Mills identity (Lean Theorem~2):
+\begin{equation}\label{eq:d1_d1d0}
+\Tr\bigl((d_1 d_0)^\dagger (d_1 d_0)\bigr) \;=\; 2\sum_{\diamond\in\mathcal{P}}\mathrm{Re}\,\Tr\bigl(I-W_\diamond(U)\bigr).
+\end{equation}
+Table~\ref{tab:d1a} verifies both exact identities across all $8/8$ causal orders ($M=224$ sub-posets extracted from $\mathbb{M}^{2,3,4,5}$ controls and emergent QNS cover-dynamical trajectories \code{EMERG_4D_S978_4k}, \code{EMERG_UV_U1_4k}, \code{EMERG_UV_U2_8k}), with zero Hasse triangles, $k=1,2,3$ trace blindness $\le 5.5\times 10^{-16}$, Eq.~\eqref{eq:d1_tr4} accuracy $2.4\times 10^{-14}\text{--}1.7\times 10^{-12}$, and Eq.~\eqref{eq:d1_d1d0} accuracy $7.7\times 10^{-16}\text{--}2.2\times 10^{-14}$.
+
+Evaluating the pure-order spectral action $S_{\mathrm{spec}}(t;U)=\Tr\,f(tD_{\KD}(U)^2)$ across an anomaly-free single-generation chiral representation with general color number $N_c$---with \emph{zero external inputs} for $g_1,g_2,g_3,\theta_W$ and \emph{zero $SU(5)$ group embedding}---yields the exact closed form (Lean Theorems~3--4):
+\begin{equation}\label{eq:d1_nc_weinberg}
+\sin^2\theta_W^{\mathrm{bare}}(N_c) \;=\; \frac{N_c}{2(N_c+1)}, \qquad \kappa_{SU(N_c)} = \kappa_{SU(2)_L} \;\Longleftrightarrow\; N_c = 3 \;\Longrightarrow\; \sin^2\theta_W^{\mathrm{bare}} = \frac{3}{8} = 0.375.
+\end{equation}
+Across all $8/8$ geometries and three independent cutoff functions---heat kernel $f_1(u)=e^{-u}$, rational $f_2(u)=(1+u)^{-2}$, and dressed Gaussian $f_3(u)=e^{-u}(1+u)$---the full $15$-Weyl representation outputs $\sin^2\theta_W^{\mathrm{bare}}\in[0.375003,0.375007]$ and $\kappa_3/\kappa_2=1.000000$ (Table~\ref{tab:d1a}). Two sharp falsification controls confirm non-tautology: removing $e_R^c$ ($14$-Weyl broken spectrum) jumps immediately to $0.46154$ (exact Lean ratio $6/13=0.461538$, Theorem~5), while anomaly-free $N_c=2$ jumps to $\sin^2\theta_W=0.33334$ ($1/3$) with $\kappa_3/\kappa_2=1.33333$ ($4/3$). At finite non-Abelian amplitude $\varepsilon=0.25$ along three non-commuting $SU(2)$ axes, genuine $O(\varepsilon^4)$ commutator curvature shifts the spectral action by $-3.39\%$ ($\mathbb{M}^2$) to $+2.38\%$ (\code{EMERG_UV_U1_4k}) and $+0.63\%$ (\code{EMERG_UV_U2_8k}) relative to the Abelian sum.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{D1-A}: Zero-Input Hasse Triangle-Free Spectral Yang--Mills Emergence, Cutoff-Independent Bare $\sin^2\theta_W=3/8$, Falsification Controls, \& Non-Perturbative $SU(2)$ Shift Across 8/8 Causal Orders} (SSOT SHA-256 \code{57e90878c76a9724}).}
+\label{tab:d1a}
+\scriptsize
+\setlength{\tabcolsep}{3.3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Causal Order ($M{=}224$) & $n_E / N_{\mathcal{C}_4}$ & Tri. & Eq.~\eqref{eq:d1_tr4} Err. & Eq.~\eqref{eq:d1_d1d0} Err. & $\sin^2\theta_W^{\mathrm{bare}}$ ($f_1 / f_2 / f_3$) & No-$e_R^c$ ($6/13$) & $N_c{=}2$ ($1/3$) & $SU(2)$ $\varepsilon{=}0.25$ Shift \\
+\midrule
+\code{MINK_2D_c1}       & $912 / 1{,}858$    & $0$ & $6.0\times 10^{-13}$ & $1.4\times 10^{-14}$ & $0.375007 / 0.375005 / 0.375006$ & $0.46154$ & $0.33334$ & $-3.39\%$ \\
+\code{MINK_3D_c1}       & $1624 / 15{,}735$  & $0$ & $2.4\times 10^{-14}$ & $6.6\times 10^{-15}$ & $0.375005 / 0.375005 / 0.375005$ & $0.46154$ & $0.33334$ & $-0.06\%$ \\
+\code{MINK_4D_c1}       & $1334 / 19{,}129$  & $0$ & $1.7\times 10^{-12}$ & $2.2\times 10^{-14}$ & $0.375003 / 0.375004 / 0.375004$ & $0.46154$ & $0.33334$ & $-0.63\%$ \\
+\code{MINK_4D_c2}       & $1582 / 27{,}200$  & $0$ & $5.3\times 10^{-13}$ & $7.7\times 10^{-16}$ & $0.375003 / 0.375004 / 0.375004$ & $0.46154$ & $0.33334$ & $-0.52\%$ \\
+\code{MINK_5D_c1}       & $1027 / 16{,}765$  & $0$ & $3.7\times 10^{-13}$ & $1.8\times 10^{-14}$ & $0.375004 / 0.375004 / 0.375004$ & $0.46154$ & $0.33334$ & $-0.28\%$ \\
+\code{EMERG_4D_S978_4k} & $2834 / 133{,}285$ & $0$ & $7.5\times 10^{-13}$ & $1.6\times 10^{-15}$ & $0.375006 / 0.375005 / 0.375005$ & $0.46154$ & $0.33334$ & $+1.45\%$ \\
+\code{EMERG_UV_U1_4k}   & $2756 / 134{,}914$ & $0$ & $3.0\times 10^{-13}$ & $5.5\times 10^{-15}$ & $0.375005 / 0.375004 / 0.375004$ & $0.46154$ & $0.33334$ & $+2.38\%$ \\
+\code{EMERG_UV_U2_8k}   & $2585 / 112{,}843$ & $0$ & $6.1\times 10^{-13}$ & $1.5\times 10^{-15}$ & $0.375007 / 0.375007 / 0.375007$ & $0.46154$ & $0.33334$ & $+0.63\%$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{\texorpdfstring{Zero-Tadpole 1-Loop $SU(2)$ Antiscreening vs.\ 2-Complex Screening \& 2D--5D Selectivity (\ttsp{D1-B}, \ttsp{D1-C})}{Zero-Tadpole 1-Loop SU(2) Antiscreening and 2D-5D Selectivity (D1-B, D1-C)}}
+
+To eliminate lattice Wilson-cosine tadpole artifacts, we formulate the exact \emph{zero-tadpole quadratic causal-diamond action} $S_{\mathrm{quad}}(U)=\sum_{\diamond\in\mathcal{P}}\theta_\diamond(U)^2$, for which Abelian $U(1)_Y$ $1$-loop gauge self-interaction vanishes identically ($0.000000$). Evaluating the background-field gauge fluctuation Hessian $\mathcal{H}_{\YM+\mathrm{GF}}(B)$ and Faddeev--Popov ghost Laplacian $\Delta_{\mathrm{FP}}(B)$ across six $2$-complex causal orders ($n_V=24$, $n_P=120$ diamonds) in the intrinsic spectral window $\mu/\Lambda_{\mathrm{rms}}\in\{0.9,1.3,1.8,2.5\}$ reveals three robust non-perturbative signatures (Table~\ref{tab:d1bc}, left):
+\begin{enumerate}[leftmargin=1.5em,itemsep=0.5pt,topsep=2pt]
+\item Including $2$-form causal-diamond Lichnerowicz--Pauli curvature $d_1 d_0$ flips $1$-loop fermion vacuum polarization from unphysical $1$-skeleton negative signs to strict positive screening ($>0$ on $6/6$ geometries in $\mu/\Lambda_{\mathrm{rms}}\in[0.9,1.3]$), matching scalar screening ($>0$ across all $4/4$ scales);
+\item Zero-tadpole $SU(2)$ gauge$+$ghost $1$-loop effective action is \emph{strictly negative (antiscreening)} on all $6/6$ geometries and all $4/4$ scales (persisting both on gapped positive-definite $2$-complexes \code{MINK_4D_c1}, \code{EMERG_UV_U1} and on the $4/6$ complexes exhibiting spontaneous Nielsen--Olesen paramagnetic negative modes);
+\item With \emph{zero continuum $\beta$-function coefficients supplied}, all $6/6$ orders collapse onto a universal downward flow $\sin^2\theta_W^{\mathrm{eff}}:\;0.37468\to 0.37325<3/8$ (proved monotonic in Lean Theorem~8, \code{antiscreening_drives_sin2W_strictly_below_bare}).
+\end{enumerate}
+
+Across $3$-seed $\mathbb{M}^2\text{--}\mathbb{M}^5$ ensembles (Table~\ref{tab:d1bc}, right), two pure-order geometric observables separate $d=4$ sharply: (i)~the $k=4$ electric-diamond fraction $f_{\mathrm{diam}}$ (and ratio $E/B$) drops monotonically by $14\times$ from $2$D ($0.5911$) to $5$D ($0.0420$), reflecting $4$D $2$-form Hodge self-duality $n_E=n_B=3$ and Yang--Mills conformal marginality (Lean Theorem~6); and (ii)~the Hasse link-degree scaling exponent $\beta_{\mathrm{link}}$ ($N=64\to 384$) rises monotonically ($0.283<0.562<0.752<0.876$, approaching asymptotic $1-2/d$; Lean Theorem~7). Crucially, we also record two honest boundaries: (a)~bare Hasse-graph heat-kernel spectral dimension $d_{S,\max}$ \emph{decreases} with spacetime dimension ($3.90\to 3.35\to 1.53\to 1.21$) due to Lorentzian lightcone non-locality, proving Euclidean heat-kernel $t^{(4-d)/2}$ scaling cannot be applied naively to finite Lorentzian Hasse graphs; and (b)~on dense spindle subcomplex \code{S978}, shared-edge diamond folding flips $\Delta\Tr(D^4)=-0.85<0$ at extreme $\mu/\Lambda_{\mathrm{rms}}\ge 1.8$ (while physical $\mu/\Lambda_{\mathrm{rms}}\in[0.9,1.3]$ remains strictly screening).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestones \ttsp{D1-B} (Left: Zero-Tadpole 1-Loop $SU(2)$ Antiscreening \& Zero-$\beta$ Flow, $6/6$) and \ttsp{D1-C} (Right: 2D--5D Selectivity \& Bare Hasse Spectral-Dimension Boundary).}}
+\label{tab:d1bc}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccc@{\hspace{1.2em}}|@{\hspace{1.2em}}lcccc@{}}
+\toprule
+\multicolumn{5}{c}{\textbf{\ttsp{D1-B}: Zero-Tadpole 1-Loop Effective Action ($n_V{=}24, n_P{=}120$)}} & \multicolumn{5}{c}{\textbf{\ttsp{D1-C}: 2D--5D Selectivity ($3$-Seed Mean)}} \\
+\cmidrule(r{1.0em}){1-5}\cmidrule(l{0.2em}){6-10}
+Order ($n_E$) & $\lambda_{\min}(\mathcal{H})$ & $2$-cx $F$ ($0.9,1.3$) & $SU(2)$ ($4/4$) & $\sin^2\theta_W^{\mathrm{eff}}$ (UV$\to$IR) & Dim. & $\beta_{\mathrm{link}}$ ($1{-}\tfrac{2}{d}$) & $f_{\mathrm{diam}}$ & $E/B$ & $d_{S,\max}$ (Bnd.) \\
+\midrule
+\code{MINK_3D_c1} ($86$) & $-0.0080$ & $+0.0032, +0.0016$ & $-0.0396..-0.0075$ & $0.37468\to 0.37330$ & $\mathbb{M}^2$ & $0.2826$ ($0.00$) & $0.5911$ & $1.4526$ & $3.90$ \\
+\code{MINK_4D_c1} ($95$) & $+0.1260$ & $+0.0047, +0.0022$ & $-0.0465..-0.0082$ & $0.37467\to 0.37312$ & $\mathbb{M}^3$ & $0.5620$ ($0.33$) & $0.4324$ & $0.7628$ & $3.35$ \\
+\code{MINK_4D_c2} ($88$) & $-0.0055$ & $+0.0031, +0.0014$ & $-0.0403..-0.0075$ & $0.37468\to 0.37327$ & $\mathbb{M}^4$ & $0.7521$ ($0.50$) & $0.2524$ & $0.3423$ & $1.53$ \\
+\code{EMERG_S978} ($78$) & $-0.0167$ & $+0.0005, +0.0001$ & $-0.0327..-0.0065$ & $0.37469\to 0.37342$ & $\mathbb{M}^5$ & $0.8762$ ($0.60$) & $0.0420$ & $0.0440$ & $1.21$ \\
+\code{EMERG_UV_U1} ($82$) & $+0.3354$ & $+0.0020, +0.0008$ & $-0.0369..-0.0068$ & $0.37468\to 0.37325$ & \multicolumn{5}{l}{\emph{Honest boundary:} Bare Hasse $d_{S,\max}$ drops with $d$;} \\
+\code{EMERG_UV_U2} ($87$) & $-0.0014$ & $+0.0043, +0.0020$ & $-0.0399..-0.0072$ & $0.37467\to 0.37320$ & \multicolumn{5}{l}{true $4$D selectors are $E/B$ ($14\times$) \& link scaling.} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\section{\texorpdfstring{\ttsp{D2}: Zero-$\mu^2$ Pure-Order Dynamical EWSB, Fermion-Determinant Gauge Masses, Veltman $\Delta\rho>0$, and the Exact 4D $N^{1/4}$ Obstruction}{D2: Zero-mu2 Pure-Order Dynamical EWSB, Fermion-Determinant Gauge Masses, and 4D Obstruction}}\label{sec:d2}
+
+\subsection{\texorpdfstring{Dynamical NJL Condensation Without Tachyonic $\mu^2<0$ and Exact Chiral Determinant Gauge Masses (\ttsp{D2-A})}{Dynamical NJL Condensation and Exact Chiral Determinant Gauge Masses (D2-A)}}
+
+Milestone \ttsp{D2} eliminates the tachyonic Higgs mass-squared input ($-\mu^2|\Phi|^2$) and external vacuum expectation value ($v=246\,\mathrm{GeV}$) of \ttsp{B10}, enforcing four strict zero-input locks (\code{external_negative_mu2_input}, \code{external_vev_246_input}, \code{external_gauge_couplings_input}, \code{continuum_beta_input} all \code{false}). On each $2$-complex K\"ahler--Dirac operator $D_{\KD}^{(0,1,2)}$, a four-fermion Nambu--Jona-Lasinio (NJL)~\cite{NambuJonaLasinio1961} Hubbard--Stratonovich field $\sigma$ with \emph{strictly positive bare quadratic stiffness} $+1/G>0$ generates the $1$-loop effective potential
+\begin{equation}\label{eq:d2_njl}
+V_{\mathrm{eff}}(\sigma) \;=\; \frac{\sigma^2}{2G} - \frac{N_c}{2N_{\mathrm{dof}}}\Tr\ln\!\bigl(D_{\KD}^2 + \sigma^2 I\bigr), \qquad V_{\mathrm{eff}}''(0) \;=\; \frac{1}{G} - \chi_0^{\mathrm{ord}},
+\end{equation}
+where the intrinsic Dirac-sea susceptibility $\chi_0^{\mathrm{ord}}$ fixes a geometry-specific critical coupling $G_{\mathrm{crit}}^{\mathrm{ord}}=1/\chi_0^{\mathrm{ord}}$ (Lean Theorems~1--2). Subcritical couplings ($G=0.7G_{\mathrm{crit}}^{\mathrm{ord}}$) maintain $V''(0)>0$ and $\sigma^*=0$, whereas supercritical $G=1.5G_{\mathrm{crit}}^{\mathrm{ord}}$ triggers spontaneous electroweak condensation $\sigma^*>0$ across all $8/8$ causal orders (Table~\ref{tab:d2a}). Symbolically and numerically across $8/8$ orders, the dynamically bound composite Higgs obeys the exact bare Nambu relation $M_H/m_f\equiv 2.000000$ (max rel.\ err.\ $2.22\times 10^{-16}$; Lean Theorem~3)---which we candidly flag as Obstruction~\code{O2} against experimental $M_H/m_t=125.25/172.76=0.725$.
+
+To extract gauge-boson masses with zero kinetic-term contamination, we assemble the chiral $\gamma_5$-graded $2$-flavor Dirac operator $\mathcal{D}_{\EW}=\begin{pmatrix}D_L(W,B)&+iM_Y\\-iM_Y&-D_R(B)\end{pmatrix}$ and evaluate the \emph{exact analytic second derivative} of $\Gamma_F=-\frac{N_c}{2}\ln\det(\mathcal{D}_{\EW}^2)$ along pure-gauge ($F_{\mu\nu}\equiv 0$) link variations, normalized by \ttsp{D1}'s zero-input spectral kinetic matrix $K_{\mathrm{spec}}=\mathrm{diag}(\kappa_2,\kappa_2,\kappa_2,\kappa_1)$. Across all $8/8$ causal orders (Table~\ref{tab:d2a}):
+\begin{enumerate}[leftmargin=1.5em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Unbroken Control ($\sigma^*=0$):} All four gauge bosons remain strictly massless ($\max\Pi_{\mathrm{sub}}/\Pi_{\mathrm{brk}}=7.74\times 10^{-10}$).
+\item \textbf{Custodial Doublet Condensate ($m_u=m_d=\sigma^*$):} The unbroken electromagnetic combination $Q=T_3+Y$ yields an exact massless photon $|M_\gamma^2|/M_Z^2\le 3.99\times 10^{-16}$ ($1.64\times 10^{-16}$ on \code{EMERG_UV_U2_8k}, $0.00$ finite-amplitude shift at $A=(0,0,0.15,0.15)$), degenerate $W^\pm$ ($<10^{-12}$), exact bare ratio $M_W^2/M_Z^2=5/8=0.62500$ (max err.\ $4.14\times 10^{-5}$; Lean Theorem~6), and exact custodial parameter $\rho_{\EW}\equiv M_W^2/(M_Z^2\cos^2\theta_W^{\mathrm{bare}})=1.000000$ ($0.0$ error on $8/8$; contrasted with triplet breaking $\rho=1/2$, Lean Theorem~7).
+\item \textbf{Non-Perturbative Veltman Top-Only Shift ($m_u=\sigma^*, m_d=0$):} Breaking weak-isospin degeneracy keeps the photon massless ($\le 8.34\times 10^{-11}$) while automatically lifting $\rho_{\EW}$ \emph{strictly positive} to $\rho_{\mathrm{top}}\in[1.1472,1.3197]>1.0$ ($1.3035$ on \code{EMERG_UV_U2_8k}; Figure~\ref{fig:m3_signals}b), directly reproducing the classic Veltman $\Delta\rho>0$ radiative sign~\cite{Veltman1977} from the discrete causal-order Dirac determinant.
+\end{enumerate}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{D2-A}: Zero-$\mu^2$ Pure-Order NJL EWSB, Exact Chiral Fermion-Determinant Gauge Masses, Custodial $\rho_{\EW}=1$, and Positive Veltman Top-Only Shift Across 8/8 Causal Orders} (SSOT SHA-256 \code{1039fe738f06b68b}).}
+\label{tab:d2a}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccccccccc@{}}
+\toprule
+Order ($n_V,n_E,n_P$) & $G_{\mathrm{crit}}^{\mathrm{ord}}$ & $V''_{\mathrm{sub}}$ & $V''_{\mathrm{sup}}$ & $\sigma^*$ & $\Delta V$ & $M_H/m_f$ & $M_W^2$ & $M_Z^2$ & $|M_\gamma^2|/M_Z^2$ & $M_W^2/M_Z^2$ & $\rho_{\EW}$ & $\rho_{\mathrm{top}}$ (Velt.) \\
+\midrule
+\code{MINK_2D_c1} ($18,41,60$)  & $0.6830$ & $+0.627$ & $-0.488$ & $0.9098$ & $0.0728$ & $2.000000$ & $1858.78$ & $2974.24$ & $3.82\times 10^{-16}$ & $0.62496$ & $1.000000$ & $1.1796$ \\
+\code{MINK_3D_c1} ($18,54,60$)  & $0.5387$ & $+0.796$ & $-0.619$ & $0.8087$ & $0.0755$ & $2.000000$ & $61.96$   & $99.13$   & $2.87\times 10^{-16}$ & $0.62500$ & $1.000000$ & $1.1906$ \\
+\code{MINK_4D_c1} ($18,59,60$)  & $0.3603$ & $+1.189$ & $-0.925$ & $0.5980$ & $0.0642$ & $2.000000$ & $30.58$   & $48.94$   & $3.99\times 10^{-16}$ & $0.62499$ & $1.000000$ & $1.2042$ \\
+\code{MINK_4D_c2} ($18,62,60$)  & $0.3111$ & $+1.377$ & $-1.071$ & $0.4933$ & $0.0492$ & $2.000000$ & $31.90$   & $51.04$   & $3.13\times 10^{-16}$ & $0.62499$ & $1.000000$ & $1.1472$ \\
+\code{MINK_5D_c1} ($18,66,60$)  & $0.3362$ & $+1.275$ & $-0.991$ & $0.6428$ & $0.0800$ & $2.000000$ & $112.28$  & $179.64$  & $1.58\times 10^{-16}$ & $0.62500$ & $1.000000$ & $1.3156$ \\
+\code{EMERG_S978} ($18,61,14$)  & $0.7562$ & $+0.567$ & $-0.441$ & $1.2236$ & $0.1328$ & $2.000000$ & $264.71$  & $423.55$  & $0.00\times 10^{0}$   & $0.62499$ & $1.000000$ & $1.2162$ \\
+\code{EMERG_UV_U1} ($18,41,60$) & $0.7722$ & $+0.555$ & $-0.432$ & $1.2792$ & $0.1462$ & $2.000000$ & $660.08$  & $1056.11$ & $3.50\times 10^{-16}$ & $0.62500$ & $1.000000$ & $1.3197$ \\
+\code{EMERG_UV_U2} ($18,42,60$) & $0.7042$ & $+0.609$ & $-0.473$ & $1.1795$ & $0.1341$ & $2.000000$ & $216.30$  & $346.08$  & $1.64\times 10^{-16}$ & $0.62500$ & $1.000000$ & $1.3035$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{\texorpdfstring{Multi-Size Zero-$\beta$ Running and Exact 4D Finite-Volume Spectral-Range Obstruction (\ttsp{D2-B}, \ttsp{D2-C})}{Multi-Size Zero-beta Running and Exact 4D Finite-Volume Obstruction (D2-B, D2-C)}}
+
+Scaling the zero-tadpole $1$-loop $2$-complex computation across $n_V\in\{18,22,26,32\}$ ($n_P=120$, bare reference stiffness $\kappa_0=2.0$, zero continuum $\beta$ inputs) on both \code{MINK_4D_c1} and \code{EMERG_UV_U2_8k} yields $8/8$ monotonic downward $\sin^2\theta_W^{\mathrm{eff}}$ and simultaneous upward $M_W^2/M_Z^2$ running (Table~\ref{tab:d2bc}, left; Figure~\ref{fig:m3_signals}a; Lean Theorem~8). On \code{EMERG_UV_U2_8k}, increasing $n_V$ from $18$ to $32$ steepens the pure-order running slope monotonically from $-0.00614$ to $-0.01367$ per e-fold ($\sin^2\theta_W^{\mathrm{eff}}:0.37260\to 0.35863$, $M_W^2/M_Z^2:0.62740\to 0.64137$). At the same time, Theorem~9 of \ttsp{D2} (\code{finite_volume_4d_spectral_range_obstruction}) proves why no single-shot finite causal order with $N\le 10^4$ can bridge $0.375\to 0.2312$ directly: in $4$D, maximum linear separation scales as $L_{\max}/\ell_P\sim N^{1/4}$, capping direct running at $\le 2.25$ e-folds at $N=8192$ versus $\sim 11\text{--}30$ e-folds required ($N\sim 10^{52}$ without multi-step causal RG blocking; Table~\ref{tab:d2bc}, right).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestones \ttsp{D2-B} (Left: Multi-Size Zero-$\beta$ 1-Loop Running, $n_V{=}18\to 32$) and \ttsp{D2-C} (Right: Exact 4D $N^{1/4}$ Finite-Volume Spectral-Range Obstruction).}}
+\label{tab:d2bc}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccc@{\hspace{1.2em}}|@{\hspace{1.2em}}lccc@{}}
+\toprule
+\multicolumn{5}{c}{\textbf{\ttsp{D2-B}: Multi-Size Zero-$\beta$ Running ($n_P{=}120$, $4/4$ $SU(2)<0$)}} & \multicolumn{4}{c}{\textbf{\ttsp{D2-C}: 4D Finite-Volume $N^{1/4}$ Wall}} \\
+\cmidrule(r{1.0em}){1-5}\cmidrule(l{0.2em}){6-9}
+Order ($n_V, n_E$) & $\sin^2\theta_W^{\mathrm{eff}}$ (UV$\to$IR) & $M_W^2/M_Z^2$ & Slope/e-fold & Est.\ e-folds & Regime & Cardinality $N$ & $N^{1/4}$ & $\frac{1}{4}\ln N$ \\
+\midrule
+\code{MINK_4D} ($18,59$)  & $0.37313\to 0.36571$ & $0.6269\to 0.6343$ & $-0.00727$ & $19.79$ & \ttsp{D2} $2$-complex & $32$        & $2.38$   & $0.866$ \\
+\code{MINK_4D} ($22,89$)  & $0.37295\to 0.36355$ & $0.6271\to 0.6365$ & $-0.00920$ & $15.64$ & Bulk window           & $256$       & $4.00$   & $1.386$ \\
+\code{MINK_4D} ($26,118$) & $0.37281\to 0.36174$ & $0.6272\to 0.6383$ & $-0.01084$ & $13.26$ & Cloud $4$k            & $4{,}096$   & $8.00$   & $2.079$ \\
+\code{MINK_4D} ($32,163$) & $0.37265\to 0.35987$ & $0.6274\to 0.6401$ & $-0.01252$ & $11.49$ & \code{U2@8k} flagship & $8{,}192$   & $9.51$   & $2.253$ \\
+\code{U2@8k} ($18,42$)    & $0.37326\to 0.36698$ & $0.6267\to 0.6330$ & $-0.00614$ & $23.42$ & Prereg.\ $16$k        & $16{,}384$  & $11.31$  & $2.426$ \\
+\code{U2@8k} ($22,76$)    & $0.37300\to 0.36417$ & $0.6270\to 0.6358$ & $-0.00864$ & $16.65$ & Exascale              & $10^{12}$   & $10^3$   & $6.908$ \\
+\code{U2@8k} ($26,106$)   & $0.37285\to 0.36234$ & $0.6272\to 0.6377$ & $-0.01028$ & $13.99$ & Direct $10^{13}$ gap  & $10^{52}$   & $10^{13}$ & $29.934$ \\
+\code{U2@8k} ($32,181$)   & $0.37260\to 0.35863$ & $0.6274\to 0.6414$ & $-0.01367$ & $10.52$ & \multicolumn{4}{l}{$\Rightarrow$ Multi-step causal RG blocking mandatory.} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\section{\texorpdfstring{\ttsp{D3}: Four-Way Conditional Born Rule $q=2$ Uniqueness on Real $N=8192$ QNS Cover-Dynamical Causal Orders}{D3: Four-Way Conditional Born Rule q=2 Uniqueness}}\label{sec:d3}
+
+Earlier probes noted honestly that evaluating Sorkin's $I_3$ directly on $|\phi|^2$ is structurally tautological if $q=2$ is presupposed. Milestone \ttsp{D3} replaces that check with a \textbf{four-way operational uniqueness test} across generalized probability exponents $q\in\{1.0,1.5,2.0,2.5,3.0,4.0\}$ executed directly on \textbf{8 real pure-order causal orders}---four dimensional controls $\mathbb{M}^{2,3,4,5}$ ($N=512$) and four frozen emergent QNS cover-dynamical orders (\code{C20_U2_4k} at $N=4096$, plus \code{C17_S978_8k}, \code{C17_U2_8k}, and \code{C20_U2_8k} at $N=8192$; zero external coordinates, zero acausal leak across $8/8$)---supplemented by exact QFT Sorkin--Johnston (SJ) vacuum checks on $\mathbb{M}^{2\text{--}5}$~\cite{Johnston2009}.
+
+Purely from the causal relation $C$, we extract an early past source region $P$ ($|P|=12$) and a \emph{strictly spacelike late antichain} $\Sigma=A\sqcup B$ (verified zero causal links between $A$ and $B$; $|A|=|B|=32$ on all $4$k/$8$k orders). Retarded propagation $M_{AB}=K_{A\leftarrow P}K_{B\leftarrow P}^\top$ yields genuinely entangled bipartite pure-order amplitudes ($\sigma_1/\sigma_0\in[0.027,0.836]$; $0.440$ on \code{C20_U2_8k}). Under the four operational laws---(i)~unnormalized unitary probability rigidity $\Delta_{\mathrm{norm}}(q)$ (Lean Theorem~1), (ii)~\emph{renormalized} spacelike-antichain no-signaling $\Delta_{\mathrm{NS}}(q)$ under local unitary rotations $U_A(\theta)$ on $A$ (Lean Theorems~3--7), (iii)~Zurek envariant sub-mode branch-splitting $\Delta_{\mathrm{split}}(q;m)=|m^{1-q/2}-1|$ on Bob's actual SVD detector modes ($m\in\{2,3,4\}$, orthogonality $\le 1.1\times 10^{-15}$; Lean Theorem~2)~\cite{Zurek2005}, and (iv)~$4$-phase Sorkin $I_3(q)$ on common future detectors ($|D|=2093$ on \code{C20_U2_8k}, strong-positive decoherence functional $\lambda_{\min}(D_{\mathrm{dec}})>0$ on $8/8$; Lean Theorems~8--9)~\cite{Sorkin1994}---we obtain the flagship \code{C20_U2_8k} sweep in Table~\ref{tab:d3_flagship} and the full $8$-geometry + SJ audit in Table~\ref{tab:d3_master} (Figure~\ref{fig:m3_signals}c).
+
+Two sharp discoveries strengthen the operational discipline of \ttsp{D3}:
+\begin{itemize}[leftmargin=1.4em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Bipartite Entanglement as the Operational No-Signaling Resource:} Even after manually renormalizing $P_q(i,j)=|\Psi_{ij}|^q/\sum|\Psi|^q$, every $q\neq 2$ produces massive superluminal signaling from $A$ to spacelike-separated $B$ ($11.34\%$ at $q=1$, $19.61\%$ at $q=4$ on \code{C20_U2_8k}), dropping to $1.11\times 10^{-16}$ uniquely at $q=2$. Replacing $M_{AB}$ with a rank-$1$ separable product state ($\sigma_1=0$) collapses $\Delta_{\mathrm{NS}}^{\mathrm{prod}}\le 1.11\times 10^{-16}$ for \emph{all} $q$ (Lean Theorem~7), proving that spacelike entanglement is the exact physical resource converting $q\neq 2$ into superluminal signaling.
+\item \textbf{Discovery of an Exact $Z_3$ Quartic Sorkin Blind Spot:} For symmetric cube-root phases $(0,2\pi/3,4\pi/3)$ on real amplitudes, the identity $2\cos(2\pi/3)+1=0$ cancels quartic $I_3(q=4)$ identically to $\le 6.08\times 10^{-16}$ across all $8/8$ orders ($4.63\times 10^{-16}$ on \code{C20_U2_8k})! Generic multi-phase sweeping breaks this symmetry immediately ($\kappa_3^{\max}(4)=10.82$), yielding a \textbf{$14.18$-decade worst-case separation} across all $8/8$ geometries ($\max\mathcal{U}_{\mathrm{Born}}(2)=2.39\times 10^{-15}$ vs.\ $\min_{q\neq 2}\mathcal{U}_{\mathrm{Born}}=0.3643$).
+\end{itemize}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{D3}: Flagship \code{C20_U2_8k} ($N{=}8192$, $|A|{=}|B|{=}32$, $0$ Links, $|D|{=}2093$) Full 6-Exponent Sweep Across All Four Operational Laws} (SSOT SHA-256 \code{7b839f99ccc9ff89}).}
+\label{tab:d3_flagship}
+\scriptsize
+\setlength{\tabcolsep}{4.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}ccccccc@{}}
+\toprule
+Exponent $q$ & Unitary Norm $\Delta_{\mathrm{norm}}(q)$ & \textbf{Antichain Signal $\Delta_{\mathrm{NS}}(q)$} & Sorkin $\kappa_3^{\mathrm{gen}}(q)$ & Sorkin $\kappa_3^{\max}(q)$ & Envariant $\Delta_{\mathrm{split}}(q;2)$ & \textbf{4-Way $\mathcal{U}_{\mathrm{Born}}(q)$} \\
+\midrule
+$1.0$ & $0.091665$ & $\mathbf{0.113436}$ ($11.34\%$) & $0.197905$ & $0.569456$ & $0.414214$ & $\mathbf{1.188771}$ \\
+$1.5$ & $0.042066$ & $\mathbf{0.060220}$ ($6.02\%$)  & $0.111371$ & $0.354896$ & $0.189207$ & $\mathbf{0.646389}$ \\
+$\mathbf{2.0}$ & $\mathbf{2.22\times 10^{-16}}$ & $\mathbf{1.11\times 10^{-16}}$ (\textbf{ZERO}) & $\mathbf{1.90\times 10^{-16}}$ & $\mathbf{5.70\times 10^{-16}}$ & $\mathbf{2.22\times 10^{-16}}$ & $\mathbf{1.1248\times 10^{-15}}$ \\
+$2.5$ & $0.046856$ & $\mathbf{0.059510}$ ($5.95\%$)  & $0.139871$ & $0.504849$ & $0.159104$ & $\mathbf{0.770319}$ \\
+$3.0$ & $0.112624$ & $\mathbf{0.113115}$ ($11.31\%$) & $0.312668$ & $1.810444$ & $0.292893$ & $\mathbf{2.329076}$ \\
+$4.0$ & $0.274847$ & $\mathbf{0.196091}$ ($19.61\%$) & $0.774968$ & $10.81878$ & $0.500000$ & $\mathbf{11.789718}$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{D3}: Master 8-Geometry Pure-Order Audit + Exact QFT Sorkin--Johnston (SJ) Vacuum Cross-Check ($\mathbb{M}^{2\text{--}5}$)} (Product-state control $\Delta_{\mathrm{NS}}^{\mathrm{prod}}\le 1.11\times 10^{-16}$ all $q$; $Z_3$ quartic blind spot $\le 6.08\times 10^{-16}$).}
+\label{tab:d3_master}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Causal Order & $N$ & $|A|,|B|$ & $r_{10}$ & $|D|$ & $\Delta_{\mathrm{NS}}$ ($q{=}1 / \mathbf{2} / 4$) & $\kappa_3^{\max}$ ($q{=}1 / \mathbf{2} / 4$) & $\mathcal{U}_{\mathrm{Born}}(2)$ & $\min_{q\neq 2}\mathcal{U}$ & SJ $\Delta_{\mathrm{NS}}$ ($1 / \mathbf{2} / 4$) \\
+\midrule
+\code{MINK_2D_512} & $512$  & $13,14$ & $0.186$ & $347$  & $0.0925 / \mathbf{1.1\text{e-}16} / 0.0810$ & $0.333 / \mathbf{5.5\text{e-}16} / 6.00$  & $1.43\times 10^{-15}$ & $0.5443$ & $0.077 / \mathbf{1.1\text{e-}16} / 0.180$ \\
+\code{MINK_3D_512} & $512$  & $32,32$ & $0.836$ & $197$  & $0.0429 / \mathbf{1.1\text{e-}16} / 0.1026$ & $0.126 / \mathbf{5.5\text{e-}16} / 0.80$  & $1.66\times 10^{-15}$ & $0.3643$ & $0.089 / \mathbf{1.1\text{e-}16} / 0.198$ \\
+\code{MINK_4D_512} & $512$  & $32,32$ & $0.413$ & $78$   & $0.1137 / \mathbf{2.2\text{e-}16} / 0.1884$ & $0.176 / \mathbf{7.2\text{e-}16} / 2.52$  & $2.39\times 10^{-15}$ & $0.3774$ & $0.078 / \mathbf{1.1\text{e-}16} / 0.185$ \\
+\code{MINK_5D_512} & $512$  & $29,29$ & $0.345$ & $26$   & $0.1129 / \mathbf{2.2\text{e-}16} / 0.1629$ & $0.443 / \mathbf{3.0\text{e-}16} / 7.94$  & $1.19\times 10^{-15}$ & $0.5476$ & $0.097 / \mathbf{2.2\text{e-}16} / 0.208$ \\
+\code{C20_U2_4k}   & $4096$ & $32,32$ & $0.027$ & $1150$ & $0.0193 / \mathbf{1.1\text{e-}16} / 0.0086$ & $0.405 / \mathbf{7.1\text{e-}17} / 8.35$  & $4.04\times 10^{-16}$ & $0.6408$ & --- \\
+\code{C17_S978_8k} & $8192$ & $32,32$ & $0.117$ & $1343$ & $0.0686 / \mathbf{1.1\text{e-}16} / 0.0455$ & $0.492 / \mathbf{5.6\text{e-}16} / 9.86$  & $1.11\times 10^{-15}$ & $0.6852$ & --- \\
+\code{C17_U2_8k}   & $8192$ & $32,32$ & $0.541$ & $2236$ & $0.1018 / \mathbf{1.1\text{e-}16} / 0.2084$ & $0.523 / \mathbf{9.4\text{e-}16} / 10.76$ & $1.94\times 10^{-15}$ & $0.6460$ & --- \\
+\code{C20_U2_8k}   & $8192$ & $32,32$ & $0.440$ & $2093$ & $0.1134 / \mathbf{1.1\text{e-}16} / 0.1961$ & $0.569 / \mathbf{5.7\text{e-}16} / 10.82$ & $1.12\times 10^{-15}$ & $0.6464$ & --- \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}
+\begin{axis}[
+  name=p1,
+  width=0.35\textwidth, height=5.0cm,
+  xlabel={Spectral Scale $\mu/\Lambda_{\mathrm{rms}}$},
+  ylabel={Effective $\sin^2\theta_W^{\mathrm{eff}}$},
+  title={\textbf{(a) Zero-$\beta$ Multi-Size Flow (\ttsp{D2-B})}},
+  xmin=0.8, xmax=2.6, ymin=0.356, ymax=0.377,
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.97,0.05)}, anchor=south east, font=\tiny, fill=white, fill opacity=0.9, draw=gray!50}
+]
+\addplot[qnsGray, dashed, thick] coordinates {(0.8,0.375) (2.6,0.375)};
+\addlegendentry{Bare $3/8$}
+\addplot[qnsBlue!60, thick, mark=o] coordinates {(0.9,0.36571) (1.3,0.369411) (1.8,0.371678) (2.5,0.373134)};
+\addlegendentry{\code{M4D} $n_V{=}18$}
+\addplot[qnsBlue, very thick, mark=*] coordinates {(0.9,0.359866) (1.3,0.367055) (1.8,0.370625) (2.5,0.372654)};
+\addlegendentry{\code{M4D} $n_V{=}32$}
+\addplot[qnsRed!65, thick, mark=triangle] coordinates {(0.9,0.366984) (1.3,0.370028) (1.8,0.371967) (2.5,0.373258)};
+\addlegendentry{\code{U2@8k} $n_V{=}18$}
+\addplot[qnsRed, very thick, mark=triangle*] coordinates {(0.9,0.358632) (1.3,0.366652) (1.8,0.37048) (2.5,0.3726)};
+\addlegendentry{\code{U2@8k} $n_V{=}32$}
+\end{axis}
+
+\begin{axis}[
+  name=p2, at={(p1.east)}, anchor=west, xshift=1.45cm,
+  width=0.34\textwidth, height=5.0cm,
+  ybar=1.5pt, bar width=4.0pt,
+  symbolic x coords={2D,3D,4Dc1,4Dc2,5D,S978,U1,U2},
+  xtick=data,
+  x tick label style={font=\tiny, rotate=25, anchor=east},
+  ylabel={Custodial Parameter $\rho$},
+  title={\textbf{(b) EWSB \& Veltman $\Delta\rho{>}0$ (\ttsp{D2-A})}},
+  ymin=0.92, ymax=1.38,
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.03,0.97)}, anchor=north west, font=\tiny, fill=white, fill opacity=0.9, draw=gray!50}
+]
+\addplot[fill=qnsGreen!70, draw=qnsGreen!80!black] coordinates {(2D,1.000) (3D,1.000) (4Dc1,1.000) (4Dc2,1.000) (5D,1.000) (S978,1.000) (U1,1.000) (U2,1.000)};
+\addlegendentry{Doublet $\rho_{\EW}\equiv 1$}
+\addplot[fill=qnsAmber!80, draw=qnsAmber!80!black] coordinates {(2D,1.1796) (3D,1.1906) (4Dc1,1.2042) (4Dc2,1.1472) (5D,1.3156) (S978,1.2162) (U1,1.3197) (U2,1.3035)};
+\addlegendentry{Top-only $\rho_{\mathrm{top}}{>}1$}
+\end{axis}
+
+\begin{axis}[
+  name=p3, at={(p2.east)}, anchor=west, xshift=1.80cm,
+  width=0.34\textwidth, height=5.0cm,
+  ymode=log,
+  xlabel={Probability Exponent $q$ (\code{C20_U2_8k})},
+  ylabel={Violation (Log Scale)},
+  title={\textbf{(c) 4-Way Born $q=2$ Funnel (\ttsp{D3})}},
+  xmin=0.8, xmax=4.2, ymin=3e-17, ymax=40,
+  xtick={1,1.5,2,2.5,3,4},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.98,0.04)}, anchor=south east, font=\tiny, fill=white, fill opacity=0.9, draw=gray!50}
+]
+\addplot[qnsBlue, thick, mark=square*] coordinates {(1.0,0.113436) (1.5,0.060220) (2.0,1.11e-16) (2.5,0.059510) (3.0,0.113115) (4.0,0.196091)};
+\addlegendentry{$\Delta_{\mathrm{NS}}$}
+\addplot[qnsGreen!80!black, thick, mark=triangle*] coordinates {(1.0,0.414214) (1.5,0.189207) (2.0,2.22e-16) (2.5,0.159104) (3.0,0.292893) (4.0,0.500000)};
+\addlegendentry{$\Delta_{\mathrm{split}}$}
+\addplot[qnsPurple, thick, mark=diamond*] coordinates {(1.0,0.569456) (1.5,0.354896) (2.0,5.70e-16) (2.5,0.504849) (3.0,1.810444) (4.0,10.81878)};
+\addlegendentry{$\kappa_3^{\max}$}
+\addplot[qnsRed, very thick, mark=*] coordinates {(1.0,1.188771) (1.5,0.646389) (2.0,1.1248e-15) (2.5,0.770319) (3.0,2.329076) (4.0,11.789718)};
+\addlegendentry{$\mathcal{U}_{\mathrm{Born}}(q)$}
+\node[font=\tiny\bfseries, text=qnsRed, anchor=east] at (axis cs:1.85,3e-13) {$14.18$ dec.};
+\end{axis}
+\end{tikzpicture}
+}
+\caption{\textbf{Core Zero-Input Derivation Signals Across \ttsp{D1}--\ttsp{D3}.} (a)~Zero-$\beta$ multi-size running lowers $\sin^2\theta_W^{\mathrm{eff}}$ strictly below bare $3/8$ as $n_V$ grows $18\to 32$ on both $\mathbb{M}^4$ and \code{EMERG_UV_U2_8k} (\ttsp{D2-B}). (b)~Zero-$\mu^2$ NJL condensation yields exact custodial $\rho_{\EW}\equiv 1$ for degenerate doublets and strictly positive Veltman $\rho_{\mathrm{top}}\in[1.15,1.32]$ for top-only breaking across all $8/8$ causal orders (\ttsp{D2-A}). (c)~All four operational laws collapse by $>14$ orders of magnitude uniquely at $q=2$ on $N=8192$ cover-dynamical order \code{C20_U2_8k} (\ttsp{D3}).}
+\label{fig:m3_signals}
+\end{figure}
+
+\section{Formal Verification Corpus, Clean-Room Audit, and Explicit Obstruction Ledger}\label{sec:audit}
+
+Running the zero-dependency clean-room verifier (\ttsp{python3 -I -W error verify\_m3\_all\_20261230.py}) inside an unpacked copy of \code{M3_PureOrder_SpectralAction_EWSB_Born_Supplement_v1_20261230.zip} (SHA-256 {\footnotesize\ttfamily 7eea2318\allowbreak 929bd420...}) independently type-checks all three zero-import pure-\code{Init} Lean~4.37.1 kernels (\textbf{$29/29$ theorems \ttsp{EXIT~0}}, $0$ Mathlib, $0$ warnings, $0$ \code{sorryAx}; Table~\ref{tab:lean_m3}) and executes all three milestone dual-engine audits (\textbf{$15/15$ checks \ttsp{PASS}}, $0$ warnings), sealing combined SSOT+Lean SHA-256 {\footnotesize\ttfamily 02641e1d\allowbreak 2962861c\allowbreak e4a97606\allowbreak 547d2203\allowbreak 46271e23\allowbreak 926d19c2\allowbreak 1a0b6a64\allowbreak b8f69de0}. Combined with \ttsp{M-1 V1} ($38$ theorems) and \ttsp{M-2 V1} ($40$ theorems), the independent QNS Matter-Origin \ttsp{M-Series} now comprises \textbf{$107$ dedicated pure-\code{Init} Lean~4.37.1 theorems} and \textbf{$61/61$ isolated zero-warning checks}.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Dedicated Pure-\code{Init} Lean~4.37.1 Formal Verification Corpus in \ttsp{M-3 V1} ($29/29$ Theorems \ttsp{EXIT~0}, $0$ Imports, $0$ Warnings).}}
+\label{tab:lean_m3}
+\scriptsize
+\setlength{\tabcolsep}{4.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}clcl@{}}
+\toprule
+Milestone & Lean~4.37.1 Kernel (SHA-256 Prefix) & Thms & Core Formalized Theorems (Each Kernel Includes Standard-B Honesty Lock) \\
+\midrule
+\ttsp{D1} & \code{QNS_D1_SpectralAction_Weinberg_Kernel_V1.lean} (\code{c9fbd24c}) & $9$  & Hasse triangle-free, $d_1d_0$ norm $=2S_{\YM}$, $\sin^2\theta_W(N_c)$, $N_c{=}3\leftrightarrow 3/8$, $6/13$ kill, $4$D duality, flow \\
+\ttsp{D2} & \code{QNS_D2_Electroweak_EWSB_Running_Kernel_V1.lean} (\code{f5609410}) & $10$ & NJL sub/super instability, $M_H/m_f{=}2$, $Y_H$, $M_\gamma{=}0$, $M_W^2/M_Z^2{=}5/8$, $\rho{=}1/2$ triplet, $N^{1/4}$ wall \\
+\ttsp{D3} & \code{QNS_D3_Born_Q2_Uniqueness_Kernel_V1.lean} (\code{cb791172})      & $10$ & Pythagorean $L^q$, envariant $m^2{=}m^q$, exact $L^2$ no-signaling, $q{=}1,3,4$ witnesses, prod.\ null, $I_3$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+{\sloppy Under strict \textbf{QNS Standard-B scientific honesty}, all $14$ union unconditional derivation flags across \ttsp{D1}--\ttsp{D3} remain strictly \code{false}: \code{weinberg_angle_derived}, \code{weinberg_angle_0p231_derived}, \code{hypercharge_origin_derived}, \code{electroweak_scale_derived}, \code{electroweak_scale_246gev_derived}, \code{higgs_mass_125gev_derived}, \code{born_rule_from_pure_order_alone_derived}, \code{quantum_hilbert_space_derived}, \code{nonlinear_backreaction_born_closed}, \code{three_plus_one_derived}, \code{einstein_equations_derived}, \code{continuum_4d_qft_derived}, \code{continuum_limit_closed}, and \code{standard_model_derived}. Six concrete open obstructions bound \ttsp{M-3 V1}: (1)~why nature realizes the $15$-Weyl SM hypercharge assignment itself is not yet derived from pure partial order; (2)~the $4$D $N^{1/4}$ spectral-range wall (\ttsp{D2-C}) prevents brute-force $N\le 10^4$ simulation from spanning $0.375\to 0.2312$ without multi-step causal RG blocking; (3)~bare $1$-loop pure-order NJL yields $M_H/m_f\equiv 2$ vs.\ experimental $0.725$, and the origin of $G>G_{\mathrm{crit}}^{\mathrm{ord}}$ plus the $10^{17}$ Planck--EW hierarchy remains open; (4)~\ttsp{D2} EWSB and \ttsp{D3} Born $q=2$ uniqueness are dimension-universal across $2\text{D--}5\text{D}$ rather than $4$D-selective; (5)~deriving complex linear Hilbert-space amplitudes and unitarity from pure partial order alone remains open; and (6)~nonlinear matter-to-geometry Gibbs branch flips break $I_3=0$ at $O(1)$ in discrete sequential ensembles.\par}
+
+\vspace{-2pt}
+{\scriptsize\raggedright
+\begin{thebibliography}{99}\setlength{\itemsep}{0.1pt}\setlength{\parskip}{0pt}
+\bibitem{Ma2026M1} N.~Ma, \emph{Pure-Order Matter \& Gauge Origin on Emergent 4D Causal Spacetimes (Matter-Origin Paper~1 / \ttsp{M-1 V1})}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25794174}{doi:10.5281/zenodo.25794174}.
+\bibitem{Ma2026M2} N.~Ma, \emph{Pure-Order Chiral, Electroweak, Flavor, Grand-Unified, and Seesaw-Leptogenesis Prototypes on Finite Causal Sets (Matter-Origin Paper~2 / \ttsp{M-2 V1})}, QNS Preprint (2026).
+\bibitem{Ma2026Covkk} N.~Ma, \emph{Covkk KR Entropy Suppression (Cosmogenesis Paper~1)}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25640568}{doi:10.5281/zenodo.25640568}.
+\bibitem{Ma2026C17} N.~Ma, \emph{Zero-Fixed-Coupling Self-Regulated Cover Dynamics on Finite Causal Orders (\ttsp{C-17 V1})}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25746071}{doi:10.5281/zenodo.25746071}.
+\bibitem{RideoutSorkin1999} D.~P.~Rideout and R.~D.~Sorkin, \emph{A classical sequential growth dynamics for causal sets}, Phys.\ Rev.\ D \textbf{61} (1999) 024002.
+\bibitem{ChamseddineConnes1997} A.~H.~Chamseddine and A.~Connes, \emph{The spectral action principle}, Commun.\ Math.\ Phys.\ \textbf{186} (1997) 731--750.
+\bibitem{NambuJonaLasinio1961} Y.~Nambu and G.~Jona-Lasinio, \emph{Dynamical model of elementary particles based on an analogy with superconductivity. I}, Phys.\ Rev.\ \textbf{122} (1961) 345--358.
+\bibitem{Veltman1977} M.~Veltman, \emph{Limit on mass differences in the Weinberg model}, Nucl.\ Phys.\ B \textbf{123} (1977) 89--99.
+\bibitem{Sorkin1994} R.~D.~Sorkin, \emph{Quantum mechanics as quantum measure theory}, Mod.\ Phys.\ Lett.\ A \textbf{9} (1994) 3119--3127.
+\bibitem{Johnston2009} S.~Johnston, \emph{Feynman propagator for a free scalar field on a causal set}, Phys.\ Rev.\ Lett.\ \textbf{103} (2009) 180401.
+\bibitem{Zurek2005} W.~H.~Zurek, \emph{Probabilities from entanglement, Born's rule $p_k=|\psi_k|^2$ from envariance}, Phys.\ Rev.\ A \textbf{71} (2005) 052105.
+\bibitem{MasanesGalleyMuller2019} L.~Masanes, T.~D.~Galley, and M.~P.~M\"uller, \emph{The measurement postulates of quantum mechanics are operationally redundant}, Nature Commun.\ \textbf{10} (2019) 1361.
+\end{thebibliography}
+}
+
+\end{document}

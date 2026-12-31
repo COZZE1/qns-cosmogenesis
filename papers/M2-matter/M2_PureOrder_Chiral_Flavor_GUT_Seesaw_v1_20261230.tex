@@ -1,0 +1,480 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.46cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\newcommand{\code}[1]{{\footnotesize\upshape\ttfamily\nolinkurl{#1}}}
+\newcommand{\ttsp}[1]{{\footnotesize\upshape\ttfamily #1}}
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{finding}{Empirical Finding}
+\newtheorem{remark}{Remark}
+
+\newcommand{\Tr}{\mathrm{Tr}}
+\newcommand{\Ind}{\mathrm{Ind}}
+\newcommand{\BD}{\mathrm{BD}}
+\newcommand{\KD}{\mathrm{KD}}
+\newcommand{\GW}{\mathrm{GW}}
+\newcommand{\EW}{\mathrm{EW}}
+\newcommand{\YM}{\mathrm{YM}}
+\newcommand{\GUT}{\mathrm{GUT}}
+\newcommand{\SM}{\mathrm{SM}}
+\newcommand{\MSSM}{\mathrm{MSSM}}
+\newcommand{\dMM}{d_{\mathrm{MM}}}
+
+\definecolor{qnsBlue}{RGB}{24,78,158}
+\definecolor{qnsRed}{RGB}{188,42,42}
+\definecolor{qnsGreen}{RGB}{26,128,74}
+\definecolor{qnsAmber}{RGB}{196,118,16}
+\definecolor{qnsPurple}{RGB}{112,48,160}
+\definecolor{qnsGray}{RGB}{95,105,115}
+
+\title{\textbf{Pure-Order Chiral, Electroweak, Flavor, Grand-Unified, and Seesaw-Leptogenesis Prototypes on Finite Causal Sets: Non-Perturbative Overlap Berry Anomaly Cancellation, Flux-Induced Geometric CP Violation, Causal-Set GQW Universality, and $N=512$ Non-Abelian Backreaction}}
+
+\author{Nanjie Ma\thanks{\raggedright Independent Researcher, Quantum Narrative School (QNS). ORCID: \href{https://orcid.org/0009-0002-4415-1209}{\nolinkurl{0009-0002-4415-1209}}, \texttt{phoenix-mx@hotmail.com}.}}
+\date{December 30, 2026 (Version 1.0 --- Matter-Origin Paper 2 / \ttsp{M-2 V1})}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Matter-Origin Paper~2 (\ttsp{M-2 V1}) extends the coordinate-free pure-order matter track initiated in \ttsp{M-1 V1} (\ttsp{B5}--\ttsp{B9}) from vector-like K\"ahler--Dirac fermions and discrete $U(1)\times SU(2)\times SU(3)$ Yang--Mills prototypes to chiral Weyl projections, electroweak mixing, three-generation flavor/CP prototypes, $SU(5)/SO(10)$ embeddings, Strong-CP $\theta$-vacuum prototypes, $1$-loop renormalization-group (RG) universality, Type-I Seesaw Majorana mass lifting, and causal-layer thermal leptogenesis. All causal-set operators are built purely from intrinsic partial-order relations $(C,\prec)$ with zero background coordinates, metric tensors, or regular hypercubic lattices across six canonical causal geometries ($M=224$ frozen windows drawn from continuum $\mathbb{M}^4$, $\mathbb{M}^3$ controls and emergent $N\in\{4096,8192\}$ trajectories \code{EMERG_4D_S978_4k}, \code{EMERG_UV_U1_4k}, \code{EMERG_UV_U2_8k}), plus live $N=32\to 512$ non-Abelian backreaction ensembles. Synthesizing Milestones \ttsp{B10}--\ttsp{B14}, we establish both exact algebraic self-consistency checks and genuine non-perturbative causal-set signals:
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt,topsep=2pt]
+\item \textbf{Electroweak Prototype, Fradkin--Shenker Window, \& $N=512$ Dynamical $SU(2)$ Backreaction (\ttsp{B10}):} Pure-order $SU(2)_L\times U(1)_Y\to U(1)_{\mathrm{EM}}$ Higgs--Yang--Mills actions exhibit machine-precision local gauge invariance ($\le 1.2\times 10^{-16}$), exact $\gamma/W^\pm/Z^0$ screening hierarchies ($m_{\mathrm{eff}}(\gamma)<m_{\mathrm{eff}}(W^\pm)<m_{\mathrm{eff}}(Z^0)$, $R^2\in[0.990,1.000]$), covariant fermion doublet splitting (up to $862$-dim, gauge error $\le 4.2\times 10^{-14}$), and non-perturbative Fradkin--Shenker Higgs link condensates on \code{EMERG_UV_U2_8k} ($L_H=0.5101$) landing inside the $\mathbb{M}^4$ control band ($0.4964\text{--}0.5483$, cleanly above $\mathbb{M}^3$ $0.4595$). Scaling dynamical non-Abelian $SU(2)$ backreaction $4\times$ in volume ($N=32\to 512$, $262{,}144$ causal bits, $M=10$) preserves exact $0$-bit pure-gauge null and $0$-bit local gauge invariance while exhibiting strong monotone geometric diamagnetic screening ($-74.9\%$ total / $-23.0\%$ per-diamond action, $\Delta R_{\BD}=-0.131$) with smooth dimension stability ($\Delta \dMM=+0.051$, zero collapse).
+\item \textbf{Overlap Chiral Weyl Projection \& Non-Perturbative Berry Anomaly Cancellation (\ttsp{B11}):} Pure-order Neuberger overlap operators $D_{\GW}=I+\Gamma\,\mathrm{sgn}(\Gamma D_W)$ on $4$-layer causal complexes satisfy exact Ginsparg--Wilson identities ($\le 5.1\times 10^{-15}$), unit-circle normality, L\"uscher Weyl decoupling ($\le 1.9\times 10^{-15}$), topological index transitions $0\to\chi_1$ (the $40$-vertex subcomplex Euler characteristic), and $SU(3)_c\times SU(2)_L\times U(1)_Y$ local operator covariance ($\le 1.8\times 10^{-14}$). Measuring non-perturbative L\"uscher-subspace Pancharatnam--Berry determinant phases around closed $U(1)_Y$ loops across $6/6$ causal sets directly reveals cubic $\epsilon^{3.0}$ ABJ scaling for single Weyl $e_R^c$ and $N_c=2$ controls, whereas the $15$-Weyl single-generation SM sum cancels the cubic term and jumps $+2$ orders to quintic $\epsilon^{5.0}$ scaling (slopes $4.77\text{--}5.45$, \code{U2@8k} $4.989$; $51\times\text{--}4{,}525\times$ suppression vs.\ $N_c=2$ at $\epsilon=0.04$).
+\item \textbf{Three-Generation Flavor, 45-Weyl Anomaly Cancellation, \& Flux-Induced Geometric CP Violation (\ttsp{B12}):} Three-generation causal electroweak operators ($300\text{--}648$-dim) satisfy local gauge covariance ($\le 1.8\times 10^{-16}$), reproduce $|V_{\mathrm{CKM}}|$ ($1.6\times 10^{-15}$) and tree-level $Z^0$ GIM FCNC cancellation ($1.9\times 10^{-16}$), and match exact causal-chain neutrino oscillation CP asymmetries ($\le 2.6\times 10^{-16}$ vs.\ $0.0$ for $\delta=0$ or $N_g=2$). With non-identical generation Wilson masses $m_W\in\{0.80,0.90,1.00\}$, the $45$-Weyl $3q+3l$ Berry phase jumps to quintic slopes $4.81\text{--}5.01$ ($66\times\text{--}55{,}866\times$ suppression vs.\ mismatched $2q+3l/3q+2l$ controls stuck at $2.84\text{--}3.06$). As a novel pure-order probe, projecting $1$-link and $2$-chain covariant path sums onto $3$ simple Hodge eigenmodes yields exact $0.0$ vacuum and $\le 6.1\times 10^{-18}$ complex pure-gauge controls, while physical $4$-diamond flux excites gauge-invariant ($\le 1.3\times 10^{-16}$) geometric CP violation $|J_{\mathrm{geom}}|\in[0.00385,0.01218]$ ($15$ orders above pure-gauge null; $\sim 300\times$ larger than PDG $J_{\mathrm{CKM}}$).
+\item \textbf{Grand-Unified $SU(5)/SO(10)$ Prototype, $\overline{\mathbf{5}}\oplus\mathbf{10}$ Cancellation, \& Strong-CP $\theta$-Vacuum Prototype (\ttsp{B13}):} Lifting $SU(5)$ Georgi--Glashow ($\sin^2\theta_W^{\GUT}=3/8$, $\Sigma_{24}\to 12$ massless SM $+$ $12$ heavy $X,Y$ bosons) and $SO(10)$ $\mathbf{16}$-spinor ($5(B-L)=4Y+X$) prototypes onto all $6/6$ causal sets verifies octahedral multiplicative Bianchi ($\le 4.1\times 10^{-15}$), overlap covariance ($\le 3.2\times 10^{-15}$), and direct non-perturbative $\overline{\mathbf{5}}\oplus\mathbf{10}$ Berry anomaly cancellation (slopes $3.0\to 4.93\text{--}5.01$, $100\times\text{--}889\times$ suppression). A purely combinatorial, locally $SU(2)$-invariant ($\le 6.1\times 10^{-15}$), diamond-parity-odd ($0.0$ error) $3$-diamond topological charge $Q_{\mathrm{CP}}$ vanishes to $\le 6.4\times 10^{-48}$ on pure gauge; overlap Fujikawa chiral-twist determinant phases match $\Ind(D_{\GW})\cdot\alpha$ to $\le 4.7\times 10^{-15}$; and CP-symmetrized $SU(2)$ Metropolis MC ($\beta=2.5$) exhibits $6/6$ Vafa--Witten $\theta=0$ global minima, positive $\chi_{\mathrm{top}}/\diamond\in[0.001715,0.002784]$, and sign oscillation $Z(\pi)<0$ on \code{MINK_4D_c2}.
+\item \textbf{1-Loop RG Benchmarks, Causal-Set GQW Universality, Type-I Seesaw, \& Causal-Layer Leptogenesis (\ttsp{B14}):} Continuum $1$-loop RG benchmarks contrast minimal SM non-unification ($B_{\SM}=115/218$, $3.97$-decade spread) against $1$-TeV MSSM convergence ($B_{\MSSM}=5/7$, $0.41$-decade spread, $9.67\times$ tighter, $\sin^2\theta_W(M_Z)=0.2290$ from $3/8$). On all $6/6$ causal sets, covariant Hodge--Dirac spectral determinants $\Gamma_F(U;\mu)$ across $\mu\in[0.15,4.80]$ recover non-Abelian Dynkin ratios ($3.997\text{--}3.999$, $5.994\text{--}5.997$, $2.9996\text{--}2.9999$ vs.\ exact $4,6,3$) and prove a non-perturbative causal-set GQW $1$-generation equal-running law (max deviation $\le 2.52\times 10^{-4}$ vs.\ $0.7000$ when dropping $e_R^c$), paired with gauge-covariant causal-diamond APE RG cooling ($6/6$). Pure-order Nambu--Gorkov Seesaw operators $D_{\mathrm{SS}}(U_L,\Phi,M_R)$ maintain $\le 3.9\times 10^{-18}$ gauge covariance and lift topological zero modes with exact $\sigma_{\min}\propto M_R^{-1}$ scaling (slopes $-0.992\text{ to }-0.996$, matching $y_D^2v_0^2/M_R$ to $\le 0.03\%$), alongside $7.99\times$ Majorana $|m_{\beta\beta}|$ phase contrast vs.\ $6.9\times 10^{-18}$ oscillation invariance and intrinsic Hasse causal-layer Boltzmann leptogenesis ($h_{\max}\in[5,10]$, exact $0.0$ Sakharov null controls, $28/79$ sphaleron $B-L$ conservation).
+\item \textbf{Dual-Engine Verification \& Strict QNS Standard-B Discipline:} Clean-room isolated verification (\ttsp{python3 -I -W error verify\_m2\_all\_20261230.py}) certifies \textbf{$40/40$ dedicated pure-\code{Init} Lean~4.37.1 theorems} in \ttsp{M-2 V1} (\ttsp{EXIT~0}, $0$ imports, $0$ warnings, $0$ \code{sorryAx}; \textbf{$78$ total dedicated Matter-Origin \ttsp{M-Series} theorems} with \ttsp{M-1 V1}) and \textbf{$25/25$ zero-warning isolated checks} (combined SSOT+Lean SHA-256 {\footnotesize\ttfamily 3d5f1702\allowbreak 12b9c503...}). All \textbf{$23$ union Standard-B derivation flags} remain strictly \code{false}: these results establish discrete causal-set prototypes and non-perturbative signals, NOT first-principles derivations of continuum 4D QFT, the Standard Model, GUT/SUSY scales, Strong-CP resolution, or observed cosmological baryogenesis.
+\end{enumerate}
+\end{abstract}
+
+\noindent\textbf{Keywords:} Causal set quantum gravity; pure-order electroweak prototype; Ginsparg--Wilson overlap chiral fermions; non-perturbative Berry phase anomaly cancellation; Jarlskog CP violation; causal-flux geometric CP; $SU(5)/SO(10)$ GUT prototype; Strong-CP $\theta$-vacuum; Vafa--Witten inequality; causal-set GQW RG universality; Type-I Seesaw; causal-layer thermal leptogenesis; Lean~4 formal verification.
+
+\section{Introduction, Scope, and Honest Distinction of Signals vs.\ Constructions}\label{sec:intro}
+
+In Matter-Origin Paper~1 (\ttsp{M-1 V1}~\cite{Ma2026M1}), the Quantum Narrative School (QNS) decoupled an independent pure-order matter and gauge-field programme (\ttsp{M-Series}) from the macroscopic spacetime-growth series (\ttsp{C-1}--\ttsp{C-21}~\cite{Ma2026Covkk,Ma2026C21Paper22}). Across Milestones \ttsp{B5}--\ttsp{B9}, \ttsp{M-1 V1} demonstrated that finite emergent four-dimensional causal sets generated without background coordinates, curvature kernels, or regular hypercubic lattices host source-free topological vacua, coordinate-free K\"ahler--Dirac fermions, discrete $U(1)\times SU(2)\times SU(3)$ causal-diamond Yang--Mills dynamics matching continuum $\mathbb{M}^4$ Metropolis phase curves, $N=32\to 128$ dynamical gauge-to-geometry backreaction with exact $0$-bit gauge invariance, and zero-bare-mass Nambu--Jona-Lasinio spontaneous chiral symmetry breaking with universal $SU(3)$ color catalysis.
+
+Four concrete limitations closed \ttsp{M-1 V1}: (i)~full K\"ahler--Dirac fermions remain vector-like rather than chiral Weyl doublets; (ii)~electroweak $SU(2)_L\times U(1)_Y\to U(1)_{\mathrm{EM}}$ Higgs mixing and larger-volume ($N=512$) dynamical non-Abelian backreaction had not been tested; (iii)~multi-generation flavor mixing, CP violation, and non-perturbative gauge-anomaly cancellation on disordered causal complexes remained open; and (iv)~grand-unified embedding, topological $\theta$-vacuum physics, spectral RG running, Majorana Seesaw mass suppression, and out-of-equilibrium causal-layer baryogenesis had not been formulated purely from partial-order data.
+
+Matter-Origin Paper~2 (\ttsp{M-2 V1}) addresses these frontiers across five unified, independently audited milestones (\ttsp{B10}--\ttsp{B14}; Figure~\ref{fig:arch_m2}) evaluated on the exact same six canonical $M=224$ causal geometries as \ttsp{M-1 V1}: two continuum $4$D Minkowski controls (\code{MINK_4D_c1}, \code{MINK_4D_c2}), one $3$D Minkowski control (\code{MINK_3D_c1}), and three emergent $4$D/UV causal-set trajectories (\code{EMERG_4D_S978_4k}, \code{EMERG_UV_U1_4k}, and the canonical $N=8192$ $4/4$ UV $\mathrm{Cov}(4,4)$ benchmark \code{EMERG_UV_U2_8k}), supplemented in \ttsp{B10-C} by live $N=32\to 512$ dynamical $SU(2)$ backreaction ensembles.
+
+\begin{remark}[Strict Standard-B Discipline: Empirical Signals vs.\ Algebraic Constructions]\label{rem:honesty}
+Following independent red-team scrutiny, we draw an explicit boundary throughout \ttsp{M-2 V1} between two distinct classes of evidence:
+\begin{itemize}[leftmargin=1.4em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Algebraic \& Operator Self-Consistency Checks:} Identities such as $Q_{\mathrm{EM}}\Phi_0=0$, $\rho_{\mathrm{tree}}=1$, Ginsparg--Wilson unit-circle normality, PDG CKM/PMNS Jarlskog identities, $\sin^2\theta_W^{\GUT}=3/8$, $SO(10)$ $\mathbf{16}$ decompositions, and Lean~4 algebraic theorems verify exact structural compatibility on coordinate-free causal complexes when the corresponding symmetry group, hypercharges, or benchmark angles are supplied as \emph{inputs}. They do \textbf{not} derive the Standard Model gauge group, three generations, Weinberg angle, CKM/PMNS parameters, or GUT/SUSY scales.
+\item \textbf{Genuine Non-Perturbative \& Empirical Causal-Set Signals:} Non-trivial finite-order physical behavior not built in by linear algebra alone includes: (a)~Fradkin--Shenker Higgs condensation matching the $\mathbb{M}^4$ band on \code{U2@8k} and $-74.9\%$ dynamical $SU(2)$ screening without dimension collapse at $N=512$ (\ttsp{B10}); (b)~non-perturbative L\"uscher-subspace Pancharatnam--Berry determinant phase cancellation jumping from $\epsilon^3$ to $\epsilon^5$ across $1$-gen SM (\ttsp{B11}), $3$-gen non-identical-mass $45$-Weyl (\ttsp{B12}), and Georgi--Glashow $\overline{\mathbf{5}}\oplus\mathbf{10}$ (\ttsp{B13}); (c)~pure-order $4$-diamond flux-induced geometric CP violation $|J_{\mathrm{geom}}|$ rising $15$ orders above complex pure-gauge controls (\ttsp{B12}); (d)~non-perturbative $SU(2)$ Metropolis $\theta$-vacuum susceptibility $\chi_{\mathrm{top}}>0$ and $Z(\pi)<0$ sign oscillation respecting Vafa--Witten $\theta=0$ minimization (\ttsp{B13}); and (e)~non-perturbative causal-set Hodge--Dirac Dynkin universality, GQW $1$-gen equal-running vs.\ broken $e_R^c$ failure, causal-diamond APE RG cooling, and topological zero-mode Seesaw lifting $\sigma_{\min}\propto M_R^{-1}$ (\ttsp{B14}). Note explicitly that \code{MINK_3D_c1} passes all probes in \ttsp{B11}--\ttsp{B14}, so those four milestones test \emph{coordinate-free causal-order viability}, not $4$D dimension selectivity.
+\end{itemize}
+\end{remark}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  node distance=0.48cm and 0.36cm,
+  bblue/.style={rectangle,rounded corners=3pt,draw=qnsBlue!85,fill=qnsBlue!6,thick,align=center,font=\scriptsize,inner sep=3.2pt,minimum height=1.40cm},
+  bgreen/.style={rectangle,rounded corners=3pt,draw=qnsGreen!85!black,fill=qnsGreen!7,thick,align=center,font=\scriptsize,inner sep=3.2pt,minimum height=1.40cm},
+  bamber/.style={rectangle,rounded corners=3pt,draw=qnsAmber!85!black,fill=qnsAmber!7,thick,align=center,font=\scriptsize,inner sep=3.2pt,minimum height=1.40cm},
+  bpurp/.style={rectangle,rounded corners=3pt,draw=qnsPurple!85,fill=qnsPurple!6,thick,align=center,font=\scriptsize,inner sep=3.2pt,minimum height=1.40cm},
+  bred/.style={rectangle,rounded corners=3pt,draw=qnsRed!85,fill=qnsRed!6,thick,align=center,font=\scriptsize,inner sep=3.2pt,minimum height=1.40cm},
+  arr/.style={-{Stealth[length=2.0mm]},thick,qnsGray!85!black}
+]
+\node[bblue,text width=3.05cm] (b10) {\textbf{\ttsp{B10}: Electroweak \& $N{=}512$}\\$SU(2)_L{\times}U(1)_Y{\to}U(1)_{\mathrm{EM}}$\\FS $\mathbb{M}^4$ window, doublet split\\$N{=}512$ $SU(2)$ $-74.9\%$ screen};
+\node[bpurp,right=of b10,text width=3.15cm] (b11) {\textbf{\ttsp{B11}: Chiral Weyl \& ABJ}\\Pure-order GW overlap $D_{\GW}$\\L\"uscher decoupling, $Q_L$ cov.\\$15$-Weyl Berry $\epsilon^3{\to}\epsilon^5$ ($51\text{--}4525\times$)};
+\node[bgreen,right=of b11,text width=3.25cm] (b12) {\textbf{\ttsp{B12}: 3-Gen Flavor \& CP}\\CKM/PMNS, $Z^0$ GIM, osc.\ CP\\$45$-Weyl non-id.\ $m_W$ $\epsilon^3{\to}\epsilon^5$\\Flux $|J_{\mathrm{geom}}|\sim 10^{-2}$ ($15$ dec.)};
+\node[bamber,right=of b12,text width=3.15cm] (b13) {\textbf{\ttsp{B13}: $SU(5)/SO(10)$ \& $\theta$}\\$\Sigma_{24}$ $12{+}12$, $\sin^2\theta_W{=}3/8$\\$\overline{\mathbf{5}}{\oplus}\mathbf{10}$ Berry $\epsilon^3{\to}\epsilon^5$\\$Q_{\mathrm{CP}}$, Fujikawa, VW $\theta{=}0$};
+\node[bred,right=of b13,text width=3.15cm] (b14) {\textbf{\ttsp{B14}: RG, Seesaw \& Lepto.}\\Causal Dynkin $4/6/3$ \& GQW $1.000$\\$D_{\mathrm{SS}}$ $\sigma_{\min}{\propto}M_R^{-1}$, $|m_{\beta\beta}|$ $7.99\times$\\Hasse-layer $\eta_B$ ($28/79$ sph.)};
+
+\node[bblue,below=0.55cm of b12,text width=12.6cm,minimum height=0.82cm] (audit) {\textbf{Unified Zero-Trust Clean-Room Master Audit (\code{verify_m2_all_20261230.py})}:\quad \textbf{40/40} Dedicated Pure-\code{Init} Lean~4.37.1 Theorems (\ttsp{EXIT~0}, $0$ Mathlib, $0$ \code{sorryAx}; \textbf{78} \ttsp{M-Series} Total)\;+\;\textbf{25/25 PASS} Isolated Checks\;+\;\textbf{23/23} Standard-B Flags Strictly \code{false}};
+
+\draw[arr] (b10) -- (b11);
+\draw[arr] (b11) -- (b12);
+\draw[arr] (b12) -- (b13);
+\draw[arr] (b13) -- (b14);
+\draw[arr] (b10.south) |- (audit.west);
+\draw[arr] (b11.south) -- (b11.south |- audit.north);
+\draw[arr] (b12.south) -- (audit.north);
+\draw[arr] (b13.south) -- (b13.south |- audit.north);
+\draw[arr] (b14.south) |- (audit.east);
+\end{tikzpicture}
+}
+\caption{\textbf{Architecture of Matter-Origin Paper~2 (\ttsp{M-2 V1}).} Five pure-order milestones (\ttsp{B10}--\ttsp{B14}) evaluated across the same six canonical causal geometries ($M=224$ windows from $\mathbb{M}^4$, $\mathbb{M}^3$, and emergent $N\in\{4096,8192\}$ sets) plus $N=32\to 512$ live $SU(2)$ backreaction, certified by $40$ dedicated pure-\code{Init} Lean~4.37.1 theorems and $25/25$ isolated zero-warning checks.}
+\label{fig:arch_m2}
+\end{figure}
+
+\section{\texorpdfstring{\ttsp{B10}: Pure-Order Electroweak Higgs Prototype, Doublet Splitting, and $N=512$ Dynamical $SU(2)$ Backreaction}{B10: Pure-Order Electroweak Higgs Prototype, Doublet Splitting, and N=512 Dynamical SU(2) Backreaction}}\label{sec:b10}
+
+\subsection{\texorpdfstring{Pure-Order $SU(2)_L\times U(1)_Y\to U(1)_{\mathrm{EM}}$ Prototype and Fradkin--Shenker Phase Curve (\ttsp{B10-A}, \ttsp{B10-B})}{Pure-Order SU(2)xU(1) Prototype and Fradkin-Shenker Phase Curve (B10-A, B10-B)}}
+
+On each causal set $(C,\prec)$ with Hasse links $E$ and $4$-diamonds $\mathcal{P}$, we assign link holonomies $W_e\in SU(2)_L$, $B_e\in U(1)_Y$, and a complex Higgs doublet $\Phi_x\in\mathbb{C}^2$ at each vertex $x\in C$ transforming under local $g_x\in SU(2)_L$, $e^{i\alpha_x/2}\in U(1)_Y$ as $W_{uv}\mapsto g_u W_{uv} g_v^\dagger$, $B_{uv}\mapsto e^{i\alpha_u/2} B_{uv} e^{-i\alpha_v/2}$, $\Phi_x\mapsto g_x e^{i\alpha_x/2}\Phi_x$. The discrete electroweak Yang--Mills--Higgs action
+\begin{equation}
+S_{\EW}(W,B,\Phi)=\beta_2\sum_{p\in\mathcal{P}}\!\left(1-\tfrac{1}{2}\mathrm{Re}\Tr W_p\right)+\beta_1\sum_{p\in\mathcal{P}}\!\left(1-\mathrm{Re}\,B_p\right)+\kappa_H\sum_{(u,v)\in E}\!\|\Phi_u - W_{uv}B_{uv}\Phi_v\|^2
+\end{equation}
+achieves exact machine-precision local gauge invariance ($\le 1.2\times 10^{-16}$) across all $6/6$ geometries (Table~\ref{tab:b10_ew}). Expanding around a locally gauge-rotated Higgs vacuum $\Phi_0=(0,v)^T$ across three scanned input Weinberg angles $\sin^2\theta_W\in\{0.10,0.2319,0.50\}$ ($g=2,v=2$) recovers $\|Q_{\mathrm{EM}}\Phi_0\|\le 1.8\times 10^{-16}$, a massless photon $|M_\gamma^2|\le 9.7\times 10^{-16}$, degenerate $W^\pm$, heavier $Z^0$, and exact tree-level custodial parameter $\rho\equiv M_W^2/(M_Z^2\cos^2\theta_W)=1.000000$.
+
+Two genuinely geometric empirical behaviors emerge directly on the disordered causal complexes:
+\begin{enumerate}[leftmargin=1.5em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Causal-Complex Maxwell--Proca Screening Hierarchy:} Solving the discrete covariant $1$-form propagator on each geometry's link--diamond complex yields strictly ordered screening decay rates $m_{\mathrm{eff}}(\gamma)<m_{\mathrm{eff}}(W^\pm)<m_{\mathrm{eff}}(Z^0)$ across $6/6$ sets ($R^2\in[0.990,1.000]$ for massive $W^\pm/Z^0$).
+\item \textbf{Non-Perturbative Fradkin--Shenker Gauge--Higgs Phase Window:} Running non-perturbative electroweak Metropolis updates ($\beta_2=\beta_1=2.0$, $\kappa_H\in[0,2]$) yields gauge-invariant Higgs-link condensates $L_H(\kappa_H=2)$ on \code{EMERG_UV_U2_8k} ($0.510$) and \code{EMERG_UV_U1_4k} ($0.507$) inside the $\mathbb{M}^4$ control band ($0.496\text{--}0.548$) while cleanly exceeding $\mathbb{M}^3$ ($L_H=0.460$, $\langle W^{(2)}\rangle=0.5801$ vs.\ $0.6621\text{--}0.7145$).
+\end{enumerate}
+
+On $4$-layer causal order complexes ($268\text{--}862$-dim), coupling the covariant Higgs-projector Yukawa mass matrix $M_x(\Phi_x)=y_1 P_{\tilde\Phi}(x)+y_2 P_\Phi(x)$ produces exact massless upper / massive lower spectra in the neutrino--electron limit ($y_1=0,y_2=1$, $72\text{--}345$ zero modes) and exact up/down splitting ($y_1=0.5,y_2=1.5$, lowest mass $0.50000000$) with local $SU(2)_L\times U(1)_Y$ spectral gauge invariance $\le 4.2\times 10^{-14}$ across $6/6$ geometries (Table~\ref{tab:b10_ew}).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{B10-A/B}: Pure-Order Electroweak Prototype, Screening Hierarchy, Fradkin--Shenker Phase Curve, \& Fermion Doublet Splitting Across 6/6 Causal Geometries} (SSOT SHA-256 \code{940699167683f1b6}).}
+\label{tab:b10_ew}
+\scriptsize
+\setlength{\tabcolsep}{3.6pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Geometry ($M=224$) & $L / N_\diamond$ & $S_{\EW}$ Inv. & $|M_\gamma^2|$ & $m_{\mathrm{eff}}(\gamma)$ & $m_{\mathrm{eff}}(W^\pm)$ & $m_{\mathrm{eff}}(Z^0)$ & $L_H(\kappa_H{=}2)$ & $\langle W^{(2)}\rangle$ & KD Dim / Cov.\ Err. \\
+\midrule
+\code{MINK_4D_c1}       & $1334/503$ & $0.0$         & $3.9\times 10^{-16}$ & $1.040$ & $1.754$ & $1.844$ & $0.496$ & $0.6841$ & $292$ / $6.8\times 10^{-15}$ \\
+\code{MINK_4D_c2}       & $1582/500$ & $0.0$         & $9.7\times 10^{-16}$ & $0.827$ & $1.706$ & $1.787$ & $0.548$ & $0.6862$ & $268$ / $2.2\times 10^{-14}$ \\
+\code{MINK_3D_c1}       & $1624/502$ & $1.2\times 10^{-16}$ & $8.9\times 10^{-16}$ & $0.700$ & $1.877$ & $1.976$ & $0.460$ & $0.5801$ & $484$ / $2.5\times 10^{-14}$ \\
+\code{EMERG_4D_S978_4k} & $2834/509$ & $0.0$         & $5.6\times 10^{-17}$ & $0.699$ & $1.665$ & $1.748$ & $0.482$ & $0.7145$ & $862$ / $2.6\times 10^{-14}$ \\
+\code{EMERG_UV_U1_4k}   & $2756/504$ & $0.0$         & $5.2\times 10^{-16}$ & $1.105$ & $1.776$ & $1.865$ & $0.507$ & $0.6476$ & $554$ / $3.1\times 10^{-14}$ \\
+\code{EMERG_UV_U2_8k}   & $2585/505$ & $0.0$         & $4.4\times 10^{-16}$ & $1.083$ & $1.865$ & $1.952$ & $0.510$ & $0.6621$ & $760$ / $2.1\times 10^{-14}$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{\texorpdfstring{Quadruple-Volume ($N=32\to 512$) Dynamical Non-Abelian $SU(2)$ Backreaction (\ttsp{B10-C})}{Quadruple-Volume (N=32 to 512) Dynamical Non-Abelian SU(2) Backreaction (B10-C)}}
+
+Using a compiled C bitset + unit-quaternion engine (\code{b10_su2_backreact512.c}, $262{,}144$ causal-matrix bits per realization, $M=10$ ensembles at $4$D density target $\rho_4=0.050$), newborn causal $4$-diamond $SU(2)$ actions backreact directly on sequential growth probabilities. Exact $0$-bit SHA-256 identity holds across all $262{,}144$ causal bits both between pure-gauge backgrounds ($\kappa_{\YM}=1.00$) and vacuum ($\kappa_{\YM}=0.00$, digest \code{13b712c2cd8a144c}) and under arbitrary local $SU(2)$ gauge transformations ($\kappa_{\YM}=0.35$, digest \code{89b849b3c56cd001}). Table~\ref{tab:b10_back512} demonstrates strong monotone \textbf{geometric diamagnetic screening} ($-74.9\%$ total / $-23.0\%$ per-diamond action, $\Delta R_{\BD}^\epsilon=-0.131$) with zero dimensional collapse ($\langle \dMM\rangle$ rises smoothly by $+0.051$ from $3.367$ to $3.418$).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{B10-C}: Quadruple-Volume ($N=32\to 512$, $M=10$) Dynamical Non-Abelian $SU(2)$ Backreaction Scan} (exact $0$-bit pure-gauge null \& $0$-bit local $SU(2)$ invariance across $262{,}144$ bits).}
+\label{tab:b10_back512}
+\scriptsize
+\setlength{\tabcolsep}{6.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}ccccccc@{}}
+\toprule
+Coupling $\kappa_{\YM}$ & $\langle\dMM\rangle\pm\sigma$ & $\langle k_{\mathrm{in}}\rangle$ & $\langle R_{\BD}^\epsilon\rangle$ & Newborn $\diamond$ & Total $\langle S_{\YM}\rangle$ & Per-Diamond $\langle S_{\YM}/\diamond\rangle$ \\
+\midrule
+$0.00$ (vac.) & $3.3668\pm 0.0326$ & $3.70$ & $+5.4542$ & $156.5$ & $154.77$ & $0.98813$ \\
+$0.05$        & $3.3610\pm 0.0276$ & $3.67$ & $+5.4622$ & $140.2$ & $138.84\;(-10.3\%)$ & $0.99109$ \\
+$0.15$        & $3.3813\pm 0.0268$ & $3.65$ & $+5.3946$ & $132.2$ & $126.89\;(-18.0\%)$ & $0.96126$ \\
+$0.35$        & $3.3926\pm 0.0333$ & $3.61$ & $+5.3504$ & $106.3$ & $95.62\;(-38.2\%)$ & $0.90058$ \\
+$0.70$        & $3.4025\pm 0.0225$ & $3.57$ & $+5.3594$ & $76.0$  & $64.33\;(-58.4\%)$ & $0.85059$ \\
+$1.20$        & $3.4180\pm 0.0380$ & $3.52$ & $+5.3230$ & $50.7$  & $38.83\;(-74.9\%)$ & $0.76115\;(-23.0\%)$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\section{\texorpdfstring{\ttsp{B11}: Pure-Order Ginsparg--Wilson Overlap Chiral Weyl Projection and Non-Perturbative Berry Anomaly Cancellation}{B11: Pure-Order Ginsparg-Wilson Overlap Chiral Weyl Projection and Non-Perturbative Berry Anomaly Cancellation}}\label{sec:b11}
+
+Starting from the coordinate-free covariant K\"ahler--Dirac operator $D_{\KD}(U)$ ($\{\Gamma,D_{\KD}(U)\}=0$) on each geometry's $40$-vertex $4$-layer causal complex, we construct a strictly $\Gamma$-Hermitian pure-order Wilson--Dirac kernel using the covariant Hodge Laplacian $W(U)=\tfrac{1}{2}D_{\KD}(U)^2$:
+\begin{equation}
+D_W(U,m_W)=iD_{\KD}(U)+\tfrac{1}{2}D_{\KD}(U)^2-m_W I,\qquad H_W=\Gamma D_W=H_W^\dagger,\qquad D_{\GW}=I+\Gamma\,\mathrm{sgn}(H_W),
+\end{equation}
+together with L\"uscher's modified chirality operator $\hat{\Gamma}=\Gamma(I-D_{\GW})=-V$ ($V\equiv\mathrm{sgn}(H_W)$)~\cite{GinspargWilson1982,Neuberger1998,Luscher1998}. By abstract ring algebra proved in our Lean~4 kernel (\code{ginsparg_wilson_exact}, \code{luscher_modified_chirality_exact}, \code{chiral_weyl_decoupling_and_unit_circle}), $D_{\GW}$ satisfies $D_{\GW}\Gamma+\Gamma D_{\GW}=D_{\GW}\Gamma D_{\GW}$, unit-circle normality $|\lambda-1|=1$, and exact Weyl decoupling $P_\pm D_{\GW}\hat{P}_\pm=0$. Numerically across all $6/6$ causal sets (Table~\ref{tab:b11_gw}), GW residuals are $(2.49\text{--}5.08)\times 10^{-15}$, Weyl decoupling residuals are $\le 1.91\times 10^{-15}$, UV doublers are pushed to $\mathrm{Re}\,\lambda_{\mathrm{UV}}\in[1.863,1.931]$ vs.\ physical left-semicircle modes $\mathrm{Re}\,\lambda_{\mathrm{IR}}\in[0.144,0.768]$, and full $SU(3)_c\times SU(2)_L\times U(1)_Y$ quark-doublet $Q_L$ ($300\text{--}648$-dim) operator covariance holds to $(7.99\text{--}12.9)\times 10^{-15}$. As $m_W$ crosses $0$ from $-1.0$ to $+1.5$, $\Ind(D_{\GW})$ jumps from $0$ to $\chi_1=|C_0|-|C_1|\in\{-43,\dots,-279\}$---explicitly the finite $40$-vertex subcomplex Euler characteristic, not a physical continuum zero-mode count.
+
+The central **genuine non-perturbative empirical signal** of \ttsp{B11} is direct observation of gauge-anomaly cancellation in the discrete chiral determinant phase: around closed $2$-parameter $U(1)_Y$ loops $A(t_1,t_2)=\epsilon(A_0+t_1A_1+t_2A_2)$ ($\epsilon\in\{0.04,0.08,0.16\}$), we compute the Pancharatnam--Berry geometric phase $\Phi_{\mathrm{Berry}}(Y\epsilon)$ of the L\"uscher chiral subspace $\mathrm{im}(\hat{P}_+(YA))$~\cite{Luscher1999}. Exact CP oddness $|\Phi(+Y)+\Phi(-Y)|\le 6.66\times 10^{-16}$ holds across $6/6$ geometries. Individual Weyl species ($e_R^c$) and broken-color controls ($N_c=2$) follow cubic ABJ scaling $\propto\epsilon^{3.0}$ (slopes $2.79\text{--}3.21$), whereas summing over the $15$ left-handed Weyl states of one SM generation ($6\Phi(+\tfrac{1}{6})+3\Phi(-\tfrac{2}{3})+3\Phi(+\tfrac{1}{3})+2\Phi(-\tfrac{1}{2})+\Phi(+1)$) cancels the cubic anomaly identically and jumps $+2$ orders to quintic $\propto\epsilon^{5.0}$ scaling (slopes $4.77\text{--}5.45$, \code{U2@8k} $4.989$), suppressing the residual chiral phase by $51\times\text{--}4{,}525\times$ vs.\ $N_c=2$ at $\epsilon=0.04$ (Table~\ref{tab:b11_gw}, Figure~\ref{fig:berry_jgeom}a).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{B11}: Pure-Order Ginsparg--Wilson Overlap Operators, $Q_L$ Local Covariance, and Non-Perturbative 1-Gen Chiral Berry Anomaly Cancellation Across 6/6 Geometries} (SSOT SHA-256 \code{8ae7d650d68f4b73}).}
+\label{tab:b11_gw}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Geometry & $(|C_0|,|C_1|,\chi_1)$ & GW Err.\ ($U(1)/SU(2)$) & $\mathrm{Re}\,\lambda_{\mathrm{IR}}/\lambda_{\mathrm{UV}}$ & $Q_L$ Dim / Cov. & Berry Slopes ($e_R^c/N_c{=}2/\mathbf{SM_1}$) & $|\Phi|_{\epsilon=.04}$ ($N_c{=}2\to\mathbf{SM_1}$) & Suppr. \\
+\midrule
+\code{MINK_4D_c1}       & $(40,93,-53)$   & $2.59/2.88\times 10^{-15}$ & $0.158/1.893$ & $342$ / $1.15\times 10^{-14}$ & $3.09 / 3.21 / \mathbf{4.94}$ & $4.65\times 10^{-8}\to 9.10\times 10^{-10}$ & $\mathbf{51\times}$ \\
+\code{MINK_4D_c2}       & $(40,83,-43)$   & $2.49/2.70\times 10^{-15}$ & $0.144/1.863$ & $312$ / $8.66\times 10^{-15}$ & $3.00 / 3.00 / \mathbf{5.45}$ & $4.05\times 10^{-7}\to 8.97\times 10^{-11}$ & $\mathbf{4525\times}$ \\
+\code{MINK_3D_c1}       & $(40,164,-124)$ & $2.86/3.45\times 10^{-15}$ & $0.289/1.906$ & $300$ / $7.99\times 10^{-15}$ & $2.98 / 2.95 / \mathbf{5.00}$ & $2.80\times 10^{-7}\to 1.02\times 10^{-9}$  & $\mathbf{273\times}$ \\
+\code{EMERG_4D_S978_4k} & $(40,319,-279)$ & $4.10/5.08\times 10^{-15}$ & $0.768/1.931$ & $648$ / $1.29\times 10^{-14}$ & $2.93 / 2.79 / \mathbf{4.95}$ & $1.28\times 10^{-7}\to 1.91\times 10^{-9}$  & $\mathbf{67\times}$ \\
+\code{EMERG_UV_U1_4k}   & $(40,190,-150)$ & $2.94/3.61\times 10^{-15}$ & $0.423/1.909$ & $402$ / $7.99\times 10^{-15}$ & $3.00 / 3.01 / \mathbf{4.77}$ & $4.53\times 10^{-7}\to 2.65\times 10^{-10}$ & $\mathbf{1709\times}$ \\
+\code{EMERG_UV_U2_8k}   & $(40,273,-233)$ & $3.74/4.64\times 10^{-15}$ & $0.737/1.928$ & $516$ / $9.77\times 10^{-15}$ & $3.01 / 3.02 / \mathbf{4.99}$ & $2.55\times 10^{-7}\to 4.86\times 10^{-10}$ & $\mathbf{526\times}$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\section{\texorpdfstring{\ttsp{B12}: Three-Generation Flavor Mixing, 45-Weyl Anomaly Cancellation, and Causal-Flux Geometric CP Violation}{B12: Three-Generation Flavor Mixing, 45-Weyl Anomaly Cancellation, and Causal-Flux Geometric CP Violation}}\label{sec:b12}
+
+Milestone \ttsp{B12} extends \ttsp{B10}--\ttsp{B11} to three fermion generations across three pillars (Table~\ref{tab:b12_flavor}):
+\begin{enumerate}[leftmargin=1.5em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Three-Generation Weak-Basis CKM/PMNS, GIM Mechanism, \& Causal-Chain Oscillations (\ttsp{B12-A}):} Using PDG benchmark mixing inputs rotated into Haar-random weak bases, SVD bi-unitary diagonalization recovers $J_{\mathrm{CKM}}=+3.070652\times 10^{-5}$ (analytic error $9.8\times 10^{-18}$) and $J_{\mathrm{PMNS}}=-3.327513\times 10^{-2}$ ($\delta=-\pi/2$, error $0.0$), with $9$-quartic spread $\le 1.4\times 10^{-16}$, $20$-trial $U(1)^6$ rephasing invariance $\le 2.1\times 10^{-17}$, $6$-triangle closure $\le 4.0\times 10^{-16}$, and Jarlskog commutator determinant accuracy $3.2\times 10^{-13}$ (CKM) / $3.0\times 10^{-15}$ (PMNS) vanishing to $\le 3.3\times 10^{-15}$ upon mass degeneracy or $\delta=0$~\cite{KobayashiMaskawa1973,Jarlskog1985,GIM1970}. On all $6/6$ causal slabs, $300\text{--}648$-dim three-generation electroweak operators maintain local gauge covariance $(1.49\text{--}1.78)\times 10^{-16}$, reproduce $|V_{\mathrm{CKM}}|$ in $W^+$ currents ($1.58\times 10^{-15}$) and tree-level $Z^0$ GIM FCNC cancellation ($1.94\times 10^{-16}$), and along each set's longest causal chain ($L_{\mathrm{chain}}\in[6,11]$) match exact three-flavor oscillation CP asymmetries $|\Delta P_{\mathrm{CP}}|_{\max}\in[0.1374,0.1435]$ to $(2.2\text{--}2.6)\times 10^{-16}$ (vs.\ exact $0.0$ in $\delta=0$ and complex $N_g=2$ controls).
+\item \textbf{Non-Identical-Mass 45-Weyl Non-Perturbative Berry Anomaly Cancellation (\ttsp{B12-B}):} Assigning distinct Wilson masses $m_{W,g}\in\{0.80,0.90,1.00\}$ to the three generations ($\epsilon\in\{0.03,0.06,0.10\}$), the balanced $3q+3l$ ($45$-Weyl, $12$ doublets) Berry phase cancels cubic terms and jumps to quintic slopes $4.81\text{--}5.01$ ($66\times\text{--}55{,}866\times$ suppression vs.\ mismatched $2q+3l$ and $3q+2l$ controls, which simultaneously violate Witten parity and remain pinned at cubic slopes $2.84\text{--}3.06$).
+\item \textbf{Pure-Order Causal 4-Diamond Flux-Induced Geometric CP Violation (\ttsp{B12-C}):} On each $40$-vertex $4$-layer complex ($83\text{--}319$ links), we select the $3$ highest strictly simple positive eigenmodes of the covariant Hodge Laplacian $\Delta_0(U)$ and project the covariant $1$-link operator $\mathcal{O}_1(U)=A(U)+A(U)^\dagger$ and $2$-chain path sum $\mathcal{O}_2(U)=A(U)^2+(A(U)^2)^\dagger$ onto this $3$D subspace to form a geometric mixing matrix $V_{\mathrm{geom}}(U)$ and its Jarlskog invariant $J_{\mathrm{geom}}(U)$. Zero-flux vacuum gives $0.0$, and complex pure-gauge fields $U_{ij}=e^{i(\alpha_i-\alpha_j)}$ ($F_\diamond\equiv 0$) vanish to $(1.1\text{--}6.1)\times 10^{-18}$; turning on physical $4$-diamond flux ($F_\diamond\neq 0$) excites significant, locally $U(1)$-invariant ($\le 1.3\times 10^{-16}$) geometric CP violation $|J_{\mathrm{geom}}|\in[0.00385,0.01218]$ across $6/6$ geometries ($+0.01128$ on \code{U2@8k}, $15$ orders above pure-gauge null; Figure~\ref{fig:berry_jgeom}b). We emphasize honestly that $|J_{\mathrm{geom}}|\sim 10^{-2}$ is $\sim 300\times$ larger than PDG $J_{\mathrm{CKM}}$ and depends on the chosen $3$-mode projection: it is a pure-order mechanism prototype, not a derivation of experimental flavor angles or $N_g=3$.
+\end{enumerate}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{B12}: Three-Generation Electroweak/GIM, Causal-Chain Oscillations, 45-Weyl Non-Identical-$m_W$ Berry Cancellation, \& Flux-Induced Geometric CP Violation Across 6/6 Geometries} (SSOT SHA-256 \code{c750579f0ac9f86b}).}
+\label{tab:b12_flavor}
+\scriptsize
+\setlength{\tabcolsep}{3.4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Geometry & $D_{\EW,3g}$ Dim / Cov. & $L_{\mathrm{chain}}$ / $|\Delta P_{\mathrm{CP}}|_{\max}$ (Err.) & Berry (\ttsp{2q3l/3q2l/SM3}) & $\mathrm{SM}_3/\mathrm{2q3l}$ & $J_{\mathrm{geom}}$ (Vac./Pure) & $J_{\mathrm{geom}}$ (Phys.\ Flux) & $J_{\mathrm{geom}}$ Inv. \\
+\midrule
+\code{MINK_4D_c1}       & $342$ / $1.78\times 10^{-16}$ & $8$ / $0.1435$ ($2.6\times 10^{-16}$) & $2.96/3.01/\mathbf{4.99}$ & $\mathbf{284\times}$   & $0.0 / 2.8\times 10^{-18}$ & $-0.00770$ & $1.1\times 10^{-16}$ \\
+\code{MINK_4D_c2}       & $312$ / $1.49\times 10^{-16}$ & $6$ / $0.1374$ ($2.6\times 10^{-16}$) & $2.84/3.06/\mathbf{5.00}$ & $\mathbf{66\times}$    & $0.0 / 1.6\times 10^{-18}$ & $-0.00385$ & $7.2\times 10^{-17}$ \\
+\code{MINK_3D_c1}       & $300$ / $1.56\times 10^{-16}$ & $11$ / $0.1426$ ($2.6\times 10^{-16}$)& $3.01/2.99/\mathbf{5.00}$ & $\mathbf{935\times}$   & $0.0 / 2.3\times 10^{-18}$ & $-0.01218$ & $6.2\times 10^{-17}$ \\
+\code{EMERG_4D_S978_4k} & $648$ / $1.65\times 10^{-16}$ & $8$ / $0.1435$ ($2.6\times 10^{-16}$) & $2.99/3.01/\mathbf{5.01}$ & $\mathbf{654\times}$   & $0.0 / 1.1\times 10^{-18}$ & $-0.00527$ & $3.6\times 10^{-17}$ \\
+\code{EMERG_UV_U1_4k}   & $402$ / $1.64\times 10^{-16}$ & $10$ / $0.1416$ ($2.2\times 10^{-16}$)& $3.00/3.00/\mathbf{4.81}$ & $\mathbf{55866\times}$ & $0.0 / 2.6\times 10^{-18}$ & $-0.00535$ & $4.0\times 10^{-17}$ \\
+\code{EMERG_UV_U2_8k}   & $516$ / $1.65\times 10^{-16}$ & $7$ / $0.1416$ ($2.6\times 10^{-16}$) & $3.03/2.99/\mathbf{4.96}$ & $\mathbf{284\times}$   & $0.0 / 6.1\times 10^{-18}$ & $+0.01128$ & $1.3\times 10^{-16}$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}
+\begin{axis}[
+  name=p1,
+  width=0.52\textwidth, height=5.0cm,
+  ybar, bar width=6.0pt,
+  ymin=2.2, ymax=5.85,
+  xtick={0,1,2,3,4,5},
+  xticklabels={$\mathbb{M}^4$1,$\mathbb{M}^4$2,$\mathbb{M}^3$,\ttsp{S978},\ttsp{U1},\ttsp{U2}},
+  xticklabel style={font=\scriptsize},
+  ylabel={Berry Phase Scaling Slope $p$ ($\Phi\propto\epsilon^p$)},
+  title={\textbf{(a) Non-Perturbative Chiral Anomaly Cancellation (\ttsp{B11}, \ttsp{B12}, \ttsp{B13})}},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, y tick label style={font=\scriptsize},
+  title style={font=\scriptsize},
+  legend style={at={(0.5,0.98)}, anchor=north, legend columns=4, font=\tiny, fill=white, fill opacity=0.92, draw=gray!50}
+]
+\addplot[fill=qnsRed!75, draw=qnsRed!90!black] coordinates {(0,3.208) (1,2.995) (2,2.950) (3,2.785) (4,3.006) (5,3.024)};
+\addlegendentry{Ctrl $N_c{=}2$}
+\addplot[fill=qnsBlue!78, draw=qnsBlue!95!black] coordinates {(0,4.939) (1,5.451) (2,4.995) (3,4.947) (4,4.769) (5,4.989)};
+\addlegendentry{\ttsp{B11} SM$_1$}
+\addplot[fill=qnsGreen!78, draw=qnsGreen!90!black] coordinates {(0,4.990) (1,4.998) (2,4.996) (3,5.007) (4,4.810) (5,4.961)};
+\addlegendentry{\ttsp{B12} SM$_3$}
+\addplot[fill=qnsAmber!85, draw=qnsAmber!95!black] coordinates {(0,4.956) (1,4.987) (2,4.997) (3,4.928) (4,4.972) (5,5.008)};
+\addlegendentry{\ttsp{B13} $\overline{\mathbf{5}}{\oplus}\mathbf{10}$}
+\draw[qnsRed, dashed, thick] (axis cs:-0.6,3.0) -- (axis cs:5.6,3.0);
+\draw[qnsBlue!80!black, dotted, thick] (axis cs:-0.6,5.0) -- (axis cs:5.6,5.0);
+\end{axis}
+
+\begin{axis}[
+  name=p2, at={(p1.east)}, anchor=west, xshift=1.45cm,
+  width=0.48\textwidth, height=5.0cm,
+  ymode=log, ymin=5e-19, ymax=1e-1,
+  ybar, bar width=7.5pt,
+  xtick={0,1,2,3,4,5},
+  xticklabels={$\mathbb{M}^4$1,$\mathbb{M}^4$2,$\mathbb{M}^3$,\ttsp{S978},\ttsp{U1},\ttsp{U2}},
+  xticklabel style={font=\scriptsize},
+  ylabel={$|J_{\mathrm{geom}}|$ (log scale)},
+  title={\textbf{(b) Flux-Induced Geometric CP Violation (\ttsp{B12-C})}},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, y tick label style={font=\scriptsize},
+  title style={font=\scriptsize},
+  legend style={at={(0.5,0.98)}, anchor=north, legend columns=2, font=\tiny, fill=white, fill opacity=0.92, draw=gray!50}
+]
+\addplot[fill=qnsGray!65, draw=qnsGray] coordinates {(0,2.80e-18) (1,1.64e-18) (2,2.34e-18) (3,1.13e-18) (4,2.55e-18) (5,6.11e-18)};
+\addlegendentry{Complex Pure Gauge ($F_\diamond{\equiv}0$)}
+\addplot[fill=qnsPurple!80, draw=qnsPurple!95!black] coordinates {(0,7.70e-3) (1,3.85e-3) (2,1.22e-2) (3,5.27e-3) (4,5.35e-3) (5,1.13e-2)};
+\addlegendentry{Physical $4$-Diamond Flux}
+\end{axis}
+\end{tikzpicture}
+}
+\caption{\textbf{Universal Non-Perturbative Chiral Anomaly Cancellation and Causal-Flux Geometric CP Violation.} (a)~Across all $6/6$ causal geometries, anomalous controls ($N_c=2$) follow cubic ABJ scaling ($p\approx 3.0$), whereas balanced $1$-gen SM (\ttsp{B11}), non-identical-$m_W$ $3$-gen SM (\ttsp{B12}), and Georgi--Glashow $\overline{\mathbf{5}}\oplus\mathbf{10}$ (\ttsp{B13}) jump cleanly to quintic scaling ($p\approx 5.0$). (b)~Causal $4$-diamond flux excites gauge-invariant $|J_{\mathrm{geom}}|\in[3.85\times 10^{-3},1.22\times 10^{-2}]$, $15$ orders above complex pure-gauge controls.}
+\label{fig:berry_jgeom}
+\end{figure}
+
+\section{\texorpdfstring{\ttsp{B13}: Pure-Order $SU(5)/SO(10)$ Embedding Prototype and Strong-CP $\theta$-Vacuum Prototype}{B13: Pure-Order SU(5)/SO(10) Embedding Prototype and Strong-CP theta-Vacuum Prototype}}\label{sec:b13}
+
+Milestone \ttsp{B13} constructs pure-order causal-set prototypes of grand-unified gauge embeddings and non-perturbative $\theta$-vacuum topology (Table~\ref{tab:b13_gut_cp}):
+\begin{enumerate}[leftmargin=1.5em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{$SU(5)$ Georgi--Glashow \& $SO(10)$ $\mathbf{16}$-Spinor Prototypes (\ttsp{B13-A}):} The $24$-generator $su(5)$ basis (orthonormality error $1.11\times 10^{-16}$) yields tree-level $\sin^2\theta_W^{\GUT}=3/8$ ($5.55\times 10^{-17}$ error), and adjoint Higgs $\Sigma_{24}$ breaking cleanly splits $12$ massless SM gauge bosons ($\max M^2=1.87\times 10^{-14}$) from $12$ degenerate heavy $(X,Y)$ leptoquarks ($M^2=25$, error $3.91\times 10^{-14}$)~\cite{GeorgiGlashow1974}. Lifting to the $10$D Clifford $SO(10)$ $45$-generator algebra ($0.0$ anticommutator and Lie-bracket errors) reproduces $\mathbf{16}=\mathbf{10}_{+1}\oplus\overline{\mathbf{5}}_{-3}\oplus\mathbf{1}_{+5}$, exact $5(B-L)=4Y+X$ ($0.0$ error), and $\Tr(X)=\Tr(X^3)=0.0$. On all $6/6$ causal sets, $SU(5)$ Wilson--Higgs actions are locally gauge-invariant ($\le 3.34\times 10^{-16}$), octahedral Bianchi holds to $(3.78\text{--}4.13)\times 10^{-15}$, and $SU(5)$ GW overlap operators ($250\text{--}540$-dim, $\Ind=5\chi_1$) maintain covariance $\le 3.15\times 10^{-15}$. Non-perturbatively, individual $\overline{\mathbf{5}}$ and $\mathbf{10}$ chiral Berry phases scale cubically ($2.91\text{--}3.04$) with opposite signs ($\phi_{\overline{\mathbf{5}}}/\phi_{\mathbf{10}}\in[-1.010,-0.996]$ at $\epsilon=0.03$), while $\overline{\mathbf{5}}\oplus\mathbf{10}$ cancels cubic terms and jumps to quintic slopes $4.928\text{--}5.008$ ($100\times\text{--}889\times$ suppression; Figure~\ref{fig:berry_jgeom}a).
+\item \textbf{Strong-CP $Q_{\mathrm{CP}}$, Overlap Fujikawa Shift, \& Vafa--Witten $\theta=0$ Minimum (\ttsp{B13-B}):} Defining $F_p=(W_p-W_p^\dagger)/(2i)$ on causal $4$-diamonds sharing a vertex $x$, the purely combinatorial $3$-diamond topological charge $Q_{\mathrm{CP}}(U)=\sum_{(p_a<p_b<p_c)\ni x}\tfrac{1}{2}\mathrm{Im}\Tr(F_{p_a}F_{p_b}F_{p_c})$ vanishes on pure gauge ($\le 6.43\times 10^{-48}$), is locally $SU(2)$-invariant ($\le 6.05\times 10^{-15}$), and is strictly odd ($0.0$ error) under diamond-orientation swap parity $P$ (which leaves $S_{\YM}$ strictly even, $0.0$ error). For massive chiral-twisted overlap operators $D_{\GW}(m_q,\alpha)=(1-\tfrac{m_q}{2})D_{\GW}+m_q(e^{i\alpha}P_+\hat{P}_++e^{-i\alpha}P_-\hat{P}_-)$, exact Fujikawa shifts $\arg\det D_{\GW}(m_q,\alpha)=\Ind(D_{\GW})\cdot\alpha\pmod{2\pi}$ hold to $\le 4.66\times 10^{-15}$ across both trivial ($m_W=-1,\Ind=0$) and topological ($m_W=+1.5,\Ind\in\{-10,\dots,-68\}$) sectors~\cite{Fujikawa1979}. Finally, CP-symmetrized $SU(2)$ Metropolis MC ($\beta=2.5$, $n_{\mathrm{meas}}=80$) confirms $2\pi$-periodicity ($\le 1.67\times 10^{-16}$), strict Vafa--Witten $\theta=0$ global minima ($6/6$)~\cite{VafaWitten1984}, positive topological susceptibility $\chi_{\mathrm{top}}/\diamond\in[0.001715,0.002784]$ matching $\mathrm{d}^2E/\mathrm{d}\theta^2|_{\theta=0}$ to $\le 4.56\times 10^{-8}$, and classic sign oscillation $Z(\pi)/Z(0)=-0.150$ on \code{MINK_4D_c2}. Crucially, this is an $SU(2)$ finite-order prototype (not QCD $SU(3)$ continuum scaling or a dynamical Peccei--Quinn axion solution to $\bar{\theta}<10^{-10}$).
+\end{enumerate}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{B13}: Pure-Order $SU(5)$ Causal Bianchi / Overlap / $\overline{\mathbf{5}}\oplus\mathbf{10}$ Cancellation and Strong-CP $\theta$-Vacuum Prototype Across 6/6 Geometries} (SSOT SHA-256 \code{83967919aa9a6a6d}).}
+\label{tab:b13_gut_cp}
+\scriptsize
+\setlength{\tabcolsep}{3.4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Geometry & $SU(5)$ Bian.\ / GW Cov. & $\overline{\mathbf{5}}\oplus\mathbf{10}$ Slope (Suppr.) & $Q_{\mathrm{CP}}$ Inv.\ / $P$-Odd & Fujikawa $\Ind$ / Err. & $\chi_{\mathrm{top}}/\diamond$ & $Z(\pi)/Z(0)$ & VW $\theta{=}0$ \\
+\midrule
+\code{MINK_4D_c1}       & $3.78/2.76\times 10^{-15}$ & $3.02\to\mathbf{4.96}$ ($347\times$) & $6.05\times 10^{-15}$ / $0.0$ & $-17$ / $4.44\times 10^{-16}$ & $0.002188$ & $+0.200$ & True \\
+\code{MINK_4D_c2}       & $4.13/2.72\times 10^{-15}$ & $3.04\to\mathbf{4.99}$ ($248\times$) & $9.17\times 10^{-16}$ / $0.0$ & $-12$ / $8.88\times 10^{-16}$ & $0.001715$ & $-0.150$ & True \\
+\code{MINK_3D_c1}       & $4.02/2.60\times 10^{-15}$ & $2.91\to\mathbf{5.00}$ ($100\times$) & $3.33\times 10^{-16}$ / $0.0$ & $-10$ / $2.22\times 10^{-16}$ & $0.001747$ & $+0.200$ & True \\
+\code{EMERG_4D_S978_4k} & $4.07/3.15\times 10^{-15}$ & $2.93\to\mathbf{4.93}$ ($124\times$) & $1.35\times 10^{-15}$ / $0.0$ & $-68$ / $2.00\times 10^{-15}$ & $0.002784$ & $+0.050$ & True \\
+\code{EMERG_UV_U1_4k}   & $3.91/2.98\times 10^{-15}$ & $3.01\to\mathbf{4.97}$ ($889\times$) & $0.00\phantom{\times 10^{-15}}$ / $0.0$ & $-27$ / $4.66\times 10^{-15}$ & $0.001889$ & $+0.100$ & True \\
+\code{EMERG_UV_U2_8k}   & $4.11/2.93\times 10^{-15}$ & $3.02\to\mathbf{5.01}$ ($571\times$) & $2.94\times 10^{-15}$ / $0.0$ & $-46$ / $2.22\times 10^{-16}$ & $0.002000$ & $+0.000$ & True \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\section{\texorpdfstring{\ttsp{B14}: 1-Loop RG Universality, Type-I Seesaw Majorana Mass Lifting, and Causal-Layer Thermal Leptogenesis}{B14: 1-Loop RG Universality, Type-I Seesaw Majorana Mass Lifting, and Causal-Layer Thermal Leptogenesis}}\label{sec:b14}
+
+Milestone \ttsp{B14} connects tree-level unification (\ttsp{B13}) and three-generation flavor (\ttsp{B12}) to scale running, neutrino mass suppression, and out-of-equilibrium causal-layer baryogenesis (Table~\ref{tab:b14_rg_ss}, Figure~\ref{fig:rg_ss_back}):
+\begin{enumerate}[leftmargin=1.5em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Continuum 1-Loop RG Benchmarks \& Non-Perturbative Causal-Set GQW Universality (\ttsp{B14-A}):} From PDG $M_Z=91.1876\,\mathrm{GeV}$ inputs ($B_{\mathrm{exp}}=0.7172$), minimal SM misses exact unification ($B_{\SM}=115/218=0.5275$, $26.45\%$ miss, $3.974$-decade triangle spread, $\sin^2\theta_W(M_Z)=0.2076$ from $3/8$), whereas $1$-TeV MSSM achieves $B_{\MSSM}=5/7=0.7143$ ($0.404\%$ miss, $0.411$-decade spread --- $9.67\times$ tighter, $\log_{10}M_{\GUT}=16.21$, $\alpha_{\GUT}^{-1}=25.67$, $\sin^2\theta_W(M_Z)=0.2290$ vs.\ PDG $0.2312$)~\cite{GeorgiQuinnWeinberg1974}. Directly on all $6/6$ causal sets, evaluating the non-perturbative $1$-loop covariant Hodge--Dirac fermion effective action $\Gamma_F(U;\mu)=-\tfrac{1}{2}\log\det(D_{\KD}(U)^\dagger D_{\KD}(U)+\mu^2)$ across $\mu\in[0.15,4.80]$ verifies local gauge invariance ($\le 2.51\times 10^{-15}$), pure-gauge vanishing ($\le 2.98\times 10^{-13}$), monotonic UV decoupling, non-Abelian Dynkin ratios directly on curved/emergent causal backgrounds ($C_2(SU(2))/T(\mathbf{2})=3.997\text{--}3.999$, $C_2(SU(3))/T(\mathbf{3})=5.994\text{--}5.997$, $T(\mathbf{10})/T(\mathbf{5})=2.9996\text{--}2.9999$), and a \textbf{non-perturbative causal-set GQW $1$-gen equal-running law}: summing over all $15$ SM Weyl fermions gives equal running shifts for $SU(3)_c$, $SU(2)_L$, and GUT-normalized $U(1)_Y$ at every $\mu$ (max deviation $\le 2.52\times 10^{-4}$), whereas dropping $e_R^c$ shatters $U(1)_Y/SU(3)_c$ to $0.7000$ (Figure~\ref{fig:rg_ss_back}b). Gauge-covariant causal-diamond APE smearing ($s=0\to 3$) confirms exact $SU(2)$ invariance ($\le 1.39\times 10^{-16}$) and $6/6$ monotonic UV$\to$IR cooling.
+\item \textbf{Type-I Seesaw Majorana Mass, $|m_{\beta\beta}|$, \& Causal Nambu--Gorkov Seesaw Operator (\ttsp{B14-B}):} Exact $6\times 6$ Takagi SVD sweeps confirm $\Lambda_R^{-1}$ light-eigenvalue scaling (slopes $-1.00000,-0.99998,-0.99986$); physical Normal-Ordering Casas--Ibarra benchmarks ($M_R=(1,3,10)\times 10^{10}\,\mathrm{GeV}$, $R^TR=I_3$ err $3.06\times 10^{-16}$) verify Majorana-phase invariance of neutrino oscillations ($6.94\times 10^{-18}$) alongside a $7.985\times$ contrast in $\Delta L=2$ neutrinoless double-beta decay $|m_{\beta\beta}|$ ($5.249$ vs.\ $0.657\,\mathrm{meV}$)~\cite{Minkowski1977,Yanagida1979}. On all $6/6$ causal slabs, the pure-order Nambu--Gorkov operator $D_{\mathrm{SS}}(U_L,\Phi,M_R)$ coupling gauged $\nu_L$ to neutral Majorana $N_R$ satisfies $\le 3.92\times 10^{-18}$ local gauge covariance and lifts exact topological zero modes ($\chi_1\in\{-4,\dots,-41\}$) to $\sigma_{\min}(M_R)$ matching $y_D^2v_0^2/M_R$ to $0.014\%\text{--}0.030\%$ at $M_R=160$ with slopes $-0.9916\text{ to }-0.9959$ (Figure~\ref{fig:rg_ss_back}c).
+\item \textbf{1-Loop Thermal Leptogenesis \& Intrinsic Hasse Causal-Layer Freeze-Out (\ttsp{B14-C}):} The exact $1$-loop Covi--Roulet--Vissani asymmetry $\varepsilon_1=-4.104\times 10^{-7}$ satisfies the Davidson--Ibarra bound ($|\varepsilon_1|/\varepsilon_1^{\mathrm{DI}}=0.9182<1$)~\cite{FukugitaYanagida1986,DavidsonIbarra2002}, vanishes identically ($0.0$) across all four Sakharov null controls (real Yukawas, degenerate masses, forced equilibrium, zero CP), and integrates via an unconditionally stable midpoint exponential Boltzmann solver ($K=18.366,\kappa_f=+0.01481$) to parameterized benchmark $\eta_B=+6.563\times 10^{-11}$. Driving discrete Boltzmann evolution purely by each causal set's intrinsic Hasse causal-height layers $h=0\dots h_{\max}\in[5,10]$ (zero external time coordinate) with exact $28/79$ sphaleron conversion yields $\eta_B^{\mathrm{causal}}\in[6.846,7.216]\times 10^{-11}$ across $6/6$ sets with $0.0$ Sakharov null controls, $0.0$ CP sign-flip error, and $\le 3.23\times 10^{-27}$ $B-L$ conservation.
+\end{enumerate}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{B14}: Causal-Set Dynkin \& GQW Universality, APE Cooling, Nambu--Gorkov Seesaw Lifting, and Intrinsic Hasse Causal-Layer Leptogenesis Across 6/6 Geometries} (SSOT SHA-256 \code{6faccb893c3aefd0}).}
+\label{tab:b14_rg_ss}
+\scriptsize
+\setlength{\tabcolsep}{3.3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Geometry & Dynkin ($4/6/3$) & GQW Max Dev.\ (\code{no_eR}) & APE $s{=}0{\to}3$ & $D_{\mathrm{SS}}$ Cov. & Seesaw Slope ($M_R{=}160$ Err.) & $\Delta L{=}2$ Contr. & Hasse $h_{\max}$ / $\eta_B^{\mathrm{causal}}$ \\
+\midrule
+\code{MINK_4D_c1}       & $3.998/5.996/3.000$ & $1.21\times 10^{-4}$ ($0.700$) & $0.983\to 0.305$ & $3.17\times 10^{-18}$ & $-0.9935$ ($0.022\%$) & $4.702\times$ & $7$ / $+6.92\times 10^{-11}$ \\
+\code{MINK_4D_c2}       & $3.998/5.997/3.000$ & $1.39\times 10^{-4}$ ($0.700$) & $0.983\to 0.192$ & $3.64\times 10^{-18}$ & $-0.9951$ ($0.017\%$) & $5.205\times$ & $5$ / $+7.22\times 10^{-11}$ \\
+\code{MINK_3D_c1}       & $3.999/5.997/3.000$ & $1.54\times 10^{-4}$ ($0.700$) & $0.979\to 0.131$ & $3.57\times 10^{-18}$ & $-0.9959$ ($0.014\%$) & $4.493\times$ & $10$ / $+6.85\times 10^{-11}$ \\
+\code{EMERG_4D_S978_4k} & $3.997/5.994/3.000$ & $2.52\times 10^{-4}$ ($0.700$) & $0.962\to 0.320$ & $3.24\times 10^{-18}$ & $-0.9916$ ($0.030\%$) & $4.702\times$ & $7$ / $+7.01\times 10^{-11}$ \\
+\code{EMERG_UV_U1_4k}   & $3.998/5.997/3.000$ & $1.27\times 10^{-4}$ ($0.700$) & $0.983\to 0.161$ & $3.40\times 10^{-18}$ & $-0.9951$ ($0.017\%$) & $4.509\times$ & $9$ / $+6.88\times 10^{-11}$ \\
+\code{EMERG_UV_U2_8k}   & $3.997/5.996/3.000$ & $2.43\times 10^{-4}$ ($0.700$) & $0.986\to 0.183$ & $3.92\times 10^{-18}$ & $-0.9932$ ($0.024\%$) & $4.904\times$ & $6$ / $+7.20\times 10^{-11}$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}
+\begin{axis}[
+  name=q1,
+  width=0.34\textwidth, height=4.8cm,
+  xlabel={Non-Abelian Coupling $\kappa_{\YM}$},
+  ylabel={Total Action $\langle S_{\YM}\rangle$ ($N{=}512$)},
+  title={\textbf{(a) $N{=}512$ $SU(2)$ Screening (\ttsp{B10-C})}},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  ymin=20, ymax=175
+]
+\addplot[qnsBlue, very thick, mark=*] coordinates {(0,154.77) (0.05,138.84) (0.15,126.89) (0.35,95.62) (0.70,64.33) (1.20,38.83)};
+\node[font=\tiny\bfseries, text=qnsBlue, anchor=east] at (axis cs:1.18,54) {$-74.9\%$, $\Delta\dMM{=}+0.051$};
+\end{axis}
+
+\begin{axis}[
+  name=q2, at={(q1.east)}, anchor=west, xshift=1.42cm,
+  width=0.34\textwidth, height=4.8cm,
+  xmode=log,
+  xlabel={Spectral RG Scale $\mu$ (\code{U2@8k})},
+  ylabel={$\delta\Gamma_i^{\mathrm{1gen}}(\mu)/\delta\Gamma_{SU(3)}^{\mathrm{1gen}}(\mu)$},
+  title={\textbf{(b) Causal GQW Equal Running (\ttsp{B14-A})}},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  ymin=0.64, ymax=1.08,
+  legend style={at={(0.5,0.45)}, anchor=center, font=\tiny, fill=white, fill opacity=0.9, draw=gray!50}
+]
+\addplot[qnsGreen!85!black, very thick, mark=square*] coordinates {(0.15,0.999757) (0.30,0.999937) (0.60,0.999982) (1.20,0.999993) (2.40,0.999996) (4.80,0.999996)};
+\addlegendentry{15-Weyl $U(1)_Y/SU(3)$}
+\addplot[qnsBlue, dashed, thick, mark=o] coordinates {(0.15,1.0) (0.30,1.0) (0.60,1.0) (1.20,1.0) (2.40,1.0) (4.80,0.999999)};
+\addlegendentry{15-Weyl $SU(2)/SU(3)$}
+\addplot[qnsRed, very thick, mark=triangle*] coordinates {(0.15,0.70014) (0.30,0.700036) (0.60,0.70001) (1.20,0.700004) (2.40,0.700002) (4.80,0.700002)};
+\addlegendentry{Broken (no $e_R^c$)}
+\end{axis}
+
+\begin{axis}[
+  name=q3, at={(q2.east)}, anchor=west, xshift=1.42cm,
+  width=0.34\textwidth, height=4.8cm,
+  xmode=log, ymode=log,
+  xlabel={Heavy Majorana Scale $M_R$ (\code{U2@8k})},
+  ylabel={Light Mode $\sigma_{\min}(M_R)$},
+  title={\textbf{(c) Causal Seesaw Lifting (\ttsp{B14-B})}},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.97,0.97)}, anchor=north east, font=\tiny, fill=white, fill opacity=0.9, draw=gray!50}
+]
+\addplot[qnsPurple, very thick, mark=*] coordinates {(20,0.012313) (40,0.006226) (80,0.003122) (160,0.0015621)};
+\addlegendentry{Causal $D_{\mathrm{SS}}$}
+\addplot[qnsAmber!90!black, dashed, thick] coordinates {(20,0.0125) (40,0.00625) (80,0.003125) (160,0.0015625)};
+\addlegendentry{$y_D^2v_0^2/M_R$}
+\node[font=\tiny\bfseries, text=qnsPurple, anchor=south west] at (axis cs:22,0.0019) {slope $-0.993$};
+\end{axis}
+\end{tikzpicture}
+}
+\caption{\textbf{Dynamical Backreaction, Causal-Set GQW Universality, and Seesaw Zero-Mode Lifting.} (a)~$N=512$ dynamical $SU(2)$ backreaction screens total gauge action by $-74.9\%$ while keeping $\dMM$ stable (\ttsp{B10-C}). (b)~Complete $15$-Weyl SM generation produces equal causal-set spectral running across $\mu\in[0.15,4.80]$ (deviation $\le 2.4\times 10^{-4}$), whereas removing $e_R^c$ drops the ratio to $0.7000$ (\ttsp{B14-A}). (c)~Pure-order Nambu--Gorkov Seesaw operator $D_{\mathrm{SS}}$ lifts topological zero modes along exact $y_D^2v_0^2/M_R$ scaling (\ttsp{B14-B}).}
+\label{fig:rg_ss_back}
+\end{figure}
+
+\section{Formal Verification Corpus, Clean-Room Audit, and Standard-B Honesty Ledger}\label{sec:audit}
+
+Executing the zero-dependency clean-room master verifier (\ttsp{python3 -I -W error verify\_m2\_all\_20261230.py}) inside an unpacked copy of \code{M2_PureOrder_Chiral_Flavor_GUT_Seesaw_Supplement_v1_20261230.zip} independently type-checks all five pure-\code{Init} Lean~4.37.1 kernels (\textbf{$40/40$ theorems \ttsp{EXIT~0}}, $0$ imports, $0$ Mathlib, $0$ warnings, $0$ \code{sorryAx}; Table~\ref{tab:lean_m2}) and runs all five milestone dual-engine audits (\textbf{$25/25$ checks \ttsp{PASS}}, $0$ warnings), sealing the combined SSOT+Lean SHA-256 digest {\footnotesize\ttfamily 3d5f1702\allowbreak 12b9c503\allowbreak 8b2093e3\allowbreak 36d9d079\allowbreak 03dac1f1\allowbreak 5a546638\allowbreak 77ae4d02\allowbreak f143a926}. Together with \ttsp{M-1 V1} ($38$ theorems in \ttsp{B5}--\ttsp{B9}), the independent Matter-Origin \ttsp{M-Series} now comprises \textbf{$78$ dedicated pure-\code{Init} Lean~4.37.1 theorems} and \textbf{$46/46$ isolated checks} (reported separately from unpublished Cosmogenesis drafts).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Dedicated Pure-\code{Init} Lean~4.37.1 Formal Verification Corpus in \ttsp{M-2 V1} ($40/40$ Theorems \ttsp{EXIT~0}, $0$ Imports, $0$ Warnings).}}
+\label{tab:lean_m2}
+\scriptsize
+\setlength{\tabcolsep}{4.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}clcl@{}}
+\toprule
+Milestone & Lean~4.37.1 Kernel (SHA-256 Prefix) & Thms & Core Formalized Theorems (Each Kernel Includes Standard-B Honesty Lock) \\
+\midrule
+\ttsp{B10} & \code{QNS_B10_Electroweak_Higgs_Kernel_V1.lean} (\code{ad10e0b5}) & $8$ & $Q_{\mathrm{EM}}\Phi_0=0$, $\det M_{\mathrm{neut}}^2=0$, $M_\gamma=0$, $M_Z$, $\rho=1$, $U(1)_{\mathrm{EM}}$ inv., doublet split \\
+\ttsp{B11} & \code{QNS_B11_ChiralWeyl_Anomaly_Kernel_V1.lean} (\code{1cd1a837}) & $8$ & $1$-gen $4$-channel anomalies, Witten evenness, $Y$ uniqueness, abstract ring GW/L\"uscher/Weyl \\
+\ttsp{B12} & \code{QNS_B12_ThreeGen_CKM_Jarlskog_Kernel_V1.lean} (\code{47c7c994}) & $8$ & $N_g$ anomalies ($N_{g,q}=N_{g,l}$), KM $N_{\mathrm{CP}}(3)=1$, $J$ rephasing/real/triangle/degen., GIM \\
+\ttsp{B13} & \code{QNS_B13_GUT_SU5_SO10_Theta_Kernel_V1.lean} (\code{584bfa50}) & $8$ & $SU(5)$ $Q(p)+Q(e)=0$, $N=5$ anomaly uniqueness, $SO(10)$ $\mathbf{16}$ \& $B-L$, $\sin^2\theta_W=3/8$, VW, PQ \\
+\ttsp{B14} & \code{QNS_B14_RG_Seesaw_Leptogenesis_Kernel_V1.lean} (\code{2c15cd9b}) & $8$ & SM/MSSM $b_i$ ($115/218<5/7$), GQW $\Delta_{\GUT}$, Seesaw bound, Maj.\ phases, Sakharov, $28/79$ sph. \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+{\sloppy Under strict \textbf{QNS Standard-B scientific honesty}, all $23$ union derivation flags across \ttsp{B10}--\ttsp{B14} remain strictly \code{false}: \code{three_plus_one_derived}, \code{einstein_equations_derived}, \code{nonlinear_spin2_graviton_derived}, \code{continuum_4d_qft_derived}, \code{electroweak_symmetry_breaking_derived}, \code{weinberg_angle_derived}, \code{higgs_mechanism_derived}, \code{mass_spectrum_derived}, \code{chiral_fermions_derived}, \code{standard_model_anomaly_origin_derived}, \code{three_generations_derived}, \code{ckm_pmns_derived}, \code{cp_violation_origin_derived}, \code{neutrino_oscillation_derived}, \code{su5_gut_derived}, \code{so10_gut_derived}, \code{proton_decay_derived}, \code{strong_cp_solved_derived}, \code{gut_scale_derived}, \code{susy_derived}, \code{neutrino_mass_scale_derived}, \code{baryon_asymmetry_derived}, and \code{standard_model_derived}. Five concrete limitations bound this work and define our next frontier (\ttsp{B15+} / \ttsp{M-3}): (1)~all finite-volume operator probes act on $M=224$ windows ($16\text{--}40$-vertex $4$-layer slabs) where $\Ind(D_{\GW})\propto\chi_1$ reflects subcomplex Euler topology rather than continuum zero modes; (2)~gauge groups, hypercharges, Weinberg angles, CKM/PMNS matrices, and Casas--Ibarra inputs are externally supplied rather than dynamically emergent; (3)~\code{MINK_3D_c1} passes all probes in \ttsp{B11}--\ttsp{B14}, proving coordinate-free viability rather than $4$D dimension selection; (4)~\ttsp{B13-B} runs CP-symmetrized $SU(2)$ ($\beta=2.5$) rather than unquenched continuum $SU(3)$ QCD or a dynamical Peccei--Quinn axion solving $\bar{\theta}<10^{-10}$; and (5)~dynamical unquenched chiral fermions coupled simultaneously to live non-Abelian gauge fields and growing $4$D geometry remain open.\par}
+
+\vspace{-2pt}
+{\scriptsize\raggedright
+\begin{thebibliography}{99}\setlength{\itemsep}{0.1pt}\setlength{\parskip}{0pt}
+\bibitem{Ma2026M1} N.~Ma, \emph{Pure-Order Matter \& Gauge Origin on Emergent 4D Causal Spacetimes (Matter-Origin Paper~1 / \ttsp{M-1 V1})}, QNS Preprint (2026).
+\bibitem{Ma2026Covkk} N.~Ma, \emph{Covkk KR Entropy Suppression (Cosmogenesis Paper~1)}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25640568}{doi:10.5281/zenodo.25640568}.
+\bibitem{Ma2026C21Paper22} N.~Ma, \emph{Zero-New-Parameter Local-Thermostat Cure (\code{IR_LOC_THERM}), Matched \& Out-of-Sample $N=8192$ Dual-Arm Audits, Gibbs Path-Sum Born Recovery (\ttsp{B1--B4}), \& Fake-4D Kill Suite (\ttsp{C-21 V1})}, QNS Preprint (2026).
+\bibitem{GinspargWilson1982} P.~H.~Ginsparg and K.~G.~Wilson, \emph{A remnant of chiral symmetry on the lattice}, Phys.\ Rev.\ D \textbf{25} (1982) 2649--2657.
+\bibitem{Neuberger1998} H.~Neuberger, \emph{Exactly massless quarks on the lattice}, Phys.\ Lett.\ B \textbf{417} (1998) 141--144.
+\bibitem{Luscher1998} M.~L\"uscher, \emph{Exact chiral symmetry on the lattice and the Ginsparg--Wilson relation}, Phys.\ Lett.\ B \textbf{428} (1998) 342--345.
+\bibitem{Luscher1999} M.~L\"uscher, \emph{Abelian chiral gauge theories on the lattice with exact gauge invariance}, Nucl.\ Phys.\ B \textbf{549} (1999) 295--334.
+\bibitem{KobayashiMaskawa1973} M.~Kobayashi and T.~Maskawa, \emph{CP-violation in the renormalizable theory of weak interaction}, Prog.\ Theor.\ Phys.\ \textbf{49} (1973) 652--657.
+\bibitem{Jarlskog1985} C.~Jarlskog, \emph{Commutator of the quark mass matrices in the Standard Electroweak Model and a measure of maximal CP nonconservation}, Phys.\ Rev.\ Lett.\ \textbf{55} (1985) 1039--1042.
+\bibitem{GIM1970} S.~L.~Glashow, J.~Iliopoulos, and L.~Maiani, \emph{Weak interactions with lepton--hadron symmetry}, Phys.\ Rev.\ D \textbf{2} (1970) 1285--1292.
+\bibitem{GeorgiGlashow1974} H.~Georgi and S.~L.~Glashow, \emph{Unity of all elementary-particle forces}, Phys.\ Rev.\ Lett.\ \textbf{32} (1974) 438--441.
+\bibitem{GeorgiQuinnWeinberg1974} H.~Georgi, H.~R.~Quinn, and S.~Weinberg, \emph{Hierarchy of interactions in unified gauge theories}, Phys.\ Rev.\ Lett.\ \textbf{33} (1974) 451--454.
+\bibitem{Fujikawa1979} K.~Fujikawa, \emph{Path-integral measure for gauge-invariant fermion theories}, Phys.\ Rev.\ Lett.\ \textbf{42} (1979) 1195--1198.
+\bibitem{VafaWitten1984} C.~Vafa and E.~Witten, \emph{Parity conservation in quantum chromodynamics}, Phys.\ Rev.\ Lett.\ \textbf{53} (1984) 535--536.
+\bibitem{Minkowski1977} P.~Minkowski, \emph{$\mu\to e\gamma$ at a rate of one out of $10^9$ muon decays?}, Phys.\ Lett.\ B \textbf{67} (1977) 421--428.
+\bibitem{Yanagida1979} T.~Yanagida, \emph{Horizontal gauge symmetry and masses of neutrinos}, Conf.\ Proc.\ C \textbf{7902131} (1979) 95--99.
+\bibitem{FukugitaYanagida1986} M.~Fukugita and T.~Yanagida, \emph{Baryogenesis without grand unification}, Phys.\ Lett.\ B \textbf{174} (1986) 45--47.
+\bibitem{DavidsonIbarra2002} S.~Davidson and A.~Ibarra, \emph{A lower bound on the right-handed neutrino mass from leptogenesis}, Phys.\ Lett.\ B \textbf{535} (2002) 25--32.
+\end{thebibliography}
+}
+
+\end{document}

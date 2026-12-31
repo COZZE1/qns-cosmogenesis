@@ -1,0 +1,363 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.34cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\newcommand{\code}[1]{{\footnotesize\upshape\ttfamily\nolinkurl{#1}}}
+\newcommand{\ttsp}[1]{{\footnotesize\upshape\ttfamily #1}}
+\emergencystretch=3em
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{7pt plus 2pt minus 2pt}
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{remark}{Remark}
+
+\definecolor{qnsBlue}{RGB}{24,78,158}
+\definecolor{qnsRed}{RGB}{188,42,42}
+\definecolor{qnsGreen}{RGB}{26,128,74}
+\definecolor{qnsAmber}{RGB}{196,118,16}
+\definecolor{qnsPurple}{RGB}{112,48,160}
+\definecolor{qnsGray}{RGB}{95,105,115}
+
+\title{\textbf{Zero-$SU(5)$ Hypercharge Uniqueness, Triple-Lock $N_c=3$ Color Selection, Collective Flavor-Democratic NJL Condensation, and Hasse-Cover CKM/Jarlskog CP Emergence on QNS Cover-Dynamical Causal Orders}}
+
+\author{Nanjie Ma\thanks{\raggedright Independent Researcher. ORCID: \href{https://orcid.org/0009-0002-4415-1209}{\nolinkurl{0009-0002-4415-1209}}, \texttt{phoenix-mx@hotmail.com}.}}
+\date{December 30, 2026 (Version 1.0 --- Matter-Origin Paper 5 / \ttsp{M-5 V1})}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Matter-Origin Paper~5 (\ttsp{M-5 V1}) eliminates two major external inputs left open in Matter-Origin Papers~2--4 (\ttsp{M-2}--\ttsp{M-4}) across four real $N=8{,}192$ discrete causal orders grown by \textbf{non-Markovian QNS Cover Dynamics} (transitive-reduction Hasse-cover growth, explicitly distinguished from standard Causal Set Theory Rideout--Sorkin Classical Sequential Growth) together with an external continuum $\mathbb{M}^4$ benchmark (\mbox{\code{MINK_4D_8k}}). Without invoking $SU(5)/SO(10)$ grand unification, hardcoded Casimir numbers, or experimental PDG quark masses and CKM mixing angles, Milestones \ttsp{D6} and \ttsp{D7} establish:
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt,topsep=2pt]
+\item \textbf{Zero-$SU(5)$ Hypercharge Uniqueness, Charge Quantization \& Hydrogen Neutrality (\ttsp{D6-A/B}):} For any chiral generation $(N_c,2)_{y_Q}\oplus(\bar N_c,1)_{y_u}\oplus(\bar N_c,1)_{y_d}\oplus(1,2)_{y_L}\oplus(1,1)_{y_e}$, exact local anomaly factorization $6N_c y_Q((N_c-1)y_Q-y_u)((N_c+1)y_Q+y_u)=0$ uniquely fixes $(y_Q,y_u,y_d,y_L,y_e)=y_Q(1,-(N_c+1),+(N_c-1),-N_c,+2N_c)$ on the non-trivial chiral branch ($y_Q\neq 0$). Composite-Higgs Yukawa coupling $H\sim\bar Q_L u_R$ automatically preserves gauge invariance across all three Yukawa channels, cancels $y_Q$ completely from electric charges (yielding exact Hydrogen neutrality $Q_p+Q_e=0$ for odd $N_c$ and $y_Q$-invariant $\sin^2\theta_W^{(0)}(N_c)=\frac{N_c}{2(N_c+1)}$), and collapses $16$-Weyl $T_{3R}/(B-L)$ mixing uniquely to $y_\nu=0$ under a Majorana mass $M_R\nu_R^c\nu_R^c$. Directly on $4/4$ real $N=8{,}192$ orders (\code{C17_U2_8k} public, internal diagnostic \code{C20_U2_8k}/\code{C20_S978_8k}, and \code{MINK_4D_8k}), scanning the non-perturbative Neuberger/L\"uscher overlap Berry phase over $r_u=y_u/y_Q\in[-6,+4]$ (with zero anomaly formulas coded) produces sharp cubic-to-quintic ($3.0\to 5.0$) needle minima ($392\times\text{--}3{,}962\times$ suppression), allowing a blind $1$D optimizer to rediscover $r_u^*\in[-4.0027,-3.9993]$ and $r_u^{**}\in[+1.9993,+2.0027]$ directly from discrete Dirac spectra.
+\item \textbf{Zero-Input $SU(2)/SU(3)/SU(4)$ $15$-Gluon Casimir Ladder \& Triple-Lock $N_c=3$ (\ttsp{D6-C/D}):} Extending the zero-tadpole Schur-logarithm action to $SU(4)$ ($15$ gluons; analytic vs.\ FD grad err $\le 4.32\times 10^{-9}$, gauge inv $0.00$) reproduces $C_2(3)/C_2(2)=1.49985$ (gen $1.5039$) and $C_2(4)/C_2(2)=1.99970$ (gen $1.9970$) on \code{C20_U2_8k} ($1.49970/1.99940$ emb on \code{MINK_4D_8k}) with zero hardcoded Casimirs. Combining Witten $SU(2)_L$ anomaly safety ($N_c$ odd), bare spectral strong--weak unification $\kappa_{N_c}^{(0)}/\kappa_2^{(0)}=4/(N_c+1)=1$ (verified to $\le 5.5\times 10^{-6}$), and pure-order $SU(2)_L$ asymptotic freedom ($\dot{\kappa}_2$ flips positive at $N_c=7$) uniquely locks $N_c=3$. On the quark+lepton chiral determinant, arbitrary $y_Q\in\{1/6,1,\sqrt{2},7\}$ leaves $\sin^2\theta_W=0.375000$ (spread $0.0$) and custodial $|M_\gamma^2|/M_Z^2\le 2.47\times 10^{-16}$ invariant on $r_u=-4$, whereas stepping off to $r_u=-3.5,-3.0,-2.0$ immediately breaks $U(1)_{\mathrm{EM}}$ with $M_\gamma^2/M_Z^2=1.04\times 10^{-3}\to 3.83\times 10^{-2}$.
+\item \textbf{Collective Democratic Rank-$1$ NJL \& Hasse-Cover Exponential Hierarchy (\ttsp{D7-A/B}):} Unconstrained $3\times 3$ democratic NJL condensation ($J_3=\mathbf{1}\mathbf{1}^T$) lowers the threshold $3\times$ ($G_c^{(1)}/G_c^{(3)}=3.000$) and collapses random full-rank seeds below $G_c^{(1)}$ (where $1$-gen decays to $\le 2.65\times 10^{-84}$) to exact rank-$1$ ($m_2/m_3\le 6.9\times 10^{-17}$, $M_H/m_3=2.000000$) across $4/4$ orders, contrasting naive $U(3)$-diagonal NJL washout to $(1,1,1)$. Exact Hasse-cover resolvents ($\varepsilon_{\mathrm{ord}}\in[0.098,0.123]$) lift $m_3>m_2>m_1>0$ monotonically to $m_3/m_1=67.5\times\text{--}113.4\times$ across $\gamma_h=1.0\to 5.0$.
+\item \textbf{\ttsp{D6}-Triggered CKM Mixing, Gauge-Invariant Jarlskog CP \& $45$-Octave RG Survival (\ttsp{D7-C/D}):} Powered solely by \ttsp{D6}'s hypercharge asymmetry $Y(u_R)=+2/3\neq -1/3=Y(d_R)$ on a single $U(1)_Y$ causal-diamond flux, $40/40$ realizations preserve strict mass hierarchy and CKM diagonal dominance (median $|J_{\mathrm{ord}}|=7.1\times 10^{-7}\text{--}2.21\times 10^{-5}$; \code{C20_S978_8k} median $|V_{\mathrm{diag}}|=0.9919$, $|V_{12}|=0.1233>|V_{23}|=0.0271>|V_{13}|=0.0158$), passing exact local gauge invariance ($\Delta|V|\le 2.0\times 10^{-14}$, $\Delta J\le 6.0\times 10^{-17}$) and three null controls (zero flux $0.0$, complex pure-gauge $\le 1.7\times 10^{-30}$, equal-hypercharge $\le 2.7\times 10^{-48}$). Coupled $3\times 3$ matrix-Yukawa RG evolution over $45$ octaves focuses $y_{u,3}: 3.00\to 0.94\text{--}0.97$ while preserving hierarchy, unitarity ($\le 1.78\times 10^{-15}$), and $|J|>0$, and narrows the asymptotic-freedom+CP generation window to $N_g\in\{3,4\}$ (\code{C20_U2_8k}) or $\{3,4,5\}$ (\code{MINK_4D_8k}).
+\item \textbf{Formal Verification \& Explicit Scope Boundaries:} Isolated audit (\ttsp{python3 -I -W error verify\_m5\_all\_20261230.py}) certifies \textbf{$22/22$ dedicated pure-\code{Init} Lean~4.37.1 theorems} ($149$ cumulative \ttsp{M-Series} total; \ttsp{EXIT~0}, $0$ imports, $0$ warnings, $0$ \code{sorryAx}) and \textbf{$10/10$ checks \ttsp{PASS}}. Explicit unconditional scope limits (gauge group, multiplet content, exact PDG masses/angles, $N_g=3$ uniqueness, continuum $4$D QFT) remain unclosed and are itemized in Section~\ref{sec:audit}.
+\end{enumerate}
+\end{abstract}
+
+\noindent\textbf{Keywords:} QNS Cover Dynamics; zero-$SU(5)$ hypercharge uniqueness; chiral overlap Berry phase; $SU(4)/SU(3)/SU(2)$ adjoint Casimir ladder; Witten global anomaly; democratic rank-$1$ NJL condensation; Hasse-cover resolvent hierarchy; CKM mixing; Jarlskog CP violation; Lean~4 formal verification.
+
+\section{Introduction, Scope Boundaries, and Architecture of \ttsp{M-5 V1}}\label{sec:intro}
+
+Matter-Origin Papers~3 and~4 (\ttsp{M-3 V1}~\cite{Ma2026M3} and \ttsp{M-4 V1}~\cite{Ma2026M4}) progressed from input-embedded prototypes~\cite{Ma2026M1,Ma2026M2} to pure-order spectral actions, zero-$\mu^2$ Nambu--Jona-Lasinio (NJL) electroweak breaking, multi-step causal RG blocking across the $4$D $N^{1/4}$ spectral-range wall, and composite-Higgs Yukawa--quartic focusing ($M_H/m_t:\,2.000\to 0.845\text{--}0.922$). Yet two major external structural inputs remained untouched:
+\begin{enumerate}[leftmargin=1.5em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Explicit Hypercharge Assignment (\ttsp{M-3}/\ttsp{M-4}):} The five fermion hypercharges $(Y_Q,Y_u,Y_d,Y_L,Y_e)=(1/6,-2/3,+1/3,-1/2,+1)$ were supplied as an explicit input without invoking an $SU(5)$ or $SO(10)$ grand unified embedding, leaving open whether discrete causal-order anomaly cancellation and composite-Higgs electromagnetism uniquely force both the hypercharges and $N_c=3$.
+\item \textbf{External PDG Flavor Inputs (\ttsp{M-2}):} While \ttsp{M-2} (\ttsp{B12}) verified $3$-generation CKM/PMNS algebra, GIM suppression, and geometric flux CP excitation using PDG input Yukawa matrices, it did not derive from pure causal orders how one heavy generation ($m_3\gg m_2\gg m_1$), hierarchical Wolfenstein-like CKM mixing, and locally gauge-invariant Jarlskog CP violation emerge without hardcoded PDG masses or angles.
+\end{enumerate}
+
+\begin{remark}[Terminology, Provenance, and Conditional Input Boundaries]\label{rem:scope}
+Three strict scientific discipline locks govern \ttsp{M-5 V1}:
+\begin{itemize}[leftmargin=1.4em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{QNS Cover Dynamics vs.\ Standard CST:} All emergent causal orders analyzed here (\mbox{\code{C17_U2_8k}}, \mbox{\code{C20_U2_8k}}, \mbox{\code{C20_S978_8k}}) were grown by \textbf{non-Markovian QNS Cover Dynamics} (Hasse-cover generative growth~\cite{Ma2026Covkk,Ma2026C17}), explicitly distinct from Rideout--Sorkin memoryless Classical Sequential Growth~\cite{RideoutSorkin1999}. Continuum $\mathbb{M}^4$ (\mbox{\code{MINK_4D_8k}}) serves strictly as an external diagnostic benchmark.
+\item \textbf{Public-Record Attribution:} \ttsp{M-5 V1} builds on the public Zenodo corpus \ttsp{Covkk}~\cite{Ma2026Covkk}, \ttsp{CP25}~\cite{Ma2026CP25}, \ttsp{C-17}~\cite{Ma2026C17}, \ttsp{M-1}~\cite{Ma2026M1}, and \ttsp{M-2}~\cite{Ma2026M2}, plus preprints \ttsp{M-3}/\ttsp{M-4}~\cite{Ma2026M3,Ma2026M4}. Internal diagnostic orders (\code{C20_U2_8k}, \code{C20_S978_8k}) are explicitly marked as unpublished diagnostic benchmarks alongside public \code{C17_U2_8k} and \code{MINK_4D_8k}.
+\item \textbf{Explicit Structural Inputs vs.\ Zero-Input Outputs:} The gauge group family $SU(N_c)\times SU(2)_L\times U(1)_Y$ and single-generation chiral representation content remain structural inputs. Conversely, \emph{zero} $SU(5)/SO(10)$ GUT embeddings, \emph{zero} continuum anomaly formulas inside the \ttsp{D6-B} scanner, \emph{zero} hardcoded Casimir constants, \emph{zero} continuum $\beta$-function coefficients, and \emph{zero} PDG quark masses or Wolfenstein/CKM angles enter any calculation.
+\end{itemize}
+\end{remark}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  node distance=0.40cm and 0.30cm,
+  bblue/.style={rectangle,rounded corners=3pt,draw=qnsBlue!85,fill=qnsBlue!6,thick,align=center,font=\scriptsize,inner sep=3.4pt,minimum height=2.25cm},
+  bgreen/.style={rectangle,rounded corners=3pt,draw=qnsGreen!85!black,fill=qnsGreen!7,thick,align=center,font=\scriptsize,inner sep=3.4pt,minimum height=2.25cm},
+  bpurp/.style={rectangle,rounded corners=3pt,draw=qnsPurple!85,fill=qnsPurple!6,thick,align=center,font=\scriptsize,inner sep=3.4pt,minimum height=2.25cm},
+  bred/.style={rectangle,rounded corners=3pt,draw=qnsRed!85,fill=qnsRed!6,thick,align=center,font=\scriptsize,inner sep=3.4pt,minimum height=2.25cm},
+  bamber/.style={rectangle,rounded corners=3pt,draw=qnsAmber!85!black,fill=qnsAmber!7,thick,align=center,font=\scriptsize,inner sep=3.6pt,minimum height=0.84cm},
+  arr/.style={-{Stealth[length=2.0mm]},thick,qnsGray!85!black}
+]
+\node[bblue,text width=4.34cm] (d6ab) {\textbf{\ttsp{D6-A/B}: Zero-$SU(5)$ Hypercharge}\\Exact factorization $\to (1,-4,2,-3,6)y_Q$\\$Q_p+Q_e=0$; Majorana $\nu_R\Rightarrow y_\nu=0$\\$4/4$ 8k overlap blind needle discovery\\$r_u^*=-3.9997\text{ to }-4.0027$ ($3962\times$)};
+
+\node[bgreen,right=of d6ab,text width=4.34cm] (d6cd) {\textbf{\ttsp{D6-C/D}: $SU(4)$ Ladder \& $N_c{=}3$}\\$15$-gluon $SU(4)$: $C_2(N)/C_2(2)=1,1.5,2$\\Witten + Spectral + AF $\Rightarrow N_c=3$\\$y_Q$-inv.\ $\sin^2\theta_W=0.375000$ ($0.0$ spr.)\\Photon $<2.5{\times}10^{-16}$ vs.\ $10^{-3}$ off-ndl};
+
+\node[bpurp,right=of d6cd,text width=4.30cm] (d7ab) {\textbf{\ttsp{D7-A/B}: Dem.\ NJL \& Hierarchy}\\$J_3=\mathbf{1}\mathbf{1}^T$: $G_c^{(1)}/G_c^{(3)}=3.000$\\Sub-$G_c^{(1)}$ rank-$1$ ($m_2/m_3\le 7{\times}10^{-17}$)\\$U(3)$ control washes out to $(1,1,1)$\\Hasse $\varepsilon_{\mathrm{ord}}\approx 0.11$: $m_3/m_1\to 113\times$};
+
+\node[bred,right=of d7ab,text width=4.36cm] (d7cd) {\textbf{\ttsp{D7-C/D}: \ttsp{D6}-Triggered CKM/CP}\\$Y(u_R)\neq Y(d_R)$ + $U(1)_Y$ diamond flux\\$40/40$ hier.\ \& diag-dom; med $|J|\to 2.2{\times}10^{-5}$\\$3$ nulls ($0$, $10^{-30}$, $10^{-48}$); g-inv $10^{-14}$\\$45$-oct.\ RG: $y_3\to 0.94\text{--}0.97$; $N_g\in\{3,4,5\}$};
+
+\node[bamber,below=0.44cm of $(d6cd.south)!0.5!(d7ab.south)$,text width=18.3cm] (audit) {\textbf{Unified Zero-Trust Clean-Room Master Audit (\ttsp{verify\_m5\_all\_20261230.py}, auto \ttsp{\textasciitilde/.elan/bin} PATH)}\\[2pt]
+\textbf{22/22} Dedicated Pure-\ttsp{Init} Lean~4.37.1 Theorems (\textbf{149} Cumulative \ttsp{M-Series}, \ttsp{EXIT~0}, $0$ \ttsp{sorryAx})\;+\;\textbf{10/10 PASS} Checks\;+\;\textbf{9/9} Unconditional Scope Flags \ttsp{false}};
+
+\draw[arr] (d6ab) -- (d6cd);
+\draw[arr] (d6cd) -- (d7ab);
+\draw[arr] (d7ab) -- (d7cd);
+\draw[arr] (d6ab.south) -- (d6ab.south |- audit.north);
+\draw[arr] (d6cd.south) -- (d6cd.south |- audit.north);
+\draw[arr] (d7ab.south) -- (d7ab.south |- audit.north);
+\draw[arr] (d7cd.south) -- (d7cd.south |- audit.north);
+\end{tikzpicture}
+}
+\caption{\textbf{Architecture of Matter-Origin Paper~5 (\ttsp{M-5 V1}).} Logical flow from zero-$SU(5)$ hypercharge uniqueness and blind non-perturbative overlap discovery (\ttsp{D6-A/B}), through the zero-input $SU(2)/SU(3)/SU(4)$ adjoint Casimir ladder, triple-lock $N_c=3$ selection, and $y_Q$-invariant photon masslessness (\ttsp{D6-C/D}), into collective democratic rank-$1$ NJL condensation, Hasse-cover causal-depth mass hierarchy (\ttsp{D7-A/B}), and \ttsp{D6}-hypercharge-triggered CKM mixing, locally gauge-invariant Jarlskog CP violation, and $45$-octave matrix-Yukawa RG survival (\ttsp{D7-C/D}).}
+\label{fig:arch_m5}
+\end{figure}
+
+\section{\texorpdfstring{Milestone \ttsp{D6}: Zero-$SU(5)$ Hypercharge Uniqueness, Non-Perturbative Overlap Discovery, and Triple-Lock $N_c=3$ Selection}{Milestone D6: Zero-SU(5) Hypercharge Uniqueness, Non-Perturbative Overlap Discovery, and Triple-Lock Nc=3 Selection}}\label{sec:d6}
+
+\subsection{\texorpdfstring{General-$N_c$ Algebraic Factorization, Charge Quantization, and Majorana Collapse (\ttsp{D6-A})}{General-Nc Algebraic Factorization, Charge Quantization, and Majorana Collapse (D6-A)}}
+
+Consider one chiral generation under $SU(N_c)\times SU(2)_L\times U(1)_Y$ with arbitrary unknown hypercharges $(y_Q,y_u,y_d,y_L,y_e)$ assigned to $(N_c,2)\oplus(\bar N_c,1)\oplus(\bar N_c,1)\oplus(1,2)\oplus(1,1)$. Pure-\code{Init} Lean~4.37.1 Theorems~1--8 of \ttsp{D6} (zero axioms, generalizing~\cite{GengMarshak1989,MinahanRamondWarner1990}) establish:
+\begin{enumerate}[leftmargin=1.5em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Exact General-$N_c$ Cubic Factorization:} Eliminating $[SU(N_c)]^2 U(1)$ ($2y_Q+y_u+y_d=0$), $[SU(2)]^2 U(1)$ ($N_c y_Q+y_L=0$), and $[\mathrm{grav}]^2 U(1)$ ($N_c(2y_Q+y_u+y_d)+2y_L+y_e=0$) factorizes the $[U(1)]^3$ anomaly polynomial identically:
+\begin{equation}\label{eq:d6_fac}
+N_c(2y_Q^3+y_u^3+y_d^3)+2y_L^3+y_e^3 \;=\; 6 N_c y_Q\,\bigl((N_c-1)y_Q - y_u\bigr)\bigl((N_c+1)y_Q + y_u\bigr).
+\end{equation}
+On the non-trivial chiral branch ($y_Q\neq 0$, whereas $y_Q=0$ forces neutral leptons $y_L=y_e=0$ and vectorlike quarks $y_d=-y_u$), vanishing of Eq.~\eqref{eq:d6_fac} \emph{uniquely} selects $(y_Q,y_u,y_d,y_L,y_e)=y_Q(1,-(N_c+1),+(N_c-1),-N_c,+2N_c)$ up to $u_R^c\leftrightarrow d_R^c$ relabeling. At $N_c=3$, this yields $(1,-4,+2,-3,+6)\,y_Q$---the exact Standard Model ratio $(1/6,-2/3,+1/3,-1/2,+1)$ with \emph{zero} $SU(5)$ input.
+\item \textbf{Automatic $3$-Channel Composite-Higgs Yukawa Invariance, Hydrogen Neutrality, and $y_Q$-Invariant $\sin^2\theta_W^{(0)}$:} Defining the \ttsp{D2} NJL composite Higgs $H\sim\bar Q_L u_R$ fixes $Y_H=-(y_Q+y_u)=+N_c y_Q$, automatically rendering all three Yukawa couplings ($\bar Q_L H u_R$, $\bar Q_L \tilde H d_R$, $\bar L_L \tilde H e_R$) $U(1)_Y$-invariant. Requiring vacuum neutrality $Q(H^0)=-\tfrac{1}{2}+c Y_H=0$ sets $c y_Q=\frac{1}{2N_c}$, cancelling $y_Q$ identically from every physical charge: $Q_u=\frac{N_c+1}{2N_c}$, $Q_d=-\frac{N_c-1}{2N_c}$, $Q_\nu=0$, $Q_e=-1$, proving exact \textbf{Hydrogen atom neutrality $Q_{\mathrm{proton}}+Q_e=0$} for every odd $N_c=2m+1$ and fixing the $y_Q$-independent bare spectral-action Weinberg angle $\sin^2\theta_W^{(0)}(N_c)=\frac{N_c}{2(N_c+1)}$ ($=3/8$ at $N_c=3$).
+\item \textbf{$16$-Weyl $T_{3R}/(B-L)$ Valley \& Majorana Collapse:} Adding a right-handed neutrino $\nu_R^c$ ($y_\nu$) transforms Eq.~\eqref{eq:d6_fac} into $6N_c y_Q\bigl((N_c y_Q-y_\nu)^2-(y_Q+y_u)^2\bigr)=0$, opening a $1$-parameter right-handed isospin / $(B-L)$ family $y_u=-y_Q\mp(N_c y_Q-y_\nu)$. Requiring a gauge-invariant Majorana mass $M_R\nu_R^c\nu_R^c$ ($2y_\nu=0$) collapses the family uniquely to $y_\nu=0$ and exact SM hypercharges.
+\end{enumerate}
+
+\subsection{\texorpdfstring{Blind Non-Perturbative Chiral Overlap Landscape Discovery on $4/4$ Real $N=8{,}192$ Orders (\ttsp{D6-B})}{Blind Non-Perturbative Chiral Overlap Landscape Discovery on 4/4 Real N=8192 Orders (D6-B)}}
+
+To test whether discrete causal orders select these hypercharges \emph{non-perturbatively} without entering any continuum anomaly formula, we construct the exact Neuberger/L\"uscher overlap chiral subspace $\mathrm{im}(\hat P_+(qA))$ on $4$-layer canonical slabs of all four real $N=8{,}192$ orders (\code{C20_U2_8k}, \code{C20_S978_8k}, public \code{C17_U2_8k}, and \code{MINK_4D_8k}) and evaluate the exact Pancharatnam--Berry determinant phase $\Phi_{\mathrm{tot}}(r_u;\epsilon)$ around closed $U(1)_Y$ link-gauge loops while scanning $r_u:=y_u/y_Q\in[-6,+4]$ (with non-Abelian traces fixing $r_d=-2-r_u, r_L=-3, r_e=+6$).
+
+Across all $4/4$ real $8$k orders (Table~\ref{tab:d6b}, Figure~\ref{fig:m5_signals}a), the discrete non-perturbative Berry phase sits at cubic scaling ($\text{slope}\approx 3.00$) everywhere off-needle, then plunges by \textbf{$392.5\times$ to $3{,}962.4\times$} ($\epsilon=0.03$) with a sharp $+2$-order slope jump to quintic ($\text{slope}=4.95\text{--}5.03$) \emph{exclusively} at $r_u=-4$ and its exact relabeling $r_u=+2$. Running a blind $1$D golden-section optimizer querying \emph{only} $|\Phi_{\mathrm{tot}}(r_u;\epsilon=0.025)|$ rediscovers $r_u^*\in[-4.0027,-3.9993]$ (error $2.69\times 10^{-4}$ on \code{C20_S978_8k}, $7.21\times 10^{-4}$ on \code{C20_U2_8k}, $9.28\times 10^{-4}$ on \code{C17_U2_8k}) and $r_u^{**}\in[+1.9993,+2.0027]$ directly from discrete causal-order eigenvalues. Extending to $16$ Weyl fermions maps the exact quintic diagonal valley $r_u=-4+r_\nu$ (slope $4.90\text{--}5.03$) against cubic off-valley perturbations ($2.97\text{--}3.06$), collapsing uniquely to $r_\nu=0$ when a Majorana mass is present.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Pillar \ttsp{D6-B}: Non-Perturbative Pure-Order Chiral Overlap Blind Hypercharge Discovery Across Four Real $N=8{,}192$ Causal Orders} (SSOT SHA-256 \code{f171806b69cbc845}; zero continuum anomaly equations coded in the optimizer).}
+\label{tab:d6b}
+\scriptsize
+\setlength{\tabcolsep}{4.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+Real $8$k Order & Provenance / Role & Slab $(V,E)$ & Slope $(r_u{=}-4,-1,+2)$ & Supp.\ $\Phi(-1)/\Phi(-4)$ & Blind $r_u^*$ (Err vs.\ $-4$) & Blind $r_u^{**}$ (Err vs.\ $+2$) & $16$-Weyl Valley Slope / Majorana \\
+\midrule
+\textbf{\code{C20_U2_8k}}   & QNS Cover (UV, int.\ diag.) & $(20,21)$ & $\mathbf{5.00 / 2.99 / 5.00}$ & $\mathbf{1{,}459.3\times}$ & $\mathbf{-3.9993}$ ($7.21{\times}10^{-4}$) & $\mathbf{+1.9993}$ ($7.21{\times}10^{-4}$) & $4.99\text{--}5.00$ vs.\ $2.97\text{--}3.00$ ($r_\nu{=}0$) \\
+\textbf{\code{C20_S978_8k}} & QNS Cover ($4$D, int.\ diag.) & $(20,72)$ & $\mathbf{5.02 / 3.00 / 5.02}$ & $\mathbf{3{,}962.4\times}$ & $\mathbf{-3.9997}$ ($2.69{\times}10^{-4}$) & $\mathbf{+1.9997}$ ($2.69{\times}10^{-4}$) & $5.01\text{--}5.02$ vs.\ $2.99\text{--}3.01$ ($r_\nu{=}0$) \\
+\textbf{\code{C17_U2_8k}}   & QNS Cover (\ttsp{C-17} public) & $(20,57)$ & $\mathbf{4.95 / 3.02 / 4.95}$ & $\mathbf{1{,}131.8\times}$ & $\mathbf{-4.0009}$ ($9.28{\times}10^{-4}$) & $\mathbf{+2.0009}$ ($9.28{\times}10^{-4}$) & $4.90\text{--}4.98$ vs.\ $3.00\text{--}3.03$ ($r_\nu{=}0$) \\
+\code{MINK_4D_8k}           & External $\mathbb{M}^4$ Bench. & $(20,46)$ & $5.03 / 3.05 / 5.03$          & $392.5\times$              & $-4.0027$ ($2.66{\times}10^{-3}$)          & $+2.0027$ ($2.66{\times}10^{-3}$)          & $5.01\text{--}5.03$ vs.\ $3.02\text{--}3.06$ ($r_\nu{=}0$) \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{\texorpdfstring{Zero-Input $SU(2)/SU(3)/SU(4)$ $15$-Gluon Casimir Ladder, Triple-Lock $N_c=3$, and $y_Q$-Invariant Photon Masslessness (\ttsp{D6-C/D})}{Zero-Input SU(2)/SU(3)/SU(4) 15-Gluon Casimir Ladder, Triple-Lock Nc=3, and yQ-Invariant Photon Masslessness (D6-C/D)}}
+
+Extending \ttsp{D4}'s zero-tadpole Schur-logarithm action $S_{\mathrm{quad}}^{(SU(N_c))}=\tfrac{1}{2}\sum_p\mathrm{Tr}((-i\log W_p)^2)$ to $SU(4)$ ($15$ Hermitian generators nesting $T_2\subset T_3\subset T_4$) on blocked causal $2$-complexes ($18$ vertices, $64$ plaquettes) confirms exact analytic vs.\ central-FD $SU(4)$ gradient agreement ($\le 4.32\times 10^{-9}$) and local $SU(4)$ gauge invariance ($0.00\times 10^0$). Evaluating $1$-loop gauge + Faddeev--Popov determinants with \emph{zero} hardcoded Casimir numbers recovers the exact adjoint Casimir ladder (Table~\ref{tab:d6cd}, Figure~\ref{fig:m5_signals}b):
+\begin{itemize}[leftmargin=1.4em,itemsep=0.5pt,topsep=2pt]
+\item \code{C20_U2_8k}: $C_2(3)/C_2(2)=\mathbf{1.49985}$ (gen $8$-gluon $1.5039$) and $C_2(4)/C_2(2)=\mathbf{1.99970}$ (gen $15$-gluon $1.9970$);
+\item \code{MINK_4D_8k}: $C_2(3)/C_2(2)=\mathbf{1.49970}$ (gen $1.5305$) and $C_2(4)/C_2(2)=\mathbf{1.99940}$ (gen $2.0091$).
+\end{itemize}
+Direct \ttsp{D1} heat-kernel spectral-action evaluation across $N_c\in\{2,3,4,5\}$ verifies both $\kappa_{N_c}^{(0)}/\kappa_2^{(0)}=4/(N_c+1)$ ($1.3333, 1.0000, 0.8000, 0.6667$) and $\sin^2\theta_W^{(0)}(N_c)=\frac{N_c}{2(N_c+1)}$ ($0.33334, 0.37501, 0.40000, 0.41667$, err $\le 5.5\times 10^{-6}$). Combining three independent pure-order locks (Lean Theorems~9--11 of \ttsp{D6}, Table~\ref{tab:d6cd}) uniquely selects \textbf{$N_c=3$}: (1)~Witten's global $SU(2)_L$ anomaly ($N_c+1$ even) eliminates all even $N_c=2,4,\dots$; (2)~bare spectral strong--weak equality $\kappa_{N_c}^{(0)}=\kappa_2^{(0)}$ eliminates $N_c=1,5,7,\dots$; and (3)~pure-order $SU(2)_L$ asymptotic freedom ($\dot{\kappa}_2(N_c)<0$ at $N_g=3,N_H=1$) flips strictly positive at $N_c=7$ on both \code{C20_U2_8k} ($+0.0216$) and \code{MINK_4D_8k} ($+0.0082$), destroying weak asymptotic freedom!
+
+Finally, evaluating the exact analytic chiral fermion-determinant $4\times 4$ electroweak gauge-boson mass matrix including \emph{both} quarks and leptons across four arbitrary $U(1)_Y$ scales $y_Q\in\{1/6,1.0,\sqrt{2},7.0\}$ on \code{C20_U2_8k} and \code{MINK_4D_8k} (\ttsp{D6-D}) verifies exact $y_Q$-invariance on the anomaly needle $r_u=-4$: $\sin^2\theta_W^{\mathrm{dyn}}=\mathbf{0.375000}$ (spread $0.0\times 10^0$), custodial $|M_\gamma^2|/M_Z^2\le \mathbf{2.47\times 10^{-16}}$ ($\rho_{\mathrm{EW}}=1.000000$, $M_W^2/M_Z^2=0.625000$), and physical $m_\nu=0$ photon bound $\le 2.45\times 10^{-12}$ (positive Veltman shift $\rho_{\mathrm{EW}}=1.0590/1.0334$). Stepping off the anomaly needle ($r_u=-4\to -3.5,-3.0,-2.0$) makes the quark and lepton unbroken $U(1)_{\mathrm{EM}}$ generators incompatible, instantaneously breaking electromagnetism and generating a massive photon $M_\gamma^2/M_Z^2=1.035\times 10^{-3}\to 5.464\times 10^{-3}\to 3.827\times 10^{-2}$ ($>10^{12}\times$ above custodial zero).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Pillars \ttsp{D6-C/D}: Zero-Input $SU(2)/SU(3)/SU(4)$ Casimir Ladder, Triple-Lock $N_c=3$ Survival, and Photon Masslessness Needle.}}
+\label{tab:d6cd}
+\scriptsize
+\setlength{\tabcolsep}{3.8pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}ccccccc@{}}
+\toprule
+$N_c$ & Witten $SU(2)$ & Bare $\kappa_{N_c}^{(0)}/\kappa_2^{(0)}$ (\ttsp{D1}) & Bare $\sin^2\theta_W^{(0)}$ (\ttsp{D1}) & Pure-Order $\dot{\kappa}_2$ (\code{C20_U2} / \code{MINK_4D}) & Zero-Input $C_2(N_c)/C_2(2)$ (Emb / Gen, \code{C20_U2}) & Triple-Lock Verdict \\
+\midrule
+$1$ & Safe & $0.0000$ (Abelian) & $0.2500$ & $-0.0472 / -0.0486$ & --- & Eliminated (no color confinement) \\
+$2$ & \textbf{Killed} & $1.3333$ & $0.33334$ & $-0.0358 / -0.0391$ & $1.00000 / 1.0000$ & \textbf{Eliminated} (Witten anomaly) \\
+\textbf{3} & \textbf{Safe} & $\mathbf{1.0000}$ & $\mathbf{0.37501}$ & $\mathbf{-0.0243 / -0.0296}$ & $\mathbf{1.49985 / 1.5039}$ ($8$-gluon) & \textbf{UNIQUE SURVIVOR} \\
+$4$ & \textbf{Killed} & $0.8000$ & $0.40000$ & $-0.0128 / -0.0202$ & $\mathbf{1.99970 / 1.9970}$ ($15$-gluon) & \textbf{Eliminated} (Witten anomaly) \\
+$5$ & Safe & $0.6667$ ($\neq 1$) & $0.41667$ & $-0.0014 / -0.0107$ & --- & Eliminated (breaks spectral unif.) \\
+$7$ & Safe & $0.5000$ ($\neq 1$) & $0.43750$ & $\mathbf{+0.0216 / +0.0082}$ & --- & \textbf{Eliminated} ($SU(2)_L$ AF lost) \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\section{\texorpdfstring{Milestone \ttsp{D7}: Collective Democratic Rank-$1$ NJL, Hasse-Cover Mass Hierarchy, and \ttsp{D6}-Triggered CKM/Jarlskog CP Emergence}{Milestone D7: Collective Democratic Rank-1 NJL, Hasse-Cover Mass Hierarchy, and D6-Triggered CKM/Jarlskog CP Emergence}}\label{sec:d7}
+
+\subsection{\texorpdfstring{Collective Democratic Rank-$1$ NJL Condensation vs.\ Naive $U(3)$ Washout (\ttsp{D7-A/B})}{Collective Democratic Rank-1 NJL Condensation vs. Naive U(3) Washout (D7-A/B)}}
+
+Milestone \ttsp{D7} attacks the flavor puzzle on the same four real $N=8{,}192$ causal orders with \textbf{zero PDG quark masses, zero Wolfenstein angles, and zero hardcoded Yukawa matrices}. On real causal $2$-complex K\"ahler--Dirac spectra $\{\lambda_k^2\}$, a $100\%$ flavor-blind democratic $4$-fermion coupling $J_3=\mathbf{1}\mathbf{1}^T$ (eigenvalues $(3,0,0)$; Lean Theorems~1--3 of \ttsp{D7}) lowers the critical NJL threshold by an exact factor $G_c^{(1)}/G_c^{(3)}=\mathbf{3.000}$ across $4/4$ orders (Table~\ref{tab:d7ab}). At $G=1.6\,G_c^{(3)}=0.533\,G_c^{(1)}<G_c^{(1)}$---strictly below the single-generation condensation threshold, where $1$-generation condensation collapses to $\le 2.65\times 10^{-84}$---unconstrained $3\times 3$ matrix gap iteration from a random full-rank initial matrix converges dynamically to an \textbf{exact rank-$1$ heavy-$3$rd-generation condensate}: $m_3^*\in[0.0777,0.0790]$, $m_2/m_3\le 6.91\times 10^{-17}$, $m_1/m_3\le 6.91\times 10^{-17}$, and bare Nambu ratio $M_H/m_3=2.000000$ (feeding directly into \ttsp{D5}'s RG focusing). Conversely, a naive $U(3)$-diagonal NJL control starting from a $50\times$ hierarchical seed washes out to degenerate $(1.0,1.0,1.0)$ on $4/4$ orders, matching Lean Theorem~3's convexity obstruction.
+
+To lift the two protected light generations exponentially without external flavor parameters (\ttsp{D7-B}), we extract the connected \textbf{exact Hasse transitive reduction} $L=(C=1)\land(C^2=0)$ (true QNS Cover Dynamics links, eliminating direct cross-layer transitive shortcuts) on each $8$k causal slab. Measuring the covariant vertex Hodge resolvent $G_0(U(q);\mu)=(\Delta_0(U(q))+\mu^2 I)^{-1}$ at $c_\mu=\mu^2/\bar\lambda=0.5$ gives intrinsic $1$-hop causal attenuation $\varepsilon_{\mathrm{ord}}\in[0.0978,0.1227]$. Letting $H_*(x)$ be the nodeless covariant ground state of the Higgs operator $\Delta_0(U(q_H))+\gamma_h\bar\lambda\,\mathrm{diag}(h_{\mathrm{rel}})$ peaked on the UV anchor layer $h=0$, and projecting onto the Perron--Frobenius layer states $v_{L,a}, v_{uR,b}, v_{dR,b}$ at causal depths $d_3=0, d_2=1, d_1=2$, defines the locally $U(1)_Y$-covariant $3\times 3$ Yukawa matrices:
+\begin{equation}\label{eq:d7_yuk}
+\bigl(Y_u\bigr)_{ab} := v_{L,a}^\dagger\, G_0(U(q_L))\,\mathrm{diag}(H_*^*)\, G_0(U(q_{uR}))\, v_{uR,b},\quad
+\bigl(Y_d\bigr)_{ab} := v_{L,a}^\dagger\, G_0(U(q_L))\,\mathrm{diag}(H_*)\, G_0(U(q_{dR}))\, v_{dR,b}.
+\end{equation}
+Because \ttsp{D6} uniquely locks $(q_L,q_H,q_{uR},q_{dR})=(+\tfrac{1}{6},+\tfrac{1}{2},+\tfrac{2}{3},-\tfrac{1}{3})$, vertex phases cancel \emph{identically} at every site ($-q_L-q_H+q_{uR}=0$ and $-q_L+q_H+q_{dR}=0$), guaranteeing exact local $U(1)_Y$ gauge invariance of all singular values, $|V_{\mathrm{CKM}}|$, and $J_{\mathrm{ord}}$. Sweeping $\gamma_h=1.0\to 2.5\to 5.0$ amplifies $m_3/m_1$ strictly monotonically on all $4/4$ orders from $9.3\times\text{--}16.5\times$ to \textbf{$67.5\times\text{--}113.4\times$} (Table~\ref{tab:d7ab}, Figure~\ref{fig:m5_signals}c).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Pillars \ttsp{D7-A/B}: Collective Democratic Rank-$1$ NJL Condensation and Hasse-Cover Causal-Depth Mass Hierarchy ($4/4$ Real $8$k Orders)} (SSOT SHA-256 \code{4ec550cd34e21b15}; zero PDG masses or Yukawa inputs).}
+\label{tab:d7ab}
+\scriptsize
+\setlength{\tabcolsep}{3.8pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Real $8$k Order & $G_c^{(1)}/G_c^{(3)}$ & Sub-$G_c^{(1)}$ $1$-Gen $m$ & Dem.\ $m_3^*$ ($m_2/m_3$, $M_H/m_3$) & $U(3)$ Washout & Hasse Slab $(V,E)$ / $\varepsilon_{\mathrm{ord}}$ & $m_3/m_1$ ($\gamma_h=1.0\to 2.5\to 5.0$) \\
+\midrule
+\textbf{\code{C20_U2_8k}}   & $3.000$ & $1.45{\times}10^{-84}$ & $0.0777$ ($0.00$, $2.000000$)            & \ttsp{True} & $(31\mathrm{V},127\mathrm{E})$ / $0.1022$ & $12.8\times \to 33.1\times \to \mathbf{67.5\times}$ \\
+\textbf{\code{C20_S978_8k}} & $3.000$ & $2.65{\times}10^{-84}$ & $0.0790$ ($0.00$, $2.000000$)            & \ttsp{True} & $(32\mathrm{V},136\mathrm{E})$ / $0.0978$ & $16.5\times \to 48.5\times \to \mathbf{107.1\times}$ \\
+\textbf{\code{C17_U2_8k}}   & $3.000$ & $1.80{\times}10^{-84}$ & $0.0780$ ($6.2{\times}10^{-17}$, $2.00$) & \ttsp{True} & $(24\mathrm{V},82\mathrm{E})$  / $0.1227$ & $9.3\times \to 16.5\times \to \mathbf{71.7\times}$ \\
+\code{MINK_4D_8k}           & $3.000$ & $2.37{\times}10^{-84}$ & $0.0786$ ($6.9{\times}10^{-17}$, $2.00$) & \ttsp{True} & $(24\mathrm{V},84\mathrm{E})$  / $0.1199$ & $11.7\times \to 39.7\times \to \mathbf{113.4\times}$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{\texorpdfstring{\ttsp{D6}-Triggered CKM Mixing, Jarlskog CP Violation, and $45$-Octave Matrix-Yukawa RG Survival (\ttsp{D7-C/D})}{D6-Triggered CKM Mixing, Jarlskog CP Violation, and 45-Octave Matrix-Yukawa RG Survival (D7-C/D)}}
+
+Bi-unitary SVD of Eq.~\eqref{eq:d7_yuk} across $10$ independent physical $U(1)_Y$ causal-diamond flux backgrounds on each of the four real $8$k orders ($40$ realizations total, Table~\ref{tab:d7cd}) demonstrates:
+\begin{itemize}[leftmargin=1.4em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Emergent Hierarchical CKM \& Spontaneous Jarlskog CP ($40/40$):} All $40/40$ realizations preserve strict mass hierarchy $m_3>m_2>m_1>0$ and strict CKM diagonal dominance (median $|V_{\mathrm{diag}}|_{\min}\in[0.9919,0.9998]$), $35/40$ satisfy corner suppression ($10/10$ on \code{C20_S978_8k}, \code{C17_U2_8k}, \code{MINK_4D_8k}), and $40/40$ generate nonzero Jarlskog CP violation: on \code{C20_S978_8k}, the $10$-flux median sits directly at $(|V_{\mathrm{diag}}|,|V_{12}|,|V_{23}|,|V_{13}|)=(0.9919,\mathbf{0.1233},\mathbf{0.0271},\mathbf{0.0158})$ with \textbf{median $|J_{\mathrm{ord}}|=2.21\times 10^{-5}$} (\code{C17_U2_8k}: $2.93\times 10^{-6}$; \code{C20_U2_8k}: $7.28\times 10^{-7}$; \code{MINK_4D_8k}: $7.11\times 10^{-7}$).
+\item \textbf{Three Exact Null Controls \& Exact Local Gauge Invariance:} Zero flux gives $|J|=0.0$ ($V_{\mathrm{CKM}}=I_3$); arbitrary complex pure-gauge $A_e=\alpha_i-\alpha_j$ yields $|J|\le 1.7\times 10^{-30}$ ($24\text{--}25$ orders below physical flux); and setting $Y(u_R)=Y(d_R)$ under the \emph{exact same physical flux} collapses $|J|\le 2.7\times 10^{-48}$ (proving \ttsp{D6}'s hypercharge asymmetry is the physical trigger!). Local $U(1)_Y$ gauge invariance holds to $\max\Delta|V|\le 2.0\times 10^{-14}$ and $\max\Delta J\le 6.0\times 10^{-17}$.
+\item \textbf{$45$-Octave Coupled $3\times 3$ Matrix-Yukawa RG Survival \& Pure-Order $N_g$ Window (\ttsp{D7-D}):} Evolving $(Y_u,Y_d)$ across \ttsp{D4}'s exact $t_{\mathrm{EW}}$ span ($31.605$ e-folds on \code{C20_U2_8k}, $30.754$ on \code{MINK_4D_8k}) anchored to \ttsp{D4+D5}'s running $g_3^2(t),g_2^2(t)$, $u_{\mathrm{ord}}$, and $C_F(3)/C_F(2)=1.777778$ focuses the heavy $3$rd-generation Yukawa $y_{u,3}$ from $3.000$ down to \textbf{$0.971$} (\code{C20_U2_8k}) and \textbf{$0.942$} (\code{MINK_4D_8k}), while strictly preserving mass hierarchy ($m_1/m_3:\,5.22\to 5.74\times 10^{-2}$ on \code{C20_U2_8k}), exact CKM unitarity ($\le 1.78\times 10^{-15}$), diagonal dominance ($0.983\text{--}0.9999$), and $|J(M_{\mathrm{EW}})|\in[2.48\times 10^{-7},1.65\times 10^{-5}]$. Combining pure-order \ttsp{D4} $SU(2)_L/SU(3)_c$ asymptotic freedom with intrinsic Kobayashi--Maskawa CP violation ($(N_g-1)(N_g-2)>0$, Lean Theorem~9) narrows positive integers to \textbf{$N_g\in\{3,4\}$} on \code{C20_U2_8k} and \textbf{$\{3,4,5\}$} on \code{MINK_4D_8k}, with $N_g=3$ the unique minimal CP-violating solution.
+\end{itemize}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Pillars \ttsp{D7-C/D}: $10$-Flux CKM/Jarlskog Ensemble ($40/40$), Three Null Controls, Gauge Invariance, and $45$-Octave RG Survival.}}
+\label{tab:d7cd}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Real $8$k Order & Hier/Dom/Corn & Med.\ $|V_{\mathrm{diag}}|$ & Med.\ $|V_{12}|/|V_{23}|/|V_{13}|$ & Med.\ $|J_{\mathrm{ord}}|$ & Nulls: Zero / Pure-Gauge / Eq.-$Y$ & Gauge Inv $\Delta|V|/\Delta J$ \\
+\midrule
+\textbf{\code{C20_U2_8k}}   & $10/10/5$  & $0.9998$ & $0.0098/0.0114/0.0118$ & $\mathbf{7.28{\times}10^{-7}}$ & $0.0 / {\le}3.1{\times}10^{-31} / 0.0$ & $1.0{\times}10^{-14} / 1.5{\times}10^{-17}$ \\
+\textbf{\code{C20_S978_8k}} & $10/10/10$ & $0.9919$ & $\mathbf{0.1233/0.0271/0.0158}$ & $\mathbf{2.21{\times}10^{-5}}$ & $0.0 / {\le}1.7{\times}10^{-30} / {\le}2.7{\times}10^{-48}$ & $2.0{\times}10^{-14} / 6.0{\times}10^{-17}$ \\
+\textbf{\code{C17_U2_8k}}   & $10/10/10$ & $0.9992$ & $0.0239/0.0310/0.0067$ & $\mathbf{2.93{\times}10^{-6}}$ & $0.0 / {\le}1.8{\times}10^{-31} / {\le}1.7{\times}10^{-49}$ & $1.4{\times}10^{-15} / 3.0{\times}10^{-17}$ \\
+\code{MINK_4D_8k}           & $10/10/10$ & $0.9996$ & $0.0137/0.0235/0.0083$ & $\mathbf{7.11{\times}10^{-7}}$ & $0.0 / {\le}2.5{\times}10^{-31} / {\le}1.4{\times}10^{-48}$ & $1.0{\times}10^{-15} / 1.9{\times}10^{-17}$ \\
+\midrule
+\multicolumn{7}{l}{\emph{\ttsp{D7-D} $45$-Octave RG ($t_{\mathrm{EW}}$): \code{C20_U2_8k} $y_{u,3}: 3.000\to\mathbf{0.971}$, $|J_{\mathrm{IR}}|=2.48{\times}10^{-7}$, unit.\ $1.78{\times}10^{-15}$, $N_g\in\{3,4\}$;\; \code{MINK_4D_8k} $y_{u,3}\to\mathbf{0.942}$, $|J_{\mathrm{IR}}|=1.65{\times}10^{-5}$, $N_g\in\{3,4,5\}$.}} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}
+\begin{axis}[
+  name=p1,
+  width=0.35\textwidth, height=4.25cm,
+  ymode=log,
+  xlabel={Hypercharge Ratio $r_u = y_u/y_Q$},
+  ylabel={Overlap Berry Phase $|\Phi_{\mathrm{tot}}|$ ($\epsilon{=}0.03$)},
+  title={\textbf{(a) Blind Overlap Needles (\ttsp{D6-B})}},
+  xmin=-6.2, xmax=4.2, ymin=1.5e-11, ymax=8e-5,
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.50,0.97)}, anchor=north, font=\tiny, fill=white, fill opacity=0.92, draw=gray!50, legend columns=1}
+]
+\addplot[qnsBlue, very thick, mark=*, mark size=1.2pt] coordinates {(-6.0,1.062e-07) (-5.5,7.468e-08) (-5.0,4.649e-08) (-4.5,2.161e-08) (-4.0,4.092e-11) (-3.5,1.822e-08) (-3.0,3.316e-08) (-2.5,4.478e-08) (-2.0,5.308e-08) (-1.5,5.806e-08) (-1.0,5.972e-08) (-0.5,5.806e-08) (0.0,5.308e-08) (0.5,4.478e-08) (1.0,3.316e-08) (1.5,1.822e-08) (2.0,4.092e-11) (2.5,2.161e-08) (3.0,4.649e-08) (3.5,7.468e-08) (4.0,1.062e-07)};
+\addlegendentry{\ttsp{C20\_U2} ($1459\times$)}
+\addplot[qnsGreen, thick, mark=square*, mark size=1.1pt] coordinates {(-6.0,2.081e-07) (-5.5,1.463e-07) (-5.0,9.095e-08) (-4.5,4.217e-08) (-4.0,1.035e-10) (-3.5,3.586e-08) (-3.0,6.510e-08) (-2.5,8.784e-08) (-2.0,1.041e-07) (-1.5,1.138e-07) (-1.0,1.171e-07) (-0.5,1.138e-07) (0.0,1.041e-07) (0.5,8.784e-08) (1.0,6.510e-08) (1.5,3.586e-08) (2.0,1.035e-10) (2.5,4.217e-08) (3.0,9.095e-08) (3.5,1.463e-07) (4.0,2.081e-07)};
+\addlegendentry{\ttsp{C17\_U2} ($1132\times$)}
+\addplot[qnsGray, dashed, thick] coordinates {(-6.0,1.057e-07) (-5.5,7.425e-08) (-5.0,4.611e-08) (-4.5,2.131e-08) (-4.0,1.515e-10) (-3.5,1.830e-08) (-3.0,3.313e-08) (-2.5,4.466e-08) (-2.0,5.289e-08) (-1.5,5.783e-08) (-1.0,5.948e-08) (-0.5,5.783e-08) (0.0,5.289e-08) (0.5,4.466e-08) (1.0,3.313e-08) (1.5,1.830e-08) (2.0,1.515e-10) (2.5,2.131e-08) (3.0,4.611e-08) (3.5,7.425e-08) (4.0,1.057e-07)};
+\addlegendentry{\ttsp{MINK\_4D} ($392\times$)}
+\end{axis}
+
+\begin{axis}[
+  name=p2, at={(p1.east)}, anchor=west, xshift=1.65cm,
+  width=0.33\textwidth, height=4.25cm,
+  xlabel={Color Group $SU(N_c)$ ($N_c=2,3,4$)},
+  ylabel={Adjoint Casimir $C_2(N_c)/C_2(2)$},
+  title={\textbf{(b) Zero-Input $SU(N_c)$ (\ttsp{D6-C})}},
+  xmin=1.7, xmax=4.3, ymin=0.85, ymax=2.25,
+  xtick={2,3,4}, xticklabels={$SU(2)$,$SU(3)$,$SU(4)$},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.03,0.97)}, anchor=north west, font=\tiny, fill=white, fill opacity=0.92, draw=gray!50}
+]
+\addplot[qnsGray, dashed, thick] coordinates {(2,1.0) (3,1.5) (4,2.0)};
+\addlegendentry{Exact $N_c/2$}
+\addplot[qnsBlue, very thick, mark=*] coordinates {(2,1.0) (3,1.49985) (4,1.99970)};
+\addlegendentry{\ttsp{C20\_U2} Emb.}
+\addplot[qnsRed, thick, mark=triangle*] coordinates {(2,1.0) (3,1.5039) (4,1.9970)};
+\addlegendentry{\ttsp{C20\_U2} Gen.}
+\addplot[qnsGreen, thick, mark=square*] coordinates {(2,1.0) (3,1.5305) (4,2.0091)};
+\addlegendentry{\ttsp{MINK\_4D} Gen.}
+\end{axis}
+
+\begin{axis}[
+  name=p3, at={(p2.east)}, anchor=west, xshift=1.75cm,
+  width=0.33\textwidth, height=4.25cm,
+  xlabel={Causal Localization Stiffness $\gamma_h$},
+  ylabel={Mass Hierarchy $m_3/m_1$},
+  title={\textbf{(c) Hasse-Cover Hierarchy (\ttsp{D7-B})}},
+  xmin=0.7, xmax=5.3, ymin=0, ymax=160,
+  xtick={1.0,2.5,5.0},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.03,0.97)}, anchor=north west, font=\tiny, fill=white, fill opacity=0.92, draw=gray!50}
+]
+\addplot[qnsGreen, very thick, mark=square*] coordinates {(1.0,16.5) (2.5,48.5) (5.0,107.1)};
+\addlegendentry{\ttsp{C20\_S978}}
+\addplot[qnsGray, dashed, thick, mark=triangle*] coordinates {(1.0,11.7) (2.5,39.7) (5.0,113.4)};
+\addlegendentry{\ttsp{MINK\_4D}}
+\addplot[qnsPurple, thick, mark=diamond*] coordinates {(1.0,9.3) (2.5,16.5) (5.0,71.7)};
+\addlegendentry{\ttsp{C17\_U2}}
+\addplot[qnsBlue, very thick, mark=*] coordinates {(1.0,12.8) (2.5,33.1) (5.0,67.5)};
+\addlegendentry{\ttsp{C20\_U2}}
+\end{axis}
+\end{tikzpicture}
+}
+\caption{\textbf{Non-Perturbative Hypercharge Needles, Zero-Input $SU(4)/SU(3)/SU(2)$ Casimir Ladder, and Hasse-Cover Mass Hierarchy.} (a)~Discrete Neuberger/L\"uscher overlap Berry phase across $r_u\in[-6,+4]$ plunges $392\times\text{--}1{,}459\times$ exclusively at $r_u\in\{-4,+2\}$ (\ttsp{D6-B}). (b)~Zero-tadpole $1$-loop determinants reproduce $C_2(N_c)/C_2(2)=1.0,1.5,2.0$ across $3,8,15$ gluons with zero hardcoded Casimirs (\ttsp{D6-C}). (c)~Exact Hasse-cover resolvent localization amplifies $m_3/m_1$ monotonically to $67.5\times\text{--}113.4\times$ across all four real $8$k orders (\ttsp{D7-B}).}
+\label{fig:m5_signals}
+\end{figure}
+
+\section{Formal Verification Corpus, Clean-Room Audit, and Explicit Scope Boundaries}\label{sec:audit}
+
+Running the zero-dependency master verifier (\ttsp{python3 -I -W error verify\_m5\_all\_20261230.py}, which auto-prepends \ttsp{\textasciitilde/.elan/bin} to \ttsp{PATH}) inside an unpacked copy of {\footnotesize\ttfamily M5\_Hypercharge\_Nc3\_\allowbreak Flavor\_CKM\_Supplement\_\allowbreak v1\_20261230.zip} (SHA-256 {\footnotesize\ttfamily d449e63c\allowbreak 9b527c52...}) independently type-checks both pure-\code{Init} Lean~4.37.1 kernels (\textbf{$22/22$ dedicated theorems \ttsp{EXIT~0}}, $149$ cumulative \ttsp{M-Series} total across \ttsp{M-1}--\ttsp{M-5}, $0$ Mathlib, $0$ warnings, $0$ \code{sorryAx}; Table~\ref{tab:lean_m5}) and executes all \ttsp{D6} + \ttsp{D7} audits (\textbf{$10/10$ checks \ttsp{PASS}}), sealing combined SSOT+Lean SHA-256 {\footnotesize\ttfamily ddf920df\allowbreak 79789544\allowbreak 909a71e4\allowbreak 51e328c6\allowbreak 01e39cb2\allowbreak 1deb37e9\allowbreak afb4f25e\allowbreak 9a6dcc22}.
+
+\begin{table}[htbp]
+\centering
+\caption{\textbf{Dedicated Pure-\code{Init} Lean~4.37.1 Formal Verification Corpus in \ttsp{M-5 V1} ($22/22$ Theorems \ttsp{EXIT~0}, $149$ Cumulative \ttsp{M-Series} Total, $0$ Imports, $0$ Warnings).}}
+\label{tab:lean_m5}
+\scriptsize
+\setlength{\tabcolsep}{3.8pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}clcl@{}}
+\toprule
+Milestone & Lean~4.37.1 Kernel (SHA-256 Prefix) & Thms & Core Formalized Theorems (Each Kernel Includes Machine-Checked Scope Lock) \\
+\midrule
+\ttsp{D6} & \code{QNS_D6_Hypercharge_Nc3_Kernel_V1.lean} (\code{66c2fd0a}) & $12$ & General-$N_c$ factorization, zero-$SU(5)$ uniqueness, $H$ Yukawas, $Q_p{+}Q_e{=}0$, $\sin^2\theta_W$, Majorana $\nu_R$, Witten, $N_c{=}3$ lock \\
+\ttsp{D7} & \code{QNS_D7_Flavor_Hierarchy_CKM_Kernel_V1.lean} (\code{923a4b7e}) & $10$ & Democratic $J_3$ $(3,0,0)$, $1/N_g$ threshold, concavity no-go, causal hierarchy, equal-$Y$ null, Wolfenstein order, $N_g\in\{3,4,5\}$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\textbf{Explicit Scope Boundaries and Open Problems:} To maintain strict scientific transparency, all nine machine-checked unconditional derivation flags in the accompanying audit archive remain \code{false}, bounding \ttsp{M-5 V1} by five explicit open problems: (1)~the gauge group family $SU(N_c)\times SU(2)_L\times U(1)_Y$ and single-generation chiral representation content remain structural inputs (not derived from pure causal order alone); (2)~while $N_g$ is narrowed by asymptotic freedom and intrinsic CP violation to $\{3,4\}$ (\code{C20_U2_8k}) or $\{3,4,5\}$ (\code{MINK_4D_8k}) with $N_g=3$ minimal, exact $N_g=3$ uniqueness is not derived; (3)~emergent mass ratios, CKM angles, and $|J_{\mathrm{ord}}|$ depend on the discrete resolvent scale $c_\mu$, localization stiffness $\gamma_h$, and $U(1)_Y$ flux amplitude---establishing a zero-PDG-input gauge-invariant mechanism rather than precision PDG predictions; (4)~large lepton PMNS mixing versus small quark CKM mixing (including Majorana seesaw texture) remains open; and (5)~the continuum $4$D QFT and spontaneous $(3+1)$D spacetime limits remain open.
+
+\vspace{-2pt}
+{\scriptsize\raggedright
+\begin{thebibliography}{99}\setlength{\itemsep}{0.1pt}\setlength{\parskip}{0pt}
+\bibitem{Ma2026Covkk} N.~Ma, \emph{Covkk KR Entropy Suppression (Cosmogenesis Paper~1)}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25640568}{doi:10.5281/zenodo.25640568}.
+\bibitem{Ma2026CP25} N.~Ma, \emph{CP25 Cov22 Emergent Causal-Order Cosmogenesis}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25649226}{doi:10.5281/zenodo.25649226}.
+\bibitem{Ma2026C17} N.~Ma, \emph{Zero-Fixed-Coupling Self-Regulated Cover Dynamics on Finite Causal Orders (\ttsp{C-17 V1})}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25746071}{doi:10.5281/zenodo.25746071}.
+\bibitem{Ma2026M1} N.~Ma, \emph{Pure-Order Matter \& Gauge Origin on Emergent 4D Causal Spacetimes (\ttsp{M-1 V1})}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25794174}{doi:10.5281/zenodo.25794174}.
+\bibitem{Ma2026M2} N.~Ma, \emph{Chiral Anomaly Cancellation, Three-Generation CKM/Jarlskog Structure, and GUT/Seesaw Prototypes on Emergent Causal Orders (\ttsp{M-2 V1})}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25799490}{doi:10.5281/zenodo.25799490}.
+\bibitem{Ma2026M3} N.~Ma, \emph{Pure-Order Spectral Action, Dynamical Electroweak Symmetry Breaking, and Four-Way Conditional Born Rule $q=2$ Uniqueness on QNS Cover-Dynamical Causal Orders (\ttsp{M-3 V1})}, Preprint (2026).
+\bibitem{Ma2026M4} N.~Ma, \emph{Multi-Step Pure-Order Causal RG Blocking, Zero-$\beta$ $SU(3)\times SU(2)\times U(1)_Y$ Running, and Composite-Higgs Yukawa--Quartic Focusing on QNS Cover-Dynamical Causal Orders (\ttsp{M-4 V1})}, Preprint (2026).
+\bibitem{RideoutSorkin1999} D.~P.~Rideout and R.~D.~Sorkin, \emph{A classical sequential growth dynamics for causal sets}, Phys.\ Rev.\ D \textbf{61} (1999) 024002.
+\bibitem{GengMarshak1989} C.~Q.~Geng and R.~E.~Marshak, \emph{Uniqueness of quark and lepton representations in the standard model from the anomalies viewpoint}, Phys.\ Rev.\ D \textbf{39} (1989) 693.
+\bibitem{MinahanRamondWarner1990} J.~A.~Minahan, P.~Ramond, and R.~C.~Warner, \emph{Comment on anomaly cancellation in the standard model}, Phys.\ Rev.\ D \textbf{41} (1990) 715.
+\end{thebibliography}
+}
+
+\end{document}

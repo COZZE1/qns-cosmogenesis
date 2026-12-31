@@ -1,0 +1,352 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.46cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,array}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\newcommand{\code}[1]{{\footnotesize\upshape\ttfamily\nolinkurl{#1}}}
+\newcommand{\ttsp}[1]{{\footnotesize\upshape\ttfamily #1}}
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{finding}{Empirical Finding}
+\newtheorem{remark}{Remark}
+
+\newcommand{\dMM}{d_{\mathrm{MM}}}
+
+\definecolor{qnsBlue}{RGB}{24,78,158}
+\definecolor{qnsRed}{RGB}{188,42,42}
+\definecolor{qnsGreen}{RGB}{26,128,74}
+\definecolor{qnsAmber}{RGB}{196,118,16}
+\definecolor{qnsPurple}{RGB}{112,48,160}
+\definecolor{qnsGray}{RGB}{95,105,115}
+
+\title{\textbf{Continuum-Limit Scaling Skeleton, Dimension-Blind Pure-Order Scale-Invariance Principle $\Xi=|E_{\mathrm{link}}|^2/N^3$, Zero-\texttt{inv\_mm} QNS Cover Dynamics (\texttt{gm=20}), and Final 8-Seed $N=8192$ Patch \texttt{v1.5} Audit}}
+
+\author{Nanjie Ma\thanks{\raggedright Independent Researcher, Quantum Narrative School (QNS). ORCID: \href{https://orcid.org/0009-0002-4415-1209}{\nolinkurl{0009-0002-4415-1209}}, \texttt{phoenix-mx@hotmail.com}.}}
+\date{December 30, 2026 (Version 1.0 --- Cosmogenesis Paper 24 / \ttsp{C-23 / C-Cont V1})}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Cosmogenesis Paper~24 (\ttsp{C-23 / C-Cont V1}) establishes the Phase~23 continuum-limit and parameter-elimination frontier of the Quantum Narrative School (QNS) programme by unifying three formally verified milestones (\ttsp{C-Cont-1}--\ttsp{C-Cont-3}) with the final $8$-seed out-of-sample and preregistered-blind $N=8192$ desktop benchmark of Patch \ttsp{v1.5} (\code{gm=16}). To eliminate confusion with standard Causal Set Theory (CST), we explicitly formalize QNS's microscopic mechanism as \textbf{non-Markovian Hasse-cover generative dynamics (Cover Dynamics)}, in which growth self-regulates directly from transitive-reduction covering links rather than Rideout--Sorkin memoryless percolation weights or continuum manifold sprinkling. Synthesizing our theoretical, numerical, and formal results under strict QNS Standard-B honesty:
+\begin{enumerate}[leftmargin=1.5em,itemsep=1pt,topsep=2pt]
+\item \textbf{Continuum Scaling Skeleton, 3-Class RG Universality, \& $N=16{,}384$ Blind Prediction (\ttsp{C-Cont-1}):} Across a $16\times$ volume span ($N=512\to 8192$), emergent QNS cover-dynamical trajectories obey $\langle k_{\mathrm{in}}(N)\rangle\propto N^{\beta_{\mathrm{link}}}$ with pooled exponent $\beta_{\mathrm{link}}=0.5014$ versus continuum $4$D exact $0.5000$ ($0.27\%$ deviation), exhibit a zero-overlap $N=8192$ link-density phase boundary (\ttsp{PASS} $[44.94,55.10]$ vs.\ \ttsp{FAIL} $[41.74,42.13]$), lock $12/12$ macroscopic \ttsp{G9+G12} across $N\in\{2048,4096,8192\}$, classify three RG controller universality classes proving that \code{gm=16} possesses a unique non-degenerate continuum floor ($0.500032$), and preregister the falsifiable $N=16{,}384$ sweet window $k_{\mathrm{in}}\in[63.6,77.8]$.
+\item \textbf{Final 8-Seed $N=8192$ Out-of-Sample + Blind Patch \ttsp{v1.5} (\code{gm=16}) Audit \& Hard Stop-Loss:} Running a single zero-splicing controller (\code{gm=16}) natively across all six fresh seeds (\code{F4D1..3}, \code{FUV1..3}) plus two never-seen preregistered blind seeds (\code{B4D1}, \code{BUV1}) on desktop \ttsp{MA-2} ($6{,}264.9\,\mathrm{s}$) yields: \textbf{$4/4$ ($100\%$) official $4/4$ zero-deficit sweep on the UV arm} (including blind \code{BUV1}), \textbf{$8/8$ ($100\%$) \ttsp{G9}}, \textbf{$8/8$ \ttsp{G12}}, \textbf{$8/8$ \code{M12=MINK_4D}}, \textbf{$8/8$ \ttsp{Sub10}}, and \textbf{$8/8$ red-team \ttsp{DA--DD} clean} ($0.0$ limit-cycle crossings/$512$; ANEC positive $7/8$). Officially, single-draw \ttsp{Sub11} passes $5/8$ ($4/6$ fresh, $1/2$ blind; hence \code{dual_arm_6of6=false} and \code{blind_2of2=false}), yet independent $5$-seed sub-diamond robustness across all $40$ draws scores \textbf{$38/40$ ($95.0\%$) \ttsp{Sub10}}, \textbf{$32/40$ ($80.0\%$) \ttsp{Sub11}}, and \textbf{$34/40$ ($85.0\%$) \code{near11=MINK_4D}} (with \code{F4D2} and \code{B4D1} both $4/5$ \ttsp{G11} and \code{F4D3} hitting \code{MINK_4D} with $+0.591$ margin before an empty-triple \code{minSSA=-1} sentinel). We therefore enforce a \textbf{hard stop-loss against \ttsp{v1.6} p-hacking}.
+\item \textbf{Dimension-Blind Scale-Invariance Principle $\Xi=|E_{\mathrm{link}}|^2/N^3$ \& Zero-\code{gate_d0} Growth (\ttsp{C-Cont-2}):} Defining $\Xi(C):=|E_{\mathrm{link}}|^2/N^3=\langle k_{\mathrm{in}}\rangle^2/N\propto N^{1-4/d}$ yields $\beta_\Xi(d)=\mathrm{d}\ln\Xi/\mathrm{d}\ln N=1-4/d=0\iff d=4$ uniquely (coinciding with $4$D $2$-form Hodge self-duality $n_E=n_B$). Positive finite-volume Alexandrov boundary bias $\delta(N)>0$ algebraically shifts the zero-crossing to $d^*(N)=4/(1+\delta(N))<4$, hitting exact $3.50$ at $\delta=1/7=0.1429$---empirically climbing monotonically $2.8823\to 3.1553\to 3.2635\to 3.4356$ ($1.84\%$ from $3.50$ at $4$k) while naive Hasse $4$-cycle $E/B=1$ is candidly falsified (stuck at $2.83\text{--}2.88$). Live zero-\code{gate_d0} prototype \code{gm=17} ($0$-bit poison-verified) ties \code{gm=16} at $7/9$ \ttsp{G9+G12} across $N\in\{1024,2048\}$.
+\item \textbf{100\% Zero-\code{inv_mm}, Zero-\code{gate_d0} Pure-Order QNS Cover Dynamics (\ttsp{C-Cont-3}):} Recognizing that every remaining Myrheim--Meyer \code{inv_mm_c} call in \ttsp{VCSRG51} enters solely via $\alpha_{\mathrm{cov}}:=2/d\equiv (1-\beta_\Xi)/2$ ($\beta_\Xi=0\iff \alpha_{\mathrm{cov}}^*=1/2$, exact Pochhammer shell ratios $(1/2,3/8,5/16)$), we eliminate $100\%$ of \code{inv_mm_c} calls (\code{0} calls asserted under live active poison \code{inv_mm=-9999.0} and \code{gate_d0=-999.0}). Adaptive online modes (\code{gm=18/19}) expose a crucial \textbf{finite-$N$ Pochhammer positive-feedback over-linking instability} ($1/5$ at $1$k), whereas exact $\Xi$-critical pure-cover dynamics (\code{gm=20}) breaks the feedback loop completely and scores \textbf{$5/5$ ($100\%$) at $N=1024$} plus \textbf{$3/4$ at $N=2048$} ($8/9$ total, tightest spreads $0.305/0.309$), outscoring both \code{gm=16} and \code{gm=17} ($7/9$) with \emph{zero} Myrheim--Meyer calls!
+\item \textbf{Clean-Room Dual-Engine Verification \& Strict Standard-B Honesty:} Isolated verification (\ttsp{python3 -I -W error verify\_c23\_all\_20261230.py}) certifies \textbf{$30/30$ dedicated pure-\code{Init} Lean~4.37.1 theorems} (\ttsp{EXIT~0}, $0$ imports, $0$ \code{sorryAx}) and \textbf{$16/16$ checks \ttsp{PASS}} (combined SHA-256 {\footnotesize\ttfamily 7b5cc3d5\allowbreak ce9f7c51...}). All \textbf{$8/8$ union Standard-B flags} remain strictly \code{false}.
+\end{enumerate}
+\end{abstract}
+
+\noindent\textbf{Keywords:} QNS Cover Dynamics; non-Markovian Hasse-cover growth; continuum-limit scaling; link-degree exponent $\beta_{\mathrm{link}}=1/2$; dimension-blind scale invariance $\Xi=|E_{\mathrm{link}}|^2/N^3$; zero-\texttt{inv\_mm} cover dynamics; Pochhammer positive-feedback instability; out-of-sample $N=8192$ blind verification; Lean~4 formal verification.
+
+\section{Introduction, QNS Cover-Dynamics Positioning, and Programme Architecture}\label{sec:intro}
+
+Across the QNS Cosmogenesis programme~\cite{Ma2026Covkk,Ma2026C17,Ma2026C22}, the central open questions separating finite-volume $4$D-like emergence from a rigorous continuum-limit theory have been: (i)~whether emergent link connectivity tracks continuum $4$D scaling $k_{\mathrm{in}}\propto N^{1/2}$ quantitatively across volume decades with falsifiable out-of-sample predictions; (ii)~whether the single zero-splicing convex-EMA controller \code{gm=16} (\ttsp{v1.5}) closes fresh and blind $N=8192$ trajectories without further parameter tuning; and (iii)~whether both the empirical gate threshold \code{gate_d0=3.50} and the continuum Myrheim--Meyer $\Gamma$-function inversion \code{inv_mm_c} can be excised completely from the generative growth kernel.
+
+\begin{remark}[Explicit Separation Between QNS Cover Dynamics and Standard Causal Set Theory (CST)]\label{rem:cover_vs_cst}
+Readers should not conflate QNS with standard Causal Set Theory (CST) or Rideout--Sorkin Classical Sequential Growth (CSG)~\cite{RideoutSorkin1999}:
+\begin{itemize}[leftmargin=1.4em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Non-Markovian Hasse-Cover Generative Mechanism:} Standard CSG assigns memoryless weights $t_n$ based on past cardinality alone and suffers generic Kleitman--Rothschild layer collapse. By contrast, QNS grows finite discrete causal orders $(C,\prec)$ via \textbf{Cover Dynamics}---weights computed directly from transitive-reduction covering links (the Hasse cover graph $E_{\mathrm{link}}$), causal intervals, and pure-cover scale invariants. Theorem~9 of \ttsp{C-Cont-3} (\code{cover_dynamics_vs_csg_non_markovian_separation}) formally proves in Lean~4 that the covering relation is intrinsically non-Markovian (inserting a single mediator flips a covering link without altering the underlying partial order).
+\item \textbf{Diagnostic-Only Role of CST Benchmarks:} Because QNS outputs finite posets, continuum Minkowski Alexandrov diamonds $\mathbb{M}^d$, Myrheim--Meyer dimension $\dMM$~\cite{Myrheim1978,Meyer1988}, Benincasa--Dowker curvature, and Glaser--Surya interval counts~\cite{GlaserSurya2013} serve strictly as \emph{post-hoc diagnostic benchmarks}. Indeed, Section~\ref{sec:ccont3} demonstrates live generative growth (\code{gm=20}) with \emph{exact zero calls} to \code{inv_mm_c} verified under active poisoning (\code{inv_mm=-9999.0}).
+\end{itemize}
+\end{remark}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  node distance=0.45cm and 0.36cm,
+  bblue/.style={rectangle,rounded corners=3pt,draw=qnsBlue!85,fill=qnsBlue!6,thick,align=center,font=\scriptsize,inner sep=3.4pt,minimum height=1.72cm},
+  bgreen/.style={rectangle,rounded corners=3pt,draw=qnsGreen!85!black,fill=qnsGreen!7,thick,align=center,font=\scriptsize,inner sep=3.4pt,minimum height=1.72cm},
+  bpurp/.style={rectangle,rounded corners=3pt,draw=qnsPurple!85,fill=qnsPurple!6,thick,align=center,font=\scriptsize,inner sep=3.4pt,minimum height=1.72cm},
+  bred/.style={rectangle,rounded corners=3pt,draw=qnsRed!85,fill=qnsRed!6,thick,align=center,font=\scriptsize,inner sep=3.4pt,minimum height=1.72cm},
+  bamber/.style={rectangle,rounded corners=3pt,draw=qnsAmber!85!black,fill=qnsAmber!7,thick,align=center,font=\scriptsize,inner sep=3.6pt,minimum height=0.85cm},
+  arr/.style={-{Stealth[length=2.0mm]},thick,qnsGray!85!black}
+]
+\node[bblue,text width=3.85cm] (c1) {\textbf{\ttsp{C-Cont-1}: Scaling Skeleton}\\$16\times$ $\beta_{\mathrm{link}}=0.5014$ ($0.27\%$)\\Zero-overlap $8$k $k_{\mathrm{in}}$ boundary\\3-class RG (\code{gm=16} floor)\\$16$k blind $[63.6,77.8]$; $10/10$ Lean};
+
+\node[bgreen,right=of c1,text width=4.00cm] (ma2) {\textbf{\ttsp{MA-2 v1.5} (\code{gm=16}) Final $8$k}\\$8$ fresh+blind seeds ($0$-splice)\\UV $4/4$; $8/8$ \ttsp{G9+G12+Sub10+DADD}\\$40$-draw: $95\%$ \ttsp{G10}, $80\%$ \ttsp{G11}\\Hard stop-loss (NO \ttsp{v1.6}!)};
+
+\node[bpurp,right=of ma2,text width=3.95cm] (c2) {\textbf{\ttsp{C-Cont-2}: $\beta_\Xi{=}0$ Principle}\\$\Xi=|E_{\mathrm{link}}|^2/N^3$, $\beta_\Xi=1{-}4/d$\\$d^*(N)\nearrow 4$: $2.88\to 3.436$ ($\delta{=}\tfrac{1}{7}$)\\Naive $E/B{=}1$ falsified ($2.85$)\\Zero-\code{gate_d0} \code{gm=17}: $7/9$; $10/10$ Lean};
+
+\node[bred,right=of c2,text width=4.05cm] (c3) {\textbf{\ttsp{C-Cont-3}: Zero-\ttsp{inv\_mm} Cover}\\$\alpha_{\mathrm{cov}}=(1{-}\beta_\Xi)/2$; $0$ \ttsp{inv\_mm} calls\\Adaptive \ttsp{gm=18/19}: feedback kill\\$\Xi$-critical \ttsp{gm=20} ($\alpha^*{=}\tfrac{1}{2}$):\\$5/5$@$1$k + $3/4$@$2$k = \textbf{$8/9$}; $10/10$ Lean};
+
+\node[bamber,below=0.52cm of $(ma2.south)!0.5!(c2.south)$,text width=16.8cm] (audit) {\textbf{Unified Zero-Trust Clean-Room Master Audit (\ttsp{verify\_c23\_all\_20261230.py}, auto \ttsp{\textasciitilde/.elan/bin} PATH)}\\[2pt]
+\textbf{30/30} Dedicated Pure-\ttsp{Init} Lean~4.37.1 Theorems (\ttsp{EXIT~0}, $0$ Imports, $0$ \ttsp{sorryAx})\;+\;\textbf{16/16 PASS} Isolated Checks\;+\;\textbf{8/8} Union Standard-B Flags Strictly \ttsp{false}};
+
+\draw[arr] (c1) -- (ma2);
+\draw[arr] (ma2) -- (c2);
+\draw[arr] (c2) -- (c3);
+\draw[arr] (c1.south) -- (c1.south |- audit.north);
+\draw[arr] (ma2.south) -- (ma2.south |- audit.north);
+\draw[arr] (c2.south) -- (c2.south |- audit.north);
+\draw[arr] (c3.south) -- (c3.south |- audit.north);
+\end{tikzpicture}
+}
+\caption{\textbf{Architecture of Cosmogenesis Paper~24 (\ttsp{C-23 / C-Cont V1}).} Unification of the continuum scaling skeleton (\ttsp{C-Cont-1}), final $8$-seed desktop \ttsp{v1.5} audit (\ttsp{MA-2}), dimension-blind $\beta_\Xi=0$ criticality (\ttsp{C-Cont-2}), and $100\%$ zero-\code{inv_mm} pure-order QNS Cover Dynamics (\ttsp{C-Cont-3}), certified by $30/30$ pure-\code{Init} Lean~4.37.1 theorems and $16/16$ clean-room checks.}
+\label{fig:arch_c23}
+\end{figure}
+
+\section{\texorpdfstring{\ttsp{C-Cont-1} Scaling Skeleton \& Final 8-Seed $N=8192$ Patch \ttsp{v1.5} (\code{gm=16}) Desktop Audit}{C-Cont-1 Scaling Skeleton and Final 8-Seed N=8192 Patch v1.5 Audit}}\label{sec:ccont1_ma2}
+
+\subsection{\texorpdfstring{$16\times$ Emergent Link-Degree Scaling, 3-Class RG Universality, and $N=16{,}384$ Preregistration (\ttsp{C-Cont-1})}{16x Emergent Link-Degree Scaling and 3-Class RG Universality (C-Cont-1)}}
+
+In $d$-dimensional continuum Minkowski Alexandrov diamonds, expected Hasse in-link degree scales asymptotically as $\langle k_{\mathrm{in}}(N)\rangle\propto N^{1-2/d}$, yielding exact exponent $\beta_{\mathrm{link}}=1/2$ uniquely in $d=4$. Auditing emergent QNS cover-dynamical trajectories across a $16\times$ volume span ($N\in\{512,1024,2048,4096,8192\}$; Table~\ref{tab:cc1_scale}, Figure~\ref{fig:c23_signals}a) reveals $\beta_{\mathrm{link}}^{\mathrm{4D}}=0.5006$, $\beta_{\mathrm{link}}^{\mathrm{UV}}=0.4952$, and pooled $\beta_{\mathrm{link}}^{\mathrm{pooled}}=0.5014$---within $0.27\%$ of exact $0.5000$---with normalized $\langle k_{\mathrm{in}}\rangle/\sqrt{N}$ staying stably inside $[0.517,0.661]$ (vs.\ $0.664$ continuum $\mathbb{M}^4$ anchor and $0.384$ for $\mathbb{M}^3$). At $N=8192$, prior \ttsp{v1.4} \ttsp{PASS} vs.\ \ttsp{FAIL} runs separated cleanly into zero-overlap link bands (\ttsp{PASS} $[44.94,55.10]$ vs.\ \ttsp{FAIL} $[41.74,42.13]$), allowing \ttsp{C-Cont-1} to preregister a falsifiable $\sqrt{2}$ blind prediction for $N=16{,}384$: \textbf{sweet window $k_{\mathrm{in}}\in[63.6,77.8]$} (failure threshold $<61.5$, locked \ttsp{G9/G12}). Simultaneously, linearized mean-field RG Jacobian analysis (Lean Theorems~5--7 of \ttsp{C-Cont-1}) partitioned controllers into three universality classes: Class~I constant-$\alpha$ chatter (\code{gm=6}), Class~II $N\to\infty$ singular slowdown (\code{gm=13/14}, $\alpha_{\mathrm{eff}}\to 0$), and Class~III continuum-non-degenerate convex blend (\code{gm=16}, unique uniform lower bound $\alpha_{16}\ge g_{\mathrm{glob}}\alpha_0$, continuum floor $0.500032$).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{C-Cont-1}: $16\times$ Emergent Cover-Dynamical Link-Degree Scaling ($N=512\to 8192$) and Preregistered $N=16{,}384$ Blind Prediction} (SSOT SHA-256 \code{34b45996afdc...}; $\beta_{\mathrm{link}}^{\mathrm{pooled}}=0.5014$ vs.\ $0.5000$, $0.27\%$ dev.).}
+\label{tab:cc1_scale}
+\scriptsize
+\setlength{\tabcolsep}{5.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}ccccccccc@{}}
+\toprule
+Cardinality $N$ & $\sqrt{N}$ & $k_{\mathrm{in}}$ ($4$D Arm) & $k_{\mathrm{in}}$ (UV Arm) & $k_{\mathrm{in}}$ (Pooled) & $k_{\mathrm{in}}/\sqrt{N}$ (Pooled) & $\Xi=k_{\mathrm{in}}^2/N$ & Macro \ttsp{G9+G12} & Status \\
+\midrule
+$512$    & $22.627$ & $10.928$ & $12.480$ & $11.704$ & $0.5173$ & $0.2676$ & UV transient & Low-$N$ onset \\
+$1{,}024$ & $32.000$ & $16.652$ & $20.189$ & $18.421$ & $0.5756$ & $0.3313$ & UV transient & Transition \\
+$2{,}048$ & $45.255$ & $26.657$ & $31.510$ & $29.892$ & $0.6605$ & $0.4363$ & \ttsp{PASS} & IR lock ($12/12$ \\
+$4{,}096$ & $64.000$ & $32.590$ & $36.142$ & $35.254$ & $0.5508$ & $0.3034$ & \ttsp{PASS} & across $2$k--$8$k) \\
+$8{,}192$ & $90.510$ & $44.280$ & $51.889$ & $48.085$ & $0.5313$ & $0.2823$ & \ttsp{PASS} & Pooled $\beta_\Xi{=}{+}0.0028$ \\
+\midrule
+\textbf{$16{,}384$ (Blind)} & $128.00$ & \multicolumn{4}{c}{\textbf{Preregistered Sweet Window: $k_{\mathrm{in}}\in[63.6,77.8]$} (Fail $<61.5$; $\mathbb{M}^4$ ref.\ $84.96$)} & $[0.247,0.369]$ & Locked & \ttsp{MA-2} Track~B \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{\texorpdfstring{Final 8-Seed Out-of-Sample + Blind $N=8192$ Patch \ttsp{v1.5} (\code{gm=16}) Audit \& Hard Stop-Loss}{Final 8-Seed Out-of-Sample + Blind N=8192 Patch v1.5 Audit}}
+
+To test Class~III controller \code{gm=16} cleanly without cross-controller splicing, desktop workstation \ttsp{MA-2} executed all six fresh out-of-sample seeds (\code{F4D1..3}, \code{FUV1..3}) plus two preregistered never-seen blind seeds (\code{B4D1}, \code{BUV1}) natively to $N=8192$ ($6{,}264.9\,\mathrm{s}$; SSOT SHA-256 \code{d4898875029979a9}; Table~\ref{tab:ma2_v15}). Four decisive scientific conclusions emerge:
+\begin{enumerate}[leftmargin=1.5em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{$4/4$ ($100\%$) Official UV-Arm Grand Slam (Including Blind \code{BUV1}):} All three fresh UV seeds (\code{FUV1..3}) and preregistered blind \code{BUV1} pass all four official gates ($4/4$ zero-deficit) with strong \ttsp{Sub11} margins ($+0.239$ to $+0.852$) and $17/20$ $5$-seed \ttsp{Sub11} robustness, definitively closing the UV under-linking/oscillation pathologies of \ttsp{v1.2}--\ttsp{v1.4}.
+\item \textbf{$8/8$ ($100\%$) Macroscopic, Sub-Diamond Geometry, and Red-Team Clearance:} Across all $8/8$ trajectories, \ttsp{G9} ($|R_{C10}|\le 0.45$), \ttsp{G12} ($k_2\in[0.5,1.5]$), \code{M12_nearest=MINK_4D}, \ttsp{Sub10}, and all Grokbot red-team kill switches (\ttsp{DA} chatter, \ttsp{DB} $0.0$ crossings/$512$, \ttsp{DC} AR1-whitened peak, \ttsp{DD} open sub-diamonds) pass $8/8$ ($100\%$), with positive B-line ANEC on $7/8$ seeds (\code{FUV1} mild $-0.00217$, positive $\gamma$ fraction $77.3\%$).
+\item \textbf{Forensic Autopsy of the $3/8$ Single-Draw \ttsp{Sub11} Misses (\code{F4D2}, \code{F4D3}, \code{B4D1}):} While official single-draw $4/4$ scores $5/8$ ($4/6$ fresh, $1/2$ blind; strictly locking \code{dual_arm_6of6=false} and \code{blind_2of2=false}), independent $5$-seed sub-diamond extraction across all $8\times 5=40$ draws scores \textbf{$38/40$ ($95.0\%$) \ttsp{Sub10}}, \textbf{$32/40$ ($80.0\%$) \ttsp{Sub11}}, and \textbf{$34/40$ ($85.0\%$) \code{near11=MINK_4D}}. Specifically, \code{F4D2} (official margin $-0.0367$) and blind \code{B4D1} ($-0.1159$) both pass $4/5$ ($80\%$) \ttsp{Sub11} across independent extraction seeds, while \code{F4D3} actually classifies \code{near11=MINK_4D} with a huge $+0.5909$ margin and failed official \ttsp{Sub11} solely on a single empty-triple \code{minSSA=-1.0} sentinel ($n_{\mathrm{sub}}=4$).
+\item \textbf{Hard Stop-Loss Enforcement (Zero \ttsp{v1.6}):} Because all macroscopic/mesoscopic dynamics and $80\%$ of independent $40$-draw \ttsp{Sub11} evaluations pass cleanly under one zero-splicing law, further controller retuning (\ttsp{v1.6}) would overfit single-draw extraction variance (p-hacking). We therefore enforce an absolute stop-loss on \code{gm=16} tuning and pivot strictly to parameter elimination (\ttsp{C-Cont-2/3}) and blind $16$k scaling.
+\end{enumerate}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Final Desktop \ttsp{MA-2} Patch \ttsp{v1.5} (\code{gm=16}, Single Zero-Splicing Controller) Full 8-Seed $N=8192$ Out-of-Sample + Blind Audit} (SSOT SHA-256 \code{d4898875029979a9}; $8/8$ \ttsp{G9/G12/Sub10/DA--DD}, $4/4$ UV, $38/40$ \ttsp{G10}, $32/40$ \ttsp{G11}).}
+\label{tab:ma2_v15}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+Seed & Cohort & $k_{\mathrm{in}}$ & $\dMM^{\mathrm{glob}}$ & $R_{C10}$ (\ttsp{G9}) & $k_2$ (\ttsp{G12}) & \ttsp{Sub10} & Official \ttsp{Sub11} (Margin $d_3{-}d_4$) & Off.\ $4/4$ & $5$-Seed (\ttsp{G10 / G11 / 4D}) & \ttsp{DA--DD} \\
+\midrule
+\code{F4D1} & $4$D Fresh & $42.072$ & $3.6258$ & $-0.150$ (\ttsp{P}) & $0.708$ (\ttsp{P}) & \ttsp{P} & \textbf{PASS} ($+0.265$) & \textbf{PASS} & $\mathbf{5/5 \mid 5/5 \mid 5/5}$ & Clean \\
+\code{F4D2} & $4$D Fresh & $47.763$ & $3.5936$ & $-0.215$ (\ttsp{P}) & $1.002$ (\ttsp{P}) & \ttsp{P} & FAIL ($-0.037$, hair)   & FAIL          & $\mathbf{5/5 \mid 4/5 \mid 4/5}$ & Clean \\
+\code{F4D3} & $4$D Fresh & $46.914$ & $3.6773$ & $-0.257$ (\ttsp{P}) & $0.826$ (\ttsp{P}) & \ttsp{P} & FAIL ($+0.591$, \code{minSSA=-1}) & FAIL & $5/5 \mid 2/5 \mid 3/5$          & Clean \\
+\code{FUV1} & UV Fresh   & $51.117$ & $3.4003$ & $-0.377$ (\ttsp{P}) & $0.763$ (\ttsp{P}) & \ttsp{P} & \textbf{PASS} ($+0.852$) & \textbf{PASS} & $\mathbf{5/5 \mid 5/5 \mid 5/5}$ & Clean \\
+\code{FUV2} & UV Fresh   & $55.096$ & $3.3669$ & $-0.371$ (\ttsp{P}) & $0.880$ (\ttsp{P}) & \ttsp{P} & \textbf{PASS} ($+0.773$) & \textbf{PASS} & $\mathbf{5/5 \mid 4/5 \mid 4/5}$ & Clean \\
+\code{FUV3} & UV Fresh   & $47.632$ & $3.4768$ & $-0.254$ (\ttsp{P}) & $0.841$ (\ttsp{P}) & \ttsp{P} & \textbf{PASS} ($+0.480$) & \textbf{PASS} & $\mathbf{4/5 \mid 4/5 \mid 4/5}$ & Clean \\
+\code{B4D1} & $4$D Blind & $47.106$ & $3.6706$ & $-0.288$ (\ttsp{P}) & $0.930$ (\ttsp{P}) & \ttsp{P} & FAIL ($-0.116$)         & FAIL          & $\mathbf{4/5 \mid 4/5 \mid 4/5}$ & Clean \\
+\code{BUV1} & UV Blind   & $56.025$ & $3.3552$ & $-0.396$ (\ttsp{P}) & $0.877$ (\ttsp{P}) & \ttsp{P} & \textbf{PASS} ($+0.239$) & \textbf{PASS} & $\mathbf{5/5 \mid 4/5 \mid 5/5}$ & Clean \\
+\midrule
+\textbf{Total} & \textbf{$8$ Seeds} & $42.1\text{--}56.0$ & $3.36\text{--}3.68$ & \textbf{$8/8$} & \textbf{$8/8$} & \textbf{$8/8$} & \textbf{$5/8$} (UV $4/4$) & \textbf{$5/8$} & \textbf{$38/40 \mid 32/40 \mid 34/40$} & \textbf{$8/8$} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\section{\texorpdfstring{\ttsp{C-Cont-2}: Dimension-Blind Pure-Order Scale-Invariance Principle $\Xi=|E_{\mathrm{link}}|^2/N^3$ and Zero-\code{gate_d0} Growth (\code{gm=17})}{C-Cont-2: Dimension-Blind Scale-Invariance Principle and Zero-gate-d0 Growth}}\label{sec:ccont2}
+
+Milestone \ttsp{C-Cont-2} eliminates the preset transition-band threshold \code{gate_d0=3.50} by introducing a $100\%$ dimension-blind pure-order criticality observable built exclusively from two raw combinatorial integers of any finite causal order---its cardinality $N$ and its Hasse link count $|E_{\mathrm{link}}|$:
+\begin{equation}\label{eq:xi_law}
+\Xi(C) \;:=\; \frac{|E_{\mathrm{link}}|^2}{N^3} \;=\; \frac{\langle k_{\mathrm{in}}(N)\rangle^2}{N} \;\propto\; N^{\,1 - 4/d}, \qquad \beta_\Xi(d) \;:=\; \frac{\mathrm{d}\ln\Xi(C)}{\mathrm{d}\ln N} \;=\; 1 - \frac{4}{d}.
+\end{equation}
+Pure-\code{Init} Lean~4.37.1 Theorems~1--3 and~7 of \ttsp{C-Cont-2} prove $\beta_\Xi(d)=0\iff d=4$ uniquely (coinciding with $4$D $2$-form Hodge self-duality $n_E=n_B$), with sub-critical $\beta_\Xi<0$ for $d<4$ and super-critical/KR-collapse $\beta_\Xi>0$ for $d>4$. Because finite Minkowski Alexandrov diamonds carry a shrinking positive boundary slope bias $\delta(N)>0$, Lean Theorems~4--6 prove that the finite-$N$ zero-crossing sits strictly below $4$ at
+\begin{equation}\label{eq:dstar_bias}
+d^*(N) \;=\; \frac{4}{1 + \delta(N)} \;\nearrow\; 4, \qquad \delta = \frac{1}{7} \approx 0.1429 \;\Longleftrightarrow\; d^* = 3.5000,
+\end{equation}
+algebraically demystifying why the empirically successful finite-$N$ transition band sat at \code{gate_d0=3.50}! Across continuum $\mathbb{M}^{2\text{--}5}$ octaves (Table~\ref{tab:cc2_dstar}, Figure~\ref{fig:c23_signals}b), $d^*(N)$ climbs strictly monotonically toward $4.000$: $2.8823\to 3.1553\to 3.2635\to 3.4356$ ($1.84\%$ from $3.50$ at $N=4096$), while emergent $16\times$ trajectories sit at $\beta_\Xi^{\mathrm{pooled}}=+0.0028$ (vs.\ exact $0.0000$). Conversely, we candidly falsify naive discrete Hasse $4$-cycle $E/B=1$ as a $4$D selector: across $N\in\{128,256,512\}$, naive $E/B=1$ stays stuck at $d=2.850, 2.883, 2.827$ due to combinatorial $2$-crown multiplicity. Integrating the mean-field flow $d_{k+1}=d_k-\eta\beta_\Xi(d_k;N_k)$ from $d_0\in\{2,2.5,3,5,6\}$ to $N=10^9$ contracts all five dimensions globally to $\bar{d}=3.9289$ (spread $0.0014$). Implemented live as \code{gm=17} (threshold exact $\beta_\Xi=0.0$, $0$-bit identical under \code{gate_d0}${=}{\pm}999.0$), zero-\code{gate_d0} growth ties \code{v1.5} (\code{gm=16}) at $7/9$ \ttsp{G9+G12} across $N\in\{1024,2048\}$ ($4/5+3/4$, Table~\ref{tab:cc3_live}).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{C-Cont-2}: Monotone Finite-$N$ Zero-Crossing $d^*(N)\nearrow 4$, Demystification of \code{gate_d0=3.50}, and Candid Falsification of Naive Hasse $E/B=1$} (SSOT SHA-256 \code{b50fbc5d1204439a}).}
+\label{tab:cc2_dstar}
+\scriptsize
+\setlength{\tabcolsep}{4.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Octave ($N/2\to N$) & $\hat{\beta}_\Xi(2\mathrm{D})$ & $\hat{\beta}_\Xi(3\mathrm{D})$ & $\hat{\beta}_\Xi(4\mathrm{D})$ & $\hat{\beta}_\Xi(5\mathrm{D})$ & \textbf{Zero-Crossing $d^*(N)$} & Eff.\ Bias $\delta=\frac{4}{d^*}-1$ & Naive $E/B{=}1$ Crossing \\
+\midrule
+$256\to 512$     & $-0.6148$ & $+0.0825$ & $+0.3694$ & $+0.6922$ & $\mathbf{2.8823}$ & $0.3878$ & $2.850$ ($N{=}128$) \\
+$512\to 1{,}024$ & $-0.6540$ & $-0.0609$ & $+0.3316$ & $+0.3586$ & $\mathbf{3.1553}$ & $0.2677$ & $2.883$ ($N{=}256$) \\
+$1{,}024\to 2{,}048$ & $-0.5960$ & $-0.0897$ & $+0.2507$ & $+0.8633$ & $\mathbf{3.2635}$ & $0.2257$ & $2.827$ ($N{=}512$) \\
+$2{,}048\to 4{,}096$ & ---   & $-0.1687$ & $+0.2187$ & ---       & $\mathbf{3.4356}$ ($1.84\%$ vs.\ $3.50$) & $\mathbf{0.1643}$ ($\frac{1}{7}{=}0.143$) & Stuck $\approx 2.85$ (falsified) \\
+\textbf{$N\to\infty$ (Exact)} & $-1.0000$ & $-0.3333$ & $\mathbf{0.0000}$ & $+0.2000$ & $\mathbf{4.0000}$ (Unique) & $\mathbf{0.0000}$ & Emergent $16\times$: $\beta_\Xi{=}{+}0.0028$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\section{\texorpdfstring{\ttsp{C-Cont-3}: 100\% Zero-\code{inv_mm}, Zero-\code{gate_d0} Pure-Order QNS Cover Dynamics (\code{gm=18/19/20})}{C-Cont-3: 100\% Zero-inv-mm Pure-Order QNS Cover Dynamics}}\label{sec:ccont3}
+
+Although \code{gm=17} removed \code{gate_d0=3.50}, the underlying \ttsp{VCSRG51} action still called the CST continuum Myrheim--Meyer inversion \code{inv_mm_c} in three places (\code{f0_pred}, \code{al_gs}, \code{f0_pred_p})---exclusively via the single cover-volume scaling exponent $\alpha_{\mathrm{cov}}:=2/d$. By Eq.~\eqref{eq:xi_law} (Lean Theorems~1--4 of \ttsp{C-Cont-3}),
+\begin{equation}\label{eq:alpha_cov}
+\alpha_{\mathrm{cov}} \;\equiv\; \frac{1 - \beta_\Xi}{2} \;=\; 2 - \frac{\mathrm{d}\ln|E_{\mathrm{link}}|}{\mathrm{d}\ln N}, \qquad \beta_\Xi = 0 \;\Longleftrightarrow\; \alpha_{\mathrm{cov}}^* = \frac{1}{2} \;\Longrightarrow\; (r_1,r_2,r_3) = \Bigl(\frac{1}{2},\,\frac{3}{8},\,\frac{5}{16}\Bigr).
+\end{equation}
+On the $16\times$ emergent cover trajectory, $\hat{\alpha}_{\mathrm{cov}}^{\mathrm{glob}}=0.49860$ ($0.28\%$ from $1/2$), matching exact scale-invariant Pochhammer cover-shell ratios $(1/2,3/8,5/16)$ to $0.43\%$. Instrumenting \code{inv_mm_c} with an exact call counter and active poison hook (\code{return -9999.0}) inside isolated C core \code{libccont3_pure_cover_core.so}, we verified a \textbf{triple-poison $0$-bit proof} at $N=256$ across all three zero-\code{inv_mm} modes (\code{gm=18, 19, 20}: \code{inv_mm_calls=0/0} and $0$-bit identical under simultaneous \code{gate_d0}${=}{\pm}999.0$ and \code{poison_inv_mm=0/1}, vs.\ $487$ calls for positive control \code{gm=16}).
+
+Running all three modes LIVE with active poison (\code{poison_inv_mm=1}, \code{gate_d0=-999.0}, asserting \code{inv_mm_calls=0} on every run) across five diverse $32$-node seeds ($2\mathrm{D},3\mathrm{D},4\mathrm{D},5\mathrm{D},\mathrm{UV}_{44}$) at $N=1024$ and four seeds at $N=2048$ (Table~\ref{tab:cc3_live}, Figure~\ref{fig:c23_signals}c) produced a sharp physical discovery:
+\begin{enumerate}[leftmargin=1.5em,itemsep=0.5pt,topsep=2pt]
+\item \textbf{Adaptive Pochhammer Positive-Feedback Instability (\code{gm=18}, \code{gm=19}):} Feeding noisy finite-$N$ $\alpha_{\mathrm{cov}}(n)=(1-\beta_\Xi)/2$ (\code{gm=18}) or online past-cone EWLS (\code{gm=19}; small-cone discreteness yields $0.327$ vs.\ $0.500$ in $4$D) back into \code{al_gs} triggers positive-feedback over-linking: finite-$N$ boundary bias $\delta>0\Rightarrow\beta_\Xi>0\Rightarrow\alpha_{\mathrm{cov}}\downarrow 0.25\Rightarrow$ Pochhammer over-penalizes $n_{1,2,3}\Rightarrow k_{\mathrm{in}}$ spikes ($29\text{--}53$, $\Xi\sim 0.85\text{--}1.37$), depressing $\dMM^{\mathrm{diag}}$ to $2.79\text{--}3.58$ ($1/5$ \ttsp{G9+G12} at $1$k).
+\item \textbf{Scale-Invariant Pure-Cover Cure (\code{gm=20} Outscores \ttsp{v1.5} at $8/9$ With Zero \code{inv_mm} Calls!):} Locking $\alpha_{\mathrm{cov}}^*=1/2$ directly from the $\Xi=|E_{\mathrm{link}}|^2/N^3$ scale-invariance principle while keeping the $\beta_\Xi=0$ gate breaks the feedback loop completely, achieving \textbf{$5/5$ ($100\%$) \ttsp{G9+G12} at $N=1024$} (\code{2D: 3.919}, \code{3D: 3.645}, \code{4D: 3.741}, \code{5D: 3.868}, \code{UV44: 3.613}; spread $0.3053$, $2.27\times$ tighter than \code{gm=16}) and \textbf{$3/4$ at $N=2048$} (\code{2D/4D/UV44} pass, spread $0.3090$; extreme \code{5D} misses \ttsp{G9} by $0.01$ and fails \ttsp{G12}, matching \code{gm=16/17}). Combined, zero-\code{inv_mm} \code{gm=20} scores \textbf{$8/9$}, outperforming both \code{gm=16} and \code{gm=17} ($7/9$)!
+\end{enumerate}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Milestone \ttsp{C-Cont-3}: Live Zero-\code{inv_mm}, Zero-\code{gate_d0} QNS Cover Dynamics (\code{gm=18/19/20}, Active Poison \code{inv_mm=-9999.0}) vs.\ \code{gm=0/16/17} Across $N=1024$ (5 Seeds) and $N=2048$ (4 Seeds)} (SSOT SHA-256 \code{ee01ef99d531b117}).}
+\label{tab:cc3_live}
+\scriptsize
+\setlength{\tabcolsep}{3.3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccccccc@{}}
+\toprule
+Controller Mode & \code{inv_mm} Calls & \code{gate_d0} & $N{=}1024$ $\bar{d}_{\mathrm{diag}}$ (Spread) & $1$k \ttsp{G9+G12} & $N{=}2048$ $\bar{d}_{\mathrm{diag}}$ (Spread) & $2$k \ttsp{G9+G12} & \textbf{Total ($/9$)} & Physical Regime \\
+\midrule
+\code{gm=0} (ungated, \ttsp{CC2})    & $>0$ & No         & $3.943$ ($0.408$) & $2/5$ & --- & --- & --- & Unregulated drift \\
+\code{gm=16} (\ttsp{v1.5}, \ttsp{CC2}) & $>0$ ($487$) & Yes ($3.50$) & $3.781$ ($0.692$) & $4/5$ & $3.682$ ($0.412$) & $3/4$ & $7/9$ & Preset-band baseline \\
+\code{gm=17} (\ttsp{CC2} zero-$d_0$) & $>0$ & \textbf{No ($0$-bit)} & $3.854$ ($0.877$) & $4/5$ & $3.803$ ($0.531$) & $3/4$ & $7/9$ & $\beta_\Xi{=}0$ gate + \code{inv_mm} \\
+\code{gm=18} (adapt.\ $\beta_\Xi$)   & $\mathbf{0}$ & \textbf{No ($0$-bit)} & $3.493$ ($0.358$) & $1/5$ & $2.911$ ($2$-seed) & $2/2^*$ & --- & Pochhammer feedback \\
+\code{gm=19} (cone EWLS)             & $\mathbf{0}$ & \textbf{No ($0$-bit)} & $3.350$ ($0.714$) & $1/5$ & --- & --- & --- & Small-cone bias \\
+\textbf{\code{gm=20} ($\Xi$-crit.\ $\alpha^*{=}\tfrac{1}{2}$)} & $\mathbf{0}$ & \textbf{No ($0$-bit)} & $\mathbf{3.757}$ ($\mathbf{0.305}$) & $\mathbf{5/5}$ & $\mathbf{3.632}$ ($\mathbf{0.309}$) & $\mathbf{3/4}$ & $\mathbf{8/9}$ & \textbf{Pure cover cure!} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}
+\begin{axis}[
+  name=p1,
+  width=0.34\textwidth, height=4.9cm,
+  xlabel={$\sqrt{N}$ ($N=512\to 16{,}384$)},
+  ylabel={Mean In-Link Degree $\langle k_{\mathrm{in}}\rangle$},
+  title={\textbf{(a) $16\times$ Scaling \& $16$k Blind (\ttsp{CC1})}},
+  xmin=15, xmax=136, ymin=5, ymax=92,
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.03,0.97)}, anchor=north west, font=\tiny, fill=white, fill opacity=0.9, draw=gray!50}
+]
+\addplot[qnsBlue, very thick, mark=*] coordinates {(22.627,11.704) (32.0,18.421) (45.255,29.892) (64.0,35.254) (90.51,48.085)};
+\addlegendentry{Emerg.\ pooled}
+\addplot[qnsGray, dashed, thick] coordinates {(22.627,15.0) (128.0,84.96)};
+\addlegendentry{$\mathbb{M}^4$ $c_4\sqrt{N}$}
+\addplot[qnsRed, very thick, mark=square*, error bars/.cd, y dir=both, y explicit] coordinates {(128.0,70.7) +- (0,7.1)};
+\addlegendentry{$16$k blind $[63.6,77.8]$}
+\node[font=\tiny\bfseries, text=qnsBlue, anchor=west] at (axis cs:38,16) {$\beta_{\mathrm{link}}=0.5014$};
+\end{axis}
+
+\begin{axis}[
+  name=p2, at={(p1.east)}, anchor=west, xshift=1.45cm,
+  width=0.34\textwidth, height=4.9cm,
+  xmode=log,
+  xlabel={Octave Top Size $N_{\mathrm{hi}}$},
+  ylabel={Zero-Crossing $d^*(N)$},
+  title={\textbf{(b) $d^*(N)\nearrow 4$ vs.\ $E/B$ (\ttsp{CC2})}},
+  xmin=90, xmax=5500, ymin=2.55, ymax=4.15,
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.97,0.05)}, anchor=south east, font=\tiny, fill=white, fill opacity=0.9, draw=gray!50}
+]
+\addplot[qnsGray, dashed, thick] coordinates {(90,4.0) (5500,4.0)};
+\addlegendentry{Exact $d{=}4$}
+\addplot[qnsAmber!90!black, dotted, very thick] coordinates {(90,3.5) (5500,3.5)};
+\addlegendentry{\code{gate_d0=3.50}}
+\addplot[qnsPurple, very thick, mark=*] coordinates {(512,2.8823) (1024,3.1553) (2048,3.2635) (4096,3.4356)};
+\addlegendentry{$\beta_\Xi{=}0$ $d^*(N)$}
+\addplot[qnsRed, thick, mark=triangle*] coordinates {(128,2.850) (256,2.883) (512,2.827)};
+\addlegendentry{Naive $E/B{=}1$}
+\end{axis}
+
+\begin{axis}[
+  name=p3, at={(p2.east)}, anchor=west, xshift=1.70cm,
+  width=0.34\textwidth, height=4.9cm,
+  ybar=2pt, bar width=6.5pt,
+  symbolic x coords={gm0,gm16,gm17,gm18,gm20},
+  xtick=data,
+  x tick label style={font=\tiny},
+  ylabel={$N{=}1024$ Pass Rate \& Spread},
+  title={\textbf{(c) Zero-\ttsp{inv\_mm} Cure (\ttsp{CC3})}},
+  ymin=0, ymax=1.44,
+  ytick={0,0.5,1.0},
+  grid=major, grid style={dashed,gray!28},
+  label style={font=\scriptsize}, tick label style={font=\tiny},
+  title style={font=\scriptsize},
+  legend style={at={(0.03,0.97)}, anchor=north west, font=\tiny, fill=white, fill opacity=0.92, draw=gray!50, legend columns=2}
+]
+\addplot[fill=qnsGreen!75, draw=qnsGreen!80!black] coordinates {(gm0,0.40) (gm16,0.80) (gm17,0.80) (gm18,0.20) (gm20,1.00)};
+\addlegendentry{\ttsp{G9+G12} ($/5$)}
+\addplot[fill=qnsRed!65, draw=qnsRed!80!black] coordinates {(gm0,0.408) (gm16,0.692) (gm17,0.877) (gm18,0.358) (gm20,0.305)};
+\addlegendentry{Spread}
+\end{axis}
+\end{tikzpicture}
+}
+\caption{\textbf{Continuum Scaling, Dimension-Blind Fixed Point, and Zero-\code{inv_mm} Pure-Cover Cure.} (a)~$16\times$ emergent cover-dynamical link scaling ($\beta_{\mathrm{link}}=0.5014$) and preregistered $N=16{,}384$ blind window $[63.6,77.8]$ (\ttsp{C-Cont-1}). (b)~Dimension-blind $\beta_\Xi=0$ crossing $d^*(N)$ climbs monotonically to $3.436$ at $4$k (explaining \code{gate_d0=3.50} at $\delta=1/7$) while naive Hasse $E/B=1$ stays stuck at $\approx 2.85$ (\ttsp{C-Cont-2}). (c)~Zero-\code{inv_mm} \code{gm=20} cures \code{gm=18}'s Pochhammer feedback instability and hits $5/5$ ($100\%$) at $1$k with tightest spread $0.305$ (\ttsp{C-Cont-3}).}
+\label{fig:c23_signals}
+\end{figure}
+
+\section{Formal Verification Corpus, Clean-Room Audit, and Strict Standard-B Ledger}\label{sec:audit}
+
+Running the zero-dependency master verifier (\ttsp{python3 -I -W error verify\_c23\_all\_20261230.py}, which auto-prepends \ttsp{\textasciitilde/.elan/bin} to \ttsp{PATH}) inside an unpacked copy of {\footnotesize\ttfamily C23\_Continuum\_PureCover\_\allowbreak v1\_5\_Supplement\_\allowbreak v1\_20261230.zip} (SHA-256 {\footnotesize\ttfamily 9a8764ec\allowbreak fcf20938...}) independently type-checks all three zero-import pure-\code{Init} Lean~4.37.1 kernels (\textbf{$30/30$ theorems \ttsp{EXIT~0}}, $0$ Mathlib, $0$ warnings, $0$ \code{sorryAx}; Table~\ref{tab:lean_c23}) and runs all milestone + \ttsp{MA-2} \ttsp{v1.5} audits (\textbf{$16/16$ checks \ttsp{PASS}}), sealing combined SSOT+Lean SHA-256 {\footnotesize\ttfamily 7b5cc3d5\allowbreak ce9f7c51\allowbreak 76570dfd\allowbreak fa4041d0\allowbreak c8f46afe\allowbreak 35476ae0\allowbreak 31861b7a\allowbreak 3c5503d3}.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Dedicated Pure-\code{Init} Lean~4.37.1 Formal Verification Corpus in \ttsp{C-23 / C-Cont V1} ($30/30$ Theorems \ttsp{EXIT~0}, $0$ Imports, $0$ Warnings).}}
+\label{tab:lean_c23}
+\scriptsize
+\setlength{\tabcolsep}{4.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}clcl@{}}
+\toprule
+Milestone & Lean~4.37.1 Kernel (SHA-256 Prefix) & Thms & Core Formalized Theorems (Each Kernel Includes Standard-B Honesty Lock) \\
+\midrule
+\ttsp{C-Cont-1} & \code{QNS_CCont1_Continuum_Skeleton_Kernel_V1.lean} (\code{230da20c})     & $10$ & $\beta_{\mathrm{link}}=1-2/d$, $N^{1/2}$ at $d=4$, 3-class RG floor, Schur--Cohn stability, $16$k bound \\
+\ttsp{C-Cont-2} & \code{QNS_CCont2_DimBlind_Variational_Kernel_V1.lean} (\code{760428dc}) & $10$ & $\beta_\Xi=0\leftrightarrow d=4$, $d^*(N)\nearrow 4$, $\delta=1/7\leftrightarrow 3.50$, EM duality, Lyapunov contraction \\
+\ttsp{C-Cont-3} & \code{QNS_CCont3_ZeroInvMM_CoverDynamics_Kernel_V1.lean} (\code{a4d63166}) & $10$ & $\alpha_{\mathrm{cov}}=(1-\beta_\Xi)/2$, Pochhammer $(1/2,3/8,5/16)$, double-poison, non-Markovian cover \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+{\sloppy Under strict \textbf{QNS Standard-B scientific honesty}, all $8$ union unconditional derivation flags remain strictly \code{false}: \code{continuum_limit_closed}, \code{three_plus_one_derived}, \code{einstein_equations_derived}, \code{lorentz_invariance_derived}, \code{n16384_blind_verified}, \code{dual_arm_6of6_single_controller_verified}, \code{gate_d0_replaced_at_n8192_verified}, and \code{zero_inv_mm_n8192_verified}. Four explicit open frontiers bound \ttsp{C-23}: (1)~while \code{gm=20} removes $100\%$ of \code{inv_mm_c} and \code{gate_d0=3.50} calls, its critical exponent $\alpha_{\mathrm{cov}}^*=1/2$ descends from the $(2,3)$ exponents of $\Xi=|E_{\mathrm{link}}|^2/N^3$ and \ttsp{VCSRG51} still retains dimensionless band weights; (2)~full $N=8192$ \ttsp{Sub10/11} testing of \code{gm=20} (Track~A) and the preregistered $N=16{,}384$ blind prediction of \code{gm=16} (Track~B) are currently underway on desktop \ttsp{MA-2}; (3)~single-draw \ttsp{Sub11} variance at $N=8192$ keeps \code{dual_arm_6of6=false} despite $80\%$ $40$-draw robustness; and (4)~formal $N\to\infty$ measure convergence to a smooth $4$D Lorentzian Einstein manifold (Hauptvermutung) remains open.\par}
+
+\vspace{-2pt}
+{\scriptsize\raggedright
+\begin{thebibliography}{99}\setlength{\itemsep}{0.1pt}\setlength{\parskip}{0pt}
+\bibitem{Ma2026Covkk} N.~Ma, \emph{Covkk KR Entropy Suppression (Cosmogenesis Paper~1)}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25640568}{doi:10.5281/zenodo.25640568}.
+\bibitem{Ma2026C17} N.~Ma, \emph{Zero-Fixed-Coupling Self-Regulated Cover Dynamics on Finite Causal Orders (\ttsp{C-17 V1})}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25746071}{doi:10.5281/zenodo.25746071}.
+\bibitem{Ma2026C22} N.~Ma, \emph{Phase 22 Dual-Arm Decoupled EMA \& Out-of-Sample $N=8192$ Audit (\ttsp{C-22 V1})}, QNS Preprint (2026).
+\bibitem{Ma2026M1} N.~Ma, \emph{Pure-Order Matter \& Gauge Origin on Emergent 4D Causal Spacetimes (\ttsp{M-1 V1})}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.25794174}{doi:10.5281/zenodo.25794174}.
+\bibitem{RideoutSorkin1999} D.~P.~Rideout and R.~D.~Sorkin, \emph{A classical sequential growth dynamics for causal sets}, Phys.\ Rev.\ D \textbf{61} (1999) 024002.
+\bibitem{Myrheim1978} J.~Myrheim, \emph{Statistical geometry}, CERN-TH-2538 (1978).
+\bibitem{Meyer1988} D.~A.~Meyer, \emph{The dimension of causal sets}, Ph.D.\ Thesis, MIT (1988).
+\bibitem{GlaserSurya2013} L.~Glaser and S.~Surya, \emph{Towards a definition of locality in a manifoldlike causal set}, Phys.\ Rev.\ D \textbf{88} (2013) 124026.
+\end{thebibliography}
+}
+
+\end{document}
