@@ -1,7 +1,7 @@
 # QNS Cosmogenesis
 
 Reproduction supplements for the Quantum Narrative School (QNS) cosmogenesis
-papers C3–C17 and C23, Matter-Origin Papers 1–8 (M-1–M-8), the CP25 programme charter, and CP167 by Nanjie Ma (ORCID 0009-0002-4415-1209).
+papers C3–C17 and C23, Matter-Origin Papers 1–9 (M-1–M-9), the CP25 programme charter, and CP167 by Nanjie Ma (ORCID 0009-0002-4415-1209).
 
 Each paper is published on Zenodo (preprint, open access, CC BY 4.0).
 This repository mirrors the published supplement packages — C core,
@@ -41,6 +41,7 @@ published packages (see `MANIFEST.json` for SHA-256 hashes).
 | M-6 | `papers/M6-matter/` | [10.5281/zenodo.25823644](https://zenodo.org/records/25823644) |
 | M-7 | `papers/M7-matter/` | [10.5281/zenodo.25827757](https://zenodo.org/records/25827757) |
 | M-8 | `papers/M8-matter/` | [10.5281/zenodo.25827913](https://zenodo.org/records/25827913) |
+| M-9 | `papers/M9-matter/` | [10.5281/zenodo.25831445](https://zenodo.org/records/25831445) |
 | C23 | `papers/C23/` | [10.5281/zenodo.25806147](https://zenodo.org/records/25806147) |
 
 Earlier programme papers (Covkk, Triple Wall, RG Running) are on
@@ -78,7 +79,9 @@ the emergence claims. As of C17:
 - Continuum limit, unconditional Einstein/matter derivation, Born rule,
   246 GeV absolute scale, dual-arm scaling closure (C23), and a
   preregistered prediction remain open. M-8 is a conditional
-  Einstein-equation closure, not an unconditional derivation.
+  Einstein-equation closure, not an unconditional derivation. M-9
+  (Page curves/Kerr/frame-dragging/dark energy/falsification matrix)
+  has 27/27 derived flags false; conditional/benchmark checks only.
 
 Some published supplement files contain historical package-governance
 status strings (e.g. in README/SSOT files). They predate publication
