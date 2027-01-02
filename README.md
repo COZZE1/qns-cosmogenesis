@@ -1,7 +1,7 @@
 # QNS Cosmogenesis
 
 Reproduction supplements for the Quantum Narrative School (QNS) cosmogenesis
-papers C3–C17, C23 and C24, Matter-Origin Papers 1–12 (M-1–M-12), the CP25 programme charter, and CP167 by Nanjie Ma (ORCID 0009-0002-4415-1209).
+papers C3–C17, C23 and C24, Matter-Origin Papers 1–14 (M-1–M-14), the CP25 programme charter, and CP167 by Nanjie Ma (ORCID 0009-0002-4415-1209).
 
 Each paper is published on Zenodo (preprint, open access, CC BY 4.0).
 This repository mirrors the published supplement packages — C core,
@@ -45,6 +45,8 @@ published packages (see `MANIFEST.json` for SHA-256 hashes).
 | M-10 | `papers/M10-matter/` | [10.5281/zenodo.25834343](https://zenodo.org/records/25834343) |
 | M-11 | `papers/M11-matter/` | [10.5281/zenodo.25887564](https://zenodo.org/records/25887564) |
 | M-12 | `papers/M12-matter/` | [10.5281/zenodo.25887679](https://zenodo.org/records/25887679) |
+| M-13 | `papers/M13-matter/` | [10.5281/zenodo.25898036](https://zenodo.org/records/25898036) |
+| M-14 | `papers/M14-matter/` | [10.5281/zenodo.25898237](https://zenodo.org/records/25898237) |
 | C23 | `papers/C23/` | [10.5281/zenodo.25806147](https://zenodo.org/records/25806147) |
 | C24 | `papers/C24/` | [10.5281/zenodo.25891452](https://zenodo.org/records/25891452) |
 

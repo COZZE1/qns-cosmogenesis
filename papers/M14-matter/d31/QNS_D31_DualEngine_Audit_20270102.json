@@ -1,0 +1,61 @@
+{
+  "milestone": "D31",
+  "verdict": "D31_CLEANROOM_PASS",
+  "c_source_audit": {
+    "c_file_sha256": "2ed26ac623322171896ac02a2b7a98ca13e006dde2aaaebb521ca7cd205d6c27",
+    "zero_inv_mm_and_scaffolding": true,
+    "forbidden_hits": [],
+    "gcc_werror_exit_0": true,
+    "gcc_stderr": "",
+    "pass": true
+  },
+  "lean4_kernel_audit": {
+    "lean_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+    "lean_file_sha256": "daf805b81989615d421158d644bbfb0a4b140ecdc08387d9ea1374aa603f78cf",
+    "theorem_count": 16,
+    "theorems": [
+      "d31_wigner_d3_octupole_unitarity_sum_rule",
+      "d31_wigner_d4_hexadecapole_unitarity_sum_rule",
+      "d31_l3_octupole_horizon_eccentricity_and_multipole_order",
+      "d31_lt_precession_and_2pa_phase_budget_hierarchy",
+      "d31_su5_5bar_chiral_domain_wall_endpoint_vanishing",
+      "d31_su5_5bar_chiral_uv_peak_shift",
+      "d31_su5_joint_10_5bar_hypercharge_anomaly_cancellation",
+      "d31_li_1974_global_min_and_upper_octant_s23",
+      "d31_multifield_2x2_rotated_cone_lp_soundness",
+      "d31_multifield_3x3_rank1_gram_psd",
+      "d31_euler_heisenberg_photon_positivity_and_qed_benchmarks",
+      "d31_multifield_spin_floor_and_dual_x1a_necessity",
+      "d31_malmquist_selection_debiasing_monotonicity",
+      "d31_hierarchical_15event_catalog_studentt_dominance",
+      "d31_blind_400_catalog_roc_perfect_separation",
+      "d31_cumulative_track2_m_series_443_theorems"
+    ],
+    "zero_imports": true,
+    "zero_sorry": true,
+    "zero_axiom": true,
+    "zero_ofReduceBool": true,
+    "zero_forbidden_terminology": true,
+    "lean_exit_code": 0,
+    "lean_stderr": "",
+    "cumulative_track2_m_series_theorems": 443,
+    "pass": true
+  },
+  "empirical_results_audit": {
+    "results_json_sha256": "7ed3640e1bc96dbe541a9da4fc45415fd04b26cbf09f1ee26ecc31fa73ee7d18",
+    "checks": {
+      "d31a_multiharmonic_l234_precessing_emri_and_2pa_pass": true,
+      "d31b_8k_dynamical_su5_joint_10_5bar_all6_closure_pass": true,
+      "d31c_multifield_spin2_spin1_spin0_coupled_efthedron_pass": true,
+      "d31d_hierarchical_15event_catalog_studentt_malmquist_roc_pass": true,
+      "scope_boundary_flags_8of8_false_and_zero_forbidden_terms": true
+    },
+    "checks_passed": 5,
+    "checks_total": 5,
+    "scope_flags_count": 8,
+    "scope_flags_all_false": true,
+    "zero_forbidden_terminology": true,
+    "pass": true
+  },
+  "all_pass": true
+}

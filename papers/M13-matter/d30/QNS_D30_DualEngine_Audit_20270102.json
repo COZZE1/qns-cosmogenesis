@@ -1,0 +1,59 @@
+{
+  "milestone": "D30",
+  "verdict": "D30_CLEANROOM_PASS",
+  "c_source_audit": {
+    "c_file_sha256": "ce8c8940e341e6b1c0732cfea8daa890c625d44ef32311833d896684ccf0e912",
+    "zero_inv_mm_and_scaffolding": true,
+    "forbidden_hits": [],
+    "gcc_werror_exit_0": true,
+    "gcc_stderr": "",
+    "pass": true
+  },
+  "lean4_kernel_audit": {
+    "lean_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+    "lean_file_sha256": "ecc50a5b5909b6c93c0bb350091c56cb561ad9160fe9b90a332bb6a4ca342c0d",
+    "theorem_count": 14,
+    "theorems": [
+      "d30_peters_mathews_eccentricity_flux_enhancement",
+      "d30_wigner_d2_inclination_unitarity_sum_rule",
+      "d30_horizon_tidal_eccentricity_factor_monotone",
+      "d30_multiharmonic_corotation_double_protection",
+      "d30_li_1974_su5_quartic_trace_global_minimum",
+      "d30_su5_10plet_opposite_hypercharge_clebsch_splitting",
+      "d30_domain_wall_profile_vanishes_at_endpoints",
+      "d30_su5_dynamical_avoided_crossing_straddling",
+      "d30_polarized_2x2_helicity_psd_equivalence",
+      "d30_wigner_d44_spin_floor_and_x1a_crossing_necessity",
+      "d30_polarized_g2_upper_bound_half",
+      "d30_studentt_clustered_glitch_log_dominance",
+      "d30_nonstat_psd_inflation_and_blind_roc_separation",
+      "d30_cumulative_track2_m_series_427_theorems"
+    ],
+    "zero_imports": true,
+    "zero_sorry": true,
+    "zero_axiom": true,
+    "zero_ofReduceBool": true,
+    "zero_forbidden_terminology": true,
+    "lean_exit_code": 0,
+    "lean_stderr": "",
+    "cumulative_track2_m_series_theorems": 427,
+    "pass": true
+  },
+  "empirical_results_audit": {
+    "results_json_sha256": "fd3407810fe5a0c9cf40f0e4c80062fbf300a7f9f2776286254525f3293d7ce7",
+    "checks": {
+      "d30a_eccentric_inclined_emri_3x3_and_multiband_pass": true,
+      "d30b_dynamical_su5_24h_10plet_Vcb_rsol_closure_pass": true,
+      "d30c_polarized_multihelicity_graviton_positivity_pass": true,
+      "d30d_nonstat_psd_clustered_glitch_9d_studentt_roc_pass": true,
+      "scope_boundary_flags_7of7_false_and_zero_forbidden_terms": true
+    },
+    "checks_passed": 5,
+    "checks_total": 5,
+    "scope_flags_count": 7,
+    "scope_flags_all_false": true,
+    "zero_forbidden_terminology": true,
+    "pass": true
+  },
+  "all_pass": true
+}
