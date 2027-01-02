@@ -1,0 +1,61 @@
+{
+  "milestone": "D32",
+  "verdict": "D32_CLEANROOM_PASS",
+  "c_source_audit": {
+    "c_file_sha256": "d5ada9882c25f2eca7b7fcec3fdd18f4fe188fba584e93b30503b0ef72fb9bb5",
+    "zero_inv_mm_and_scaffolding": true,
+    "forbidden_hits": [],
+    "gcc_werror_exit_0": true,
+    "gcc_stderr": "",
+    "pass": true
+  },
+  "lean4_kernel_audit": {
+    "lean_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+    "lean_file_sha256": "f07caa94bf6eaa15116f37705c552d3523300e873624d2cb5d0767b7cc68e56e",
+    "theorem_count": 16,
+    "theorems": [
+      "d32_orbital_resonance_ratio_order_and_crossing_monotonicity",
+      "d32_kerr_resonance_amplitude_exact_limit_vanishing",
+      "d32_separatrix_matched_epicyclic_vanishing_and_2pa_lisa_hierarchy",
+      "d32_res_l234_harmonic_count_and_fresnel_stationary_phase_sign",
+      "d32_su5_rank2_10plet_wall_endpoint_vanishing_and_positivity",
+      "d32_su5_rank2_10plet_uv_edge_suppression_over_5bar",
+      "d32_su5_rank2_10plet_peak_at_M_over_3_exact",
+      "d32_sequential_3threshold_seesaw_and_ckm_hierarchy",
+      "d32_fourfield_4x4_rank1_gram_psd",
+      "d32_fourfield_half_integer_spin_floor_and_33_nulls",
+      "d32_adams_four_fermi_thirring_njl_positivity_and_weyl_crossing",
+      "d32_fourfield_2x2_cauchy_schwarz_and_fermion_boson_lp_soundness",
+      "d32_hierarchical_25event_catalog_accounting_and_studentt_dominance",
+      "d32_calibration_nuisance_variance_inflation_and_malmquist_debias",
+      "d32_blind_400_catalog_roc_and_zero_fpr5_certificate",
+      "d32_cumulative_track2_m_series_459_theorems"
+    ],
+    "zero_imports": true,
+    "zero_sorry": true,
+    "zero_axiom": true,
+    "zero_ofReduceBool": true,
+    "zero_forbidden_terminology": true,
+    "lean_exit_code": 0,
+    "lean_stderr": "",
+    "cumulative_track2_m_series_theorems": 459,
+    "pass": true
+  },
+  "empirical_results_audit": {
+    "results_json_sha256": "403270e5536c62bd65a06929302e36e1acc71b62cae6c57c18fbdee73d03015f",
+    "checks": {
+      "d32a_resonant_emri_spin_spin_and_2pa_budget_pass": true,
+      "d32b_8k_su5_rank2_10_5bar_seqrg_all7_flavor_closure_pass": true,
+      "d32c_4field_spin2_1_half_0_coupled_efthedron_pass": true,
+      "d32d_25event_11d_studentt_calmarg_malmquist_roc_pass": true,
+      "scope_boundary_flags_9of9_false_and_zero_forbidden_terms": true
+    },
+    "checks_passed": 5,
+    "checks_total": 5,
+    "scope_flags_count": 9,
+    "scope_flags_all_false": true,
+    "zero_forbidden_terminology": true,
+    "pass": true
+  },
+  "all_pass": true
+}
