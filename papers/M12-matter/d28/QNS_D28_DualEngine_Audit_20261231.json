@@ -1,0 +1,58 @@
+{
+  "milestone": "D28",
+  "date": "2026-12-31",
+  "verdict": "D28_CLEANROOM_PASS",
+  "c_engine_audit": {
+    "c_file_sha256": "edd86e99a4fe578c018f80a5c6ad0cb578c15c7f14c5e48e324b032ce7b9dda1",
+    "zero_inv_mm_and_rho_target": true,
+    "forbidden_hits": [],
+    "gcc_werror_exit_0": true,
+    "gcc_stderr": "",
+    "pass": true
+  },
+  "lean_kernel_audit": {
+    "lean_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+    "lean_file_sha256": "ec6ec5b955e74440a68685bc6baa90ffc727463de977a083297e802350ab1b47",
+    "theorem_count": 12,
+    "theorems": [
+      "d28_superradiance_stability_roundtrip_gain_bound",
+      "d28_teukolsky_press_max_amplification_bound",
+      "d28_four_mode_chi2_strict_monotonicity",
+      "d28_su5_lopsided_10_5bar_anomaly_hypercharge_sum",
+      "d28_davidson_ibarra_threshold_scaling",
+      "d28_chmrsd_smearing_kernel_pole_cancellation",
+      "d28_chmrsd_smeared_pole_integral_exact_rational",
+      "d28_legendre_p2_subcutoff_sign_change_witness",
+      "d28_ppc_calibrated_pvalue_symmetry",
+      "d28_roc_auc_perfect_separation",
+      "d28_dual_detector_et_ce_snr_dominance",
+      "d28_cumulative_m_series_401_and_grand_total_575"
+    ],
+    "zero_imports": true,
+    "zero_sorry": true,
+    "zero_axiom": true,
+    "zero_ofReduceBool": true,
+    "lean_exit_code": 0,
+    "lean_stderr": "",
+    "cumulative_m_series_theorems": 401,
+    "cumulative_grand_total_theorems": 575,
+    "pass": true
+  },
+  "empirical_results_audit": {
+    "results_json_sha256": "dfa0c911338339fb98159046d58aced149871b7b131a22f4e73c2631a3697eec",
+    "checks": {
+      "d28a_superradiance_stability_and_5mode_16k_spectroscopy_pass": true,
+      "d28b_8k_su5_lopsided_flavor_and_planck_leptogenesis_pass": true,
+      "d28c_4d_graviton_pole_chmrsd_smeared_positivity_pass": true,
+      "d28d_ppc_systematics_et_ablation_and_blind_400univ_roc_pass": true,
+      "scope_boundary_flags_7of7_false_and_zero_legacy_jargon": true
+    },
+    "checks_passed": 5,
+    "checks_total": 5,
+    "scope_flags_count": 7,
+    "scope_flags_all_false": true,
+    "zero_legacy_jargon": true,
+    "pass": true
+  },
+  "overall_pass": true
+}

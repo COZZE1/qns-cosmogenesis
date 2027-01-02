@@ -1,0 +1,58 @@
+{
+  "milestone": "D26",
+  "date": "2026-12-31",
+  "verdict": "D26_CLEANROOM_PASS",
+  "c_engine_audit": {
+    "c_file_sha256": "2d7c5d111924cf866eea05384bae7422bc6ad6ca12e7775e8324769cb98fc5cf",
+    "zero_inv_mm_and_rho_target": true,
+    "forbidden_hits": [],
+    "gcc_werror_exit_0": true,
+    "gcc_stderr": "",
+    "pass": true
+  },
+  "lean_kernel_audit": {
+    "lean_version": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+    "lean_file_sha256": "f35ddb28cb2a6a0f313628a8bec7f480ee549f8cb8c5ab24b4a7c40b93bc5d7f",
+    "theorem_count": 12,
+    "theorems": [
+      "d26_kerr_frame_dragging_zero_spin_vanishes",
+      "d26_kerr_prograde_retrograde_symmetry_at_zero_spin",
+      "d26_multimode_superradiant_ordering_22_vs_21",
+      "d26_multimode_bayesian_evidence_gain",
+      "d26_flavor_holonomy_cp_antisymmetry",
+      "d26_flavor_22_sector_count_identity",
+      "d26_positivity_bound_twice_subtracted_strictly_positive",
+      "d26_hankel_moment_cauchy_schwarz_positivity",
+      "d26_partial_wave_unitarity_optical_bound",
+      "d26_gelman_rubin_rhat_unity_for_identical_chains",
+      "d26_mcmc_metropolis_detailed_balance_symmetry",
+      "d26_cumulative_m_series_377_and_grand_total_551"
+    ],
+    "zero_imports": true,
+    "zero_sorry": true,
+    "zero_axiom": true,
+    "zero_ofReduceBool": true,
+    "lean_exit_code": 0,
+    "lean_stderr": "",
+    "cumulative_m_series_theorems": 377,
+    "cumulative_grand_total_theorems": 551,
+    "pass": true
+  },
+  "empirical_results_audit": {
+    "results_json_sha256": "0906d3ddad2be1614acb3ef9df5ae144e415310d8291235c355237af9a4f154f",
+    "checks": {
+      "d26a_kerr2p1d_pde_and_live_8k_multimode_bayes_pass": true,
+      "d26b_8k_holonomy_22sector_flavor_and_zero_yCP_leptogenesis_pass": true,
+      "d26c_lorentzian_2to2_positivity_and_partial_wave_unitarity_pass": true,
+      "d26d_7d_nonlinear_stage4_mcmc_and_ksz_ablation_pass": true,
+      "scope_boundary_flags_7of7_false_and_zero_legacy_jargon": true
+    },
+    "checks_passed": 5,
+    "checks_total": 5,
+    "scope_flags_count": 7,
+    "scope_flags_all_false": true,
+    "zero_legacy_jargon": true,
+    "pass": true
+  },
+  "overall_pass": true
+}

@@ -1,0 +1,156 @@
+{
+  "track": "purecover_pd_gm50",
+  "tag": "V2_16K_4D1",
+  "arm": "4D",
+  "N": 16384,
+  "run_seed": 2027801,
+  "gate_mode": 50,
+  "active_poison_inv_mm_and_gated0": true,
+  "inv_mm_calls_during_growth": 0,
+  "seed_meta": {
+    "pair_id": "V2_16K",
+    "cohort": "v2_1_prereg_16k",
+    "sha256": "60f73734ef92579b422d81747e44cd42d1a4a41b8dce7412c413ce02ce9c544c"
+  },
+  "mat_sha256": "7741b9d0b000041fecfaf51f00931007b49f41dc40a1de98f122077e5cf84f40",
+  "k_in": 52.416,
+  "d_glob": 3.0716,
+  "Xi_k2_over_N": 0.1677,
+  "rho": 0.215686,
+  "I4_shape_free": 1.555,
+  "f0_link_frac": 0.02967,
+  "lam_lf_end": 1.5006,
+  "gate_end": 0.2641,
+  "beta_eff_end": -1.3889,
+  "ir_stability_halfN": {
+    "lam_mean": 1.27,
+    "lam_std": 0.1552,
+    "gate_mean": 0.3616,
+    "gate_std": 0.0483
+  },
+  "gates": {
+    "R_C10": -0.19112,
+    "H_LC": 2.3316,
+    "G9_pass": true,
+    "k2": 0.87011,
+    "G12_pass": true,
+    "M12_nearest": "MINK_4D",
+    "Sub_G10": false,
+    "Sub_G11": false,
+    "n_sub": 6,
+    "zero_deficit_4of4": false,
+    "M22_d2": 3.0716,
+    "M22_d4": 2.6797,
+    "M22_dd_chain": -0.3919,
+    "M22_sigma_lor": 0.05479
+  },
+  "sub_official_autopsy": {
+    "n_sub": 6,
+    "Sub_G10": false,
+    "near10": "MINK_3D",
+    "dists10": {
+      "MINK_2D": 1.6166,
+      "MINK_3D": 0.2028,
+      "MINK_4D": 0.5045,
+      "MINK_5D": 1.4136
+    },
+    "Sub_G11": false,
+    "near11": "MINK_3D",
+    "dists11": {
+      "MINK_2D": 1.2769,
+      "MINK_3D": 0.5221,
+      "MINK_4D": 0.9594,
+      "MINK_5D": 1.714
+    },
+    "m11_margin_d3_minus_d4": -0.4373,
+    "m11_margin_d5_minus_d4": 0.7546,
+    "g11_failed_clauses": [
+      "near_MINK_4D"
+    ]
+  },
+  "sub_5seed_robustness": [
+    {
+      "seed_base": 2044801,
+      "n_sub": 6,
+      "Sub_G10": false,
+      "Sub_G11": false,
+      "near11": "MINK_3D",
+      "d3_minus_d4": -0.4373,
+      "failed_11": [
+        "near_MINK_4D"
+      ]
+    },
+    {
+      "seed_base": 70001,
+      "n_sub": 6,
+      "Sub_G10": false,
+      "Sub_G11": false,
+      "near11": "MINK_3D",
+      "d3_minus_d4": -0.5444,
+      "failed_11": [
+        "near_MINK_4D"
+      ]
+    },
+    {
+      "seed_base": 71001,
+      "n_sub": 6,
+      "Sub_G10": false,
+      "Sub_G11": false,
+      "near11": "MINK_3D",
+      "d3_minus_d4": -0.1174,
+      "failed_11": [
+        "near_MINK_4D"
+      ]
+    },
+    {
+      "seed_base": 72001,
+      "n_sub": 6,
+      "Sub_G10": false,
+      "Sub_G11": false,
+      "near11": "MINK_3D",
+      "d3_minus_d4": -0.5109,
+      "failed_11": [
+        "near_MINK_4D"
+      ]
+    },
+    {
+      "seed_base": 73001,
+      "n_sub": 6,
+      "Sub_G10": false,
+      "Sub_G11": false,
+      "near11": "MINK_3D",
+      "d3_minus_d4": -0.209,
+      "failed_11": [
+        "near_MINK_4D"
+      ]
+    }
+  ],
+  "sub_5seed_G10_pass": "0/5",
+  "sub_5seed_G11_pass": "0/5",
+  "sub_5seed_near11_4D": "0/5",
+  "sub_5seed_full_4of4": "0/5",
+  "nk_interval_tail": {
+    "n_sub": 6,
+    "ens_tail_L1_prob": 0.3592,
+    "ens_tail_weighted_D": 643.24,
+    "ens_pass_2x_L1_shape": false,
+    "n_sub_within_2x_L1": 0
+  },
+  "grokbot_DA_DE": {
+    "window": [
+      8192,
+      16384
+    ],
+    "DA_gate_lag1_autocorr": 1.0,
+    "DA_kill_chatter": false,
+    "DB_crossings_per_512": 0.0,
+    "DB_kill_limit_cycle": false,
+    "DD_k_in": 52.416,
+    "DD_n_sub": 6,
+    "DD_kill_diamonds_closed": false,
+    "DE_d_glob_end": 3.0716
+  },
+  "eval_wall_s": 100.2,
+  "total_wall_s": 9063.8,
+  "pair_id": "V2_16K"
+}

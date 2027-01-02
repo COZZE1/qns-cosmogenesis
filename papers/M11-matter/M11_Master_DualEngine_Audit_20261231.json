@@ -1,0 +1,70 @@
+{
+  "paper": "M-11 V1 (Matter-Origin Paper 11)",
+  "date": "2026-12-31",
+  "verdict": "M11_MASTER_DUAL_ENGINE_PASS",
+  "milestones_verified": [
+    {
+      "milestone": "D23",
+      "status": "D23_CLEANROOM_PASS",
+      "checks": "5/5",
+      "lean_theorems": 12,
+      "c_engine_zero_inv_mm_werror": true,
+      "results_sha256": "a9966ae3b4560de829c681bb27b3489d47b5540ffd9c4ae2839a0a0b21d3a3bd",
+      "lean_sha256": "4a093e4067d52f2f6b29ff4a3f2371c916f34a0604ea1a5b560077c3272487a7",
+      "c_sha256": "e93491927d7417bffc3c85d58ea09a59674d737b237d1e12090c0ea948e8eec7",
+      "scope_flags_count": 7,
+      "scope_flags_all_false": true
+    },
+    {
+      "milestone": "D24",
+      "status": "D24_CLEANROOM_PASS",
+      "checks": "5/5",
+      "lean_theorems": 12,
+      "c_engine_zero_inv_mm_werror": true,
+      "results_sha256": "a9a5068e22532292ae32e474843c529037300966302925860ee42b35e0860529",
+      "lean_sha256": "7f64455f935bc608fe2daa8e4a345feaf45cd6577c5f2b8e331b91a4c397e4aa",
+      "c_sha256": "556d38b1955d2b94465f64b35f6e5b953dced2168bb23dd74340411e78454cd9",
+      "scope_flags_count": 7,
+      "scope_flags_all_false": true
+    },
+    {
+      "milestone": "D25",
+      "status": "D25_CLEANROOM_PASS",
+      "checks": "5/5",
+      "lean_theorems": 12,
+      "c_engine_zero_inv_mm_werror": true,
+      "results_sha256": "1a2153d4d4706a1e77f8e0038c94d93456b32baf1bf141476ab0428c70355643",
+      "lean_sha256": "35593ae9a5444b5a364bfde72485ccdad0e9e650fe0f408c370445c420de8f81",
+      "c_sha256": "a8a73cfb967801de09a1a947cc242c8d0f7288293f0836c22ae7991d62602242",
+      "scope_flags_count": 7,
+      "scope_flags_all_false": true
+    }
+  ],
+  "totals": {
+    "checks_passed": 15,
+    "checks_total": 15,
+    "dedicated_lean_theorems": 36,
+    "cumulative_m_series_lean_theorems": 365,
+    "cumulative_track1_lean_theorems": 174,
+    "grand_dual_track_lean_theorems": 539,
+    "live_c_zero_inv_mm_engines_verified": 3,
+    "union_scope_boundary_flags_count": 13,
+    "union_scope_boundary_flags_all_false": true
+  },
+  "combined_ssot_lean_c_sha256": "9d795e1ec55c5ab4523c0b1d8b6d2ffb05435bc4c44012462b6126f4b37f3682",
+  "union_scope_boundary_flags": {
+    "unconditional_first_principles_qft_in_curved_spacetime_echo_derivation": false,
+    "unconditional_exact_pdg_quark_lepton_masses_and_angles_zero_free_params": false,
+    "unconditional_full_hydrodynamic_nbody_simulation_from_cover_dynamics": false,
+    "unconditional_s8_tension_full_resolution_claim": false,
+    "unconditional_non_perturbative_frg_all_orders_asymptotic_safety_proof": false,
+    "unconditional_electroweak_hierarchy_problem_closed": false,
+    "unconditional_n_to_infinity_continuum_4d_gr_closure": false,
+    "unconditional_full_3p1d_nonlinear_bh_merger_simulation_from_cover_dynamics": false,
+    "unconditional_exact_pdg_22_flavor_parameters_zero_free_params": false,
+    "unconditional_all_orders_lorentzian_weyl_ghost_freedom_proof": false,
+    "unconditional_microscopic_cover_dynamics_hydrodynamic_agn_derivation": false,
+    "unconditional_zero_free_parameter_baryogenesis_derivation": false,
+    "unconditional_all_orders_nonperturbative_lorentzian_unitarity_proof": false
+  }
+}

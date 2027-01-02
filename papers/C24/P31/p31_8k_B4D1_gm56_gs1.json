@@ -1,0 +1,129 @@
+{
+  "tag": "B4D1",
+  "arm": "4D",
+  "gm": 56,
+  "gs_gmode": 1,
+  "N": 8192,
+  "run_seed": 2026401,
+  "inv_mm_calls": 0,
+  "mat_sha256": "624a43af1f07ec0001ec94b64f5ccd19249317e9383408c6c11ea57f2688858d",
+  "k_in": 68.671,
+  "d_glob": 3.4076,
+  "I4": 7.0272,
+  "f0": 0.10234,
+  "lam_e": 1.169,
+  "gate_e": 0.0844,
+  "beff_e": -0.3033,
+  "lam_m_half": 1.034,
+  "gate_m_half": 0.3741,
+  "gates": {
+    "R_C10": -0.48237,
+    "H_LC": 1.9166,
+    "G9_pass": false,
+    "k2": 1.62248,
+    "G12_pass": false,
+    "M12_nearest": "MINK_5D",
+    "Sub_G10": false,
+    "Sub_G11": true,
+    "n_sub": 6,
+    "zero_deficit_4of4": false,
+    "M22_d2": 3.4076,
+    "M22_d4": 3.3817,
+    "M22_dd_chain": -0.0259,
+    "M22_sigma_lor": -0.13688
+  },
+  "sub_off": {
+    "n_sub": 6,
+    "Sub_G10": false,
+    "near10": "MINK_5D",
+    "dists10": {
+      "MINK_2D": 1.2673,
+      "MINK_3D": 1.0137,
+      "MINK_4D": 0.5833,
+      "MINK_5D": 0.4022
+    },
+    "Sub_G11": true,
+    "near11": "MINK_4D",
+    "dists11": {
+      "MINK_2D": 1.7577,
+      "MINK_3D": 1.3426,
+      "MINK_4D": 0.341,
+      "MINK_5D": 1.3155
+    },
+    "m11_margin_d3_minus_d4": 1.0016,
+    "m11_margin_d5_minus_d4": 0.9745,
+    "g11_failed_clauses": []
+  },
+  "sub5": {
+    "G10": "1/5",
+    "G11": "1/5",
+    "near11_4D": "5/5",
+    "mSSA": 4,
+    "n3D": 0,
+    "4of4": "0/5"
+  },
+  "nk_tail": {
+    "n_sub": 6,
+    "ens_tail_L1_prob": 0.1481,
+    "ens_tail_weighted_D": 123.45,
+    "ens_pass_2x_L1_shape": true,
+    "n_sub_within_2x_L1": 2
+  },
+  "grokbot": {
+    "window": [
+      4096,
+      8192
+    ],
+    "DA_gate_lag1_autocorr": 0.9998,
+    "DA_kill_chatter": false,
+    "DB_crossings_per_512": 0.75,
+    "DB_kill_limit_cycle": false,
+    "DD_k_in": 68.671,
+    "DD_n_sub": 6,
+    "DD_kill_diamonds_closed": false,
+    "DE_d_glob_end": 3.4076
+  },
+  "trace_1k": {
+    "1024": {
+      "lam": 0.7712,
+      "gate": 0.7235,
+      "beff": -0.1038
+    },
+    "2048": {
+      "lam": 0.6059,
+      "gate": 0.5881,
+      "beff": -0.144
+    },
+    "3072": {
+      "lam": 0.5192,
+      "gate": 0.4088,
+      "beff": -0.2892
+    },
+    "4096": {
+      "lam": 0.7395,
+      "gate": 0.4211,
+      "beff": -0.1269
+    },
+    "5120": {
+      "lam": 1.0035,
+      "gate": 0.6102,
+      "beff": 0.0509
+    },
+    "6144": {
+      "lam": 1.2214,
+      "gate": 0.0469,
+      "beff": -0.3509
+    },
+    "7168": {
+      "lam": 0.7965,
+      "gate": 0.4762,
+      "beff": 0.017
+    },
+    "8192": {
+      "lam": 1.169,
+      "gate": 0.0844,
+      "beff": -0.3033
+    }
+  },
+  "eval_wall_s": 22.8
+}

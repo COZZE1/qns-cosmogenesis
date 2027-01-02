@@ -1,0 +1,143 @@
+
+=== [START P30 | V2_16K_4D1] arm=4D N=16384 seed=2027801 gm=50 active_poison=True ===
+  [CHUNK] V2_16K_4D1 -> N=2048/16384 (10.6s) lam=0.6192 gate=0.9433 beff=-0.0183 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=2560/16384 (9.5s) lam=1.0202 gate=0.6863 beff=-0.1598 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=3072/16384 (7.9s) lam=0.9503 gate=0.5419 beff=-0.1997 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=3584/16384 (24.3s) lam=1.1084 gate=0.7017 beff=-0.0194 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=4096/16384 (19.4s) lam=1.2702 gate=0.4999 beff=-0.1383 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=4608/16384 (32.6s) lam=1.1709 gate=0.4876 beff=-0.3187 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=5120/16384 (41.1s) lam=0.8589 gate=0.4835 beff=-0.5389 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=5632/16384 (53.3s) lam=1.1799 gate=0.4751 beff=-0.4684 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=6144/16384 (68.8s) lam=1.3073 gate=0.4657 beff=-0.4348 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=6656/16384 (80.9s) lam=1.0037 gate=0.4607 beff=-0.4347 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=7168/16384 (86.7s) lam=1.0721 gate=0.4546 beff=-0.5797 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=7680/16384 (119.2s) lam=1.0559 gate=0.4478 beff=-0.7420 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=8192/16384 (134.1s) lam=0.9393 gate=0.4448 beff=-0.9450 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=8704/16384 (175.0s) lam=1.0280 gate=0.4382 beff=-1.0518 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=9216/16384 (188.4s) lam=0.9537 gate=0.4204 beff=-1.1575 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=9728/16384 (217.9s) lam=1.1600 gate=0.4102 beff=-1.2681 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=10240/16384 (254.9s) lam=1.1121 gate=0.3977 beff=-1.4200 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=10752/16384 (284.8s) lam=1.1761 gate=0.3884 beff=-1.4975 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=11264/16384 (328.4s) lam=1.1168 gate=0.3816 beff=-1.5259 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=11776/16384 (356.9s) lam=1.1065 gate=0.3834 beff=-1.5713 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=12288/16384 (434.4s) lam=1.4569 gate=0.3618 beff=-1.5743 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=12800/16384 (477.6s) lam=1.1335 gate=0.3481 beff=-1.5165 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=13312/16384 (528.2s) lam=1.5102 gate=0.3434 beff=-1.5078 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=13824/16384 (627.3s) lam=1.3784 gate=0.3356 beff=-1.4771 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=14336/16384 (698.4s) lam=1.4153 gate=0.3248 beff=-1.4790 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=14848/16384 (754.0s) lam=1.3071 gate=0.3145 beff=-1.4932 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=15360/16384 (843.1s) lam=1.3693 gate=0.2981 beff=-1.4769 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=15872/16384 (997.6s) lam=1.4553 gate=0.2794 beff=-1.4337 inv_mm_calls=0
+  [CHUNK] V2_16K_4D1 -> N=16384/16384 (1102.8s) lam=1.5006 gate=0.2641 beff=-1.3889 inv_mm_calls=0
+=== [DONE P30 | V2_16K_4D1] N=16384 gm=50 inv_mm=0 k_in=52.416 Xi=0.1677 I4=1.555 f0=0.02967 d_glob=3.0716 gate=0.2641 4of4=False G9=True(-0.19112) G12=True(k2=0.87011) Sub10/11=False/False (5seed G10=0/5, G11=0/5, 4/4=0/5) (9063.8s) ===
+
+=== [START P30 | V2_16K_UV1] arm=UV_COV44 N=16384 seed=2027901 gm=50 active_poison=True ===
+  [CHUNK] V2_16K_UV1 -> N=2048/16384 (13.4s) lam=0.9974 gate=0.3879 beff=-0.0773 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=2560/16384 (8.8s) lam=1.0115 gate=0.5531 beff=+0.0485 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=3072/16384 (16.0s) lam=1.2400 gate=0.3983 beff=-0.0023 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=3584/16384 (19.6s) lam=1.1220 gate=0.3692 beff=+0.0134 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=4096/16384 (27.1s) lam=1.0483 gate=0.1602 beff=-0.0652 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=4608/16384 (34.8s) lam=1.2998 gate=0.3224 beff=+0.0134 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=5120/16384 (45.2s) lam=1.2754 gate=0.1995 beff=-0.0312 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=5632/16384 (57.1s) lam=1.2445 gate=0.2323 beff=-0.0132 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=6144/16384 (67.9s) lam=1.1797 gate=0.2262 beff=-0.0113 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=6656/16384 (84.4s) lam=1.0625 gate=0.2568 beff=+0.0017 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=7168/16384 (103.7s) lam=1.2070 gate=0.2837 beff=+0.0129 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=7680/16384 (123.6s) lam=1.0109 gate=0.1410 beff=-0.0449 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=8192/16384 (136.5s) lam=1.3366 gate=0.1878 beff=-0.0251 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=8704/16384 (172.9s) lam=1.2100 gate=0.1848 beff=-0.0264 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=9216/16384 (189.1s) lam=1.0838 gate=0.2089 beff=-0.0165 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=9728/16384 (221.6s) lam=1.1698 gate=0.2350 beff=-0.0060 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=10240/16384 (263.4s) lam=1.2028 gate=0.1593 beff=-0.0370 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=10752/16384 (279.0s) lam=1.0367 gate=0.1033 beff=-0.0623 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=11264/16384 (317.8s) lam=1.3902 gate=0.1602 beff=-0.0367 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=11776/16384 (364.8s) lam=1.1584 gate=0.1694 beff=-0.0328 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=12288/16384 (395.6s) lam=1.1446 gate=0.2524 beff=+0.0010 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=12800/16384 (455.2s) lam=1.1154 gate=0.1888 beff=-0.0247 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=13312/16384 (506.1s) lam=1.1010 gate=0.1768 beff=-0.0297 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=13824/16384 (532.4s) lam=1.2768 gate=0.1371 beff=-0.0467 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=14336/16384 (633.6s) lam=1.3763 gate=0.0918 beff=-0.0679 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=14848/16384 (678.7s) lam=1.2383 gate=0.1681 beff=-0.0333 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=15360/16384 (720.7s) lam=1.0053 gate=0.0489 beff=-0.0919 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=15872/16384 (805.0s) lam=1.0514 gate=0.1697 beff=-0.0326 inv_mm_calls=0
+  [CHUNK] V2_16K_UV1 -> N=16384/16384 (875.9s) lam=1.0460 gate=0.1622 beff=-0.0358 inv_mm_calls=0
+=== [DONE P30 | V2_16K_UV1] N=16384 gm=50 inv_mm=0 k_in=90.769 Xi=0.5029 I4=4.5237 f0=0.04984 d_glob=3.0342 gate=0.1622 4of4=True G9=True(-0.42187) G12=True(k2=1.2484) Sub10/11=True/True (5seed G10=3/5, G11=5/5, 4/4=3/5) (8250.9s) ===
+{
+  "protocol": "QNS_V2_1_STATISTICAL_ENSEMBLE_CLOSURE",
+  "v2_1_statistical_closure_pass": false,
+  "claim_scope_if_passed": "Preregistered Statistical Ensemble Closure (Protocol v2.1) \u2014 NOT v1 dual_arm_zero_deficit=true",
+  "v1_parallel_report": {
+    "n_pairs": 6,
+    "v1_dual_8of8_pairs": "3/6",
+    "v1_arm_4of4": "9/12",
+    "v1_4D_4of4": "4/6",
+    "v1_UV_4of4": "5/6"
+  },
+  "summary_stats_8k": {
+    "mean_R_C10": -0.34885,
+    "std_R_C10": 0.07608,
+    "min_R_C10": -0.44832,
+    "mean_R_4D": -0.34051,
+    "mean_R_UV": -0.35718,
+    "mean_k2": 1.12683,
+    "std_k2": 0.21644,
+    "min_k2": 0.8408,
+    "max_k2": 1.56477,
+    "mean_m11_d3_minus_d4": 0.5357,
+    "median_m11_d3_minus_d4": 0.5626,
+    "std_m11_d3_minus_d4": 0.3023,
+    "min_m11_d3_minus_d4": -0.0895,
+    "mean_d_glob": 3.3411,
+    "joint_4of4": "9/12 (4D:4/6, UV:5/6)",
+    "joint_geom4D": "9/12 (4D:4/6, UV:5/6)",
+    "sub10_5s": "58/60 (4D:29/30, UV:29/30)",
+    "sub11_5s": "50/60 (4D:24/30, UV:26/30)",
+    "nk_pass": "10/12 (4D:6/6, UV:4/6)",
+    "grokbot_kills": 0
+  },
+  "summary_stats_16k": {
+    "gates_passed": "6/8",
+    "no_dual_fail": true,
+    "mean_R_16k": -0.3065,
+    "delta_R_16k_vs_8k": 0.04235,
+    "mean_k2_16k": 1.05926,
+    "fail_rate_8k": 0.0833,
+    "fail_rate_16k": 0.25
+  },
+  "clauses": {
+    "c0_sample_size_12_arms_6plus6": true,
+    "c0_purity_inv_mm_zero": true,
+    "c1_marginal_G9_ge10of12_and_ge4of6_per_arm": true,
+    "c1_marginal_G12_ge10of12_and_ge4of6_per_arm": true,
+    "c1_marginal_Sub10_ge10of12_and_ge4of6_per_arm": true,
+    "c1_marginal_Sub11_ge10of12_and_ge4of6_per_arm": true,
+    "c2_joint_strict_4of4_ge8of12_and_ge3of6_per_arm": true,
+    "c2_joint_geom4D_ge10of12_and_ge4of6_per_arm": false,
+    "c3_G9_center_var_floor": true,
+    "c3_G12_center_var_tight_floor_045_160": true,
+    "c3_Sub11_margin_center_var_floor": true,
+    "c3_macro_dglob_ge315_and_arm_sym_le015": true,
+    "c4_sub10_5s_tail_ge85pct_and_ge80pct_arm": true,
+    "c4_sub11_5s_tail_ge85pct_and_ge80pct_arm": false,
+    "c5_nk_tail_ge10of12_and_ge4of6_per_arm": true,
+    "c5_grokbot_DA_DB_DD_zero_kills": true,
+    "c6_16k_nondrift_ge7of8_nodualfail_center_failrate": false,
+    "c7_negative_controls_excluded": true
+  },
+  "failed_clauses": [
+    "c2_joint_geom4D_ge10of12_and_ge4of6_per_arm",
+    "c4_sub11_5s_tail_ge85pct_and_ge80pct_arm",
+    "c6_16k_nondrift_ge7of8_nodualfail_center_failrate"
+  ],
+  "scope_boundary_flags": {
+    "unconditional_three_plus_one_derived": false,
+    "unconditional_continuum_limit_closed": false,
+    "unconditional_einstein_equations_derived": false
+  },
+  "manifest_sha256": "22101cce1a4df4f24d884b46b8a0b27f2fc8c76082cd0921429bcfaf392d1e70",
+  "c30_core_sha256": "b55485734bc51697bf40278658c9fb406345217e31b49fcb527d17994afb6da3",
+  "controller_gm": 50,
+  "n_completed_8k": 12,
+  "n_completed_16k": 2,
+  "n_completed_neg": 2
+}

@@ -1,7 +1,7 @@
 # QNS Cosmogenesis
 
 Reproduction supplements for the Quantum Narrative School (QNS) cosmogenesis
-papers C3–C17 and C23, Matter-Origin Papers 1–10 (M-1–M-10), the CP25 programme charter, and CP167 by Nanjie Ma (ORCID 0009-0002-4415-1209).
+papers C3–C17, C23 and C24, Matter-Origin Papers 1–12 (M-1–M-12), the CP25 programme charter, and CP167 by Nanjie Ma (ORCID 0009-0002-4415-1209).
 
 Each paper is published on Zenodo (preprint, open access, CC BY 4.0).
 This repository mirrors the published supplement packages — C core,
@@ -43,7 +43,10 @@ published packages (see `MANIFEST.json` for SHA-256 hashes).
 | M-8 | `papers/M8-matter/` | [10.5281/zenodo.25827913](https://zenodo.org/records/25827913) |
 | M-9 | `papers/M9-matter/` | [10.5281/zenodo.25831445](https://zenodo.org/records/25831445) |
 | M-10 | `papers/M10-matter/` | [10.5281/zenodo.25834343](https://zenodo.org/records/25834343) |
+| M-11 | `papers/M11-matter/` | [10.5281/zenodo.25887564](https://zenodo.org/records/25887564) |
+| M-12 | `papers/M12-matter/` | [10.5281/zenodo.25887679](https://zenodo.org/records/25887679) |
 | C23 | `papers/C23/` | [10.5281/zenodo.25806147](https://zenodo.org/records/25806147) |
+| C24 | `papers/C24/` | [10.5281/zenodo.25891452](https://zenodo.org/records/25891452) |
 
 Earlier programme papers (Covkk, Triple Wall, RG Running) are on
 Zenodo and listed at <https://www.q-n-s.com>. CP25's frozen v1.2 main

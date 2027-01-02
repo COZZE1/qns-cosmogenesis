@@ -1,0 +1,148 @@
+{
+  "track": "purecover_pd_gm50",
+  "tag": "V2_UV5",
+  "arm": "UV_COV44",
+  "N": 8192,
+  "run_seed": 2027605,
+  "gate_mode": 50,
+  "active_poison_inv_mm_and_gated0": true,
+  "inv_mm_calls_during_growth": 0,
+  "seed_meta": {
+    "pair_id": "V2P5",
+    "cohort": "v2_1_prereg_8k",
+    "sha256": "c96ad0d9bdac3b72e75b9b49a84aa583105981aad6cc26e3031d3ac70a2a0073"
+  },
+  "mat_sha256": "a2aea8e25425e6ac675d1760fce876e6550e462d540c2fc4ae74279f567bbb4f",
+  "k_in": 56.261,
+  "d_glob": 3.2324,
+  "Xi_k2_over_N": 0.3864,
+  "rho": 0.189196,
+  "I4_shape_free": 4.0845,
+  "f0_link_frac": 0.07261,
+  "lam_lf_end": 1.3789,
+  "gate_end": 0.222,
+  "beta_eff_end": -0.0123,
+  "ir_stability_halfN": {
+    "lam_mean": 1.1708,
+    "lam_std": 0.1227,
+    "gate_mean": 0.2458,
+    "gate_std": 0.0613
+  },
+  "gates": {
+    "R_C10": -0.34822,
+    "H_LC": 2.2131,
+    "G9_pass": true,
+    "k2": 0.87709,
+    "G12_pass": true,
+    "M12_nearest": "MINK_4D",
+    "Sub_G10": true,
+    "Sub_G11": false,
+    "n_sub": 6,
+    "zero_deficit_4of4": false,
+    "M22_d2": 3.2324,
+    "M22_d4": 3.1047,
+    "M22_dd_chain": -0.1277,
+    "M22_sigma_lor": -0.08254
+  },
+  "sub_official_autopsy": {
+    "n_sub": 6,
+    "Sub_G10": true,
+    "near10": "MINK_4D",
+    "dists10": {
+      "MINK_2D": 1.4777,
+      "MINK_3D": 0.4523,
+      "MINK_4D": 0.1914,
+      "MINK_5D": 0.9983
+    },
+    "Sub_G11": false,
+    "near11": "MINK_3D",
+    "dists11": {
+      "MINK_2D": 1.1556,
+      "MINK_3D": 0.5301,
+      "MINK_4D": 0.6196,
+      "MINK_5D": 1.2835
+    },
+    "m11_margin_d3_minus_d4": -0.0895,
+    "m11_margin_d5_minus_d4": 0.6639,
+    "g11_failed_clauses": [
+      "near_MINK_4D"
+    ]
+  },
+  "sub_5seed_robustness": [
+    {
+      "seed_base": 2044605,
+      "n_sub": 6,
+      "Sub_G10": true,
+      "Sub_G11": false,
+      "near11": "MINK_3D",
+      "d3_minus_d4": -0.0895,
+      "failed_11": [
+        "near_MINK_4D"
+      ]
+    },
+    {
+      "seed_base": 70001,
+      "n_sub": 6,
+      "Sub_G10": true,
+      "Sub_G11": true,
+      "near11": "MINK_4D",
+      "d3_minus_d4": 0.6663,
+      "failed_11": []
+    },
+    {
+      "seed_base": 71001,
+      "n_sub": 6,
+      "Sub_G10": true,
+      "Sub_G11": true,
+      "near11": "MINK_4D",
+      "d3_minus_d4": 0.1611,
+      "failed_11": []
+    },
+    {
+      "seed_base": 72001,
+      "n_sub": 6,
+      "Sub_G10": true,
+      "Sub_G11": true,
+      "near11": "MINK_4D",
+      "d3_minus_d4": 0.2308,
+      "failed_11": []
+    },
+    {
+      "seed_base": 73001,
+      "n_sub": 6,
+      "Sub_G10": true,
+      "Sub_G11": true,
+      "near11": "MINK_4D",
+      "d3_minus_d4": 0.3559,
+      "failed_11": []
+    }
+  ],
+  "sub_5seed_G10_pass": "5/5",
+  "sub_5seed_G11_pass": "4/5",
+  "sub_5seed_near11_4D": "4/5",
+  "sub_5seed_full_4of4": "4/5",
+  "nk_interval_tail": {
+    "n_sub": 6,
+    "ens_tail_L1_prob": 0.1762,
+    "ens_tail_weighted_D": 310.08,
+    "ens_pass_2x_L1_shape": false,
+    "n_sub_within_2x_L1": 3
+  },
+  "grokbot_DA_DE": {
+    "window": [
+      4096,
+      8192
+    ],
+    "DA_gate_lag1_autocorr": 0.9996,
+    "DA_kill_chatter": false,
+    "DB_crossings_per_512": 3.75,
+    "DB_kill_limit_cycle": false,
+    "DD_k_in": 56.261,
+    "DD_n_sub": 6,
+    "DD_kill_diamonds_closed": false,
+    "DE_d_glob_end": 3.2324
+  },
+  "eval_wall_s": 30.0,
+  "total_wall_s": 771.7,
+  "pair_id": "V2P5"
+}

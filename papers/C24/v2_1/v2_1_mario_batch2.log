@@ -1,0 +1,142 @@
+
+=== [START P30 | V2_4D3] arm=4D N=8192 seed=2027103 gm=50 active_poison=True ===
+  [CHUNK] V2_4D3 -> N=2048/8192 (10.8s) lam=0.6787 gate=0.9850 beff=+0.0363 inv_mm_calls=0
+  [CHUNK] V2_4D3 -> N=2560/8192 (9.1s) lam=0.9625 gate=0.6248 beff=-0.3687 inv_mm_calls=0
+  [CHUNK] V2_4D3 -> N=3072/8192 (13.0s) lam=0.8045 gate=0.5217 beff=-0.3368 inv_mm_calls=0
+  [CHUNK] V2_4D3 -> N=3584/8192 (17.8s) lam=0.9508 gate=0.7417 beff=-0.0031 inv_mm_calls=0
+  [CHUNK] V2_4D3 -> N=4096/8192 (24.9s) lam=1.0687 gate=0.6727 beff=-0.0302 inv_mm_calls=0
+  [CHUNK] V2_4D3 -> N=4608/8192 (41.5s) lam=1.0847 gate=0.4911 beff=-0.2806 inv_mm_calls=0
+  [CHUNK] V2_4D3 -> N=5120/8192 (39.6s) lam=0.9824 gate=0.4737 beff=-0.2547 inv_mm_calls=0
+  [CHUNK] V2_4D3 -> N=5632/8192 (60.7s) lam=0.9528 gate=0.4582 beff=-0.4014 inv_mm_calls=0
+  [CHUNK] V2_4D3 -> N=6144/8192 (69.5s) lam=0.9720 gate=0.4660 beff=-0.4919 inv_mm_calls=0
+  [CHUNK] V2_4D3 -> N=6656/8192 (80.7s) lam=0.9490 gate=0.4577 beff=-0.6797 inv_mm_calls=0
+  [CHUNK] V2_4D3 -> N=7168/8192 (99.3s) lam=0.8918 gate=0.4655 beff=-0.8136 inv_mm_calls=0
+  [CHUNK] V2_4D3 -> N=7680/8192 (119.4s) lam=0.9866 gate=0.4605 beff=-1.0880 inv_mm_calls=0
+  [CHUNK] V2_4D3 -> N=8192/8192 (129.4s) lam=1.0477 gate=0.4635 beff=-1.2457 inv_mm_calls=0
+=== [DONE P30 | V2_4D3] N=8192 gm=50 inv_mm=0 k_in=52.205 Xi=0.3327 I4=3.4574 f0=0.06623 d_glob=3.2115 gate=0.4635 4of4=True G9=True(-0.19324) G12=True(k2=1.20757) Sub10/11=True/True (5seed G10=5/5, G11=5/5, 4/4=5/5) (756.2s) ===
+
+=== [START P30 | V2_UV3] arm=UV_COV44 N=8192 seed=2027603 gm=50 active_poison=True ===
+  [CHUNK] V2_UV3 -> N=2048/8192 (11.4s) lam=0.8741 gate=0.6615 beff=-0.3192 inv_mm_calls=0
+  [CHUNK] V2_UV3 -> N=2560/8192 (4.5s) lam=1.0312 gate=0.4743 beff=-0.2329 inv_mm_calls=0
+  [CHUNK] V2_UV3 -> N=3072/8192 (20.3s) lam=0.9571 gate=0.6318 beff=+0.0374 inv_mm_calls=0
+  [CHUNK] V2_UV3 -> N=3584/8192 (14.6s) lam=1.1472 gate=0.4090 beff=-0.0512 inv_mm_calls=0
+  [CHUNK] V2_UV3 -> N=4096/8192 (27.0s) lam=1.0218 gate=0.3150 beff=-0.0682 inv_mm_calls=0
+  [CHUNK] V2_UV3 -> N=4608/8192 (39.0s) lam=1.0819 gate=0.3869 beff=-0.0129 inv_mm_calls=0
+  [CHUNK] V2_UV3 -> N=5120/8192 (39.7s) lam=1.1597 gate=0.2979 beff=-0.0274 inv_mm_calls=0
+  [CHUNK] V2_UV3 -> N=5632/8192 (58.6s) lam=1.1426 gate=0.2273 beff=-0.0593 inv_mm_calls=0
+  [CHUNK] V2_UV3 -> N=6144/8192 (71.3s) lam=1.2395 gate=0.2063 beff=-0.0644 inv_mm_calls=0
+  [CHUNK] V2_UV3 -> N=6656/8192 (80.9s) lam=1.0652 gate=0.1907 beff=-0.0683 inv_mm_calls=0
+  [CHUNK] V2_UV3 -> N=7168/8192 (104.2s) lam=1.0083 gate=0.2206 beff=-0.0398 inv_mm_calls=0
+  [CHUNK] V2_UV3 -> N=7680/8192 (124.8s) lam=0.9053 gate=0.3085 beff=-0.0060 inv_mm_calls=0
+  [CHUNK] V2_UV3 -> N=8192/8192 (135.5s) lam=1.2569 gate=0.2395 beff=-0.0312 inv_mm_calls=0
+=== [DONE P30 | V2_UV3] N=8192 gm=50 inv_mm=0 k_in=49.621 Xi=0.3006 I4=3.8297 f0=0.07719 d_glob=3.4595 gate=0.2395 4of4=True G9=True(-0.20951) G12=True(k2=0.8408) Sub10/11=True/True (5seed G10=5/5, G11=3/5, 4/4=3/5) (767.2s) ===
+
+=== [START P30 | V2_4D4] arm=4D N=8192 seed=2027104 gm=50 active_poison=True ===
+  [CHUNK] V2_4D4 -> N=2048/8192 (10.2s) lam=0.8071 gate=1.0000 beff=+0.1176 inv_mm_calls=0
+  [CHUNK] V2_4D4 -> N=2560/8192 (9.4s) lam=0.7749 gate=0.7127 beff=-0.0533 inv_mm_calls=0
+  [CHUNK] V2_4D4 -> N=3072/8192 (13.5s) lam=0.8831 gate=0.5615 beff=-0.2134 inv_mm_calls=0
+  [CHUNK] V2_4D4 -> N=3584/8192 (17.2s) lam=0.8994 gate=0.7279 beff=-0.0089 inv_mm_calls=0
+  [CHUNK] V2_4D4 -> N=4096/8192 (18.9s) lam=0.8895 gate=0.5208 beff=-0.1132 inv_mm_calls=0
+  [CHUNK] V2_4D4 -> N=4608/8192 (34.1s) lam=1.0261 gate=0.5317 beff=-0.1040 inv_mm_calls=0
+  [CHUNK] V2_4D4 -> N=5120/8192 (45.3s) lam=1.0512 gate=0.5061 beff=-0.1304 inv_mm_calls=0
+  [CHUNK] V2_4D4 -> N=5632/8192 (55.6s) lam=0.8984 gate=0.5037 beff=-0.1348 inv_mm_calls=0
+  [CHUNK] V2_4D4 -> N=6144/8192 (60.9s) lam=1.2357 gate=0.4989 beff=-0.2613 inv_mm_calls=0
+  [CHUNK] V2_4D4 -> N=6656/8192 (86.3s) lam=0.9819 gate=0.4999 beff=-0.2008 inv_mm_calls=0
+  [CHUNK] V2_4D4 -> N=7168/8192 (90.5s) lam=0.9218 gate=0.4982 beff=-0.4337 inv_mm_calls=0
+  [CHUNK] V2_4D4 -> N=7680/8192 (117.6s) lam=0.9075 gate=0.4941 beff=-0.6235 inv_mm_calls=0
+  [CHUNK] V2_4D4 -> N=8192/8192 (145.6s) lam=1.0148 gate=0.4878 beff=-0.7426 inv_mm_calls=0
+=== [DONE P30 | V2_4D4] N=8192 gm=50 inv_mm=0 k_in=60.948 Xi=0.4534 I4=6.2076 f0=0.10186 d_glob=3.5463 gate=0.4878 4of4=False G9=True(-0.34001) G12=False(k2=1.56477) Sub10/11=True/True (5seed G10=5/5, G11=3/5, 4/4=0/5) (724.4s) ===
+
+=== [START P30 | V2_UV4] arm=UV_COV44 N=8192 seed=2027604 gm=50 active_poison=True ===
+  [CHUNK] V2_UV4 -> N=2048/8192 (12.0s) lam=0.9934 gate=0.4493 beff=-0.0719 inv_mm_calls=0
+  [CHUNK] V2_UV4 -> N=2560/8192 (10.0s) lam=1.0504 gate=0.3508 beff=-0.0268 inv_mm_calls=0
+  [CHUNK] V2_UV4 -> N=3072/8192 (19.9s) lam=1.1175 gate=0.3054 beff=-0.0306 inv_mm_calls=0
+  [CHUNK] V2_UV4 -> N=3584/8192 (20.8s) lam=1.0256 gate=0.3583 beff=+0.0249 inv_mm_calls=0
+  [CHUNK] V2_UV4 -> N=4096/8192 (26.8s) lam=1.2833 gate=0.3105 beff=+0.0071 inv_mm_calls=0
+  [CHUNK] V2_UV4 -> N=4608/8192 (29.6s) lam=1.4724 gate=0.3283 beff=+0.0196 inv_mm_calls=0
+  [CHUNK] V2_UV4 -> N=5120/8192 (44.5s) lam=1.3394 gate=0.3101 beff=+0.0162 inv_mm_calls=0
+  [CHUNK] V2_UV4 -> N=5632/8192 (56.3s) lam=1.2583 gate=0.2558 beff=-0.0031 inv_mm_calls=0
+  [CHUNK] V2_UV4 -> N=6144/8192 (74.9s) lam=1.3590 gate=0.2344 beff=-0.0063 inv_mm_calls=0
+  [CHUNK] V2_UV4 -> N=6656/8192 (80.1s) lam=1.1607 gate=0.2651 beff=+0.0054 inv_mm_calls=0
+  [CHUNK] V2_UV4 -> N=7168/8192 (110.7s) lam=1.1348 gate=0.1677 beff=-0.0336 inv_mm_calls=0
+  [CHUNK] V2_UV4 -> N=7680/8192 (119.7s) lam=1.0171 gate=0.2349 beff=-0.0063 inv_mm_calls=0
+  [CHUNK] V2_UV4 -> N=8192/8192 (137.5s) lam=1.1368 gate=0.1586 beff=-0.0373 inv_mm_calls=0
+=== [DONE P30 | V2_UV4] N=8192 gm=50 inv_mm=0 k_in=61.985 Xi=0.469 I4=5.0597 f0=0.08164 d_glob=3.2572 gate=0.1586 4of4=True G9=True(-0.44832) G12=True(k2=0.96418) Sub10/11=True/True (5seed G10=5/5, G11=5/5, 4/4=5/5) (778.2s) ===
+{
+  "protocol": "QNS_V2_1_STATISTICAL_ENSEMBLE_CLOSURE",
+  "v2_1_statistical_closure_pass": false,
+  "claim_scope_if_passed": "Preregistered Statistical Ensemble Closure (Protocol v2.1) \u2014 NOT v1 dual_arm_zero_deficit=true",
+  "v1_parallel_report": {
+    "n_pairs": 4,
+    "v1_dual_8of8_pairs": "2/4",
+    "v1_arm_4of4": "6/8",
+    "v1_4D_4of4": "2/4",
+    "v1_UV_4of4": "4/4"
+  },
+  "summary_stats_8k": {
+    "mean_R_C10": -0.33745,
+    "std_R_C10": 0.08639,
+    "min_R_C10": -0.44832,
+    "mean_R_4D": -0.33583,
+    "mean_R_UV": -0.33908,
+    "mean_k2": 1.14824,
+    "std_k2": 0.23445,
+    "min_k2": 0.8408,
+    "max_k2": 1.56477,
+    "mean_m11_d3_minus_d4": 0.6172,
+    "median_m11_d3_minus_d4": 0.7035,
+    "std_m11_d3_minus_d4": 0.2797,
+    "min_m11_d3_minus_d4": 0.1991,
+    "mean_d_glob": 3.3489,
+    "joint_4of4": "6/8 (4D:2/4, UV:4/4)",
+    "joint_geom4D": "6/8 (4D:2/4, UV:4/4)",
+    "sub10_5s": "39/40 (4D:19/20, UV:20/20)",
+    "sub11_5s": "32/40 (4D:15/20, UV:17/20)",
+    "nk_pass": "7/8 (4D:4/4, UV:3/4)",
+    "grokbot_kills": 0
+  },
+  "summary_stats_16k": null,
+  "clauses": {
+    "c0_sample_size_12_arms_6plus6": false,
+    "c0_purity_inv_mm_zero": true,
+    "c1_marginal_G9_ge10of12_and_ge4of6_per_arm": false,
+    "c1_marginal_G12_ge10of12_and_ge4of6_per_arm": false,
+    "c1_marginal_Sub10_ge10of12_and_ge4of6_per_arm": false,
+    "c1_marginal_Sub11_ge10of12_and_ge4of6_per_arm": false,
+    "c2_joint_strict_4of4_ge8of12_and_ge3of6_per_arm": false,
+    "c2_joint_geom4D_ge10of12_and_ge4of6_per_arm": false,
+    "c3_G9_center_var_floor": true,
+    "c3_G12_center_var_tight_floor_045_160": true,
+    "c3_Sub11_margin_center_var_floor": true,
+    "c3_macro_dglob_ge315_and_arm_sym_le015": true,
+    "c4_sub10_5s_tail_ge85pct_and_ge80pct_arm": true,
+    "c4_sub11_5s_tail_ge85pct_and_ge80pct_arm": false,
+    "c5_nk_tail_ge10of12_and_ge4of6_per_arm": false,
+    "c5_grokbot_DA_DB_DD_zero_kills": true,
+    "c6_16k_nondrift_ge7of8_nodualfail_center_failrate": false,
+    "c7_negative_controls_excluded": true
+  },
+  "failed_clauses": [
+    "c0_sample_size_12_arms_6plus6",
+    "c1_marginal_G9_ge10of12_and_ge4of6_per_arm",
+    "c1_marginal_G12_ge10of12_and_ge4of6_per_arm",
+    "c1_marginal_Sub10_ge10of12_and_ge4of6_per_arm",
+    "c1_marginal_Sub11_ge10of12_and_ge4of6_per_arm",
+    "c2_joint_strict_4of4_ge8of12_and_ge3of6_per_arm",
+    "c2_joint_geom4D_ge10of12_and_ge4of6_per_arm",
+    "c4_sub11_5s_tail_ge85pct_and_ge80pct_arm",
+    "c5_nk_tail_ge10of12_and_ge4of6_per_arm",
+    "c6_16k_nondrift_ge7of8_nodualfail_center_failrate"
+  ],
+  "scope_boundary_flags": {
+    "unconditional_three_plus_one_derived": false,
+    "unconditional_continuum_limit_closed": false,
+    "unconditional_einstein_equations_derived": false
+  },
+  "manifest_sha256": "22101cce1a4df4f24d884b46b8a0b27f2fc8c76082cd0921429bcfaf392d1e70",
+  "c30_core_sha256": "b55485734bc51697bf40278658c9fb406345217e31b49fcb527d17994afb6da3",
+  "controller_gm": 50,
+  "n_completed_8k": 8,
+  "n_completed_16k": 0,
+  "n_completed_neg": 2
+}

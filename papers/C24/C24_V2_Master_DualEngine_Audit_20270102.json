@@ -1,0 +1,95 @@
+{
+  "date": "2027-01-02",
+  "paper": "Cosmogenesis Paper 25 / C-24 V2",
+  "status": "C24_V2_MASTER_DUAL_ENGINE_PASS",
+  "checks_passed": 9,
+  "checks_total": 9,
+  "lean_theorems_dedicated": 14,
+  "combined_ssot_lean_sha256": "3cc1ba5d0120ffe8d526e67bf4014f25b4dcbf3efe9bdfc5aac242d95dbb1025",
+  "scope_boundary_flags": {
+    "unconditional_three_plus_one_derived": false,
+    "unconditional_continuum_limit_closed": false,
+    "unconditional_einstein_equations_derived": false,
+    "v2_1_statistical_closure_pass": false,
+    "zero_param_p31_p32_cure_found": false,
+    "p33_decoupled_action_closure_found": false
+  },
+  "checks": [
+    {
+      "id": "C1_v21_manifest_and_14arm_provenance",
+      "pass": true,
+      "arms_8k": 12,
+      "arms_16k": 2,
+      "max_inv_mm": 0
+    },
+    {
+      "id": "C2_v21_independent_rescore_18clauses",
+      "pass": true,
+      "clauses_passed": "15/18",
+      "failed": [
+        "c2_joint_geom4D_ge10of12_and_ge4of6_per_arm",
+        "c4_sub11_5s_tail_ge85pct_and_ge80pct_arm",
+        "c6_16k_nondrift_ge7of8_nodualfail_center_failrate"
+      ]
+    },
+    {
+      "id": "C3_mario_214_chunks_inv_mm_zero",
+      "pass": true,
+      "chunks_8k": 156,
+      "chunks_16k": 58,
+      "total": 214
+    },
+    {
+      "id": "C4_16k_analytic_inversion_uv_vs_4d",
+      "pass": true,
+      "uv16_I4_drift_pct": 0.938
+    },
+    {
+      "id": "C5_p31_disjoint_sensor_actuator_obstruction",
+      "pass": true,
+      "files": 5,
+      "v21_overlap": 0
+    },
+    {
+      "id": "C6_p32_disjoint_bulkdyad_4k5of5_8k_neutral_line",
+      "pass": true,
+      "gm63_4k_pass": "5/5",
+      "v21_overlap": 0
+    },
+    {
+      "id": "C7_pochhammer_dyadic_negative_asymptote",
+      "pass": true,
+      "asymptotes": {
+        "3D": {
+          "log2_S815_S1631_Ninf": -0.6634,
+          "exact_limit_minus_2_over_d": -0.6667
+        },
+        "4D": {
+          "log2_S815_S1631_Ninf": -0.4923,
+          "exact_limit_minus_2_over_d": -0.5
+        },
+        "5D": {
+          "log2_S815_S1631_Ninf": -0.3888,
+          "exact_limit_minus_2_over_d": -0.4
+        }
+      }
+    },
+    {
+      "id": "C8_p33_disjoint_three_way_pinch_and_sensor_inversion",
+      "pass": true,
+      "runs_4k": 8,
+      "v21_overlap": 0,
+      "max_inv_mm": 0,
+      "buv1_gm75_d_glob": 2.328,
+      "buv1_gm75_b_sh": 0.2455,
+      "b4d1_gm75_b_sh": 0.1603,
+      "gm75_I4_bifurcation_ratio": 2.8517
+    },
+    {
+      "id": "C9_lean4_pure_init_14thms_and_6_scope_flags",
+      "pass": true,
+      "theorems": 14,
+      "lean_sha256": "e8c6e860540c01ff50bb57ced65ac563252139fe636f6be8e7a64bddd7ff64fa"
+    }
+  ]
+}

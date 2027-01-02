@@ -1,0 +1,101 @@
+[COMPILED] libc30_v2_1_frozen_gm50_core.so (414,584 B)
+{
+  "status": "V2_1_FROZEN_GM50_SELF_TEST_AND_NEG_CONTROL_PASS",
+  "frozen_controller_gm": 50,
+  "c30_core_sha256": "b55485734bc51697bf40278658c9fb406345217e31b49fcb527d17994afb6da3",
+  "manifest_sha256": "22101cce1a4df4f24d884b46b8a0b27f2fc8c76082cd0921429bcfaf392d1e70",
+  "v2_1_sealed_seeds_touched": 0,
+  "gm50_purity_and_ckpt": {
+    "inv_mm_calls": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "triple_poison_0bit_identical": true,
+    "ckpt_resume_split384_0bit_identical": true,
+    "sha16_4D_640": "96dc5e71e9b365a2"
+  },
+  "n_neg": 2048,
+  "scorer_unit_tests": {
+    "rejects_marginal_fragmentation": true,
+    "rejects_b4d1_k2_1673_overflow": true,
+    "accepts_clean_12of12_plus_16k_plus_neg": true
+  },
+  "negative_controls": [
+    {
+      "tag": "NEG_3D_MINK",
+      "kind": "EXACT_POISSON_MINK_3D_CYL",
+      "dim": 3,
+      "N": 2048,
+      "rng_seed": 2027951,
+      "k_in": 21.564,
+      "rho": 0.281705,
+      "d_glob": 2.7398,
+      "gates": {
+        "R_C10": 0.91923,
+        "H_LC": 2.3438,
+        "G9_pass": false,
+        "k2": 0.10723,
+        "G12_pass": false,
+        "M12_nearest": "MINK_3D",
+        "Sub_G10": false,
+        "Sub_G11": false,
+        "n_sub": 2,
+        "zero_deficit_4of4": false,
+        "M22_d2": 2.7398,
+        "M22_d4": 3.1254,
+        "M22_dd_chain": 0.3856,
+        "M22_sigma_lor": 0.08959
+      },
+      "off_n_sub": 2,
+      "off_near10": "MINK_3D",
+      "off_near11": "MINK_3D",
+      "off_m11_d3_minus_d4": -0.1527,
+      "off_m11_d5_minus_d4": 0.6202,
+      "5s_near11_4D": "0/5",
+      "5s_mean_d3_minus_d4": -0.6937,
+      "nk_L1": 0.4661,
+      "nk_pass": false,
+      "neg_control_excluded": true,
+      "wall_s": 5.5
+    },
+    {
+      "tag": "NEG_5D_MINK",
+      "kind": "EXACT_POISSON_MINK_5D_CYL",
+      "dim": 5,
+      "N": 2048,
+      "rng_seed": 2027952,
+      "k_in": 48.565,
+      "rho": 0.10596,
+      "d_glob": 3.9311,
+      "gates": {
+        "R_C10": -0.14917,
+        "H_LC": 2.829,
+        "G9_pass": true,
+        "k2": 1.55197,
+        "G12_pass": false,
+        "M12_nearest": "MINK_5D",
+        "Sub_G10": false,
+        "Sub_G11": false,
+        "n_sub": 0,
+        "zero_deficit_4of4": false,
+        "M22_d2": 3.9311,
+        "M22_d4": 5.1019,
+        "M22_dd_chain": 1.1707,
+        "M22_sigma_lor": -0.13407
+      },
+      "off_n_sub": 0,
+      "off_near10": "NONE",
+      "off_near11": "NONE",
+      "off_m11_d3_minus_d4": null,
+      "off_m11_d5_minus_d4": null,
+      "5s_near11_4D": "0/5",
+      "5s_mean_d3_minus_d4": -9.99,
+      "nk_L1": null,
+      "nk_pass": false,
+      "neg_control_excluded": true,
+      "wall_s": 0.3
+    }
+  ]
+}
